@@ -40,22 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:CHC: Blue/Pink/White
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-DTSTAMP:20261115T064427Z
-UID:city-hall-lights-ics-7cf68fe400a96de7@sf-cal
-SEQUENCE:1
-DESCRIPTION:Transgender Day of Remembrance\n\nDetails: https://www.sf.gov/
- location--san-francisco-city-hall\nSource: SF City Hall lighting (via Robe
- lius/sf-city-hall-lighting-calendar)
-LAST-MODIFIED:20261115T064427Z
-LOCATION:San Francisco City Hall\, 1 Dr. Carlton B. Goodlett Place\, San F
- rancisco\, CA 94102
-TRANSP:TRANSPARENT
-URL:https://www.sf.gov/location--san-francisco-city-hall
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:CHC: Light Blue
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201

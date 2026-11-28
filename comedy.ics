@@ -40,37 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:John Waters Cult Cinema Night: Cry-Baby + Serial Mom w/ Themed Dri
- nks
-DTSTART;TZID=America/Los_Angeles:20261120T190000
-DTEND;TZID=America/Los_Angeles:20261121T000000
-DTSTAMP:20261111T063824Z
-UID:funcheap-1646563@sf-cal
-SEQUENCE:0
-CATEGORIES:Comedy Event Types Event
-DESCRIPTION:Submitted by the Event OrganizerMegan Thompson\n\nEnter a worl
- d of colorful camp and deliberately outrageous comedy\, featuring two of J
- ohn Waters’ most iconic films: Cry-Baby and Serial Mom\n\nThe night begi
- ns with themed specialty drinks inspired by the unforgettable characters o
- f John Waters. Enjoy music\, mingle with fellow movie lovers\, and settle 
- in before the show.\n\nThen sit back to enjoy cult classics Cry-Baby and S
- erial Mom on the big screen. Whether you’re a longtime John Waters fan o
- r discovering his work for the first time\, this double feature promises a
- n evening of laughter\, nostalgia\, and delightfully twisted entertainment
- .\nHome\n\n$15.00\n\nTickets: https://www.eventbrite.com/e/secret-cinema-s
- ociety-ft-john-waters-tickets-2004409754533?aff=oddtdtcreator&amp\;keep_tl
- d=true\nDetails: https://sf.funcheap.com/john-waters-cult-cinema-night-cry
- baby-serial-mom-themed-drinks-sf/\nSource: Funcheap SF
-IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/11/john-w
- aters.webp
-LAST-MODIFIED:20261111T063824Z
-LOCATION:Discourse SF 275 8th street San Francisco - Soma\, 275 8th Street
-  San Francisco
-TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/john-waters-cult-cinema-night-crybaby-serial-m
- om-themed-drinks-sf/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Amber Autry
 DTSTART;TZID=America/Los_Angeles:20261121T190000
 DTEND;TZID=America/Los_Angeles:20261121T210000
@@ -924,19 +893,17 @@ BEGIN:VEVENT
 SUMMARY:Preacher Lawson
 DTSTART;TZID=America/Los_Angeles:20261127T190000
 DTEND;TZID=America/Los_Angeles:20261127T210000
-DTSTAMP:20261128T075812Z
+DTSTAMP:20261128T173743Z
 UID:dothebay-18005892@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Comedy
 DESCRIPTION:Preacher Lawson\nFriday\, November 27 | ​Cobb's Comedy Club\
  n\n18+\n\nDetails: https://dothebay.com/events/2026/11/27/preacher-lawson\
- nSource: DoTheBay\n\nAlso listed on:\n- https://www.ticketmaster.com/preac
- her-lawson-san-francisco-california-11-27-2026/event/1C006528490A9F7E?utm_
- source=caldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca
+ nSource: DoTheBay
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35178926/87fd52a1-d558-4968-95d7-dabf8c19957d.jpg
-LAST-MODIFIED:20261128T075812Z
+LAST-MODIFIED:20261128T173743Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -1168,19 +1135,17 @@ BEGIN:VEVENT
 SUMMARY:Lewis Belt
 DTSTART;TZID=America/Los_Angeles:20261127T213000
 DTEND;TZID=America/Los_Angeles:20261127T233000
-DTSTAMP:20261128T075812Z
+DTSTAMP:20261128T173743Z
 UID:dothebay-17808720@sf-cal
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:Comedy
 DESCRIPTION:Lewis Belt\nFriday\, November 27 | ​​Cobb's Comedy Club\n\
  n18+\n\nDetails: https://dothebay.com/events/2026/11/27/lewis-belt-tickets
- \nSource: DoTheBay\n\nAlso listed on:\n- https://www.ticketmaster.com/lewi
- s-belt-san-francisco-california-11-27-2026/event/1C006521F55C908E?utm_sour
- ce=caldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca
+ \nSource: DoTheBay
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34265528/9e78b440-e486-4f79-9d58-94d6106665a9.png
-LAST-MODIFIED:20261128T075812Z
+LAST-MODIFIED:20261128T173743Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -9014,9 +8979,9 @@ BEGIN:VEVENT
 SUMMARY:The Bay Area Pun Off at SF Sketchfest
 DTSTART;TZID=America/Los_Angeles:20270127T193000
 DTEND;TZID=America/Los_Angeles:20270127T210000
-DTSTAMP:20261127T123954Z
+DTSTAMP:20261128T173743Z
 UID:funcheap-1648369@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy Event Types Event
 DESCRIPTION:Submitted by the Event Organizer@worldwidepunsofficialThe Bay 
  Area Pun Off was born in a living room in Oakland in 2016 and grew organic
@@ -9032,14 +8997,39 @@ DESCRIPTION:Submitted by the Event Organizer@worldwidepunsofficialThe Bay
   to meet someone who also came to a Pun Off on purpose!\n\n$30.00\n\nTicke
  ts: https://www.ticketmaster.com/sf-sketchfest-presents-the-bay-area-san-f
  rancisco-california-01-27-2027/event/1C00656D460A1A48\nDetails: https://sf
- .funcheap.com/bay-area-pun-sf-sketchfest/\nSource: Funcheap SF
+ .funcheap.com/bay-area-pun-sf-sketchfest/\nSource: Funcheap SF\n\nAlso lis
+ ted on:\n- https://www.ticketmaster.com/sf-sketchfest-presents-paco-romane
+ -returns-san-francisco-california-01-27-2027/event/1C00656CB465E113?utm_so
+ urce=caldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca
 IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/11/JonahB
  radyFacePalmCaveat.jpg
-LAST-MODIFIED:20261127T123954Z
+LAST-MODIFIED:20261128T173743Z
 LOCATION:Cobb’s Comedy Club\, 915 Columbus Ave\, San Francisco\, CA 9413
  3
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/bay-area-pun-sf-sketchfest/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SF Sketchfest: How Long Gone\, featuring special guest glaive
+DTSTART;TZID=America/Los_Angeles:20270127T200000
+DTEND;TZID=America/Los_Angeles:20270127T220000
+DTSTAMP:20261128T173743Z
+UID:caldiscovery-comedy-550dc50629aef20b@sf-cal
+SEQUENCE:0
+CATEGORIES:comedy,festival,music
+DESCRIPTION:Published by August Hall\nContains information from CalDiscove
+ ry (caldiscovery.com)\, ODbL 1.0\n\nDetails: https://www.augusthallsf.com/
+ tm-event/sf-sketchfest-how-long-gone-featuring-special-guest-glaive/?utm_s
+ ource=caldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca\nSource: C
+ alDiscovery\n\nAlso listed on:\n- https://www.augusthallsf.com/tm-event/sf
+ -sketchfest-how-long-gone-featuring-special-guest-glaive/?utm_source=caldi
+ scovery&utm_medium=ics&utm_campaign=san-francisco-ca
+LAST-MODIFIED:20261128T173743Z
+LOCATION:August Hall
+TRANSP:TRANSPARENT
+URL:https://www.augusthallsf.com/tm-event/sf-sketchfest-how-long-gone-feat
+ uring-special-guest-glaive/?utm_source=caldiscovery&utm_medium=ics&utm_cam
+ paign=san-francisco-ca
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Coit Comedy: Stand Up Comedy & Free Golden Boy Pizza | SF

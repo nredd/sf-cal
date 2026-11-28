@@ -41,24 +41,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:FTE 2026
-DTSTART;TZID=America/Los_Angeles:20261120T120000
-DTEND;TZID=America/Los_Angeles:20261120T235900
-DTSTAMP:20261027T222129Z
-UID:sf-street-events-1581729-2026-11-20T12:00:00-08:00@sf-cal
-SEQUENCE:0
-CATEGORIES:Special Event
-DESCRIPTION:Closed: Ocean Ave from Mission St to Persia Ave\n\nPermit stat
- us: Permitted\nTimes are SFMTA street-closure permit times and include set
- up and teardown\nSource: DataSF Temporary Street Closures\n\nDetails: http
- s://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures
-GEO:37.723849;-122.435917
-LAST-MODIFIED:20261027T222129Z
-LOCATION:Ocean Ave between Mission St and Persia Ave\, San Francisco
-TRANSP:TRANSPARENT
-URL:https://data.sf.gov/d/8x25-yybr
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:North Beach Farmers Market 2026
 DTSTART;TZID=America/Los_Angeles:20261121T060000
 DTEND;TZID=America/Los_Angeles:20261121T150000
