@@ -40,52 +40,28 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:SCREENING + TALK | HUZ: Drawn to Life with Animator Ron Husband an
- d Disney Legend Don Hahn
-DTSTART;TZID=America/Los_Angeles:20261121T130000
-DTEND;TZID=America/Los_Angeles:20261121T150000
-DTSTAMP:20261007T210655Z
-UID:dothebay-17928635@sf-cal
-SEQUENCE:0
-CATEGORIES:Film
-DESCRIPTION:Join us for a screening of Don Hahn’s latest documentary fea
- ture\, HUZ: Drawn to Life\, and an exclusive fireside chat between Hahn an
- d the film’s subject Ron Husband—the author of a distinguished 38-year
-  career at The Walt Disney Company.\n\n$0-$45\n\nTickets: https://www.walt
- disney.org/education/films/screening-talk-huz-drawn-life-animator-ron-husb
- and-and-disney-legend-don-hahn\nDetails: https://dothebay.com/events/2026/
- 11/21/screening-talk-huz-drawn-to-life-with-animator-ron-husband-and-disne
- y-legend-don-hahn-tickets\nSource: DoTheBay
-GEO:37.8013387;-122.4585992
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/34827794/98aa86bb-796f-4754-9b57-c0c921643444.jpg
-LAST-MODIFIED:20261007T210655Z
-LOCATION:The Walt Disney Family Museum\, 104 Montgomery Street\, San Franc
- isco\, CA\, 94129
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/11/21/screening-talk-huz-drawn-to-lif
- e-with-animator-ron-husband-and-disney-legend-don-hahn-tickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Touki Bouki
 DTSTART;TZID=America/Los_Angeles:20261121T140000
 DTEND;TZID=America/Los_Angeles:20261121T160000
-DTSTAMP:20261023T050002Z
-UID:dothebay-17955858@sf-cal
-SEQUENCE:1
-CATEGORIES:Film
-DESCRIPTION:Adult $15\, Senior/Student/EBT $7.50\nYBCA\n\nTickets: https:/
- /bit.ly/4y2Pmwo \nDetails: https://dothebay.com/events/2026/11/21/touki-bo
- uki-tickets\nSource: DoTheBay\n\nAlso listed on:\n- https://sf.funcheap.co
- m/touki-bouki/
-GEO:37.7856437;-122.4021904
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/34957687/3ca9b8d1-885e-4f22-8056-d2275bbea71e.jpg
-LAST-MODIFIED:20261023T050002Z
+DTSTAMP:20261128T234411Z
+UID:funcheap-1642541@sf-cal
+SEQUENCE:0
+CATEGORIES:Movies
+DESCRIPTION:Submitted by the Event OrganizerStill from “Touki Bouki.” 
+ Courtesy of Janus Films.Join us for Djibril Diop Mambéty’s stunning fi
+ lm that mixes the surreal and the naturalistic to paint a vivid\, fracture
+ d portrait of Senegal in the early 1970s.\nEnjoy the film and free snacks\
+ , hand-picked by the series curator. Come early or stay late to visit our 
+ galleries—free admission is included with your ticket.\n\n$15.00\n\nTick
+ ets: https://bit.ly/4y2Pmwo\nDetails: https://sf.funcheap.com/touki-bouki/
+ \nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/10/touki-
+ bouki_1200-x-675-px.png
+LAST-MODIFIED:20261128T234411Z
 LOCATION:Yerba Buena Center for the Arts\, 701 Mission St\, San Francisco\
- , CA\, 94103
+ , CA
 TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/11/21/touki-bouki-tickets
+URL:https://sf.funcheap.com/touki-bouki/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:True Stories
