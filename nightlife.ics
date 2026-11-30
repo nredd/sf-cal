@@ -40,31 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Crucial Reggae Sundays Season Finale w/ Irie Dole\, Guidance & DJ 
- Sep
-DTSTART;TZID=America/Los_Angeles:20261122T162000
-DTEND;TZID=America/Los_Angeles:20261122T182000
-DTSTAMP:20261107T174631Z
-UID:dothebay-17998438@sf-cal
-SEQUENCE:2
-CATEGORIES:DJ/Parties
-DESCRIPTION:Crucial Reggae Sundays Season Finale!\nOur final session of th
- e 2026 season\, with residents Irie Dole\,\nGuidance\, and DJ Sep at the G
- olden Gate Park Bandshell in San Francisco from 4:20 to\n7:30 pm. Free & F
- amily-Friendly\n\nFree\nCrucial Reggae Sundays\n\nTickets: https://illumin
- ate.org/event/crucial-reggae-sundays-finale-november-22/\nDetails: https:/
- /dothebay.com/events/2026/11/22/crucial-reggae-sundays-season-finale-with-
- irie-dole-guidance-and-dj-sep-tickets\nSource: DoTheBay
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/35146884/1a527e33-efac-48bb-9c66-70a808165cf6.jpg
-LAST-MODIFIED:20261107T174631Z
-LOCATION:Golden Gate Bandshell\, 75 Hagiwara Tea Garden Dr\, San Francisco
- \, CA\, 94118
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/11/22/crucial-reggae-sundays-season-f
- inale-with-irie-dole-guidance-and-dj-sep-tickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Legends Awards
 DTSTART;TZID=America/Los_Angeles:20261122T180000
 DTEND;TZID=America/Los_Angeles:20261122T200000
@@ -4845,6 +4820,38 @@ LOCATION:Cat Club\, 1190 Folsom Street\, San Francisco\, CA\, 94103
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/31/new-year-s-eve-2027-at-cat-club
  -tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:COUNTDOWN New Year’s Eve 2027
+DTSTART;TZID=America/Los_Angeles:20261231T210000
+DTEND;TZID=America/Los_Angeles:20261231T230000
+DTSTAMP:20261130T002503Z
+UID:dothebay-18135259@sf-cal
+SEQUENCE:0
+CATEGORIES:DJ/Parties
+DESCRIPTION:COUNTDOWN New Year’s Eve 2027\nMidnight hits different at Th
+ e Valencia Room. CHAMPAGNE wishes & TEQUILA dreams set the stage for a nig
+ ht of style\, rhythm\, and pure vibes — Level up your celebration with a
+ n epic balloon-drop countdown to 2027.\n\nHIP HOP VIBES: @STEALTHESHOW + @
+ BAYTVN + @ISTHATJEREL\nVIP Reservations - 415-598-8862\nDoors Open at 9pm 
+ - EARLY Arrival highly suggested\nTICKETS\n———\n#NYE #NewYearsEve #H
+ appyNewYear #NewYear #Celebration #hiphop #openformat #SanFrancisco #SF #t
+ hecity #sfgate #Bayareabuzz #Mission #sfparty #sfevents #sfweekly #partysf
+  #weeklysf #sanfranciscoparty #bayarea #sfclubs #sfclubbing #dothebay #mis
+ sionsf #sfmission #bottleservice #vip #nightlife #nightclub #voidacoustics
+  #thevalenciaroom\n\nThe Valencia Room\n\nTickets: https://consumer.pxf.io
+ /APvP5J?u=https%3A%2F%2Fwww.eventbrite.com%2Fe%2F2004939328503\nDetails: h
+ ttps://dothebay.com/events/2026/12/31/countdown-new-year-s-eve-2027-ticket
+ s\nSource: DoTheBay
+GEO:37.7625;-122.421464
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35729434/99f0c2e5-ff08-4289-b414-1ba5b8510a77.jpg
+LAST-MODIFIED:20261130T002503Z
+LOCATION:The Valencia Room\, 647 Valencia Street\, San Francisco\, CA\, 94
+ 110
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2026/12/31/countdown-new-year-s-eve-2027-t
+ ickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Crazy Karaoke: SF’s Wild New Thursday Night Party + $3 Shots
