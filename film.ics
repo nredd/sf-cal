@@ -40,65 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Pearl
-DTSTART;TZID=America/Los_Angeles:20261122T193000
-DTEND;TZID=America/Los_Angeles:20261122T213000
-DTSTAMP:20261006T003107Z
-UID:dothebay-17915212@sf-cal
-SEQUENCE:0
-CATEGORIES:Film
-DESCRIPTION:The allure of stardom on the big screen proves to be a road to
-  some very dark places for Mia Goth’s titular PEARL in this stylish and 
- gruesome prequel to Ti West’s X. With her husband away at war\, Pearl fi
- nds herself dreaming of a way to escape from her boring life on the farm. 
- She sees the silver screen as her way to find stardom and the love she so 
- desperately needs\, but her overbearing mother and her own dark impulses m
- ight hold her back from the fame she craves.\n\nPEARL proves to be a delig
- htfully perverse study on a standout character from writer/director Ti Wes
- t’s tribute to ‘70s grindhouse\, X. Its vibrant\, candy-coated veneer 
- plays wonderfully against the depraved desires of the main character bubbl
- ing just below the surface. Co-writer/star Mia Goth gives another deliciou
- sly unhinged performance as Pearl\, a not-quite-innocent farm girl looking
-  for love in all the wrong places. As much a love letter to the Golden Age
-  of Hollywood as it is a demented look at the darkness bubbling just below
-  the surface of rural America\, PEARL is colorful\, unnerving\, and twiste
- d in all the right ways.\n\nTickets: https://drafthouse.com/sf/show/a24-x-
- alamo-cinema-club-mandatory-bundle-pearl?cinemaId=0802&sessionId=22087\nDe
- tails: https://dothebay.com/events/2026/11/22/pearl-tickets\nSource: DoThe
- Bay
-GEO:37.7562198;-122.419185
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/34766190/b4bc297d-975a-4947-89ee-3ef436b41bf9.png
-LAST-MODIFIED:20261006T003107Z
-LOCATION:Alamo Drafthouse Cinema\, 2550 Mission St\, San Francisco\, CA\, 
- 94110
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/11/22/pearl-tickets
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dark Passage
-DTSTART;TZID=America/Los_Angeles:20261122T193000
-DTEND;TZID=America/Los_Angeles:20261122T213000
-DTSTAMP:20261104T195100Z
-UID:dothebay-18005781@sf-cal
-SEQUENCE:1
-CATEGORIES:Film
-DESCRIPTION:Dark Passage\, 1947 Directed by Delmer Daves\n\nIN DANGER AS V
- IOLENT AS THEIR LOVE!!!\n\nA man convicted of murdering his wife escapes f
- rom prison and works with a woman to try and prove his innocence.\n\nTicke
- ts: https://ticketing.uswest.veezi.com/purchase/20275?siteToken=d2atbcege5
- knqsavntt91g1250\nDetails: https://dothebay.com/events/2026/11/22/dark-pas
- sage-tickets\nSource: DoTheBay
-GEO:37.782364;-122.482951
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/35178207/4443d981-e126-4696-84de-8b53c389835a.jpg
-LAST-MODIFIED:20261104T195100Z
-LOCATION:Cinema SF\, 2200 Clement Street\, San Francisco\, CA 94121 \, San
-  Francisco\, CA\, 94117
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/11/22/dark-passage-tickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Dark Habits
 DTSTART;TZID=America/Los_Angeles:20261123T180000
 DTEND;TZID=America/Los_Angeles:20261123T200000
@@ -829,9 +770,9 @@ BEGIN:VEVENT
 SUMMARY:Ponyo (Dubbed)
 DTSTART;TZID=America/Los_Angeles:20261129T123000
 DTEND;TZID=America/Los_Angeles:20261129T143000
-DTSTAMP:20261104T195100Z
+DTSTAMP:20261130T135442Z
 UID:dothebay-18016471@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Film
 DESCRIPTION:In a small town by the sea lives five year old Sosuke\, high o
  n a cliff overlooking the Inland Sea. One morning while playing on the roc
@@ -845,14 +786,12 @@ DESCRIPTION:In a small town by the sea lives five year old Sosuke\, high o
  ious two works. The\n\nfilm was completed entirely using traditional hand-
  drawn animation\, primarily in order to showcase the quality of the\n\nart
  work by art director Noboru Yoshida as well as celebrating the innocence a
- nd cheerfulness of a childs universe.\n\nTickets: https://ticketing.uswest
- .veezi.com/purchase/20280?siteToken=d2atbcege5knqsavntt91g1250\nDetails: h
- ttps://dothebay.com/events/2026/11/29/ponyo-dubbed-tickets\nSource: DoTheB
- ay
+ nd cheerfulness of a childs universe.\n\nDetails: https://dothebay.com/eve
+ nts/2026/11/29/ponyo-dubbed-tickets\nSource: DoTheBay
 GEO:37.782364;-122.482951
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35225130/8dd95476-f410-4b47-8546-68c8ef3d435d.jpg
-LAST-MODIFIED:20261104T195100Z
+LAST-MODIFIED:20261130T135442Z
 LOCATION:Cinema SF\, 2200 Clement Street\, San Francisco\, CA 94121 \, San
   Francisco\, CA\, 94117
 TRANSP:TRANSPARENT
@@ -862,9 +801,9 @@ BEGIN:VEVENT
 SUMMARY:Ponyo (Subtitled)
 DTSTART;TZID=America/Los_Angeles:20261129T150000
 DTEND;TZID=America/Los_Angeles:20261129T170000
-DTSTAMP:20261104T195100Z
+DTSTAMP:20261130T135442Z
 UID:dothebay-18016472@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Film
 DESCRIPTION:In a small town by the sea lives five year old Sosuke\, high o
  n a cliff overlooking the Inland Sea. One morning while playing on the roc
@@ -878,14 +817,12 @@ DESCRIPTION:In a small town by the sea lives five year old Sosuke\, high o
  ious two works. The\n\nfilm was completed entirely using traditional hand-
  drawn animation\, primarily in order to showcase the quality of the\n\nart
  work by art director Noboru Yoshida as well as celebrating the innocence a
- nd cheerfulness of a childs universe.\n\nTickets: https://ticketing.uswest
- .veezi.com/purchase/20281?siteToken=d2atbcege5knqsavntt91g1250\nDetails: h
- ttps://dothebay.com/events/2026/11/29/ponyo-subtitled-tickets\nSource: DoT
- heBay
+ nd cheerfulness of a childs universe.\n\nDetails: https://dothebay.com/eve
+ nts/2026/11/29/ponyo-subtitled-tickets\nSource: DoTheBay
 GEO:37.782364;-122.482951
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35225132/83cc5de1-0ab7-46e8-93f0-0cf2d79b35f8.jpg
-LAST-MODIFIED:20261104T195100Z
+LAST-MODIFIED:20261130T135442Z
 LOCATION:Cinema SF\, 2200 Clement Street\, San Francisco\, CA 94121 \, San
   Francisco\, CA\, 94117
 TRANSP:TRANSPARENT
@@ -895,9 +832,9 @@ BEGIN:VEVENT
 SUMMARY:New People: An Eye for an Eye
 DTSTART;TZID=America/Los_Angeles:20261129T153000
 DTEND;TZID=America/Los_Angeles:20261129T173000
-DTSTAMP:20261006T003107Z
+DTSTAMP:20261130T135442Z
 UID:dothebay-17866475@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Film
 DESCRIPTION:This screening will take place at NEW PEOPLE CINEMA\, located 
  at 1746 Post Street in Japantown.\n\nDirector Tanaz Eshaghian in person fo
@@ -919,13 +856,12 @@ DESCRIPTION:This screening will take place at NEW PEOPLE CINEMA\, located
  ar\n\n2025\n\nDirector\n\nTanaz Eshaghian\n\nFormat\n\nDCP\n\nCountry\n\nU
  nited States / Denmark / Iran\n\nLanguage\n\nFarsi with English Subtitles\
  n\nFirst Showing\n\nNovember 29\, 2026\n\nCategories\n\nNew People Cinema\
- n\n\,\n\nFeatured\n\nTickets: https://ticketing.uswest.veezi.com/purchase/
- 22133?siteToken=b6y5tsmq2ayrxb4ymw2rah8wy0\nDetails: https://dothebay.com/
- events/2026/11/29/new-people-an-eye-for-an-eye-tickets\nSource: DoTheBay
+ n\n\,\n\nFeatured\n\nDetails: https://dothebay.com/events/2026/11/29/new-p
+ eople-an-eye-for-an-eye-tickets\nSource: DoTheBay
 GEO:37.7647103;-122.4224081
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34538615/f6085590-baf1-419a-86e0-c8d62ee78b83.jpg
-LAST-MODIFIED:20261006T003107Z
+LAST-MODIFIED:20261130T135442Z
 LOCATION:Roxie Theater\, 3117 16th Street\, San Francisco\, CA\, 94103
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/11/29/new-people-an-eye-for-an-eye-ti
@@ -935,9 +871,9 @@ BEGIN:VEVENT
 SUMMARY:Tokyo Godfathers (Subtitled)
 DTSTART;TZID=America/Los_Angeles:20261129T161500
 DTEND;TZID=America/Los_Angeles:20261129T181500
-DTSTAMP:20261023T171442Z
+DTSTAMP:20261130T135442Z
 UID:dothebay-17979567@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Film
 DESCRIPTION:Presented in Japanese with English subtitles\n\nIn modern-day 
  Tokyo\, three homeless people’s lives are changed forever when they disc
@@ -949,14 +885,13 @@ DESCRIPTION:Presented in Japanese with English subtitles\n\nIn modern-day
   together.\n\nCo-written by Keiko Nobumoto (Cowboy Bebop) and featuring a 
  whimsical score by Keiichi Suzuki\, TOKYO GODFATHERS is a masterpiece by t
  urns heartfelt\, hilarious\, and highly original\, a tale of hope and rede
- mption in the face of seemingly insurmountable odds. (GKIDS)\n\nTickets: h
- ttps://drafthouse.com/sf/show/tokyo-godfathers-subtitled?cinemaId=0802&ses
- sionId=22962\nDetails: https://dothebay.com/events/2026/11/29/tokyo-godfat
- hers-subtitled-tickets\nSource: DoTheBay
+ mption in the face of seemingly insurmountable odds. (GKIDS)\n\nDetails: h
+ ttps://dothebay.com/events/2026/11/29/tokyo-godfathers-subtitled-tickets\n
+ Source: DoTheBay
 GEO:37.7562198;-122.419185
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35067888/ac58f289-d1ba-412d-b914-b88229d56763.jpg
-LAST-MODIFIED:20261023T171442Z
+LAST-MODIFIED:20261130T135442Z
 LOCATION:Alamo Drafthouse Cinema\, 2550 Mission St\, San Francisco\, CA\, 
  94110
 TRANSP:TRANSPARENT
@@ -967,9 +902,9 @@ BEGIN:VEVENT
 SUMMARY:Ponyo (Subtitled)
 DTSTART;TZID=America/Los_Angeles:20261129T173000
 DTEND;TZID=America/Los_Angeles:20261129T193000
-DTSTAMP:20261104T195100Z
+DTSTAMP:20261130T135442Z
 UID:dothebay-18016473@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Film
 DESCRIPTION:In a small town by the sea lives five year old Sosuke\, high o
  n a cliff overlooking the Inland Sea. One morning while playing on the roc
@@ -983,14 +918,12 @@ DESCRIPTION:In a small town by the sea lives five year old Sosuke\, high o
  ious two works. The\n\nfilm was completed entirely using traditional hand-
  drawn animation\, primarily in order to showcase the quality of the\n\nart
  work by art director Noboru Yoshida as well as celebrating the innocence a
- nd cheerfulness of a childs universe.\n\nTickets: https://ticketing.uswest
- .veezi.com/purchase/20336?siteToken=d2atbcege5knqsavntt91g1250\nDetails: h
- ttps://dothebay.com/events/2026/11/29/ponyo-subtitled-tickets-g0o5xlz\nSou
- rce: DoTheBay
+ nd cheerfulness of a childs universe.\n\nDetails: https://dothebay.com/eve
+ nts/2026/11/29/ponyo-subtitled-tickets-g0o5xlz\nSource: DoTheBay
 GEO:37.782364;-122.482951
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35225145/127545f5-bfb2-4585-ac72-001db46c7a15.jpg
-LAST-MODIFIED:20261104T195100Z
+LAST-MODIFIED:20261130T135442Z
 LOCATION:Cinema SF\, 2200 Clement Street\, San Francisco\, CA 94121 \, San
   Francisco\, CA\, 94117
 TRANSP:TRANSPARENT
@@ -1000,19 +933,18 @@ BEGIN:VEVENT
 SUMMARY:Begotten
 DTSTART;TZID=America/Los_Angeles:20261129T200000
 DTEND;TZID=America/Los_Angeles:20261129T220000
-DTSTAMP:20261104T195100Z
+DTSTAMP:20261130T135442Z
 UID:dothebay-18016458@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Film
 DESCRIPTION:Begotten is the creation myth brought to life\, the story of n
  o less than the violent death of God and the (re)birth of nature on a barr
- en earth.\n\nTickets: https://ticketing.uswest.veezi.com/purchase/20283?si
- teToken=d2atbcege5knqsavntt91g1250\nDetails: https://dothebay.com/events/2
- 026/11/29/begotten-tickets\nSource: DoTheBay
+ en earth.\n\nDetails: https://dothebay.com/events/2026/11/29/begotten-tick
+ ets\nSource: DoTheBay
 GEO:37.782364;-122.482951
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35225055/a742819c-ae6e-4485-9417-ada4a70d020c.jpg
-LAST-MODIFIED:20261104T195100Z
+LAST-MODIFIED:20261130T135442Z
 LOCATION:Cinema SF\, 2200 Clement Street\, San Francisco\, CA 94121 \, San
   Francisco\, CA\, 94117
 TRANSP:TRANSPARENT
@@ -1735,6 +1667,37 @@ URL:https://sf.funcheap.com/winterfest-2026-rooftop-party-sfs-salesforce-p
  ark/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:2026 Frame Italy Film Festival: 6 Features + Shorts (Dec. 5-6)
+DTSTART;TZID=America/Los_Angeles:20261205T103000
+DTEND;TZID=America/Los_Angeles:20261205T183000
+DTSTAMP:20261130T135442Z
+UID:funcheap-1644258@sf-cal
+SEQUENCE:0
+CATEGORIES:Movies
+DESCRIPTION:Submitted by the Event OrganizerFrame Italy SF\nAre you lookin
+ g for a unique cultural experience in San Francisco this winter?\n\nWe are
+  thrilled to partner with the JCCSF to bring you the FRAME [ ITALY ] Film 
+ Festival on December 5–6\, 2026. Under the theme “one frame | one stor
+ y\,” this weekend celebration showcases the depth\, humor\, and beauty o
+ f Italian storytelling through film.\n\nWhat’s included in the Full Fest
+ ival Bundle:\n\n• Admission to all 6 feature films and curated short fil
+ ms\n\n• A free Italian cultural candle-making workshop\n\n• Fully tran
+ sferable passes—perfect for sharing with family and friends!\n\n• Take
+  advantage of Early-Bird pricing ($100) available through November 8\, 202
+ 6. General admission single tickets are also available for $25.\n\nLearn m
+ ore and secure your passes today: frameitalysf.com\n\n$25.00\n\nTickets: h
+ ttps://www.frameitalysf.com/\nDetails: https://sf.funcheap.com/2026-frame-
+ italy-film-festival-6-features-shorts-dec-56/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/10/flyer_
+ frameitalysf-1.jpg
+LAST-MODIFIED:20261130T135442Z
+LOCATION:Jewish Community Federation of San Francisco\, 121 Steuart St.\, 
+ San Francisco\, CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/2026-frame-italy-film-festival-6-features-shor
+ ts-dec-56/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:La Femme au Couteau (The Woman with the Knife)
 DTSTART;TZID=America/Los_Angeles:20261205T140000
 DTEND;TZID=America/Los_Angeles:20261205T160000
@@ -2233,6 +2196,47 @@ LOCATION:The Castro\, 429 Castro St\, San Francisco\, CA\, 94114
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/9/bea-arthur-the-documentary-ticke
  ts
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bea Arthur Documentary + “Golden Girls” Live Drag Cast (Castro
+  Theatre)
+DTSTART;TZID=America/Los_Angeles:20261209T193000
+DTEND;TZID=America/Los_Angeles:20261209T220000
+DTSTAMP:20261130T135442Z
+UID:funcheap-1648765@sf-cal
+SEQUENCE:0
+CATEGORIES:Movies
+DESCRIPTION:Submitted by the Event OrganizerDan WattBEA ARTHUR: THE DOCUME
+ NTARY – “I’VE DONE EVERYTHING EXCEPT PORN”\nFeaturing a special ap
+ pearance from the cast of Golden Girls Live! and a post-film Q&A with prod
+ ucer & director Dan Watt and Coco Peru\n\nThank you for being a friend to 
+ the ultimate comedic icon\, Bea Arthur!\nJoin us at the historic Castro Th
+ eatre for an unforgettable tribute celebrating the extraordinary life\, to
+ wering talent\, and enduring legacy of Bea Arthur. BeaArthur: The Document
+ ary – “I Have Done Everything Except Porn”\, takes a deep dive into 
+ the legendary life\, razor-sharp wit\, and groundbreaking career of BeaArt
+ hur\, spanning her memorable roles on stage and screen.\nThe evening will 
+ feature a special appearance by the cast of San Francisco’s favorite dra
+ g parody show\, Golden Girls Live! There will also be a costume contest be
+ fore the film\, so be sure to come dressed in your best Golden Girls inspi
+ red outfits to win fabulous prizes! Following the screening\, director Dan
+  Watts\, will be joined on stage by the fabulous and legendary Miss Coco P
+ eru for an intimate discussion about all things Bea Arthur.\nBea Arthur: T
+ he Documentary – “I Have Done Everything Except Porn” reveals a more
+  personal Bea Arthur: intensely private yet remarkably compassionate\, wic
+ kedly funny\, fiercely intelligent and deeply committed to causes she beli
+ eved in. Among them was her longtime advocacy for the LGBTQ+ community\, a
+  relationship that made Arthur an enduring and beloved figure for generati
+ ...\n\n$27.75\n\nTickets: https://thecastro.com/events/bea-arthur-261209\n
+ Details: https://sf.funcheap.com/bea-arthur-documentary-golden-girls-live-
+ drag-cast-castro-theatre/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/11/poster
+ -email-size.jpg
+LAST-MODIFIED:20261130T135442Z
+LOCATION:The Castro\, San Francisco\, CA 94114
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/bea-arthur-documentary-golden-girls-live-drag-
+ cast-castro-theatre/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Minotaur

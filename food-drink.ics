@@ -40,47 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:$2 Off: San Francisco Fall Holiday Chocolate Salon and Festival (2
- 026)
-DTSTART;TZID=America/Los_Angeles:20261122T110000
-DTEND;TZID=America/Los_Angeles:20261122T163000
-DTSTAMP:20261006T001646Z
-UID:funcheap-1639842@sf-cal
-SEQUENCE:0
-CATEGORIES:Eating Drinking
-DESCRIPTION:Courtesy of TasteTVDO YOU LOVE CHOCOLATE? Discover\, taste and
-  savor the finest in artisan\, gourmet and premium chocolates & confection
- s for the Season and the Holidays at the FALL HOLIDAY CHOCOLATE SALON & FE
- STIVAL\nSan Francisco Fall Holiday Chocolate Salon and Festival\nSunday\, 
- November 22\, 2026 | 11am-4:30pm\nSan Francisco County Fair Building / Hal
- l of Flowers\n1199 9th Avenue at Lincoln Way (Golden Gate Park)\, SF\nBuy 
- Tickets – $18.47 $20.42 – save $2 with exclusive code FUNCHEAP (we kno
- w it’s not much\, but every $2 counts!)\nEarly Bird Tickets – $18.47 $
- 20.42\nAdvanced Tickets – $19.89 $21.99\n– Tickets include all chocola
- te tastings\, demos\, etc.\n\nChocolate lovers\, en garde! The Holiday and
-  Seasonal chocolate show for the San Francisco Bay Area takes place at the
-  Fall Holiday CHOCOLATE SALON & FESTIVAL. Chocolate aficionados\, fanatics
- \, lovers and addicts can taste & experience the finest in artisan\, gourm
- et & premium chocolate in one of the world’s great culinary regions.\nTh
- e Fall Holiday CHOCOLATE SALON participants include over 30 chocolatiers\,
-  confectioners\, and other culinary artisans. An intimate setting\, the Fa
- ll Chocolate Salon is the perfect place to find the perfect gift\, while t
- asting and savoring the chocolate lovers experience.\nSalon Entry includes
-  all chocolate & confection tastings\, etc.\n\n$18.47\n\nTickets: https://
- www.eventbrite.com/e/fall-holiday-chocolate-salon-and-festival-2026-ticket
- s-1992262091546?aff=FuncheapSF&amp\;discount=FUNCHEAP\nDetails: https://sf
- .funcheap.com/san-francisco-chocolate-salon-golden-gate-park-fall-2026/\nS
- ource: Funcheap SF
-IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2024/12/chocol
- ates-salon-promo-image2.jpg
-LAST-MODIFIED:20261006T001646Z
-LOCATION:San Francisco County Fair Building\, 9th and Lincoln Street\, San
-  Francisco\, CA
-TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/san-francisco-chocolate-salon-golden-gate-park
- -fall-2026/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Free Ukrainian Cookbook Launch w/ Anna Voloshyna
 DTSTART;TZID=America/Los_Angeles:20261123T183000
 DTEND;TZID=America/Los_Angeles:20261123T203000
@@ -332,20 +291,21 @@ BEGIN:VEVENT
 SUMMARY:$1 Oysters on Saturdays
 DTSTART;TZID=America/Los_Angeles:20261128T120000
 DTEND;TZID=America/Los_Angeles:20261128T140000
-DTSTAMP:20261129T073828Z
+DTSTAMP:20261130T135442Z
 UID:dothebay-18133554@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Food & Drink
 DESCRIPTION:Aliment in Nob Hill has a great deal on $1 oysters from 12PM-3
  :30PM every Saturday. Their happy hour menu also starts at 3PM so stick ar
  ound for great deals on drinks.\n\nFor more details: Aliment on Deal Gourm
  and\nDeals are subject to change\, confirm conditions and hours on their w
- ebsite before visiting. While supplies last.\n\nDetails: https://dothebay.
- com/events/2026/11/28/1-oysters-on-saturdays-tickets\nSource: DoTheBay
-LAST-MODIFIED:20261129T073828Z
+ ebsite before visiting. While supplies last.\n\nTickets: https://www.dealg
+ ourmand.com/sf/r/aliment-nob-hill-12330\nDetails: https://dothebay.com/eve
+ nts/weekly/sat/1-oysters-on-saturdays-tickets\nSource: DoTheBay
+LAST-MODIFIED:20261130T135442Z
 LOCATION:Aliment SF\, 786 Bush St\, San Francisco\, CA\, 94108
 TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/11/28/1-oysters-on-saturdays-tickets
+URL:https://dothebay.com/events/weekly/sat/1-oysters-on-saturdays-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:“Manny’s Neighborhood Trash Cleanup” w/ $1 Beer & Free Yoga 
@@ -702,6 +662,31 @@ URL:https://sf.funcheap.com/pay-what-you-can-taco-day-at-sfs-tato-every-fr
  iday-308/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:$20 Founders Dinner w/ AI Investors + Operators
+DTSTART;TZID=America/Los_Angeles:20261204T170000
+DTEND;TZID=America/Los_Angeles:20261204T200000
+DTSTAMP:20261130T135442Z
+UID:funcheap-1649240@sf-cal
+SEQUENCE:0
+CATEGORIES:Eating Drinking
+DESCRIPTION:Submitted by the Event OrganizerJoin Founders Bay and Hustle F
+ und for an evening connecting founders\, venture capitalists\, and operato
+ rs shaping the future of AI and technology. The program includes curated n
+ etworking and dinner from 5–6 PM\, a panel on Building for Scale & Exit:
+  From First Check to M&A or IPO from 6–7 PM\, and open networking from 7
+ –8 PM. Panelists include Bryan Liu (Alumni Ventures)\, Laura Moreno Luca
+ s (L’ATTITUDE Ventures)\, Carlos Vadillo (Vectis Forge)\, and Paul Breue
+ r (Pegasus Tech Ventures). Standard tickets are $20\; free for Founders Ba
+ y members. Register at the event website.\n\n$20.00\n\nTickets: https://fo
+ undersbay.com/events/funded-founders-dinner-hosted\nDetails: https://sf.fu
+ ncheap.com/20-founders-dinner-ai-investors-operators-sf/\nSource: Funcheap
+  SF
+LAST-MODIFIED:20261130T135442Z
+LOCATION:Hustle Fund\, 1050 Sansome St\, Suite 200\, San Francisco\, CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/20-founders-dinner-ai-investors-operators-sf/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Hanukkah Harry’s Pop-Up Bar
 DTSTART;TZID=America/Los_Angeles:20261204T173000
 DTEND;TZID=America/Los_Angeles:20261204T210000
@@ -751,6 +736,55 @@ URL:https://sf.funcheap.com/free-matcha-kimchi-fried-rice-popup-live-dj-sf
  /
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:San Francisco Santa Brunch Cruise
+DTSTART;TZID=America/Los_Angeles:20261205T110000
+DTEND;TZID=America/Los_Angeles:20261205T140000
+DTSTAMP:20261130T135442Z
+UID:funcheap-1641017@sf-cal
+SEQUENCE:0
+CATEGORIES:Eating Drinking
+DESCRIPTION:Submitted by the Event OrganizerCity CruisesJoin us for our Sa
+ nta Brunch Cruise and enjoy a festive day of dining on the Bay. Take photo
+ s with Santa aboard our Premier Brunch Cruise then enjoy our chef-prepared
+  buffet meal featuring savory and sweet classics\, bottomless mimosas\, to
+ p-notch service\, and breathtaking views. Take photos of San Francisco’s
+  famous landmarks\, such as the Golden Gate Bridge and Alcatraz from the o
+ pen-air roof decks or soak in panoramic views from the comfortable interio
+ rs. Join Santa for a spectacular brunch cruise that will be treasured by y
+ our whole family!\n\n$148.76\n\nTickets: https://www.cityexperiences.com/s
+ an-francisco/city-cruises/santa-brunch-cruise/\nDetails: https://sf.funche
+ ap.com/san-francisco-santa-brunch-cruise/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/10/Screen
+ shot-2026-10-05-at-4.07.39-PM.png
+LAST-MODIFIED:20261130T135442Z
+LOCATION:Pier 3\, San Francisco\, CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/san-francisco-santa-brunch-cruise/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Family Winter Wonderland Party
+DTSTART;TZID=America/Los_Angeles:20261205T130000
+DTEND;TZID=America/Los_Angeles:20261205T150000
+DTSTAMP:20261130T135442Z
+UID:funcheap-1648648@sf-cal
+SEQUENCE:0
+CATEGORIES:Free Food
+DESCRIPTION:Submitted by the Event Organizerrafiki\nSaturday\, December 5\
+ , 2026\, from 1- 3 p.m. at Rafiki Coalition\n\nThis a family friendly even
+ t designed for parents with children from birth through three years of age
+  and the entire family.\n\nFood\, games\, and toys for children\, self-car
+ e for parents\, and more!\n\nRegister Today: Wonderland Party For Young Ki
+ ds and Families – Fill out form\n\nFree\n\nTickets: https://rafikicoalit
+ ion.org/event/family-winter-wonderland-party/\nDetails: https://sf.funchea
+ p.com/family-winter-wonderland-party/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/11/Winter
+ -Wonderland-Save-The-Date-Flyer.png
+LAST-MODIFIED:20261130T135442Z
+LOCATION:rafiki\, 601 Cesar Chavez Street\, San Francisco\, CA 94124
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/family-winter-wonderland-party/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:“Manny’s Neighborhood Trash Cleanup” w/ $1 Beer & Free Yoga 
  Classes\, Free Fries
 DTSTART;TZID=America/Los_Angeles:20261206T100000
@@ -791,6 +825,42 @@ LOCATION:Manny’s\, 3092 16th St San Francisco\, CA 94103
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/mannys-neighborhood-trash-cleanup-w-1-beer-fre
  e-yoga-classes-free-fries-sf-161/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:4th Annual St. Mark’s Square Interfaith Holiday Kickoff Celebrat
+ ion
+DTSTART;TZID=America/Los_Angeles:20261206T120000
+DTEND;TZID=America/Los_Angeles:20261206T150000
+DTSTAMP:20261130T135442Z
+UID:funcheap-1648669@sf-cal
+SEQUENCE:0
+CATEGORIES:Free Food
+DESCRIPTION:St. Mark's Square\n\nA free interfaith celebration with food\,
+  crafts\, hot cocoa\, toys\, live music\, and printed photos with Santa fo
+ r all ages.\n\nJoin St. Mark’s Square and Parivar Bay Area for the 4th A
+ nnual Interfaith Holiday Kickoff Celebration on Sunday\, December 6\, from
+  12:00 to 3:00 p.m. in Heritage Hall.\nThis free\, all-ages celebration br
+ ings together neighbors of every faith\, identity\, background\, and tradi
+ tion for an afternoon of creativity and connection.\n\nEnjoy:\nFestive mus
+ ic\nHot cocoa bar\nCookie decorating\nCreate a holiday card\n️Food and t
+ reats\nMeet Santa from 1:00 to 2:00 p.m.\nEach guest can take home a print
+ ed photo as a lasting holiday keepsake.\nThe celebration is free and open 
+ to everyone. Please RSVP so we can prepare enough food\, treats\, and acti
+ vities for all our guests.\nNew this year: Warm Feet for Winter! We’re c
+ ollecting new white socks at the Interfaith Holiday Kickoff for our guests
+  at the Interfaith Winter Shelter. If you’d like to contribute\, bring a
+  pair or a pack to Heritage Hall on Sunday\, December 6. No donation is ne
+ eded to attend. We’d love to see you either way!\n\nFree\n\nTickets: htt
+ ps://www.eventbrite.com/e/2004617128795?aff=oddtdtcreator\nDetails: https:
+ //sf.funcheap.com/4th-annual-st-marks-square-interfaith-holiday-kickoff-ce
+ lebration-sf/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/11/4th-An
+ nual-St.-Marks-Square-Interfaith-Holiday-Kick-Off-Celebration-1.png
+LAST-MODIFIED:20261130T135442Z
+LOCATION:St. Mark's Church\, 1111 O'Farrell Street\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/4th-annual-st-marks-square-interfaith-holiday-
+ kickoff-celebration-sf/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:“Wiener Wednesday” Free Hot Dog Night at Rye

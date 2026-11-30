@@ -41,25 +41,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Neighborsgiving Slow Street Potluck
-DTSTART;TZID=America/Los_Angeles:20261122T100000
-DTEND;TZID=America/Los_Angeles:20261122T180000
-DTSTAMP:20261027T222129Z
-UID:sf-street-events-pending-1635692-2026-11-22T10:00:00-08:00@sf-cal
-SEQUENCE:0
-CATEGORIES:Special Event
-DESCRIPTION:Closed: Page St from Pierce St to Scott St\n\nPermit status: A
- pplication In Review\nTimes are SFMTA street-closure permit times and incl
- ude setup and teardown\nSource: DataSF Temporary Street Closures\n\nDetail
- s: https://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures (pendin
- g permit)
-GEO:37.772519;-122.434743
-LAST-MODIFIED:20261027T222129Z
-LOCATION:Page St between Scott St and Pierce St\, San Francisco
-TRANSP:TRANSPARENT
-URL:https://data.sf.gov/d/8x25-yybr
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Block Party - Munich Street - 2026 Holiday Lighting Event
 DTSTART;TZID=America/Los_Angeles:20261128T170000
 DTEND;TZID=America/Los_Angeles:20261128T220000

@@ -40,44 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Legends Awards
-DTSTART;TZID=America/Los_Angeles:20261122T180000
-DTEND;TZID=America/Los_Angeles:20261122T200000
-DTSTAMP:20261109T222818Z
-UID:dothebay-17885641@sf-cal
-SEQUENCE:1
-CATEGORIES:LGBTQ
-DESCRIPTION:The Academy SF presents\nLegends Awards\n\nSunday\, November 2
- 2 | The Castro\n\nThe Academy’s annual Legends Awards returns November 2
- 2 for a night of celebration and giving thanks at the iconic Castro Theatr
- e. The Legends Awards honors extraordinary people whose contributions have
-  shaped San Francisco’s LGBTQ+ community and whose stories deserve a per
- manent place in its history.\n\nThis year\, we celebrate our allies by pre
- senting Speaker Emerita Nancy Pelosi with the evening’s highest honor. S
- he is joined by community award recipients Mark Leno\, Gael Lala-Chávez\,
-  and Angel Adeyoha.\n\nAn incredible lineup of special guests\, led by Sis
- ter Roma and fashion designer Zac Posen\, will also include Music Director
-  Russell Deason\, Donna Sachet\, Honey Davenport\, and performances by Edu
- ardo González-Maldonado and Leanne Borghesi.\n\nJoin us Sunday\, November
-  22\, for a night of giving thanks to the leaders\, builders\, artists\, a
- dvocates\, and allies who have made our community what it is today—and c
- ontinue to shape what comes next.\n\npecial thanks to Exclusive Promotiona
- l Media Sponsor\, the San Francisco Bay Times.\n\nA portion of the proceed
- s from the event will benefit True North\, a brand new non profit organiza
- tion that supports young people by providing social connections and experi
- ences as they enter the queer community.\n\n$73.50-$415\, All Ages\nThe Ac
- ademy SF presents\n\nTickets: https://thecastro.com/events/legends-awards-
- 261122\nDetails: https://dothebay.com/events/2026/11/22/legends-awards-tic
- kets\nSource: DoTheBay
-GEO:37.7619917;-122.4347365
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/35407295/d117db47-170b-44dd-9e7f-b4f2fee64387.jpg
-LAST-MODIFIED:20261109T222818Z
-LOCATION:The Castro\, 429 Castro St\, San Francisco\, CA\, 94114
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/11/22/legends-awards-tickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Programa de gestión de contingencias en español
 DTSTART;TZID=America/Los_Angeles:20261123T093000
 DTEND;TZID=America/Los_Angeles:20261123T113000
@@ -837,19 +799,18 @@ BEGIN:VEVENT
 SUMMARY:Mr Lone Star Leather Beer Bust
 DTSTART;TZID=America/Los_Angeles:20261129T160000
 DTEND;TZID=America/Los_Angeles:20261129T180000
-DTSTAMP:20261126T170128Z
+DTSTAMP:20261130T135442Z
 UID:dothebay-18065152@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:DJ/Parties
 DESCRIPTION:Come and join Mr Lone Star Leather as he raises money for Acce
- ss 4 Love. Raffles\, food and Jell-O-Shots and more.\n\nTickets: https://w
- ww.lonestarsf.com/new-events-1/2026/11/29/mr-lone-star-leather-beer-bust\n
- Details: https://dothebay.com/events/2026/11/29/mr-lone-star-leather-beer-
- bust-tickets\nSource: DoTheBay
+ ss 4 Love. Raffles\, food and Jell-O-Shots and more.\n\nDetails: https://d
+ othebay.com/events/2026/11/29/mr-lone-star-leather-beer-bust-tickets\nSour
+ ce: DoTheBay
 GEO:37.77216749999999;-122.4108778
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35445938/4d3afc0f-dd9c-40b8-aaf7-b1658cf73dfe.jpg
-LAST-MODIFIED:20261126T170128Z
+LAST-MODIFIED:20261130T135442Z
 LOCATION:The Lone Star Saloon\, 1354 Harrison St\, San Francisco\, CA\, 94
  103
 TRANSP:TRANSPARENT
@@ -912,6 +873,34 @@ LOCATION:The Lone Star Saloon\, 1354 Harrison St\, San Francisco\, CA\, 94
  103
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/11/30/gettin-knit-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Monday Bachata Class for All Levels + Salsa Party
+DTSTART;TZID=America/Los_Angeles:20261130T183000
+DTEND;TZID=America/Los_Angeles:20261130T233000
+DTSTAMP:20261130T135442Z
+UID:funcheap-1649169@sf-cal
+SEQUENCE:0
+CATEGORIES:Club Dj
+DESCRIPTION:Submitted by the Event OrganizerA rare bachata Monday\, one ni
+ ght only. A few times a year SalsaCrazy Mondays swaps its usual salsa clas
+ s for bachata. On Monday\, Nov. 30 there is one class for everyone: a mixe
+ d-level bachata class from 7:00 to 8:45 PM. Total beginners are welcome\, 
+ and dancers with some bachata will still get plenty to work on. No partner
+  or experience needed\; partners rotate.\nAfter class (8:45 PM) it’s our
+  regular salsa AND bachata dance party\, same as every Monday\, at Neck of
+  the Woods on Clement Street. Doors 6:30 PM. 21+ with ID.\n\nTickets: danc
+ ing only $10 in advance ($20 at the door). Bachata class + dancing $40 ear
+ ly bird\, then $50.\nSalsa classes return the very next Monday\, Dec. 7\, 
+ and the January 4-week salsa series starts Jan. 4.\n\n$10.00\n\nTickets: h
+ ttps://www.eventbrite.com/e/2002853154701?aff=funcheap-bach-nov30\nDetails
+ : https://sf.funcheap.com/monday-bachata-class-levels-salsa-party-sf/\nSou
+ rce: Funcheap SF
+LAST-MODIFIED:20261130T135442Z
+LOCATION:SalsaCrazy Mondays at Neck of the Woods\, 406 Clement Street\, Sa
+ n Francisco\, CA 94118
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/monday-bachata-class-levels-salsa-party-sf/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:“Motown On Mondays” DJ Night (Madrone Art Bar)
@@ -1719,6 +1708,31 @@ LOCATION:Neck of the Woods\, 406 Clement Street\, San Francisco\, CA\, 941
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/4/a-very-rece-ion-indicator-christ
  mas-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Naughty List: A Holiday House Party
+DTSTART;TZID=America/Los_Angeles:20261204T210000
+DTEND;TZID=America/Los_Angeles:20261204T230000
+DTSTAMP:20261130T135442Z
+UID:dothebay-18136742@sf-cal
+SEQUENCE:0
+CATEGORIES:DJ/Parties
+DESCRIPTION:The holidays are here\, and you’re on The Naughty List. Join
+  SFVibe at Madarae Night Club in San Francisco for a holiday house party w
+ ith David Carvalho and Misschief spinning your favorite house tracks until
+  2 a.m.\nRound up your friends or roll in solo\, meet someone new\, and se
+ e where the dance floor takes you. Dress code Red\, White\, and Green.\n\n
+ Free before 11pm - $12 after\nSFVibe Presents\n\nTickets: www.luma.com/nau
+ ghty\nDetails: https://dothebay.com/events/2026/12/4/the-naughty-list-a-ho
+ liday-house-party-tickets\nSource: DoTheBay\n\nAlso listed on:\n- https://
+ sf.funcheap.com/naughty-list-holiday-house-party/
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35735676/c34c7899-8264-4f5d-858f-e4cfaefce6e6.jpg
+LAST-MODIFIED:20261130T135442Z
+LOCATION:Madarae SF\, 46 Minna St.\, San Francisco\, CA\, 94105
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2026/12/4/the-naughty-list-a-holiday-house
+ -party-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Salsa Night with Live Band: Orquesta N'Rumba - Friday\, December 4

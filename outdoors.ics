@@ -40,69 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Golden Gate Park Sunday Roller Disco Party
-DTSTART;TZID=America/Los_Angeles:20261122T130000
-DTEND;TZID=America/Los_Angeles:20261122T170000
-DTSTAMP:20261006T001646Z
-UID:funcheap-1639629@sf-cal
-SEQUENCE:0
-CATEGORIES:Outdoors
-DESCRIPTION:Golden Gate Park Sunday Roller Disco Party (SF)\nElliot Dumond
- e via D. Miles\nThere is a place in San Francisco’s Golden Gate Park tha
- t is heaven for Bay Area inline skaters and roller skaters who like to boo
- gie to the funky beat on wheels.\nThe Godfather of Skate brings his mobile
-  DJ unit and plays groovy tunes for you to skate to. On most Sundays\, the
- re’s usually someone willing to teach you a few choreographed roller dis
- co dance moves.\nGolden Gate Park Sunday Roller Disco Party\nMost Sundays 
- | Noon to 5 pm\n6th Ave & Kennedy Drive\, Golden Gate Park\nFREE\nThe area
-  is is called\, “Skatin’ Place.” It is located at 6th Avenue and Ken
- nedy Drive in the park. It has been officially dedicated and recognized as
-  the home for outdoor roller skating in the San Francisco.\nSkatin’ Plac
- e is available for skating every day. The group skates there every Sunday 
- from noon to 5 pm. Skaters gather on Wednesdays from about 3 to 5 pm and o
- n Saturdays from 1 to 5 pm. During Daylight Saving Time\, they extend the 
- time to 6 pm.\nUpdated 5/24/21 – Event confirmed via website.\n\nUpcomin
- g Golden Gate Park Sunday Roller Disco Party (SF) Events\nSun 10/11 Golden
-  Gate Park Sunday Roller Disco Party (SF)Sun 10/18 Golden Gate Park Sunday
-  Roller Disco Party (SF)Sun 10/25 Golden Gate Park Sunday Roller Disco Par
- ty (SF)Sun 11/1 Golden Gate Park Sunday Roller Disco Party (SF)Sun 11/8 Go
- lden Gate Park Sunday Roller Disco Party (SF)Sun 11/15 Golden Gate Park Su
- nday Roller Disco Party (SF)Sun 11/22 Golden Gate Park Sunday R...\n\nFree
- \n\nTickets: https://goldengatepark.com/6th-avenue-skate-park.html\nDetail
- s: https://sf.funcheap.com/golden-gate-park-sunday-roller-disco-party-sf-3
- 05/\nSource: Funcheap SF
-IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2013/07/137318
- 11_736276556514976_6246483368894903244_o1.jpg
-LAST-MODIFIED:20261006T001646Z
-LOCATION:Skatin’ Place\, 6th Ave. and Kennedy Drive\, San Francisco\, CA
-TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/golden-gate-park-sunday-roller-disco-party-sf-
- 305/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Golden State Warriors vs. Boston Celtics
-DTSTART;TZID=America/Los_Angeles:20261122T173000
-DTEND;TZID=America/Los_Angeles:20261122T193000
-DTSTAMP:20261006T003107Z
-UID:dothebay-17727998@sf-cal
-SEQUENCE:0
-CATEGORIES:Sports
-DESCRIPTION:Golden State Warriors vs. Boston Celtics\n\nTickets: https://t
- icketmaster.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u=https%3A%2F%2
- Fwww.ticketmaster.com%2Fgolden-state-warriors-vs-boston-celtics-san-franci
- sco-california-11-22-2026%2Fevent%2F1C00650AB391D80F\nDetails: https://dot
- hebay.com/events/2026/11/22/golden-state-warriors-vs-boston-celtics-ticket
- s\nSource: DoTheBay
-GEO:37.7688295;-122.3894164
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/33883501/d7fce19a-5edc-4f3d-9ef3-3fb406411ae2.png
-LAST-MODIFIED:20261006T003107Z
-LOCATION:Chase Center\, 300 South Street\, San Francisco\, CA\, 94158
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/11/22/golden-state-warriors-vs-boston
- -celtics-tickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Japanese Tea Garden’s Free Admission Hour (Golden Gate Park)
 DTSTART;TZID=America/Los_Angeles:20261123T090000
 DTEND;TZID=America/Los_Angeles:20261123T100000
@@ -536,20 +473,17 @@ BEGIN:VEVENT
 SUMMARY:Golden State Warriors vs. LA Clippers
 DTSTART;TZID=America/Los_Angeles:20261129T173000
 DTEND;TZID=America/Los_Angeles:20261129T193000
-DTSTAMP:20261006T003107Z
+DTSTAMP:20261130T135442Z
 UID:dothebay-17728004@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Sports
-DESCRIPTION:Golden State Warriors vs. LA Clippers\n\nTickets: https://tick
- etmaster.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u=https%3A%2F%2Fww
- w.ticketmaster.com%2Fgolden-state-warriors-vs-la-clippers-san-francisco-ca
- lifornia-11-29-2026%2Fevent%2F1C00650AB331D70A\nDetails: https://dothebay.
- com/events/2026/11/29/golden-state-warriors-vs-la-clippers-tickets\nSource
- : DoTheBay
+DESCRIPTION:Golden State Warriors vs. LA Clippers\n\nDetails: https://doth
+ ebay.com/events/2026/11/29/golden-state-warriors-vs-la-clippers-tickets\nS
+ ource: DoTheBay
 GEO:37.7688295;-122.3894164
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/33883535/a35ff52a-0a31-4a1f-9a84-eb40ace303c9.png
-LAST-MODIFIED:20261006T003107Z
+LAST-MODIFIED:20261130T135442Z
 LOCATION:Chase Center\, 300 South Street\, San Francisco\, CA\, 94158
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/11/29/golden-state-warriors-vs-la-cli
@@ -1170,6 +1104,27 @@ TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/san-francisco-bike-party-first-fridays-161/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Restorative Yoga
+DTSTART;TZID=America/Los_Angeles:20261205T100000
+DTEND;TZID=America/Los_Angeles:20261205T110000
+DTSTAMP:20261130T135442Z
+UID:funcheap-1648654@sf-cal
+SEQUENCE:0
+CATEGORIES:Sports Fitness
+DESCRIPTION:Submitted by the Event OrganizerJoin yoga instructor Tajae Bro
+ wn every weekend for a relaxing start to your Saturday morning. Enjoy stre
+ tching and strength-building through therapeutic\, restorative yoga moveme
+ nts that’ll align your mind\, body\, and spirit.\n\nFree\n\nTickets: htt
+ ps://rafikicoalition.org/series/restorative-yoga/\nDetails: https://sf.fun
+ cheap.com/restorative-yoga-3/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/11/Restor
+ ative-Yoga-Flyer_10.31.26-12.5.26-2.png
+LAST-MODIFIED:20261130T135442Z
+LOCATION:rafiki\, 601 Cesar Chavez Street\, San Francisco\, CA 94124
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/restorative-yoga-3/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Create Giant Group Sand Art at Ocean Beach
 DTSTART;TZID=America/Los_Angeles:20261205T133000
 DTEND;TZID=America/Los_Angeles:20261205T153000
@@ -1561,9 +1516,9 @@ SUMMARY:Catherine Breed: Cold Water Courage\, The Journey to Swim Californ
  ia
 DTSTART;TZID=America/Los_Angeles:20261209T180000
 DTEND;TZID=America/Los_Angeles:20261209T200000
-DTSTAMP:20261126T170128Z
+DTSTAMP:20261130T135442Z
 UID:dothebay-18103483@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Sports
 DESCRIPTION:The endurance athlete\, ocean explorer & storyteller comes to 
  KALW to discuss her landmark journey swimming California's coastline.\n\nC
@@ -1590,10 +1545,12 @@ DESCRIPTION:The endurance athlete\, ocean explorer & storyteller comes to
  A%2F%2Fwww.eventbrite.com%2Fe%2Fcatherine-breed-cold-water-courage-the-jou
  rney-to-swim-california-tickets-2004973142642%3Faff%3Doddtdtcreator\nDetai
  ls: https://dothebay.com/events/2026/12/9/catherine-breed-cold-water-coura
- ge-the-journey-to-swim-california-tickets\nSource: DoTheBay
+ ge-the-journey-to-swim-california-tickets\nSource: DoTheBay\n\nAlso listed
+  on:\n- https://sf.funcheap.com/free-talk-catherine-breed-swimming-califor
+ nias-entire-coast-sf/
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35594102/18e09ed3-7cec-44b4-8b93-22784cb7c6ef.jpg
-LAST-MODIFIED:20261126T170128Z
+LAST-MODIFIED:20261130T135442Z
 LOCATION:KALW @ 220 Montgomery\, 220 Montgomery St\, San Francisco\, CA\, 
  94104
 TRANSP:TRANSPARENT
@@ -3709,6 +3666,40 @@ TRANSP:TRANSPARENT
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:San Francisco Critical Mass (Last Friday of the Month)
+DTSTART;TZID=America/Los_Angeles:20270129T180000
+DTEND;TZID=America/Los_Angeles:20270129T210000
+DTSTAMP:20261130T135442Z
+UID:funcheap-1649365@sf-cal
+SEQUENCE:0
+CATEGORIES:Bike It
+DESCRIPTION:San Francisco Critical Mass (Last Friday of the Month)\nSF Cri
+ tical Mass\nCritical Mass is a mass bicycle ride that takes place on the l
+ ast Friday of each month in San Francisco. Meet and 6pm\, ride at 6:30 pm 
+ from Embarcadero Plaza (foot of Market Street) and in cities around the wo
+ rld. Everyone is invited. No one is in charge. Bring your bike.\nPlease No
+ te: Critical Mass tends to practice extreme bike power by taking to the st
+ reets and riding in the car lanes causing endless annoyance to motorists.\
+ nIn San Francisco especially\, this event can get HUGE. Consider this is f
+ air warning to stay away from driving in the downtown SF area on the last 
+ Friday of every month.\n\nUpcoming San Francisco Critical Mass (Last Frida
+ y of the Month) Events\nFri 12/25 San Francisco Critical Mass (Last Friday
+  of the Month)Fri 1/29 San Francisco Critical Mass (Last Friday of the Mon
+ th)Fri 2/26 San Francisco Critical Mass (Last Friday of the Month)Disclaim
+ er: Please double check event information with the event organizer as even
+ ts can be canceled\, details can change after they are added to our calend
+ ar\, and errors do occur.\n\nFree\n\nTickets: https://www.facebook.com/sfc
+ riticalmass/\nDetails: https://sf.funcheap.com/san-francisco-critical-mass
+ -last-friday-of-the-month-20/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2015/02/121826
+ 91_10156266409110094_8906119525088742084_o.jpg
+LAST-MODIFIED:20261130T135442Z
+LOCATION:Embarcadero Plaza\, 1 Market Street\, San Francisco\, CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/san-francisco-critical-mass-last-friday-of-the
+ -month-20/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Ranch First Wednesday Open Community Day | Napa
 DTSTART;TZID=America/Los_Angeles:20270203T150000
 DTEND;TZID=America/Los_Angeles:20270203T170000
@@ -4004,6 +3995,40 @@ LOCATION:The Great Highway\, Judah and Great Highway\, San Francisco\, CA
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/sfs-free-sundays-at-the-beach-tai-chi-day-grea
  t-highway-43/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:San Francisco Critical Mass (Last Friday of the Month)
+DTSTART;TZID=America/Los_Angeles:20270226T180000
+DTEND;TZID=America/Los_Angeles:20270226T210000
+DTSTAMP:20261130T135442Z
+UID:funcheap-1649367@sf-cal
+SEQUENCE:0
+CATEGORIES:Bike It
+DESCRIPTION:San Francisco Critical Mass (Last Friday of the Month)\nSF Cri
+ tical Mass\nCritical Mass is a mass bicycle ride that takes place on the l
+ ast Friday of each month in San Francisco. Meet and 6pm\, ride at 6:30 pm 
+ from Embarcadero Plaza (foot of Market Street) and in cities around the wo
+ rld. Everyone is invited. No one is in charge. Bring your bike.\nPlease No
+ te: Critical Mass tends to practice extreme bike power by taking to the st
+ reets and riding in the car lanes causing endless annoyance to motorists.\
+ nIn San Francisco especially\, this event can get HUGE. Consider this is f
+ air warning to stay away from driving in the downtown SF area on the last 
+ Friday of every month.\n\nUpcoming San Francisco Critical Mass (Last Frida
+ y of the Month) Events\nFri 12/25 San Francisco Critical Mass (Last Friday
+  of the Month)Fri 1/29 San Francisco Critical Mass (Last Friday of the Mon
+ th)Fri 2/26 San Francisco Critical Mass (Last Friday of the Month)Disclaim
+ er: Please double check event information with the event organizer as even
+ ts can be canceled\, details can change after they are added to our calend
+ ar\, and errors do occur.\n\nFree\n\nTickets: https://www.facebook.com/sfc
+ riticalmass/\nDetails: https://sf.funcheap.com/san-francisco-critical-mass
+ -last-friday-of-the-month-21/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2015/02/121826
+ 91_10156266409110094_8906119525088742084_o.jpg
+LAST-MODIFIED:20261130T135442Z
+LOCATION:Embarcadero Plaza\, 1 Market Street\, San Francisco\, CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/san-francisco-critical-mass-last-friday-of-the
+ -month-21/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SF’s “Sundays at the Beach” Free Yoga Day (Great Highway)
