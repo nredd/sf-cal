@@ -40,29 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Free Ukrainian Cookbook Launch w/ Anna Voloshyna
-DTSTART;TZID=America/Los_Angeles:20261123T183000
-DTEND;TZID=America/Los_Angeles:20261123T203000
-DTSTAMP:20261120T115052Z
-UID:funcheap-1648141@sf-cal
-SEQUENCE:0
-CATEGORIES:Eating Drinking
-DESCRIPTION:Franko & FriendsAnna Voloshyna presents her new cookbook\, UKR
- AÏNE: Recipes and Stories from Kyiv to the Black Sea. Come for the storie
- s\, stay for the food and wine. There’s a talk and Q&A\, dishes from the
-  book cooked by our chefs\, and wine by the glass. Entry is free\, so plea
- se RSVP so we can plan your table.\n\nFree\n\nTickets: https://luma.com/hj
- h5nv1y\nDetails: https://sf.funcheap.com/free-ukrainian-cookbook-launch-an
- na-voloshyna-sf/\nSource: Funcheap SF
-IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/11/event.
- jpg
-LAST-MODIFIED:20261120T115052Z
-LOCATION:Franko & Friends\, 2055-B Union St\, San Francisco\, CA 94123
-TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/free-ukrainian-cookbook-launch-anna-voloshyna-
- sf/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Full Moon Community Art & Wellness Fest
 DTSTART;TZID=America/Los_Angeles:20261124T160000
 DTEND;TZID=America/Los_Angeles:20261124T200000
@@ -734,6 +711,47 @@ LOCATION:SŌHN\, 2535 3rd St\, San Francisco\, CA 94107
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/free-matcha-kimchi-fried-rice-popup-live-dj-sf
  /
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kulture Club’s Immersive Beauty Experience & Pop-Ups (Fort Mason
+ )
+DTSTART;TZID=America/Los_Angeles:20261205T100000
+DTEND;TZID=America/Los_Angeles:20261205T160000
+DTSTAMP:20261201T055148Z
+UID:funcheap-1649362@sf-cal
+SEQUENCE:0
+CATEGORIES:Eating Drinking
+DESCRIPTION:NuleepDiscover. Experience. Connect.\n​Step into a vibrant c
+ elebration of Korean beauty\, culture\, creativity\, music\, and innovatio
+ n in the heart of San Francisco.\n​Hosted by Nuleep\, Kulture Club’s I
+ mmersive Experience & Pop-Ups is where Korean culture meets what’s next.
+  Discover emerging brands\, cutting-edge K-beauty\, fashion\, music\, cont
+ ent\, and lifestyle through curated experiences\, exclusive discoveries\, 
+ and unforgettable connections.\nWhat to Expect\nEvent highlights include:\
+ n\nFree K-Beauty samples for the first 500 guests\nK-Beauty and K-Lifestyl
+ e pop-ups\nFireside chat by Korean hip-hop artist James An\nKorean startup
+  showcases and networking opportunities\n\n​Agenda\n​10:00 AM–4:00 P
+ M\nK-Culture Pop-Ups\, Shopping & Brand Experiences\n​11:30 AM–12:30 P
+ M\nK-Culture Startup Demo Day\n​12:00–4:00 PM\nNetworking\, Creator Ex
+ periences & Pop-Up Shopping\n​1:30–1:50 PM\nFireside Chat with James A
+ n\nFrom Ivy League to Hip-Hop — Redefining Success Through Music\n​You
+ r Next Bay Area Obsession.\n​Kulture Club is taking over Fort Mason Cent
+ er for Arts & Culture\, bringing Seoul’s creative energy to San Francisc
+ o’s iconic waterfront.\n​Come for the beauty. Stay for the culture\, d
+ iscoveries\, and connections.\n​The Bay meets K-culture. You don’t wan
+ t to miss this.\n​Brands\, creators\, and sponsors\, connect with Nuleep
+  to be part of the experience.\n​Event experiences and programming are s
+ ubject to confirmation and may change.\n\nFree\n\nTickets: https://luma.co
+ m/bp5vdlxl\nDetails: https://sf.funcheap.com/kulture-clubs-immersive-beaut
+ y-experience-popups-fort-mason/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/11/Kultur
+ e-Club-Dec-5.png
+LAST-MODIFIED:20261201T055148Z
+LOCATION:Fort Mason Center (Fire House)\, 2 Marina Blvd\, San Francisco\, 
+ CA 94123
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/kulture-clubs-immersive-beauty-experience-popu
+ ps-fort-mason/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:San Francisco Santa Brunch Cruise
