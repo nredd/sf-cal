@@ -188,6 +188,25 @@ TRANSP:TRANSPARENT
 URL:https://data.sf.gov/d/8x25-yybr
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:St. Brendan Parish School Christmas Boutique and Carnival 2026
+DTSTART;TZID=America/Los_Angeles:20261204T150000
+DTEND;TZID=America/Los_Angeles:20261204T230000
+DTSTAMP:20261202T025538Z
+UID:sf-street-events-1641309-2026-12-04T15:00:00-08:00@sf-cal
+SEQUENCE:0
+CATEGORIES:Special Event
+DESCRIPTION:Closed: Ulloa St from Rockaway Ave to Waithman Way\n\nPermit s
+ tatus: Permitted\nTimes are SFMTA street-closure permit times and include 
+ setup and teardown\nSource: DataSF Temporary Street Closures\n\nDetails: h
+ ttps://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures
+GEO:37.742816;-122.456343
+LAST-MODIFIED:20261202T025538Z
+LOCATION:Ulloa St between Waithman Way and Laguna Honda Blvd\, San Francis
+ co
+TRANSP:TRANSPARENT
+URL:https://data.sf.gov/d/8x25-yybr
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:North Beach Farmers Market 2026
 DTSTART;TZID=America/Los_Angeles:20261205T060000
 DTEND;TZID=America/Los_Angeles:20261205T150000
@@ -257,6 +276,43 @@ DESCRIPTION:Closed: Broadway from Buchanan St to Webster St\n\nPermit stat
 GEO:37.794579;-122.432454
 LAST-MODIFIED:20261006T193028Z
 LOCATION:Broadway between Webster St and Buchanan St\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://data.sf.gov/d/8x25-yybr
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:St. Brendan Parish School Christmas Boutique and Carnival 2026
+DTSTART;TZID=America/Los_Angeles:20261205T090000
+DTEND;TZID=America/Los_Angeles:20261205T230000
+DTSTAMP:20261202T025538Z
+UID:sf-street-events-1641309-2026-12-05T09:00:00-08:00@sf-cal
+SEQUENCE:0
+CATEGORIES:Special Event
+DESCRIPTION:Closed: Ulloa St from Rockaway Ave to Waithman Way\n\nPermit s
+ tatus: Permitted\nTimes are SFMTA street-closure permit times and include 
+ setup and teardown\nSource: DataSF Temporary Street Closures\n\nDetails: h
+ ttps://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures
+GEO:37.742816;-122.456343
+LAST-MODIFIED:20261202T025538Z
+LOCATION:Ulloa St between Waithman Way and Laguna Honda Blvd\, San Francis
+ co
+TRANSP:TRANSPARENT
+URL:https://data.sf.gov/d/8x25-yybr
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Duboce Triangle Holiday Fair
+DTSTART;TZID=America/Los_Angeles:20261205T100000
+DTEND;TZID=America/Los_Angeles:20261205T220000
+DTSTAMP:20261202T025538Z
+UID:sf-street-events-1634439-2026-12-05T10:00:00-08:00@sf-cal
+SEQUENCE:0
+CATEGORIES:Special Event
+DESCRIPTION:Closed: Noe St from Beaver St to 16th St\n\nPermit status: Per
+ mitted\nTimes are SFMTA street-closure permit times and include setup and 
+ teardown\nSource: DataSF Temporary Street Closures\n\nDetails: https://dat
+ a.sf.gov/d/8x25-yybr\nSource: DataSF street closures
+GEO:37.764628;-122.433127
+LAST-MODIFIED:20261202T025538Z
+LOCATION:Noe St between Market St and Beaver St\, San Francisco
 TRANSP:TRANSPARENT
 URL:https://data.sf.gov/d/8x25-yybr
 END:VEVENT
@@ -466,16 +522,17 @@ BEGIN:VEVENT
 SUMMARY:BeChinatown's 7th Annual Christmas on Waverly Place
 DTSTART;TZID=America/Los_Angeles:20261212T080000
 DTEND;TZID=America/Los_Angeles:20261212T150000
-DTSTAMP:20261027T222129Z
+DTSTAMP:20261202T025538Z
 UID:sf-street-events-1614621-2026-12-12T08:00:00-08:00@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Special Event
 DESCRIPTION:Closed: Waverly Pl from Clay St to Washington St\n\nPermit sta
  tus: Permitted\nTimes are SFMTA street-closure permit times and include se
  tup and teardown\nSource: DataSF Temporary Street Closures\n\nDetails: htt
- ps://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures
+ ps://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures\n\nAlso liste
+ d on:\n- https://data.sf.gov/d/8x25-yybr
 GEO:37.794638;-122.406911
-LAST-MODIFIED:20261027T222129Z
+LAST-MODIFIED:20261202T025538Z
 LOCATION:Waverly Pl between Washington St and Clay St\, San Francisco
 TRANSP:TRANSPARENT
 URL:https://data.sf.gov/d/8x25-yybr
@@ -739,24 +796,6 @@ TRANSP:TRANSPARENT
 URL:https://data.sf.gov/d/8x25-yybr
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Fillmore Farmers' Market 2026
-DTSTART;TZID=America/Los_Angeles:20261226T070000
-DTEND;TZID=America/Los_Angeles:20261226T150000
-DTSTAMP:20261027T090716Z
-UID:sf-street-events-1365558-2026-12-26T07:00:00-08:00@sf-cal
-SEQUENCE:0
-CATEGORIES:Special Event
-DESCRIPTION:Closed: Ofarrell St from Fillmore St to Steiner St\n\nPermit s
- tatus: Permitted\nTimes are SFMTA street-closure permit times and include 
- setup and teardown\nSource: DataSF Temporary Street Closures\n\nDetails: h
- ttps://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures
-GEO:37.783188;-122.433528
-LAST-MODIFIED:20261027T090716Z
-LOCATION:Ofarrell St between Fillmore St and Steiner St\, San Francisco
-TRANSP:TRANSPARENT
-URL:https://data.sf.gov/d/8x25-yybr
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Hayes Valley Farmers Market
 DTSTART;TZID=America/Los_Angeles:20261226T070000
 DTEND;TZID=America/Los_Angeles:20261226T150000
@@ -906,6 +945,24 @@ TRANSP:TRANSPARENT
 URL:https://data.sf.gov/d/8x25-yybr
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Inner Sunset Farmers Market 2027
+DTSTART;TZID=America/Los_Angeles:20270103T070000
+DTEND;TZID=America/Los_Angeles:20270103T150000
+DTSTAMP:20261202T025538Z
+UID:sf-street-events-1598191-2027-01-03T07:00:00-08:00@sf-cal
+SEQUENCE:0
+CATEGORIES:Special Event
+DESCRIPTION:Closed: Irving St from 08th Ave to 09th Ave\n\nPermit status: 
+ Permitted\nTimes are SFMTA street-closure permit times and include setup a
+ nd teardown\nSource: DataSF Temporary Street Closures\n\nDetails: https://
+ data.sf.gov/d/8x25-yybr\nSource: DataSF street closures
+GEO:37.76406;-122.465778
+LAST-MODIFIED:20261202T025538Z
+LOCATION:Irving St between 8th Ave and 9th Ave\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://data.sf.gov/d/8x25-yybr
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:North Beach Farmers Market 2026
 DTSTART;TZID=America/Los_Angeles:20270109T060000
 DTEND;TZID=America/Los_Angeles:20270109T150000
@@ -939,6 +996,24 @@ DESCRIPTION:Closed: Hayes St from Gough St to Octavia St\n\nPermit status:
 GEO:37.776786;-122.423746
 LAST-MODIFIED:20261110T171200Z
 LOCATION:Hayes St between Octavia St and Gough St\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://data.sf.gov/d/8x25-yybr
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fillmore Farmers Market 2027
+DTSTART;TZID=America/Los_Angeles:20270109T070000
+DTEND;TZID=America/Los_Angeles:20270109T150000
+DTSTAMP:20261202T025538Z
+UID:sf-street-events-1598190-2027-01-09T07:00:00-08:00@sf-cal
+SEQUENCE:0
+CATEGORIES:Special Event
+DESCRIPTION:Closed: Ofarrell St from Fillmore St to Steiner St\n\nPermit s
+ tatus: Permitted\nTimes are SFMTA street-closure permit times and include 
+ setup and teardown\nSource: DataSF Temporary Street Closures\n\nDetails: h
+ ttps://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures
+GEO:37.783188;-122.433528
+LAST-MODIFIED:20261202T025538Z
+LOCATION:Ofarrell St between Fillmore St and Steiner St\, San Francisco
 TRANSP:TRANSPARENT
 URL:https://data.sf.gov/d/8x25-yybr
 END:VEVENT
@@ -981,6 +1056,24 @@ TRANSP:TRANSPARENT
 URL:https://data.sf.gov/d/8x25-yybr
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Inner Sunset Farmers Market 2027
+DTSTART;TZID=America/Los_Angeles:20270110T070000
+DTEND;TZID=America/Los_Angeles:20270110T150000
+DTSTAMP:20261202T025538Z
+UID:sf-street-events-1598191-2027-01-10T07:00:00-08:00@sf-cal
+SEQUENCE:0
+CATEGORIES:Special Event
+DESCRIPTION:Closed: Irving St from 08th Ave to 09th Ave\n\nPermit status: 
+ Permitted\nTimes are SFMTA street-closure permit times and include setup a
+ nd teardown\nSource: DataSF Temporary Street Closures\n\nDetails: https://
+ data.sf.gov/d/8x25-yybr\nSource: DataSF street closures
+GEO:37.76406;-122.465778
+LAST-MODIFIED:20261202T025538Z
+LOCATION:Irving St between 8th Ave and 9th Ave\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://data.sf.gov/d/8x25-yybr
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:North Beach Farmers Market 2026
 DTSTART;TZID=America/Los_Angeles:20270116T060000
 DTEND;TZID=America/Los_Angeles:20270116T150000
@@ -1014,6 +1107,24 @@ DESCRIPTION:Closed: Hayes St from Gough St to Octavia St\n\nPermit status:
 GEO:37.776786;-122.423746
 LAST-MODIFIED:20261117T161106Z
 LOCATION:Hayes St between Octavia St and Gough St\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://data.sf.gov/d/8x25-yybr
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fillmore Farmers Market 2027
+DTSTART;TZID=America/Los_Angeles:20270116T070000
+DTEND;TZID=America/Los_Angeles:20270116T150000
+DTSTAMP:20261202T025538Z
+UID:sf-street-events-1598190-2027-01-16T07:00:00-08:00@sf-cal
+SEQUENCE:0
+CATEGORIES:Special Event
+DESCRIPTION:Closed: Ofarrell St from Fillmore St to Steiner St\n\nPermit s
+ tatus: Permitted\nTimes are SFMTA street-closure permit times and include 
+ setup and teardown\nSource: DataSF Temporary Street Closures\n\nDetails: h
+ ttps://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures
+GEO:37.783188;-122.433528
+LAST-MODIFIED:20261202T025538Z
+LOCATION:Ofarrell St between Fillmore St and Steiner St\, San Francisco
 TRANSP:TRANSPARENT
 URL:https://data.sf.gov/d/8x25-yybr
 END:VEVENT
@@ -1056,6 +1167,24 @@ TRANSP:TRANSPARENT
 URL:https://data.sf.gov/d/8x25-yybr
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Inner Sunset Farmers Market 2027
+DTSTART;TZID=America/Los_Angeles:20270117T070000
+DTEND;TZID=America/Los_Angeles:20270117T150000
+DTSTAMP:20261202T025538Z
+UID:sf-street-events-1598191-2027-01-17T07:00:00-08:00@sf-cal
+SEQUENCE:0
+CATEGORIES:Special Event
+DESCRIPTION:Closed: Irving St from 08th Ave to 09th Ave\n\nPermit status: 
+ Permitted\nTimes are SFMTA street-closure permit times and include setup a
+ nd teardown\nSource: DataSF Temporary Street Closures\n\nDetails: https://
+ data.sf.gov/d/8x25-yybr\nSource: DataSF street closures
+GEO:37.76406;-122.465778
+LAST-MODIFIED:20261202T025538Z
+LOCATION:Irving St between 8th Ave and 9th Ave\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://data.sf.gov/d/8x25-yybr
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:North Beach Farmers Market 2026
 DTSTART;TZID=America/Los_Angeles:20270123T060000
 DTEND;TZID=America/Los_Angeles:20270123T150000
@@ -1089,6 +1218,24 @@ DESCRIPTION:Closed: Hayes St from Gough St to Octavia St\n\nPermit status:
 GEO:37.776786;-122.423746
 LAST-MODIFIED:20261124T135243Z
 LOCATION:Hayes St between Octavia St and Gough St\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://data.sf.gov/d/8x25-yybr
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fillmore Farmers Market 2027
+DTSTART;TZID=America/Los_Angeles:20270123T070000
+DTEND;TZID=America/Los_Angeles:20270123T150000
+DTSTAMP:20261202T025538Z
+UID:sf-street-events-1598190-2027-01-23T07:00:00-08:00@sf-cal
+SEQUENCE:0
+CATEGORIES:Special Event
+DESCRIPTION:Closed: Ofarrell St from Fillmore St to Steiner St\n\nPermit s
+ tatus: Permitted\nTimes are SFMTA street-closure permit times and include 
+ setup and teardown\nSource: DataSF Temporary Street Closures\n\nDetails: h
+ ttps://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures
+GEO:37.783188;-122.433528
+LAST-MODIFIED:20261202T025538Z
+LOCATION:Ofarrell St between Fillmore St and Steiner St\, San Francisco
 TRANSP:TRANSPARENT
 URL:https://data.sf.gov/d/8x25-yybr
 END:VEVENT
@@ -1127,6 +1274,79 @@ DESCRIPTION:Closed: Clement St from Arguello Blvd to 02nd Ave\; Clement St
 GEO:37.783163;-122.459568
 LAST-MODIFIED:20261125T084553Z
 LOCATION:Clement St between Arguello Blvd and 2nd Ave\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://data.sf.gov/d/8x25-yybr
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Inner Sunset Farmers Market 2027
+DTSTART;TZID=America/Los_Angeles:20270124T070000
+DTEND;TZID=America/Los_Angeles:20270124T150000
+DTSTAMP:20261202T025538Z
+UID:sf-street-events-1598191-2027-01-24T07:00:00-08:00@sf-cal
+SEQUENCE:0
+CATEGORIES:Special Event
+DESCRIPTION:Closed: Irving St from 08th Ave to 09th Ave\n\nPermit status: 
+ Permitted\nTimes are SFMTA street-closure permit times and include setup a
+ nd teardown\nSource: DataSF Temporary Street Closures\n\nDetails: https://
+ data.sf.gov/d/8x25-yybr\nSource: DataSF street closures
+GEO:37.76406;-122.465778
+LAST-MODIFIED:20261202T025538Z
+LOCATION:Irving St between 8th Ave and 9th Ave\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://data.sf.gov/d/8x25-yybr
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:North Beach Farmers Market 2026
+DTSTART;TZID=America/Los_Angeles:20270130T060000
+DTEND;TZID=America/Los_Angeles:20270130T150000
+DTSTAMP:20261202T025538Z
+UID:sf-street-events-1429598-2027-01-30T06:00:00-08:00@sf-cal
+SEQUENCE:0
+CATEGORIES:Special Event
+DESCRIPTION:Closed: Greenwich St from Powell St to Via Bufano\; Greenwich 
+ St from Via Bufano to Columbus Ave\n\nPermit status: Permitted\nTimes are 
+ SFMTA street-closure permit times and include setup and teardown\nSource: 
+ DataSF Temporary Street Closures\n\nDetails: https://data.sf.gov/d/8x25-yy
+ br\nSource: DataSF street closures
+GEO:37.802075;-122.411401
+LAST-MODIFIED:20261202T025538Z
+LOCATION:Greenwich St between Columbus Ave and Powell St\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://data.sf.gov/d/8x25-yybr
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hayes Valley Farmers Market
+DTSTART;TZID=America/Los_Angeles:20270130T070000
+DTEND;TZID=America/Los_Angeles:20270130T150000
+DTSTAMP:20261202T025538Z
+UID:sf-street-events-1493851-2027-01-30T07:00:00-08:00@sf-cal
+SEQUENCE:0
+CATEGORIES:Special Event
+DESCRIPTION:Closed: Hayes St from Gough St to Octavia St\n\nPermit status:
+  Permitted\nTimes are SFMTA street-closure permit times and include setup 
+ and teardown\nSource: DataSF Temporary Street Closures\n\nDetails: https:/
+ /data.sf.gov/d/8x25-yybr\nSource: DataSF street closures
+GEO:37.776786;-122.423746
+LAST-MODIFIED:20261202T025538Z
+LOCATION:Hayes St between Octavia St and Gough St\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://data.sf.gov/d/8x25-yybr
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fillmore Farmers Market 2027
+DTSTART;TZID=America/Los_Angeles:20270130T070000
+DTEND;TZID=America/Los_Angeles:20270130T150000
+DTSTAMP:20261202T025538Z
+UID:sf-street-events-1598190-2027-01-30T07:00:00-08:00@sf-cal
+SEQUENCE:0
+CATEGORIES:Special Event
+DESCRIPTION:Closed: Ofarrell St from Fillmore St to Steiner St\n\nPermit s
+ tatus: Permitted\nTimes are SFMTA street-closure permit times and include 
+ setup and teardown\nSource: DataSF Temporary Street Closures\n\nDetails: h
+ ttps://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures
+GEO:37.783188;-122.433528
+LAST-MODIFIED:20261202T025538Z
+LOCATION:Ofarrell St between Fillmore St and Steiner St\, San Francisco
 TRANSP:TRANSPARENT
 URL:https://data.sf.gov/d/8x25-yybr
 END:VEVENT

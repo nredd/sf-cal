@@ -60,61 +60,21 @@ TRANSP:TRANSPARENT
 URL:https://data.sf.gov/d/8x25-yybr
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:St. Brendan Parish School Christmas Boutique and Carnival 2026
-DTSTART;TZID=America/Los_Angeles:20261204T150000
-DTEND;TZID=America/Los_Angeles:20261204T230000
-DTSTAMP:20261027T222129Z
-UID:sf-street-events-pending-1641309-2026-12-04T15:00:00-08:00@sf-cal
-SEQUENCE:0
-CATEGORIES:Special Event
-DESCRIPTION:Closed: Ulloa St from Rockaway Ave to Waithman Way\n\nPermit s
- tatus: Pending Payment\nTimes are SFMTA street-closure permit times and in
- clude setup and teardown\nSource: DataSF Temporary Street Closures\n\nDeta
- ils: https://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures (pend
- ing permit)
-GEO:37.742816;-122.456343
-LAST-MODIFIED:20261027T222129Z
-LOCATION:Ulloa St between Waithman Way and Laguna Honda Blvd\, San Francis
- co
-TRANSP:TRANSPARENT
-URL:https://data.sf.gov/d/8x25-yybr
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:St. Brendan Parish School Christmas Boutique and Carnival 2026
-DTSTART;TZID=America/Los_Angeles:20261205T090000
-DTEND;TZID=America/Los_Angeles:20261205T230000
-DTSTAMP:20261027T222129Z
-UID:sf-street-events-pending-1641309-2026-12-05T09:00:00-08:00@sf-cal
-SEQUENCE:0
-CATEGORIES:Special Event
-DESCRIPTION:Closed: Ulloa St from Rockaway Ave to Waithman Way\n\nPermit s
- tatus: Pending Payment\nTimes are SFMTA street-closure permit times and in
- clude setup and teardown\nSource: DataSF Temporary Street Closures\n\nDeta
- ils: https://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures (pend
- ing permit)
-GEO:37.742816;-122.456343
-LAST-MODIFIED:20261027T222129Z
-LOCATION:Ulloa St between Waithman Way and Laguna Honda Blvd\, San Francis
- co
-TRANSP:TRANSPARENT
-URL:https://data.sf.gov/d/8x25-yybr
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Duboce Triangle Holiday Fair
+SUMMARY:Block Party - Seal Rock Drive
 DTSTART;TZID=America/Los_Angeles:20261205T100000
-DTEND;TZID=America/Los_Angeles:20261205T220000
-DTSTAMP:20261028T202041Z
-UID:sf-street-events-pending-1634439-2026-12-05T10:00:00-08:00@sf-cal
-SEQUENCE:1
+DTEND;TZID=America/Los_Angeles:20261205T160000
+DTSTAMP:20261202T025538Z
+UID:sf-street-events-pending-1652412-2026-12-05T10:00:00-08:00@sf-cal
+SEQUENCE:0
 CATEGORIES:Special Event
-DESCRIPTION:Closed: Noe St from Beaver St to 16th St\n\nPermit status: App
- lication In Review\nTimes are SFMTA street-closure permit times and includ
- e setup and teardown\nSource: DataSF Temporary Street Closures\n\nDetails:
-  https://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures (pending 
- permit)
-GEO:37.764628;-122.433127
-LAST-MODIFIED:20261028T202041Z
-LOCATION:Noe St between Market St and Beaver St\, San Francisco
+DESCRIPTION:Closed: Seal Rock Dr from Clement St to Alta Mar Way\n\nPermit
+  status: Application In Review\nTimes are SFMTA street-closure permit time
+ s and include setup and teardown\nSource: DataSF Temporary Street Closures
+ \n\nDetails: https://data.sf.gov/d/8x25-yybr\nSource: DataSF street closur
+ es (pending permit)
+GEO:37.780858;-122.507096
+LAST-MODIFIED:20261202T025538Z
+LOCATION:Seal Rock Dr between Alta Mar Way and 45th Ave\, San Francisco
 TRANSP:TRANSPARENT
 URL:https://data.sf.gov/d/8x25-yybr
 END:VEVENT
@@ -138,11 +98,68 @@ TRANSP:TRANSPARENT
 URL:https://data.sf.gov/d/8x25-yybr
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:NPU - Replit Holiday Party
+DTSTART;TZID=America/Los_Angeles:20261211T060000
+DTEND;TZID=America/Los_Angeles:20261211T235900
+DTSTAMP:20261202T025538Z
+UID:sf-street-events-pending-1652902-2026-12-11T06:00:00-08:00@sf-cal
+SEQUENCE:0
+CATEGORIES:Special Event
+DESCRIPTION:Closed: 12th St from Market St to Stevenson St\; 12th St from 
+ Stevenson St to Otis St\n\nPermit status: Application In Review\nTimes are
+  SFMTA street-closure permit times and include setup and teardown\nSource:
+  DataSF Temporary Street Closures\n\nDetails: https://data.sf.gov/d/8x25-y
+ ybr\nSource: DataSF street closures (pending permit)
+GEO:37.774126;-122.419959
+LAST-MODIFIED:20261202T025538Z
+LOCATION:12th St between Market St and South Van Ness Ave\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://data.sf.gov/d/8x25-yybr
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MNHC Children's Christmas Toy Party
+DTSTART;TZID=America/Los_Angeles:20261212T030000
+DTEND;TZID=America/Los_Angeles:20261212T170000
+DTSTAMP:20261202T025538Z
+UID:sf-street-events-pending-1655096-2026-12-12T03:00:00-08:00@sf-cal
+SEQUENCE:0
+CATEGORIES:Special Event
+DESCRIPTION:Closed: Shotwell St from 16th St to 17th St\n\nPermit status: 
+ Application In Review\nTimes are SFMTA street-closure permit times and inc
+ lude setup and teardown\nSource: DataSF Temporary Street Closures\n\nDetai
+ ls: https://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures (pendi
+ ng permit)
+GEO:37.764442;-122.416307
+LAST-MODIFIED:20261202T025538Z
+LOCATION:Shotwell St between 16th St and 17th St\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://data.sf.gov/d/8x25-yybr
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Folsom Streetscape Project Ribbon Cutting
+DTSTART;TZID=America/Los_Angeles:20261212T080000
+DTEND;TZID=America/Los_Angeles:20261212T130000
+DTSTAMP:20261202T025538Z
+UID:sf-street-events-pending-1643878-2026-12-12T08:00:00-08:00@sf-cal
+SEQUENCE:0
+CATEGORIES:Special Event
+DESCRIPTION:Closed: Mabini St from Folsom St to Bonifacio St\n\nPermit sta
+ tus: Submitted\nTimes are SFMTA street-closure permit times and include se
+ tup and teardown\nSource: DataSF Temporary Street Closures\n\nDetails: htt
+ ps://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures (pending perm
+ it)
+GEO:37.782429;-122.400104
+LAST-MODIFIED:20261202T025538Z
+LOCATION:Mabini St between Folsom St and Bonifacio St\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://data.sf.gov/d/8x25-yybr
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:46th Avenue Winter Holiday Block Party
-DTSTART;TZID=America/Los_Angeles:20261212T130000
-DTEND;TZID=America/Los_Angeles:20261212T200000
-DTSTAMP:20261027T222129Z
-UID:sf-street-events-pending-1642686-2026-12-12T13:00:00-08:00@sf-cal
+DTSTART;TZID=America/Los_Angeles:20261212T100000
+DTEND;TZID=America/Los_Angeles:20261212T160000
+DTSTAMP:20261202T025538Z
+UID:sf-street-events-pending-1642686-2026-12-12T10:00:00-08:00@sf-cal
 SEQUENCE:0
 CATEGORIES:Special Event
 DESCRIPTION:Closed: 46th Ave from Lincoln Way to Irving St\n\nPermit statu
@@ -151,103 +168,219 @@ DESCRIPTION:Closed: 46th Ave from Lincoln Way to Irving St\n\nPermit statu
   https://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures (pending 
  permit)
 GEO:37.763226;-122.506125
-LAST-MODIFIED:20261027T222129Z
+LAST-MODIFIED:20261202T025538Z
 LOCATION:46th Ave between Lincoln Way and Irving St\, San Francisco
 TRANSP:TRANSPARENT
 URL:https://data.sf.gov/d/8x25-yybr
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Happy blockmas
-DTSTART;TZID=America/Los_Angeles:20261220T120000
-DTEND;TZID=America/Los_Angeles:20261220T220000
-DTSTAMP:20261027T222129Z
-UID:sf-street-events-pending-1639002-2026-12-20T12:00:00-08:00@sf-cal
+SUMMARY:Red's Place Farewell Party
+DTSTART;TZID=America/Los_Angeles:20261212T110000
+DTEND;TZID=America/Los_Angeles:20261212T190000
+DTSTAMP:20261202T025538Z
+UID:sf-street-events-pending-1650482-2026-12-12T11:00:00-08:00@sf-cal
 SEQUENCE:0
 CATEGORIES:Special Event
+DESCRIPTION:Closed: Jackson St from Beckett St to Grant Ave\n\nPermit stat
+ us: Pending Payment\nTimes are SFMTA street-closure permit times and inclu
+ de setup and teardown\nSource: DataSF Temporary Street Closures\n\nDetails
+ : https://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures (pending
+  permit)
+GEO:37.796043;-122.406502
+LAST-MODIFIED:20261202T025538Z
+LOCATION:Jackson St between Grant Ave and Beckett St\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://data.sf.gov/d/8x25-yybr
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bayview Neighborhood Winter Ball
+DTSTART;TZID=America/Los_Angeles:20261212T110000
+DTEND;TZID=America/Los_Angeles:20261212T190000
+DTSTAMP:20261202T025538Z
+UID:sf-street-events-pending-1655249-2026-12-12T11:00:00-08:00@sf-cal
+SEQUENCE:0
+CATEGORIES:Special Event
+DESCRIPTION:Closed: Mendell St from Mckinnon Ave to Newcomb Ave\; Mendell 
+ St from Kirkwood Ave to La Salle Ave\; Mendell St from La Salle Ave to Mck
+ innon Ave\n\nPermit status: Application In Review\nTimes are SFMTA street-
+ closure permit times and include setup and teardown\nSource: DataSF Tempor
+ ary Street Closures\n\nDetails: https://data.sf.gov/d/8x25-yybr\nSource: D
+ ataSF street closures (pending permit)
+GEO:37.735541;-122.389495
+LAST-MODIFIED:20261202T025538Z
+LOCATION:Mendell St between Newcomb Ave and Mckinnon Ave\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://data.sf.gov/d/8x25-yybr
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Posada de la Calle 23 ( Mercadito de la Misión)
+DTSTART;TZID=America/Los_Angeles:20261213T070000
+DTEND;TZID=America/Los_Angeles:20261213T180000
+DTSTAMP:20261202T025538Z
+UID:sf-street-events-pending-1655966-2026-12-13T07:00:00-08:00@sf-cal
+SEQUENCE:0
+CATEGORIES:Special Event
+DESCRIPTION:Closed: 23rd St from Capp St to Mission St\n\nPermit status: A
+ pplication In Review\nTimes are SFMTA street-closure permit times and incl
+ ude setup and teardown\nSource: DataSF Temporary Street Closures\n\nDetail
+ s: https://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures (pendin
+ g permit)
+GEO:37.753869;-122.41805
+LAST-MODIFIED:20261202T025538Z
+LOCATION:23rd St between Mission St and Capp St\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://data.sf.gov/d/8x25-yybr
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Francis Scott Key Elementary Safety Block Party (December)
+DTSTART;TZID=America/Los_Angeles:20261218T060000
+DTEND;TZID=America/Los_Angeles:20261218T090000
+DTSTAMP:20261202T025538Z
+UID:sf-street-events-pending-1662108-2026-12-18T06:00:00-08:00@sf-cal
+SEQUENCE:0
+CATEGORIES:Special Event
+DESCRIPTION:Closed: 42nd Ave from Kirkham St to Lawton St\n\nPermit status
+ : Application In Review\nTimes are SFMTA street-closure permit times and i
+ nclude setup and teardown\nSource: DataSF Temporary Street Closures\n\nDet
+ ails: https://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures (pen
+ ding permit)
+GEO:37.757815;-122.50144
+LAST-MODIFIED:20261202T025538Z
+LOCATION:42nd Ave between Kirkham St and Lawton St\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://data.sf.gov/d/8x25-yybr
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:YMCA Winter Wonderland
+DTSTART;TZID=America/Los_Angeles:20261219T070000
+DTEND;TZID=America/Los_Angeles:20261219T190000
+DTSTAMP:20261202T025538Z
+UID:sf-street-events-pending-1664306-2026-12-19T07:00:00-08:00@sf-cal
+SEQUENCE:0
+CATEGORIES:Special Event
+DESCRIPTION:Closed: Quesada Ave from Keith St to Lane St\n\nPermit status:
+  Application In Review\nTimes are SFMTA street-closure permit times and in
+ clude setup and teardown\nSource: DataSF Temporary Street Closures\n\nDeta
+ ils: https://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures (pend
+ ing permit)
+GEO:37.731761;-122.388665
+LAST-MODIFIED:20261202T025538Z
+LOCATION:Quesada Ave between Lane St and Keith St\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://data.sf.gov/d/8x25-yybr
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Happy Blockmas
+DTSTART;TZID=America/Los_Angeles:20261220T120000
+DTEND;TZID=America/Los_Angeles:20261220T220000
+DTSTAMP:20261202T025538Z
+UID:sf-street-events-pending-1639002-2026-12-20T12:00:00-08:00@sf-cal
+SEQUENCE:1
+CATEGORIES:Special Event
 DESCRIPTION:Closed: Keith St from Bancroft Ave to Carroll Ave\; Keith St f
- rom Armstrong Ave to Bancroft Ave\n\nPermit status: Pending Additional Inf
- ormation\nTimes are SFMTA street-closure permit times and include setup an
- d teardown\nSource: DataSF Temporary Street Closures\n\nDetails: https://d
- ata.sf.gov/d/8x25-yybr\nSource: DataSF street closures (pending permit)
+ rom Armstrong Ave to Bancroft Ave\n\nPermit status: Pending Payment\nTimes
+  are SFMTA street-closure permit times and include setup and teardown\nSou
+ rce: DataSF Temporary Street Closures\n\nDetails: https://data.sf.gov/d/8x
+ 25-yybr\nSource: DataSF street closures (pending permit)
 GEO:37.725289;-122.393075
-LAST-MODIFIED:20261027T222129Z
+LAST-MODIFIED:20261202T025538Z
 LOCATION:Keith St between Carroll Ave and Armstrong Ave\, San Francisco
 TRANSP:TRANSPARENT
 URL:https://data.sf.gov/d/8x25-yybr
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Fillmore Farmers Market
-DTSTART;TZID=America/Los_Angeles:20270102T070000
-DTEND;TZID=America/Los_Angeles:20270102T150000
-DTSTAMP:20261103T105857Z
-UID:sf-street-events-pending-1598190-2027-01-02T07:00:00-08:00@sf-cal
+SUMMARY:Nativity Celebration
+DTSTART;TZID=America/Los_Angeles:20261223T080000
+DTEND;TZID=America/Los_Angeles:20261223T220000
+DTSTAMP:20261202T025538Z
+UID:sf-street-events-pending-1660880-2026-12-23T08:00:00-08:00@sf-cal
 SEQUENCE:0
 CATEGORIES:Special Event
-DESCRIPTION:Closed: Ofarrell St from Fillmore St to Steiner St\n\nPermit s
- tatus: Application In Review\nTimes are SFMTA street-closure permit times 
- and include setup and teardown\nSource: DataSF Temporary Street Closures\n
- \nDetails: https://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures
-  (pending permit)
-GEO:37.783188;-122.433528
-LAST-MODIFIED:20261103T105857Z
-LOCATION:Ofarrell St between Fillmore St and Steiner St\, San Francisco
+DESCRIPTION:Closed: Vallejo St from Grant Ave to Columbus Ave\n\nPermit st
+ atus: Application In Review\nTimes are SFMTA street-closure permit times a
+ nd include setup and teardown\nSource: DataSF Temporary Street Closures\n\
+ nDetails: https://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures 
+ (pending permit)
+GEO:37.798737;-122.407538
+LAST-MODIFIED:20261202T025538Z
+LOCATION:Vallejo St between Grant Ave and Columbus Ave\, San Francisco
 TRANSP:TRANSPARENT
 URL:https://data.sf.gov/d/8x25-yybr
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Fillmore Farmers Market
-DTSTART;TZID=America/Los_Angeles:20270109T070000
-DTEND;TZID=America/Los_Angeles:20270109T150000
-DTSTAMP:20261110T171200Z
-UID:sf-street-events-pending-1598190-2027-01-09T07:00:00-08:00@sf-cal
+SUMMARY:Hot Chocolate Run 2027
+DTSTART;TZID=America/Los_Angeles:20270110T060000
+DTEND;TZID=America/Los_Angeles:20270110T110000
+DTSTAMP:20261202T025538Z
+UID:sf-street-events-pending-1662285-2027-01-10T06:00:00-08:00@sf-cal
 SEQUENCE:0
 CATEGORIES:Special Event
-DESCRIPTION:Closed: Ofarrell St from Fillmore St to Steiner St\n\nPermit s
- tatus: Application In Review\nTimes are SFMTA street-closure permit times 
- and include setup and teardown\nSource: DataSF Temporary Street Closures\n
- \nDetails: https://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures
-  (pending permit)
-GEO:37.783188;-122.433528
-LAST-MODIFIED:20261110T171200Z
-LOCATION:Ofarrell St between Fillmore St and Steiner St\, San Francisco
+DESCRIPTION:Closed: Lincoln Way from La Playa to Great Hwy\; Lincoln Way f
+ rom Great Hwy to Great Hwy\; Lincoln Way from 48th Ave to La Playa\n\nPerm
+ it status: Application In Review\nTimes are SFMTA street-closure permit ti
+ mes and include setup and teardown\nSource: DataSF Temporary Street Closur
+ es\n\nDetails: https://data.sf.gov/d/8x25-yybr\nSource: DataSF street clos
+ ures (pending permit)
+GEO:37.764001;-122.509618
+LAST-MODIFIED:20261202T025538Z
+LOCATION:Lincoln Way between Great Hwy and La Playa\, San Francisco
 TRANSP:TRANSPARENT
 URL:https://data.sf.gov/d/8x25-yybr
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Fillmore Farmers Market
-DTSTART;TZID=America/Los_Angeles:20270116T070000
-DTEND;TZID=America/Los_Angeles:20270116T150000
-DTSTAMP:20261117T161106Z
-UID:sf-street-events-pending-1598190-2027-01-16T07:00:00-08:00@sf-cal
+SUMMARY:BGCA - Signal Opening Match
+DTSTART;TZID=America/Los_Angeles:20270110T090000
+DTEND;TZID=America/Los_Angeles:20270110T235900
+DTSTAMP:20261202T025538Z
+UID:sf-street-events-pending-1651353-2027-01-10T09:00:00-08:00@sf-cal
 SEQUENCE:0
 CATEGORIES:Special Event
-DESCRIPTION:Closed: Ofarrell St from Fillmore St to Steiner St\n\nPermit s
- tatus: Application In Review\nTimes are SFMTA street-closure permit times 
- and include setup and teardown\nSource: DataSF Temporary Street Closures\n
- \nDetails: https://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures
-  (pending permit)
-GEO:37.783188;-122.433528
-LAST-MODIFIED:20261117T161106Z
-LOCATION:Ofarrell St between Fillmore St and Steiner St\, San Francisco
+DESCRIPTION:Closed: Grove St from Larkin St to Dr Carlton B Goodlett Pl\n\
+ nPermit status: Application In Review\nTimes are SFMTA street-closure perm
+ it times and include setup and teardown\nSource: DataSF Temporary Street C
+ losures\n\nDetails: https://data.sf.gov/d/8x25-yybr\nSource: DataSF street
+  closures (pending permit)
+GEO:37.778573;-122.417403
+LAST-MODIFIED:20261202T025538Z
+LOCATION:Grove St between Larkin St and Polk St\, San Francisco
 TRANSP:TRANSPARENT
 URL:https://data.sf.gov/d/8x25-yybr
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Fillmore Farmers Market
-DTSTART;TZID=America/Los_Angeles:20270123T070000
-DTEND;TZID=America/Los_Angeles:20270123T150000
-DTSTAMP:20261124T135243Z
-UID:sf-street-events-pending-1598190-2027-01-23T07:00:00-08:00@sf-cal
+SUMMARY:Saint Sebastian Day
+DTSTART;TZID=America/Los_Angeles:20270123T150000
+DTEND;TZID=America/Los_Angeles:20270123T235900
+DTSTAMP:20261202T025538Z
+UID:sf-street-events-pending-1664801-2027-01-23T15:00:00-08:00@sf-cal
 SEQUENCE:0
 CATEGORIES:Special Event
-DESCRIPTION:Closed: Ofarrell St from Fillmore St to Steiner St\n\nPermit s
- tatus: Application In Review\nTimes are SFMTA street-closure permit times 
- and include setup and teardown\nSource: DataSF Temporary Street Closures\n
- \nDetails: https://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures
-  (pending permit)
-GEO:37.783188;-122.433528
-LAST-MODIFIED:20261124T135243Z
-LOCATION:Ofarrell St between Fillmore St and Steiner St\, San Francisco
+DESCRIPTION:Closed: Langton St from Folsom St to Decker Aly\n\nPermit stat
+ us: Pending Additional Information\nTimes are SFMTA street-closure permit 
+ times and include setup and teardown\nSource: DataSF Temporary Street Clos
+ ures\n\nDetails: https://data.sf.gov/d/8x25-yybr\nSource: DataSF street cl
+ osures (pending permit)
+GEO:37.776184;-122.408213
+LAST-MODIFIED:20261202T025538Z
+LOCATION:Langton St between Folsom St and Decker Aly\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://data.sf.gov/d/8x25-yybr
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Designers Night Market Showcase
+DTSTART;TZID=America/Los_Angeles:20270130T140000
+DTEND;TZID=America/Los_Angeles:20270130T230000
+DTSTAMP:20261202T025538Z
+UID:sf-street-events-pending-1625842-2027-01-30T14:00:00-08:00@sf-cal
+SEQUENCE:0
+CATEGORIES:Special Event
+DESCRIPTION:Closed: Maiden Ln from Grant Ave to Stockton St\n\nPermit stat
+ us: Application In Review\nTimes are SFMTA street-closure permit times and
+  include setup and teardown\nSource: DataSF Temporary Street Closures\n\nD
+ etails: https://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures (p
+ ending permit)
+GEO:37.788132;-122.405907
+LAST-MODIFIED:20261202T025538Z
+LOCATION:Maiden Ln between Stockton St and Grant Ave\, San Francisco
 TRANSP:TRANSPARENT
 URL:https://data.sf.gov/d/8x25-yybr
 END:VEVENT

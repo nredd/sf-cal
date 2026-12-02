@@ -40,47 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Mirthquake: Monday Live Comedy in the Richmond w/ $5 Drinks
-DTSTART;TZID=America/Los_Angeles:20261123T200000
-DTEND;TZID=America/Los_Angeles:20261123T230000
-DTSTAMP:20261006T001646Z
-UID:funcheap-1639747@sf-cal
-SEQUENCE:0
-CATEGORIES:Comedy Event Types Event
-DESCRIPTION:Submitted by the Event OrganizerMirthquake: Monday Live Comedy
-  in the Richmond w/ $5 Drinks (SF)\nJesse Hett\nLooking for a great way to
-  kick off your week? Look no further than Mirthquake: Monday Live Comedy i
- n the Richmond! This live stand-up comedy show\, held every Monday at the 
- Abbey Tavern\, is the perfect way to start your week off with a bang.\nFea
- turing a hand picked rotating cast of top comedians from the Bay Area and 
- beyond with credits like HBO\, Netflix\, Late Night\, and more\, Mirthquak
- e offers a night of non-stop laughter that will leave you feeling uplifted
-  and refreshed. Hosted by the hilarious trio of Ben Kolina (Doug Loves Mov
- ies podcast\, SF Sketchfest)\, Andrew Holmgren (VICELAND\, SF Weekly best 
- comedian winner)\, and Jesse Hett (Cobb’s Comedy Club\, Punch Line Comed
- y Club)\, each show promises to be a unique and unforgettable experience.\
- n\nAnd that’s not all – with drink specials and a welcoming atmosphere
- \, Mirthquake offers the perfect Monday night escape. So grab your friends
- \, come on down to the Abbey Tavern\, and get ready to shake things up wit
- h Mirthquake: Monday Live Comedy in the Richmond!\n$5 Well drinks all nigh
- t\n$5 Micheladas and $2.50 bottled beers from 7-9\n\nUpcoming Mirthquake: 
- Monday Live Comedy in the Richmond w/ $5 Drinks (SF) Events\nMon 10/5 Mirt
- hquake: Monday Live Comedy in the Richmond w/ $5 Drinks (SF)Mon 10/12 Mirt
- hquake: Monday Live Comedy in the Richmond w/ $5 Drinks (SF)Mon 10/19 Mirt
- hquake: Monday Live Comedy in the Richmond w/ $5 Drinks (SF)Mon...\n\nFree
- \n\nTickets: https://www.eventbrite.com/e/mirthquake-monday-live-comedy-in
- -the-richmond-tickets-595066579157\nDetails: https://sf.funcheap.com/mirth
- quake-monday-live-comedy-in-the-richmond-w-5-drinks-sf-185/\nSource: Funch
- eap SF
-IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2023/03/336420
- 676_191259253622294_9170804618822786309_n.jpg
-LAST-MODIFIED:20261006T001646Z
-LOCATION:Abbey Tavern\, 4100 Geary Blvd\, San Francisco\, CA
-TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/mirthquake-monday-live-comedy-in-the-richmond-
- w-5-drinks-sf-185/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Joe Klocek & Friends
 DTSTART;TZID=America/Los_Angeles:20261124T193000
 DTEND;TZID=America/Los_Angeles:20261124T213000
@@ -1029,43 +988,20 @@ TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/11/29/cobb-s-comedy-allstars-tickets
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Julio Torres at Castro
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-DTSTAMP:20261104T012711Z
-UID:caldiscovery-comedy-d6d22fd31300a41e@sf-cal
-SEQUENCE:0
-CATEGORIES:comedy
-DESCRIPTION:Published by SF Live Music This Week\nContains information fro
- m CalDiscovery (caldiscovery.com)\, ODbL 1.0\n\nDetails: https://sfmusic.l
- ive/?utm_source=caldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca\
- nSource: CalDiscovery
-LAST-MODIFIED:20261104T012711Z
-LOCATION:Castro\, San Francisco\, CA
-TRANSP:TRANSPARENT
-URL:https://sfmusic.live/?utm_source=caldiscovery&utm_medium=ics&utm_campa
- ign=san-francisco-ca
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Steve Hofstetter
 DTSTART;TZID=America/Los_Angeles:20261130T193000
 DTEND;TZID=America/Los_Angeles:20261130T213000
-DTSTAMP:20261026T131406Z
+DTSTAMP:20261202T025538Z
 UID:dothebay-16887778@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Comedy
 DESCRIPTION:Steve Hofstetter\nMonday\, November 30 | Cobb's Comedy Club\n\
- n18+\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?Shared
- Id=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fsteve-hofstetter-san-fra
- ncisco-california-11-30-2026%2Fevent%2F1C00643AD32E24B0\nDetails: https://
- dothebay.com/events/2026/11/30/steve-hofstetter-tickets\nSource: DoTheBay\
- n\nAlso listed on:\n- https://www.ticketmaster.com/steve-hofstetter-san-fr
- ancisco-california-11-30-2026/event/1C00643AD32E24B0?utm_source=caldiscove
- ry&utm_medium=ics&utm_campaign=san-francisco-ca
+ n18+\n\nDetails: https://dothebay.com/events/2026/11/30/steve-hofstetter-t
+ ickets\nSource: DoTheBay
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/29880762/106ebb87-9e87-4427-8be0-48fe952e142c.png
-LAST-MODIFIED:20261026T131406Z
+LAST-MODIFIED:20261202T025538Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -2359,9 +2295,9 @@ BEGIN:VEVENT
 SUMMARY:2026 Popovich Comedy Pet Theater: 30+ Rescued Animal Stars
 DTSTART;TZID=America/Los_Angeles:20261206T140000
 DTEND;TZID=America/Los_Angeles:20261206T170000
-DTSTAMP:20261130T135442Z
+DTSTAMP:20261202T025538Z
 UID:funcheap-1644106@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy Event Types Event
 DESCRIPTION:Submitted by the Event OrganizerPopovich Comedy Pet TheaterSun
  day\, December 6\, 2026 — Two performances: 2 PM and 5 PM\nGreat Star Th
@@ -2378,10 +2314,12 @@ DESCRIPTION:Submitted by the Event OrganizerPopovich Comedy Pet TheaterSun
  https://www.eventbrite.com/e/popovich-comedy-pet-theater-30-rescued-stars-
  2pm-5pm-show-tickets-1986597819556\nDetails: https://sf.funcheap.com/2026-
  popovich-comedy-pet-theater-30-rescued-animal-stars-sf/\nSource: Funcheap 
- SF
+ SF\n\nAlso listed on:\n- https://sanfranciscomoms.com/event/popovich-comed
+ y-pet-theater/2026-12-06/1/?utm_source=caldiscovery&utm_medium=ics&utm_cam
+ paign=san-francisco-ca
 IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/10/Popovi
  ch_SF_Event_Dec6_2026.jpg
-LAST-MODIFIED:20261130T135442Z
+LAST-MODIFIED:20261202T025538Z
 LOCATION:Great Star Theater\, 636 Jackson St. San Francisco\, CA
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/2026-popovich-comedy-pet-theater-30-rescued-an
@@ -2691,26 +2629,28 @@ BEGIN:VEVENT
 SUMMARY:Chloe Radcliffe
 DTSTART;TZID=America/Los_Angeles:20261209T193000
 DTEND;TZID=America/Los_Angeles:20261209T213000
-DTSTAMP:20261122T113633Z
+DTSTAMP:20261202T025538Z
 UID:dothebay-17888551@sf-cal
-SEQUENCE:5
+SEQUENCE:6
 CATEGORIES:Comedy
 DESCRIPTION:Chloe Radcliffe\nWednesday\, December 9 | ​Cobb's Comedy Clu
  b\n\n18+\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?Sh
  aredId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fchloe-radcliffe-san-
- francisco-california-12-09-2026%2Fevent%2F1C0065373DE31A20\nDetails: https
- ://dothebay.com/events/2026/12/9/chloe-radcliffe-tickets\nSource: DoTheBay
- \n\nAlso listed on:\n- https://sf.funcheap.com/sfs-iconic-punchline-comedy
- -club-secret-guest-list-johnny-taylor-2/\n- https://www.ticketmaster.com/c
- hloe-radcliffe-san-francisco-california-12-09-2026/event/1C0065373DE31A20?
- utm_source=caldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca\n- ht
- tps://www.ticketmaster.com/blaine-capatch-san-francisco-california-12-09-2
- 026/event/1C00656501EF3B02?utm_source=caldiscovery&utm_medium=ics&utm_camp
- aign=san-francisco-ca
+ francisco-california-12-09-2026%2Fevent%2F1C0065373DE31A20%3F_gl%3D1%2A1p6
+ 1jsy%2A_ga%2AMTUyMDA2NjIyNC4xNjU3MTQ4NDU4%2A_ga_C1T806G4DF%2AczE3OTU1NjI3M
+ TEkbzE3MiRnMSR0MTc5NTU2MzQ0NiRqNjAkbDAkaDA.%3Futm_source%3DMixed_Artist%26
+ utm_medi\nDetails: https://dothebay.com/events/2026/12/9/chloe-radcliffe-t
+ ickets\nSource: DoTheBay\n\nAlso listed on:\n- https://sf.funcheap.com/sfs
+ -iconic-punchline-comedy-club-secret-guest-list-johnny-taylor-2/\n- https:
+ //www.ticketmaster.com/chloe-radcliffe-san-francisco-california-12-09-2026
+ /event/1C0065373DE31A20?utm_source=caldiscovery&utm_medium=ics&utm_campaig
+ n=san-francisco-ca\n- https://www.ticketmaster.com/blaine-capatch-san-fran
+ cisco-california-12-09-2026/event/1C00656501EF3B02?utm_source=caldiscovery
+ &utm_medium=ics&utm_campaign=san-francisco-ca
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34642983/7e6a0588-0a40-4960-aa65-4a6b003f7564.png
-LAST-MODIFIED:20261122T113633Z
+LAST-MODIFIED:20261202T025538Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -3199,45 +3139,24 @@ TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/12/dana-gould-tickets-rm81wlk
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:“Crazy Funny Asians” Free Comedy Showcase
+SUMMARY:SF's SantaCon Comedy Crawl: Elves Gone Wild! (2026)
 DTSTART;TZID=America/Los_Angeles:20261212T190000
-DTEND;TZID=America/Los_Angeles:20261212T223000
-DTSTAMP:20261018T111813Z
-UID:funcheap-1643024@sf-cal
+DTEND;TZID=America/Los_Angeles:20261212T210000
+DTSTAMP:20261202T025538Z
+UID:dothebay-18140086@sf-cal
 SEQUENCE:0
-CATEGORIES:Comedy Event Types Event
-DESCRIPTION:“Crazy Funny Asians” Free Comedy Showcase (SF)\nHellaFunny
- \nInspired by the blockbuster movie\, see some of the Bay Area’s top com
- edians at San Francisco’s Crazy Funny Asians comedy showcase\, presented
-  by Funcheap and HellaFunny. Let’s celebrate the Bay’s Asian-American 
- culture and heritage with laughs at SF’s brand new comedy club on Market
-  St – The Function.\nFree tickets for the first 100 people to RSVP\n“C
- razy Funny Asians” Comedy Showcase\nEvery Friday & Saturday at 7pm + 9pm
- \nThe Function Comedy Club\, 1414 Market St.\, SF\nFREE with RSVP (Donatio
- ns appreciated – bring cash) – limited to first 50\nDidn’t Get Ticke
- ts? We’ll have 20 door tickets ($25) available for each show – Show up
-  early to snag them!\nTickets\n– FREE with Eventbrite RSVP – Donations
-  appreciated – bring cash\n– Maximum Two Comp Tickets Per Person – I
- f you have additional guests you’d like to bring\, they must RSVP separa
- tely\n– $25 door (without RSVP)\n– Lineup subject to change\n– Admis
- sion is first come first served\n– Like most comedy clubs\, there is a t
- wo-drink minimum to help support our local bar scene.\nHosted by K. Cheng 
- (NBC’s Stand Up for Diversity\, Khmers of Comedy\, Host SF Chinese New Y
- ear Parade Pre-Show)\nCrazy Funny Asians Comedy Lineup\nEvery week is a ne
- w lineup. Here are some of our favorites you might see…\n\nJeen Yee-Tomm
- y Ts\nChris Posadas-Tommy Ts\nShawn Felipe-WorldAsia TV\, Sprint Comedy\nN
- icole Tran- Tommy T’s\nRyan Chan- Opened for Earthquake\nMoon Choe- SF S
- ketchfest\nAndrew Orofolo-SF Punchline\nPlus many...\n\nFree\n\nTickets: h
- ttps://www.eventbrite.com/e/crazy-funny-asians-live-comedy-show-tickets-16
- 2483976949?aff=FCWebsite\nDetails: https://sf.funcheap.com/crazy-funny-asi
- ans-free-comedy-showcase-sf-108/\nSource: Funcheap SF
-IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2018/08/CrazyF
- unnyAsians-e1535334557269.jpg
-LAST-MODIFIED:20261018T111813Z
-LOCATION:The Function\, 1414 Market Street\, San Francisco\, CA
+CATEGORIES:Comedy
+DESCRIPTION:Free - $35.00\nSF's SantaCon Comedy Crawl: Elves Gone Wild! (2
+ 026)\n\nTickets: https://go.airhorn.events/r/\nDetails: https://dothebay.c
+ om/events/2026/12/12/sf-s-santacon-comedy-crawl-elves-gone-wild-2026-ticke
+ ts\nSource: DoTheBay\n\nAlso listed on:\n- https://sf.funcheap.com/crazy-f
+ unny-asians-free-comedy-showcase-sf-108/
+LAST-MODIFIED:20261202T025538Z
+LOCATION:The Function SF: Comedy Club & Cocktail Lounge\, 1414 Market Stre
+ et\, San Francisco\, CA\, 94102
 TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/crazy-funny-asians-free-comedy-showcase-sf-108
- /
+URL:https://dothebay.com/events/2026/12/12/sf-s-santacon-comedy-crawl-elve
+ s-gone-wild-2026-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Matteo Lane: We Gotta Catch Up!
@@ -4317,25 +4236,23 @@ BEGIN:VEVENT
 SUMMARY:Rachel Feinstein
 DTSTART;TZID=America/Los_Angeles:20261219T211500
 DTEND;TZID=America/Los_Angeles:20261219T231500
-DTSTAMP:20261020T194441Z
+DTSTAMP:20261202T025538Z
 UID:dothebay-17778490@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy
 DESCRIPTION:Rachel Feinstein\nSaturday\, December 19 | ​Cobb's Comedy Cl
  ub\n\n18+\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?S
  haredId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Frachel-feinstein-sa
  n-francisco-california-12-19-2026%2Fevent%2F1C00651918786311\nDetails: htt
- ps://dothebay.com/events/2026/12/19/rachel-feinstein-tickets-xmrlj9v\nSour
- ce: DoTheBay
+ ps://dothebay.com/events/2026/12/19/rachel-feinstein\nSource: DoTheBay
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34120868/0999fec6-7093-4fc3-b691-20ec8d329728.png
-LAST-MODIFIED:20261020T194441Z
+LAST-MODIFIED:20261202T025538Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/19/rachel-feinstein-tickets-xmrlj9
- v
+URL:https://dothebay.com/events/2026/12/19/rachel-feinstein
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:FREE TIX: “Drunk Theatre” SF’s Wildest Comedy Show (Dec. 19)
@@ -8923,6 +8840,281 @@ LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/29/tinder-live-with-lane-moore-tick
  ets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:What is Funny? with Amy Schneider
+DTSTART;TZID=America/Los_Angeles:20270130T130000
+DTEND;TZID=America/Los_Angeles:20270130T150000
+DTSTAMP:20261202T025538Z
+UID:dothebay-18078861@sf-cal
+SEQUENCE:0
+CATEGORIES:Comedy
+DESCRIPTION:Doors open one hour before show time. This show is 18 & over w
+ ith valid\, government-issued photo ID. There is a two beverage minimum pe
+ r person. Cameras and video/audio recording devices are permitted but must
+  be checked in at our complimentary coat check upon arrival. For more info
+ rmation\, visit sfsketchfest.com\n\n18+\nSF Sketchfest Presents:\n\nTicket
+ s: https://ticketmaster.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u=h
+ ttps%3A%2F%2Fwww.ticketmaster.com%2Fsf-sketchfest-presents-what-is-funny-s
+ an-francisco-california-01-30-2027%2Fevent%2F1C00656D446419C9\nDetails: ht
+ tps://dothebay.com/events/2027/1/30/what-is-funny-with-amy-schneider-ticke
+ ts\nSource: DoTheBay
+GEO:37.802989;-122.4143902
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35484520/3ed38b41-971b-40c8-98a7-e74df72cf8dd.png
+LAST-MODIFIED:20261202T025538Z
+LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
+ 3
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/30/what-is-funny-with-amy-schneider
+ -tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Passion of Mr. Cardboard
+DTSTART;TZID=America/Los_Angeles:20270130T130000
+DTEND;TZID=America/Los_Angeles:20270130T150000
+DTSTAMP:20261202T025538Z
+UID:dothebay-18079028@sf-cal
+SEQUENCE:0
+CATEGORIES:Comedy
+DESCRIPTION:Doors open one hour before the show. This show is 18 & over wi
+ th valid\, government-issued photo ID. There is a two beverage minimum per
+  person. Cameras and video/audio recording devices are not permitted. Our 
+ events often run for multiple dates/times. Before purchasing\, please ensu
+ re that you can attend the specific event\, date\, and time that is listed
+  on the event page. There are no refunds/exchanges unless an event is canc
+ elled/postponed. For more information\, visit sfsketchfest.com\n\n18+\nSf 
+ Sketchfest Presents:\n\nTickets: https://ticketmaster.evyy.net/c/253185/26
+ 4167/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fsf-sketc
+ hfest-presents-the-passion-of-san-francisco-california-01-30-2027%2Fevent%
+ 2F1C00656CD8723BE3\nDetails: https://dothebay.com/events/2027/1/30/the-pas
+ sion-of-mr-cardboard-tickets\nSource: DoTheBay
+GEO:37.795486;-122.4001359
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35485392/ab2c4373-4e6b-4660-b734-f5f295ff09d3.png
+LAST-MODIFIED:20261202T025538Z
+LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\, 
+ 94111
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/30/the-passion-of-mr-cardboard-tick
+ ets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Intimacy Coordinator with Joel Kim Booster
+DTSTART;TZID=America/Los_Angeles:20270130T160000
+DTEND;TZID=America/Los_Angeles:20270130T180000
+DTSTAMP:20261202T025538Z
+UID:dothebay-18078834@sf-cal
+SEQUENCE:0
+CATEGORIES:Comedy
+DESCRIPTION:Doors open one hour before show time. This show is 18 & over w
+ ith valid\, government-issued photo ID. There is a two beverage minimum pe
+ r person. Cameras and video/audio recording devices are permitted but must
+  be checked in at our complimentary coat check upon arrival. For more info
+ rmation\, visit sfsketchfest.com\n\n18+\nSF Sketchfest Presents:\n\nTicket
+ s: https://ticketmaster.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u=h
+ ttps%3A%2F%2Fwww.ticketmaster.com%2Fsf-sketchfest-presents-intimacy-coordi
+ nator-with-san-francisco-california-01-30-2027%2Fevent%2F1C00656D459D1A19\
+ nDetails: https://dothebay.com/events/2027/1/30/intimacy-coordinator-with-
+ joel-kim-booster-tickets\nSource: DoTheBay
+GEO:37.802989;-122.4143902
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35484332/0ed4689a-aa58-433f-86bd-e20acb46b6ac.png
+LAST-MODIFIED:20261202T025538Z
+LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
+ 3
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/30/intimacy-coordinator-with-joel-k
+ im-booster-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Stamptown with Zach Zucker
+DTSTART;TZID=America/Los_Angeles:20270130T180000
+DTEND;TZID=America/Los_Angeles:20270130T200000
+DTSTAMP:20261202T025538Z
+UID:dothebay-17979127@sf-cal
+SEQUENCE:0
+CATEGORIES:Comedy
+DESCRIPTION:SF Sketchfest & Another Planet Entertainment present\nStamptow
+ n with Zach Zucker\nSaturday\, January 30 | The Castro\n\nThis event is re
+ commended 18 and over.\n\n18+\nSF Sketchfest & Another Planet Entertainmen
+ t present\nListed time is doors\n\nTickets: https://ticketmaster.evyy.net/
+ c/253185/264167/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com
+ %2Fevent%2F1C006552EE98A8C3%3Fcamefrom%3DCFC_ANOTHERPLANET_artist%26brand%
+ 3Danotherplanet\nDetails: https://dothebay.com/events/2027/1/30/stamptown-
+ with-zach-zucker-live-at-the-castro-tickets\nSource: DoTheBay
+GEO:37.7619917;-122.4347365
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35065403/5dd6aaab-c9cc-41ef-8908-43647a637457.jpg
+LAST-MODIFIED:20261202T025538Z
+LOCATION:The Castro\, 429 Castro St\, San Francisco\, CA\, 94114
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/30/stamptown-with-zach-zucker-live-
+ at-the-castro-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Asian AF
+DTSTART;TZID=America/Los_Angeles:20270130T190000
+DTEND;TZID=America/Los_Angeles:20270130T210000
+DTSTAMP:20261202T025538Z
+UID:dothebay-18078863@sf-cal
+SEQUENCE:0
+CATEGORIES:Comedy
+DESCRIPTION:Doors open one hour before show time. This show is 18 & over w
+ ith valid\, government-issued photo ID. There is a two beverage minimum pe
+ r person. Cameras and video/audio recording devices are permitted but must
+  be checked in at our complimentary coat check upon arrival. For more info
+ rmation\, visit sfsketchfest.com\n\n18+\nSF Sketchfest Presents:\n\nTicket
+ s: https://ticketmaster.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u=h
+ ttps%3A%2F%2Fwww.ticketmaster.com%2Fsf-sketchfest-presents-asian-af-san-fr
+ ancisco-california-01-30-2027%2Fevent%2F1C00656D45F11A38\nDetails: https:/
+ /dothebay.com/events/2027/1/30/asian-af-tickets\nSource: DoTheBay
+GEO:37.802989;-122.4143902
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35484533/48334ed0-64b7-49f9-90de-57fe826876bd.png
+LAST-MODIFIED:20261202T025538Z
+LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
+ 3
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/30/asian-af-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The SF Sketchfest Dozen
+DTSTART;TZID=America/Los_Angeles:20270130T190000
+DTEND;TZID=America/Los_Angeles:20270130T210000
+DTSTAMP:20261202T025538Z
+UID:dothebay-18079029@sf-cal
+SEQUENCE:0
+CATEGORIES:Comedy
+DESCRIPTION:With Erin Cholakian & Adam Gilbert. Doors open one hour before
+  the show. This show is 18 & over with valid\, government-issued photo ID.
+  There is a two beverage minimum per person. Cameras and video/audio recor
+ ding devices are not permitted. Our events often run for multiple dates/ti
+ mes. Before purchasing\, please ensure that you can attend the specific ev
+ ent\, date\, and time that is listed on the event page. There are no refun
+ ds/exchanges unless an event is cancelled/postponed. For more information\
+ , visit sfsketchfest.com\n\n18+\nSF Sketchfest Presents\n\nTickets: https:
+ //ticketmaster.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u=https%3A%2
+ F%2Fwww.ticketmaster.com%2Fthe-sf-sketchfest-dozen-san-francisco-californi
+ a-01-30-2027%2Fevent%2F1C00656CA3BCB5A4\nDetails: https://dothebay.com/eve
+ nts/2027/1/30/the-sf-sketchfest-dozen-tickets\nSource: DoTheBay
+GEO:37.795486;-122.4001359
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35485400/7de9f18c-838d-4fd7-b7d7-51b3376911cd.png
+LAST-MODIFIED:20261202T025538Z
+LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\, 
+ 94111
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/30/the-sf-sketchfest-dozen-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Huh?Milton w/ Rachel Bloom\, Dan Grego
+DTSTART;TZID=America/Los_Angeles:20270130T190000
+DTEND;TZID=America/Los_Angeles:20270130T210000
+DTSTAMP:20261202T025538Z
+UID:dothebay-18079049@sf-cal
+SEQUENCE:0
+CATEGORIES:Comedy
+DESCRIPTION:SF Sketchfest Presents\nHuh?Milton w/ Rachel Bloom\, Dan Grego
+ \nSaturday\, January 30 | August Hall\n\nAll Ages\nSF Sketchfest Presents\
+ n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?SharedId=Do
+ Stuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fsf-sketchfest-huhmilton-with-
+ rachel-bloom-san-francisco-california-01-30-2027%2Fevent%2F1C006567B902AD2
+ 4\nDetails: https://dothebay.com/events/2027/1/30/sf-sketchfest-huh-milton
+ -rachel-bloom-dan-grego-more-tickets\nSource: DoTheBay\n\nAlso listed on:\
+ n- https://www.augusthallsf.com/tm-event/sf-sketchfest-huhmilton-with-rach
+ el-bloom-dan-grego-and-more/?utm_source=caldiscovery&utm_medium=ics&utm_ca
+ mpaign=san-francisco-ca
+GEO:37.7875878;-122.4096056
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35485500/6084237b-aa61-47e8-b2fd-af6ed4153070.jpg
+LAST-MODIFIED:20261202T025538Z
+LOCATION:August Hall\, 420 Mason St\, San Francisco\, CA\, 94102
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/30/sf-sketchfest-huh-milton-rachel-
+ bloom-dan-grego-more-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The SF Sketchfest Dozen
+DTSTART;TZID=America/Los_Angeles:20270130T213000
+DTEND;TZID=America/Los_Angeles:20270130T233000
+DTSTAMP:20261202T025538Z
+UID:dothebay-18079030@sf-cal
+SEQUENCE:0
+CATEGORIES:Comedy
+DESCRIPTION:With Erin Cholakian & Adam Gilbert. Doors open 30 minutes befo
+ re the show. This show is 18 & over with valid\, government-issued photo I
+ D. There is a two beverage minimum per person. Cameras and video/audio rec
+ ording devices are not permitted. Our events often run for multiple dates/
+ times. Before purchasing\, please ensure that you can attend the specific 
+ event\, date\, and time that is listed on the event page. There are no ref
+ unds/exchanges unless an event is cancelled/postponed. For more informatio
+ n\, visit sfsketchfest.com\n\n18+\n\nTickets: https://ticketmaster.evyy.ne
+ t/c/253185/264167/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.c
+ om%2Fthe-sf-sketchfest-dozen-san-francisco-california-01-30-2027%2Fevent%2
+ F1C00656CA3C1B5AF\nDetails: https://dothebay.com/events/2027/1/30/the-sf-s
+ ketchfest-dozen-tickets-aeoz3av\nSource: DoTheBay
+GEO:37.795486;-122.4001359
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35485410/0dd4c368-7f83-46c5-8688-e2af6965d58f.png
+LAST-MODIFIED:20261202T025538Z
+LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\, 
+ 94111
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/30/the-sf-sketchfest-dozen-tickets-
+ aeoz3av
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Writer's Bay Improv
+DTSTART;TZID=America/Los_Angeles:20270130T213000
+DTEND;TZID=America/Los_Angeles:20270130T233000
+DTSTAMP:20261202T025538Z
+UID:dothebay-18079050@sf-cal
+SEQUENCE:0
+CATEGORIES:Comedy
+DESCRIPTION:SF Sketchfest Presents\nWriter's Bay Improv\nSaturday\, Januar
+ y 30 | August Hall\n\nAll Ages\nSF Sketchfest Presents\n\nTickets: https:/
+ /ticketmaster.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u=https%3A%2F
+ %2Fwww.ticketmaster.com%2Fsf-sketchfest-writers-bay-improv-san-francisco-c
+ alifornia-01-30-2027%2Fevent%2F1C00655FD8D4D40C\nDetails: https://dothebay
+ .com/events/2027/1/30/sf-sketchfest-tickets\nSource: DoTheBay\n\nAlso list
+ ed on:\n- https://www.augusthallsf.com/tm-event/sf-sketchfest-writers-bay-
+ improv/?utm_source=caldiscovery&utm_medium=ics&utm_campaign=san-francisco-
+ ca
+GEO:37.7875878;-122.4096056
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35485501/469a0619-bd8a-4310-b6ea-08f60191a79e.jpg
+LAST-MODIFIED:20261202T025538Z
+LOCATION:August Hall\, 420 Mason St\, San Francisco\, CA\, 94102
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/30/sf-sketchfest-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:StraightioLab Podcast
+DTSTART;TZID=America/Los_Angeles:20270130T214500
+DTEND;TZID=America/Los_Angeles:20270130T234500
+DTSTAMP:20261202T025538Z
+UID:dothebay-18078864@sf-cal
+SEQUENCE:0
+CATEGORIES:Comedy
+DESCRIPTION:Doors open 45 minutes before show time. This show is 18 & over
+  with valid\, government-issued photo ID. There is a two beverage minimum 
+ per person. Cameras and video/audio recording devices are permitted but mu
+ st be checked in at our complimentary coat check upon arrival. For more in
+ formation\, visit sfsketchfest.com\n\n18+\nSF Sketchfest Presents:\n\nTick
+ ets: https://ticketmaster.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u
+ =https%3A%2F%2Fwww.ticketmaster.com%2Fsf-sketchfest-presents-straightiolab
+ -podcast-san-francisco-california-01-30-2027%2Fevent%2F1C00656D45BB1A28\nD
+ etails: https://dothebay.com/events/2027/1/30/straightiolab-podcast-ticket
+ s\nSource: DoTheBay
+GEO:37.802989;-122.4143902
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35484535/4f3dfcd2-ec4c-4dd4-816f-d6be8703dede.png
+LAST-MODIFIED:20261202T025538Z
+LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
+ 3
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/30/straightiolab-podcast-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:First Tuesdays Free Comedy Showcase & Happy Hour | The Layover
