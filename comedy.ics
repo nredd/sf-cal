@@ -40,30 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Joe Klocek & Friends
-DTSTART;TZID=America/Los_Angeles:20261124T193000
-DTEND;TZID=America/Los_Angeles:20261124T213000
-DTSTAMP:20261125T084553Z
-UID:dothebay-17778696@sf-cal
-SEQUENCE:3
-CATEGORIES:Comedy
-DESCRIPTION:Joe Klocek & Friends\nTuesday\, November 14 | ​Punch Line Sa
- n Francisco\n\n18+\n\nTickets: https://ticketmaster.evyy.net/c/253185/2641
- 67/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fjoe-klocek
- -friends-san-francisco-california-11-24-2026%2Fevent%2F1C00651988C08444\nD
- etails: https://dothebay.com/events/2026/11/24/joe-klocek-friends-tickets\
- nSource: DoTheBay\n\nAlso listed on:\n- https://sf.funcheap.com/sfs-iconic
- -punchline-comedy-club-secret-guest-list-joe-klocek-friends-2/
-GEO:37.795486;-122.4001359
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/34121926/0b800c05-64d0-48f1-a972-fb38570e2b8d.png
-LAST-MODIFIED:20261125T084553Z
-LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\, 
- 94111
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/11/24/joe-klocek-friends-tickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Secret Guest List: Cobb’s Free Comedy Nights (“Get it?!” Gam
  eshow)
 DTSTART;TZID=America/Los_Angeles:20261125T190000
@@ -1052,19 +1028,17 @@ BEGIN:VEVENT
 SUMMARY:Dom We Now Our Gay Apparel
 DTSTART;TZID=America/Los_Angeles:20261201T190000
 DTEND;TZID=America/Los_Angeles:20261201T210000
-DTSTAMP:20261111T063824Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-18052463@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Comedy
-DESCRIPTION:$40\, 21+\n\nTickets: https://consumer.pxf.io/APvP5J?u=https%3
- A%2F%2Fwww.eventbrite.com%2Fe%2Fdom-we-now-our-gay-apparel-tickets-2003181
- 257064%3Faff%3Doddtdtcreator\nDetails: https://dothebay.com/events/2026/12
- /1/dom-we-now-our-gay-apparel-tickets\nSource: DoTheBay\n\nAlso listed on:
- \n- https://sf.funcheap.com/dom-gay-apparel/
+DESCRIPTION:$40\, 21+\n\nDetails: https://dothebay.com/events/2026/12/1/do
+ m-we-now-our-gay-apparel-tickets\nSource: DoTheBay\n\nAlso listed on:\n- h
+ ttps://sf.funcheap.com/dom-gay-apparel/
 GEO:37.7719465;-122.4144729
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35370562/e0b38322-1b12-4fc6-b69e-7ee3cdd68471.jpg
-LAST-MODIFIED:20261111T063824Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:OASIS\, 298 11th Street\, San Francisco\, CA\, 94103
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/1/dom-we-now-our-gay-apparel-ticke
@@ -1074,22 +1048,17 @@ BEGIN:VEVENT
 SUMMARY:Comedy Allstars
 DTSTART;TZID=America/Los_Angeles:20261201T193000
 DTEND;TZID=America/Los_Angeles:20261201T213000
-DTSTAMP:20261018T111813Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17778694@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Comedy
 DESCRIPTION:Comedy Allstars\nTuesday\, December 1 | ​Punch Line San Fran
- cisco\n\n18+\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/427
- 2?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fcomedy-allstars-
- san-francisco-california-12-01-2026%2Fevent%2F1C0065198C228CE3\nDetails: h
- ttps://dothebay.com/events/2026/12/1/comedy-allstars-tickets\nSource: DoTh
- eBay\n\nAlso listed on:\n- https://www.ticketmaster.com/frankie-marcos-san
- -francisco-california-12-01-2026/event/1C0064C9CD5B8575?utm_source=caldisc
- overy&utm_medium=ics&utm_campaign=san-francisco-ca
+ cisco\n\n18+\n\nDetails: https://dothebay.com/events/2026/12/1/comedy-alls
+ tars-tickets\nSource: DoTheBay
 GEO:37.795486;-122.4001359
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34121912/51843dfd-84a0-4a6e-a414-03fa63ac54a2.png
-LAST-MODIFIED:20261018T111813Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\, 
  94111
 TRANSP:TRANSPARENT
@@ -1099,23 +1068,16 @@ BEGIN:VEVENT
 SUMMARY:Frankie Marcos
 DTSTART;TZID=America/Los_Angeles:20261201T193000
 DTEND;TZID=America/Los_Angeles:20261201T213000
-DTSTAMP:20261126T170128Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-18101136@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy
-DESCRIPTION:Tickets: https://ticketmaster.evyy.net/c/253185/264167/4272?Sh
- aredId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Ffrankie-marcos-san-f
- rancisco-california-12-01-2026%2Fevent%2F1C0064C9CD5B8575%3F_gl%3D1%2Aaxsl
- yk%2A_ga%2AMjA3OTQ2Nzk2NS4xNzkwNjUyOTY2%2A_ga_C1T806G4DF%2AczE3OTMyMTExMjI
- kbzIkZzAkdDE3OTMyMTI1NTYkajYwJGwwJGgw\nDetails: https://dothebay.com/event
- s/2026/12/1/frankie-marcos-1795106940\nSource: DoTheBay\n\nAlso listed on:
- \n- https://www.ticketmaster.com/frankie-marcos-san-francisco-california-1
- 2-01-2026/event/1C0064C9CD5B8575?utm_source=caldiscovery&utm_medium=ics&ut
- m_campaign=san-francisco-ca
+DESCRIPTION:Details: https://dothebay.com/events/2026/12/1/frankie-marcos-
+ 1795106940\nSource: DoTheBay
 GEO:37.795486;-122.4001359
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35582728/ca176ff3-bac8-4a0e-a7bb-68e9ac851d07.jpg
-LAST-MODIFIED:20261126T170128Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\, 
  94111
 TRANSP:TRANSPARENT
@@ -1193,25 +1155,20 @@ BEGIN:VEVENT
 SUMMARY:Scott Capurro Has Friends
 DTSTART;TZID=America/Los_Angeles:20261202T193000
 DTEND;TZID=America/Los_Angeles:20261202T213000
-DTSTAMP:20261027T152452Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17726487@sf-cal
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:Comedy
 DESCRIPTION:Scott Capurro Has Friends\nWednesday\, December 2 | ​Punch L
  ine San Francisco\n\n18+\n\nTickets: https://ticketmaster.evyy.net/c/25318
  5/264167/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fscot
  t-capurro-has-friends-san-francisco-california-12-02-2026%2Fevent%2F1C0065
  09C88A3E41\nDetails: https://dothebay.com/events/2026/12/2/scott-capurro-h
- as-friends-tickets\nSource: DoTheBay\n\nAlso listed on:\n- https://www.tic
- ketmaster.com/scott-capurro-has-friends-san-francisco-california-12-02-202
- 6/event/1C006509C88A3E41?utm_source=caldiscovery&utm_medium=ics&utm_campai
- gn=san-francisco-ca\n- https://www.ticketmaster.com/michelle-collins-san-f
- rancisco-california-12-02-2026/event/1C0065284063930E?utm_source=caldiscov
- ery&utm_medium=ics&utm_campaign=san-francisco-ca
+ as-friends-tickets\nSource: DoTheBay
 GEO:37.795486;-122.4001359
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/33876394/90741c5d-5096-4ef8-a093-185f34b126b3.png
-LAST-MODIFIED:20261027T152452Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\, 
  94111
 TRANSP:TRANSPARENT
@@ -1222,25 +1179,20 @@ BEGIN:VEVENT
 SUMMARY:Michelle Collins
 DTSTART;TZID=America/Los_Angeles:20261202T193000
 DTEND;TZID=America/Los_Angeles:20261202T213000
-DTSTAMP:20261027T152452Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17834032@sf-cal
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:Comedy
 DESCRIPTION:Michelle Collins\nWednesday\, December 2 | ​Cobb's Comedy Cl
  ub\n\n18+\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?S
  haredId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fmichelle-collins-sa
  n-francisco-california-12-02-2026%2Fevent%2F1C0065284063930E\nDetails: htt
  ps://dothebay.com/events/2026/12/2/michelle-collins-tickets\nSource: DoThe
- Bay\n\nAlso listed on:\n- https://www.ticketmaster.com/scott-capurro-has-f
- riends-san-francisco-california-12-02-2026/event/1C006509C88A3E41?utm_sour
- ce=caldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca\n- https://ww
- w.ticketmaster.com/michelle-collins-san-francisco-california-12-02-2026/ev
- ent/1C0065284063930E?utm_source=caldiscovery&utm_medium=ics&utm_campaign=s
- an-francisco-ca
+ Bay
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34381634/bc6389a1-6251-4112-9764-10847a44d4a1.png
-LAST-MODIFIED:20261027T152452Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -1374,50 +1326,21 @@ TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/3/sandra-bernhard-tickets
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:DD214 Comedy
-DTSTART;TZID=America/Los_Angeles:20261203T193000
-DTEND;TZID=America/Los_Angeles:20261203T213000
-DTSTAMP:20261026T131406Z
-UID:dothebay-17736502@sf-cal
-SEQUENCE:1
-CATEGORIES:Comedy
-DESCRIPTION:RESCHEDULED FROM 11/29/2026\n\nChalee Jr Presents\nDD214 Comed
- y\nThursday\, December 3 | ​Cobb's Comedy Club\n\n18+\nChalee Jr Present
- s\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?SharedId=
- DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fchalee-jr-presents-dd214-co
- medy-san-francisco-california-12-03-2026%2Fevent%2F1C0065044887C200\nDetai
- ls: https://dothebay.com/events/2026/12/3/dd214-comedy-tickets\nSource: Do
- TheBay\n\nAlso listed on:\n- https://www.ticketmaster.com/chalee-jr-presen
- ts-dd214-comedy-san-francisco-california-12-03-2026/event/1C0065044887C200
- ?utm_source=caldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca
-GEO:37.802989;-122.4143902
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/33920565/fb7580bc-b3a0-4a4b-a4be-12faae42fa3a.png
-LAST-MODIFIED:20261026T131406Z
-LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
- 3
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/3/dd214-comedy-tickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Cobb's Comedy Showcase
 DTSTART;TZID=America/Los_Angeles:20261203T193000
 DTEND;TZID=America/Los_Angeles:20261203T213000
-DTSTAMP:20261201T055148Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-18138505@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy
 DESCRIPTION:Cobb's Comedy Showcase\nWednesday\, December 23 | ​Cobb's Co
  medy Club\n\n18+\n\nTickets: https://www.cobbscomedy.com/shows/calendar/20
  26-12\nDetails: https://dothebay.com/events/2026/12/3/cobb-s-comedy-showca
- se-1796075813\nSource: DoTheBay\n\nAlso listed on:\n- https://www.ticketma
- ster.com/chalee-jr-presents-dd214-comedy-san-francisco-california-12-03-20
- 26/event/1C0065044887C200?utm_source=caldiscovery&utm_medium=ics&utm_campa
- ign=san-francisco-ca
+ se-1796075813\nSource: DoTheBay
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35744189/d855af2c-dc0a-4de5-8a57-4ce30f7e8cbc.png
-LAST-MODIFIED:20261201T055148Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -1447,22 +1370,20 @@ BEGIN:VEVENT
 SUMMARY:Greg Fitzsimmons
 DTSTART;TZID=America/Los_Angeles:20261203T200000
 DTEND;TZID=America/Los_Angeles:20261203T220000
-DTSTAMP:20261018T111813Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17702485@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Comedy
 DESCRIPTION:Greg Fitzsimmons\nThursday\, December 3 | ​Punch Line San Fr
  ancisco\n\n18+\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4
  272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fgreg-fitzsimmo
  ns-san-francisco-california-12-03-2026%2Fevent%2F1C006503E154993C\nDetails
  : https://dothebay.com/events/2026/12/3/greg-fitzsimmons-tickets\nSource: 
- DoTheBay\n\nAlso listed on:\n- https://www.ticketmaster.com/greg-fitzsimmo
- ns-san-francisco-california-12-03-2026/event/1C006503E154993C?utm_source=c
- aldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca
+ DoTheBay
 GEO:37.795486;-122.4001359
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/33759041/5a89be2c-2203-40d8-b7ca-97fc220a0b5e.png
-LAST-MODIFIED:20261018T111813Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\, 
  94111
 TRANSP:TRANSPARENT
@@ -1512,22 +1433,19 @@ BEGIN:VEVENT
 SUMMARY:Kyle Kinane
 DTSTART;TZID=America/Los_Angeles:20261204T190000
 DTEND;TZID=America/Los_Angeles:20261204T210000
-DTSTAMP:20261028T055235Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17476028@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Comedy
 DESCRIPTION:Kyle Kinane\nFriday\, December 4 | Cobb's Comedy Club\n\n18+\n
  \nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?SharedId=DoS
  tuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fkyle-kinane-san-francisco-cali
  fornia-12-04-2026%2Fevent%2F1C0064CA21AE07E5\nDetails: https://dothebay.co
- m/events/2026/12/4/kyle-kinane-tickets-kl0ldml\nSource: DoTheBay\n\nAlso l
- isted on:\n- https://www.ticketmaster.com/kyle-kinane-san-francisco-califo
- rnia-12-04-2026/event/1C0064CA21AE07E5?utm_source=caldiscovery&utm_medium=
- ics&utm_campaign=san-francisco-ca
+ m/events/2026/12/4/kyle-kinane-tickets-kl0ldml\nSource: DoTheBay
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/32688219/ac227f5e-7057-4bae-a61f-855df44186ee.png
-LAST-MODIFIED:20261028T055235Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -1711,22 +1629,19 @@ BEGIN:VEVENT
 SUMMARY:Kyle Kinane
 DTSTART;TZID=America/Los_Angeles:20261204T211500
 DTEND;TZID=America/Los_Angeles:20261204T231500
-DTSTAMP:20261028T055235Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17476027@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Comedy
 DESCRIPTION:Kyle Kinane\nFriday\, December 4 | Cobb's Comedy Club\n\n18+\n
  \nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?SharedId=DoS
  tuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fkyle-kinane-san-francisco-cali
  fornia-12-04-2026%2Fevent%2F1C0064CA21B207FC\nDetails: https://dothebay.co
- m/events/2026/12/4/kyle-kinane-tickets\nSource: DoTheBay\n\nAlso listed on
- :\n- https://www.ticketmaster.com/kyle-kinane-san-francisco-california-12-
- 04-2026/event/1C0064CA21AE07E5?utm_source=caldiscovery&utm_medium=ics&utm_
- campaign=san-francisco-ca
+ m/events/2026/12/4/kyle-kinane-tickets\nSource: DoTheBay
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/32688212/2bd1e26c-aa7a-49c5-99a4-e5385a63c056.png
-LAST-MODIFIED:20261028T055235Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -1927,6 +1842,26 @@ TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/5/greg-fitzsimmons-tickets-nl0mvjq
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Saturday Comedy
+DTSTART;TZID=America/Los_Angeles:20261205T190000
+DTEND;TZID=America/Los_Angeles:20261205T210000
+DTSTAMP:20261203T023344Z
+UID:dothebay-18148586@sf-cal
+SEQUENCE:0
+CATEGORIES:Comedy
+DESCRIPTION:Saturday Night Comedy every week @ Barbary Coast\n\n7-9 PM\nFe
+ aturing your favorite comedians from the bay\nand Special Guests\nEntry Fr
+ ee with $20 Min Purchase at the Dispensary\n\nFree\nBarbary Coast\n\nDetai
+ ls: https://dothebay.com/events/2026/12/5/saturday-comedy-tickets\nSource:
+  DoTheBay
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35788289/bb89b23a-37b8-4dc4-9a0e-47d10e4d4875.jpg
+LAST-MODIFIED:20261203T023344Z
+LOCATION:Barbary Coast\, 952 Mission Street \, San Francisco\, CA\, 94103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2026/12/5/saturday-comedy-tickets
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:“Crazy Funny Asians” Free Comedy Showcase
 DTSTART;TZID=America/Los_Angeles:20261205T190000
 DTEND;TZID=America/Los_Angeles:20261205T223000
@@ -1986,6 +1921,48 @@ LOCATION:The Commons SF\, 550 Laguna Street\, San Francisco\, CA\, 94102
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/5/comedy-at-the-commons-sf-the-hol
  iday-edition-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bit City at Mr. Bing's
+DTSTART;TZID=America/Los_Angeles:20261205T194500
+DTEND;TZID=America/Los_Angeles:20261205T214500
+DTSTAMP:20261203T023344Z
+UID:dothebay-12376576@sf-cal
+SEQUENCE:0
+CATEGORIES:Comedy
+DESCRIPTION:Best Medicine Presents\nBit City Comedy at Mr. Bing's\nSaturda
+ ys | Mr. Bing's\n\nTHE SHOW\nDiscover comedy like you’ve never seen it
+ —right in the heart of North Beach! Beneath the historic Mr. Bing’s ba
+ r\, a hidden venue comes alive every week with high-energy performances fr
+ om some of the Bay Area’s best comedians.\n\nJoin producers Iain\, Kelly
+ \, and Alfred for a night of nonstop laughs and a rotating lineup of talen
+ t\, including comics who’ve appeared on Conan\, James Corden\, and The T
+ onight Show.\n\nGrab a drink upstairs\, then head down to this one-of-a-ki
+ nd venue for an unforgettable comedy experience. Space is limited\, and ti
+ ckets sell out so don’t wait!\n\n_______________________________________
+ ________________________________________________________________________\n
+ \nTHE DEALS\nEarly bird tickets are $10\n\nBuy 2 tickets for $30\nBuy 1 ti
+ cket for $20\nTickets are $25 at the door.\n\n____________________________
+ __________________________________________________________________________
+ _________\n\nTHE VENUE\nMr. Bing's is a full service bar so please order y
+ our drinks there. They do not feature a kitchen so you are welcome to brin
+ g food with you.\n\nMr. Bing's Speakeasy is located downstairs below the b
+ ar. No elevator or ramp is available for this show.\nThis is a 21 and up s
+ how. Anyone under 21 is not allowed in the venue.\n\nDo the Bay users get 
+ 35% off tickets using promo code: DOTHEBAY at checkout\n\nFind Out About O
+ ur Other Shows Here\n\n$15 - $20\, 21+\nBest Medicine Comedy\nListed time 
+ is doors\n\nTickets: https://consumer.pxf.io/APvP5J?u=https%3A%2F%2Fwww.ev
+ entbrite.com%2Fe%2Fbit-city-comedy-at-mr-bings-tickets-162113982285%3Faff%
+ 3Ddothebay\nDetails: https://dothebay.com/events/weekly/sat/live-comedy-in
+ -the-attic-tickets\nSource: DoTheBay
+GEO:37.797105;-122.405855
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/20617221/3640974e-dbd3-47fb-9561-9737bcebf14a.jpg
+LAST-MODIFIED:20261203T023344Z
+LOCATION:Mr. Bing's\, 201 Columbus Ave\, San Francisco\, CA\, 94133
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/weekly/sat/live-comedy-in-the-attic-ticket
+ s
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:“Puff Puff Laugh” SF’s Cannabis Lounge Comedy Show (Moe Gree
@@ -2391,22 +2368,19 @@ BEGIN:VEVENT
 SUMMARY:Kev Adams
 DTSTART;TZID=America/Los_Angeles:20261206T190000
 DTEND;TZID=America/Los_Angeles:20261206T210000
-DTSTAMP:20261125T084553Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17834035@sf-cal
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:Comedy
 DESCRIPTION:Kev Adams\nSunday\, December 6 | ​Cobb's Comedy Club\n\n18+\
  n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?SharedId=Do
  Stuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fkev-adams-san-francisco-calif
  ornia-12-06-2026%2Fevent%2F1C00652845A399E9\nDetails: https://dothebay.com
- /events/2026/12/6/kev-adams-tickets\nSource: DoTheBay\n\nAlso listed on:\n
- - https://www.ticketmaster.com/kev-adams-16-with-parental-supervision-san-
- francisco-california-12-06-2026/event/1C00652845A399E9?utm_source=caldisco
- very&utm_medium=ics&utm_campaign=san-francisco-ca
+ /events/2026/12/6/kev-adams-tickets\nSource: DoTheBay
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34381660/50403d18-214a-4176-bb25-e22b12f441f5.png
-LAST-MODIFIED:20261125T084553Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -2436,6 +2410,43 @@ LOCATION:The Fillmore\, 1805 Geary Boulevard\, San Francisco\, CA\, 94115
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/6/matt-rogers-this-time-it-s-reall
  y-christmas-tour-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Haight Laughsbury Comedy Show
+DTSTART;TZID=America/Los_Angeles:20261207T191500
+DTEND;TZID=America/Los_Angeles:20261207T211500
+DTSTAMP:20261203T023344Z
+UID:dothebay-15023723@sf-cal
+SEQUENCE:0
+CATEGORIES:Comedy
+DESCRIPTION:Best Medicine Presents\n\nHaight Laughsbury Comedy Show\nMost 
+ Mondays | O'Reilly's Pub\n\nMondays are better with Standup Comedy!\n\nWel
+ come to Haight Laughsbury\, the weekly comedy show that keeps the spirit o
+ f Haight-Ashbury weird\, funny\, and very much alive. Every Monday (except
+  the 4th)\, we take over O’Reilly’s Irish Pub with a lineup that blend
+ s nationally touring comics with Bay Area favorites—think performers fro
+ m Late Night\, Comedy Central\, Don’t Tell Comedy\, and SF Sketchfest—
+ all working out their sharpest material and wildest new ideas.\n\nGET YOUR
+  TICKETS HERE!\n\nExpect bold stand-up\, fresh storytelling\, and that unf
+ iltered creative energy the neighborhood’s always been known for. Whethe
+ r you’re bringing a date\, your friends\, or just your slightly hungover
+  self\, Haight Laughsbury is the perfect way to shake off the start-of-wee
+ k and actually look forward to Monday.\n\nFollow us on Eventbrite and Inst
+ agram @thebestmedicinecomedy to find out about free tickets\, special give
+ aways and more shows!\n\nFind Out About Our Other Shows Here\n\nFree\nBest
+  Medicine Presents\nListed time is doors\n\nTickets: https://consumer.pxf.
+ io/APvP5J?u=https%3A%2F%2Fwww.eventbrite.com%2Fe%2Fnsfw-comedy-tickets-915
+ 635017987%3Faff%3Ddothebay\nDetails: https://dothebay.com/events/weekly/mo
+ n/let-em-cook-a-fully-improvised-standup-comedy-show-tickets\nSource: DoTh
+ eBay
+GEO:37.7695082;-122.4525845
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/24847289/1d064062-fabe-4892-b50c-509742580465.jpg
+LAST-MODIFIED:20261203T023344Z
+LOCATION:O'Reilly's Pub\, 1840 Haight St\, San Francisco\, CA\, 94117
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/weekly/mon/let-em-cook-a-fully-improvised-
+ standup-comedy-show-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Monday Night Hubba
@@ -2512,9 +2523,9 @@ BEGIN:VEVENT
 SUMMARY:Johnny Taylor
 DTSTART;TZID=America/Los_Angeles:20261208T193000
 DTEND;TZID=America/Los_Angeles:20261208T213000
-DTSTAMP:20261122T113633Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17808953@sf-cal
-SEQUENCE:3
+SEQUENCE:4
 CATEGORIES:Comedy
 DESCRIPTION:Johnny Taylor\nTuesday\, December 8 | ​Punch Line San Franci
  sco\n\n18+\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?
@@ -2522,16 +2533,11 @@ DESCRIPTION:Johnny Taylor\nTuesday\, December 8 | ​Punch Line San Franci
  francisco-california-12-08-2026%2Fevent%2F1C00651F3AD5DC58\nDetails: https
  ://dothebay.com/events/2026/12/8/johnny-taylor-tickets\nSource: DoTheBay\n
  \nAlso listed on:\n- https://sf.funcheap.com/sfs-iconic-punchline-comedy-c
- lub-secret-guest-list-johnny-taylor/\n- https://www.ticketmaster.com/johnn
- y-taylor-san-francisco-california-12-08-2026/event/1C00651F3AD5DC58?utm_so
- urce=caldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca\n- https://
- www.ticketmaster.com/jamie-wolf-san-francisco-california-12-08-2026/event/
- 1C0065461785218A?utm_source=caldiscovery&utm_medium=ics&utm_campaign=san-f
- rancisco-ca
+ lub-secret-guest-list-johnny-taylor/
 GEO:37.795486;-122.4001359
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34266572/27727e58-a42e-4252-9a4d-b68a726f65ad.png
-LAST-MODIFIED:20261122T113633Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\, 
  94111
 TRANSP:TRANSPARENT
@@ -2541,9 +2547,9 @@ BEGIN:VEVENT
 SUMMARY:Jamie Wolf
 DTSTART;TZID=America/Los_Angeles:20261208T193000
 DTEND;TZID=America/Los_Angeles:20261208T213000
-DTSTAMP:20261122T113633Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17934355@sf-cal
-SEQUENCE:3
+SEQUENCE:4
 CATEGORIES:Comedy
 DESCRIPTION:Jamie Wolf\nTuesday\, December 8 | ​Cobb's Comedy Club\n\n18
  +\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?SharedId=
@@ -2551,15 +2557,11 @@ DESCRIPTION:Jamie Wolf\nTuesday\, December 8 | ​Cobb's Comedy Club\n\n18
  lifornia-12-08-2026%2Fevent%2F1C0065461785218A\nDetails: https://dothebay.
  com/events/2026/12/8/jamie-wolf-tickets\nSource: DoTheBay\n\nAlso listed o
  n:\n- https://sf.funcheap.com/sfs-iconic-punchline-comedy-club-secret-gues
- t-list-johnny-taylor/\n- https://www.ticketmaster.com/johnny-taylor-san-fr
- ancisco-california-12-08-2026/event/1C00651F3AD5DC58?utm_source=caldiscove
- ry&utm_medium=ics&utm_campaign=san-francisco-ca\n- https://www.ticketmaste
- r.com/jamie-wolf-san-francisco-california-12-08-2026/event/1C0065461785218
- A?utm_source=caldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca
+ t-list-johnny-taylor/
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34856785/31e6dfde-f7b5-48fd-bbc3-54c40f70e876.png
-LAST-MODIFIED:20261122T113633Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -2600,9 +2602,9 @@ BEGIN:VEVENT
 SUMMARY:Nate Meeker
 DTSTART;TZID=America/Los_Angeles:20261209T193000
 DTEND;TZID=America/Los_Angeles:20261209T213000
-DTSTAMP:20261122T113633Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17752431@sf-cal
-SEQUENCE:5
+SEQUENCE:6
 CATEGORIES:Comedy
 DESCRIPTION:Nate Meeker\nWednesday\, December 9 | ​Punch Line San Franci
  sco\n\n18+\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?
@@ -2610,16 +2612,11 @@ DESCRIPTION:Nate Meeker\nWednesday\, December 9 | ​Punch Line San Franci
  ancisco-california-12-09-2026%2Fevent%2F1C006511F714EE9F\nDetails: https:/
  /dothebay.com/events/2026/12/9/nate-meeker-tickets\nSource: DoTheBay\n\nAl
  so listed on:\n- https://sf.funcheap.com/sfs-iconic-punchline-comedy-club-
- secret-guest-list-johnny-taylor-2/\n- https://www.ticketmaster.com/chloe-r
- adcliffe-san-francisco-california-12-09-2026/event/1C0065373DE31A20?utm_so
- urce=caldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca\n- https://
- www.ticketmaster.com/blaine-capatch-san-francisco-california-12-09-2026/ev
- ent/1C00656501EF3B02?utm_source=caldiscovery&utm_medium=ics&utm_campaign=s
- an-francisco-ca
+ secret-guest-list-johnny-taylor-2/
 GEO:37.795486;-122.4001359
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34000169/ad98dcc4-d825-4ba6-af70-007bf1298fd3.png
-LAST-MODIFIED:20261122T113633Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\, 
  94111
 TRANSP:TRANSPARENT
@@ -2629,9 +2626,9 @@ BEGIN:VEVENT
 SUMMARY:Chloe Radcliffe
 DTSTART;TZID=America/Los_Angeles:20261209T193000
 DTEND;TZID=America/Los_Angeles:20261209T213000
-DTSTAMP:20261202T025538Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17888551@sf-cal
-SEQUENCE:6
+SEQUENCE:7
 CATEGORIES:Comedy
 DESCRIPTION:Chloe Radcliffe\nWednesday\, December 9 | ​Cobb's Comedy Clu
  b\n\n18+\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?Sh
@@ -2641,16 +2638,11 @@ DESCRIPTION:Chloe Radcliffe\nWednesday\, December 9 | ​Cobb's Comedy Clu
  TEkbzE3MiRnMSR0MTc5NTU2MzQ0NiRqNjAkbDAkaDA.%3Futm_source%3DMixed_Artist%26
  utm_medi\nDetails: https://dothebay.com/events/2026/12/9/chloe-radcliffe-t
  ickets\nSource: DoTheBay\n\nAlso listed on:\n- https://sf.funcheap.com/sfs
- -iconic-punchline-comedy-club-secret-guest-list-johnny-taylor-2/\n- https:
- //www.ticketmaster.com/chloe-radcliffe-san-francisco-california-12-09-2026
- /event/1C0065373DE31A20?utm_source=caldiscovery&utm_medium=ics&utm_campaig
- n=san-francisco-ca\n- https://www.ticketmaster.com/blaine-capatch-san-fran
- cisco-california-12-09-2026/event/1C00656501EF3B02?utm_source=caldiscovery
- &utm_medium=ics&utm_campaign=san-francisco-ca
+ -iconic-punchline-comedy-club-secret-guest-list-johnny-taylor-2/
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34642983/7e6a0588-0a40-4960-aa65-4a6b003f7564.png
-LAST-MODIFIED:20261202T025538Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -2660,24 +2652,19 @@ BEGIN:VEVENT
 SUMMARY:Blaine Capatch
 DTSTART;TZID=America/Los_Angeles:20261209T193000
 DTEND;TZID=America/Los_Angeles:20261209T213000
-DTSTAMP:20261126T170128Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-18101138@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy
 DESCRIPTION:Blaine Capatch\nWednesday\, December 9 | Punch Line San Franci
  sco\n\nTickets: https://www.punchlinecomedyclub.com/artist/K8vZ917x1e0/bla
  ine-capatch-events\nDetails: https://dothebay.com/events/2026/12/9/blaine-
  capatch-tickets\nSource: DoTheBay\n\nAlso listed on:\n- https://sf.funchea
- p.com/sfs-iconic-punchline-comedy-club-secret-guest-list-johnny-taylor-2/\
- n- https://www.ticketmaster.com/chloe-radcliffe-san-francisco-california-1
- 2-09-2026/event/1C0065373DE31A20?utm_source=caldiscovery&utm_medium=ics&ut
- m_campaign=san-francisco-ca\n- https://www.ticketmaster.com/blaine-capatch
- -san-francisco-california-12-09-2026/event/1C00656501EF3B02?utm_source=cal
- discovery&utm_medium=ics&utm_campaign=san-francisco-ca
+ p.com/sfs-iconic-punchline-comedy-club-secret-guest-list-johnny-taylor-2/
 GEO:37.795486;-122.4001359
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35582740/f922cd8d-133b-4bc7-8396-d80e01386823.jpg
-LAST-MODIFIED:20261126T170128Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\, 
  94111
 TRANSP:TRANSPARENT
@@ -2718,22 +2705,19 @@ BEGIN:VEVENT
 SUMMARY:Jeffrey Keller
 DTSTART;TZID=America/Los_Angeles:20261210T190000
 DTEND;TZID=America/Los_Angeles:20261210T210000
-DTSTAMP:20261101T061822Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17110421@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Comedy
 DESCRIPTION:Jeffrey Keller\nThursday\, December 10 | Cobb's Comedy Club\n\
  n18+\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?Shared
  Id=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fjeffrey-keller-san-franc
  isco-california-12-10-2026%2Fevent%2F1C00647276314D13\nDetails: https://do
- thebay.com/events/2026/12/10/jeffrey-keller-tickets\nSource: DoTheBay\n\nA
- lso listed on:\n- https://www.ticketmaster.com/jeffrey-keller-san-francisc
- o-california-12-10-2026/event/1C00647276314D13?utm_source=caldiscovery&utm
- _medium=ics&utm_campaign=san-francisco-ca
+ thebay.com/events/2026/12/10/jeffrey-keller-tickets\nSource: DoTheBay
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/30961055/235f42d1-ea2d-4699-a16a-2c8b8e07f674.png
-LAST-MODIFIED:20261101T061822Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -2743,22 +2727,19 @@ BEGIN:VEVENT
 SUMMARY:Dana Gould
 DTSTART;TZID=America/Los_Angeles:20261210T200000
 DTEND;TZID=America/Los_Angeles:20261210T220000
-DTSTAMP:20261018T111813Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17752424@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Comedy
 DESCRIPTION:Dana Gould\nThursday\, December 10 | ​Punch Line San Francis
  co\n\n18+\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?S
  haredId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fdana-gould-san-fran
  cisco-california-12-10-2026%2Fevent%2F1C006511F853F21D\nDetails: https://d
- othebay.com/events/2026/12/10/dana-gould-tickets\nSource: DoTheBay\n\nAlso
-  listed on:\n- https://www.ticketmaster.com/dana-gould-san-francisco-calif
- ornia-12-10-2026/event/1C006511F853F21D?utm_source=caldiscovery&utm_medium
- =ics&utm_campaign=san-francisco-ca
+ othebay.com/events/2026/12/10/dana-gould-tickets\nSource: DoTheBay
 GEO:37.795486;-122.4001359
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34000127/c34fe0cd-f07b-4129-88ab-51e65f5635c9.png
-LAST-MODIFIED:20261018T111813Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\, 
  94111
 TRANSP:TRANSPARENT
@@ -2802,22 +2783,19 @@ BEGIN:VEVENT
 SUMMARY:Maz Jobrani
 DTSTART;TZID=America/Los_Angeles:20261211T190000
 DTEND;TZID=America/Los_Angeles:20261211T210000
-DTSTAMP:20261103T105857Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17672094@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Comedy
 DESCRIPTION:Maz Jobrani\nFriday\, December 11 | ​Cobb's Comedy Club\n\n1
  8+\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?SharedId
  =DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fmaz-jobrani-san-francisco-
  california-12-11-2026%2Fevent%2F1C0064FC0DC64513\nDetails: https://dotheba
- y.com/events/2026/12/11/maz-jobrani-tickets\nSource: DoTheBay\n\nAlso list
- ed on:\n- https://www.ticketmaster.com/maz-jobrani-san-francisco-californi
- a-12-11-2026/event/1C0064FC0DC64513?utm_source=caldiscovery&utm_medium=ics
- &utm_campaign=san-francisco-ca
+ y.com/events/2026/12/11/maz-jobrani-tickets\nSource: DoTheBay
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/33617376/74f30a0d-7262-4a24-b533-3d977acff98a.png
-LAST-MODIFIED:20261103T105857Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -2965,22 +2943,19 @@ BEGIN:VEVENT
 SUMMARY:Matteo Lane: We Gotta Catch Up!
 DTSTART;TZID=America/Los_Angeles:20261211T200000
 DTEND;TZID=America/Los_Angeles:20261211T220000
-DTSTAMP:20261104T012711Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17285687@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Comedy
 DESCRIPTION:Doors open at 7pm\n\nTickets: https://ticketmaster.evyy.net/c/
  253185/264167/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2
  Fmatteo-lane-we-gotta-catch-up-san-francisco-california-12-11-2026%2Fevent
  %2F1C0064960AC26F71\nDetails: https://dothebay.com/events/2026/12/11/matte
- o-lane-we-gotta-catch-up-tickets\nSource: DoTheBay\n\nAlso listed on:\n- h
- ttps://www.ticketmaster.com/matteo-lane-we-gotta-catch-up-san-francisco-ca
- lifornia-12-11-2026/event/1C0064960AC26F71?utm_source=caldiscovery&utm_med
- ium=ics&utm_campaign=san-francisco-ca
+ o-lane-we-gotta-catch-up-tickets\nSource: DoTheBay
 GEO:37.7911829;-122.412938
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/31788500/6db67954-fdc5-4d03-a303-a9aa8d6ad7ab.png
-LAST-MODIFIED:20261104T012711Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:The Masonic\, 1111 California St.\, San Francisco\, CA\, 94108
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/11/matteo-lane-we-gotta-catch-up-t
@@ -3051,22 +3026,19 @@ BEGIN:VEVENT
 SUMMARY:Maz Jobrani
 DTSTART;TZID=America/Los_Angeles:20261211T211500
 DTEND;TZID=America/Los_Angeles:20261211T231500
-DTSTAMP:20261103T105857Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17672095@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Comedy
 DESCRIPTION:Maz Jobrani\nFriday\, December 11 | ​Cobb's Comedy Club\n\n1
  8+\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?SharedId
  =DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fmaz-jobrani-san-francisco-
  california-12-11-2026%2Fevent%2F1C0064FC0DCB451B\nDetails: https://dotheba
- y.com/events/2026/12/11/maz-jobrani-tickets-lwer63k\nSource: DoTheBay\n\nA
- lso listed on:\n- https://www.ticketmaster.com/maz-jobrani-san-francisco-c
- alifornia-12-11-2026/event/1C0064FC0DC64513?utm_source=caldiscovery&utm_me
- dium=ics&utm_campaign=san-francisco-ca
+ y.com/events/2026/12/11/maz-jobrani-tickets-lwer63k\nSource: DoTheBay
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/33617381/a70b4f13-3102-4c7b-969f-561e3d5ccf32.png
-LAST-MODIFIED:20261103T105857Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -3162,22 +3134,19 @@ BEGIN:VEVENT
 SUMMARY:Matteo Lane: We Gotta Catch Up!
 DTSTART;TZID=America/Los_Angeles:20261212T200000
 DTEND;TZID=America/Los_Angeles:20261212T220000
-DTSTAMP:20261104T012711Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17831179@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Comedy
 DESCRIPTION:Doors open at 7pm\n\nTickets: https://ticketmaster.evyy.net/c/
  253185/264167/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2
  Fmatteo-lane-we-gotta-catch-up-san-francisco-california-12-12-2026%2Fevent
  %2F1C0064960AC76F7F\nDetails: https://dothebay.com/events/2026/12/12/matte
- o-lane-we-gotta-catch-up-tickets\nSource: DoTheBay\n\nAlso listed on:\n- h
- ttps://www.ticketmaster.com/matteo-lane-we-gotta-catch-up-san-francisco-ca
- lifornia-12-12-2026/event/1C0064960AC76F7F?utm_source=caldiscovery&utm_med
- ium=ics&utm_campaign=san-francisco-ca
+ o-lane-we-gotta-catch-up-tickets\nSource: DoTheBay
 GEO:37.7911829;-122.412938
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34369253/c0392768-a4e3-4ab2-bbc9-7307d5165057.png
-LAST-MODIFIED:20261104T012711Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:The Masonic\, 1111 California St.\, San Francisco\, CA\, 94108
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/12/matteo-lane-we-gotta-catch-up-t
@@ -3512,22 +3481,19 @@ BEGIN:VEVENT
 SUMMARY:Emily Catalano
 DTSTART;TZID=America/Los_Angeles:20261215T193000
 DTEND;TZID=America/Los_Angeles:20261215T213000
-DTSTAMP:20261119T114934Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17581249@sf-cal
-SEQUENCE:3
+SEQUENCE:4
 CATEGORIES:Comedy
 DESCRIPTION:Emily Catalano\nTuesday\, December 15 | Punch Line San Francis
  co\n\n18+\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?S
  haredId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Femily-catalano-san-
  francisco-california-12-15-2026%2Fevent%2F1C0064E6CF5B1DB0\nDetails: https
  ://dothebay.com/events/2026/12/15/emily-catalano-tickets\nSource: DoTheBay
- \n\nAlso listed on:\n- https://www.ticketmaster.com/emily-catalano-sold-ou
- t-san-francisco-california-12-15-2026/event/1C0064E6CF5B1DB0?utm_source=ca
- ldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca
 GEO:37.795486;-122.4001359
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/33196088/1978560c-aa75-4757-8035-e3527f9d49d3.jpg
-LAST-MODIFIED:20261119T114934Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\, 
  94111
 TRANSP:TRANSPARENT
@@ -3573,22 +3539,19 @@ BEGIN:VEVENT
 SUMMARY:Ian Fidance
 DTSTART;TZID=America/Los_Angeles:20261216T193000
 DTEND;TZID=America/Los_Angeles:20261216T213000
-DTSTAMP:20261105T110617Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17778486@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Comedy
 DESCRIPTION:Ian Fidance\nWednesday\, December 16 | ​Cobb's Comedy Club\n
  \n18+\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?Share
  dId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fian-fidance-san-francis
  co-california-12-16-2026%2Fevent%2F1C006519145C6134\nDetails: https://doth
- ebay.com/events/2026/12/16/ian-fidance-tickets\nSource: DoTheBay\n\nAlso l
- isted on:\n- https://www.ticketmaster.com/ian-fidance-san-francisco-califo
- rnia-12-16-2026/event/1C006519145C6134?utm_source=caldiscovery&utm_medium=
- ics&utm_campaign=san-francisco-ca
+ ebay.com/events/2026/12/16/ian-fidance-tickets\nSource: DoTheBay
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34120842/e68e96df-f4a8-4641-b9ff-7463e97b8d35.png
-LAST-MODIFIED:20261105T110617Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -3683,9 +3646,9 @@ BEGIN:VEVENT
 SUMMARY:Ali Wong Live
 DTSTART;TZID=America/Los_Angeles:20261218T190000
 DTEND;TZID=America/Los_Angeles:20261218T210000
-DTSTAMP:20261106T192930Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17006307@sf-cal
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:Comedy
 DESCRIPTION:Ali Wong Live\nFriday\, December 18 | The Masonic\n\nDoors ope
  n at 6pm\n\nSold out\n\nTickets: https://ticketmaster.evyy.net/c/253185/26
@@ -3693,14 +3656,11 @@ DESCRIPTION:Ali Wong Live\nFriday\, December 18 | The Masonic\n\nDoors ope
  -live-san-francisco-california-12-18-2026%2Fevent%2F1C006452C0DE9C87%3F_gl
  %3D1%2Avre1sa%2A_ga%2AODgxNzE3ODQ2LjE3NzA2ODEzNDE.%2A_ga_C1T806G4DF%2AczE3
  NzIwNTY3MzAkbzUkZzEkdDE3NzIwNTc3MjMkajU4JGwwJGgw\nDetails: https://dotheba
- y.com/events/2026/12/18/ali-wong-live-tickets\nSource: DoTheBay\n\nAlso li
- sted on:\n- https://www.ticketmaster.com/ali-wong-live-san-francisco-calif
- ornia-12-18-2026/event/1C006452C0DE9C87?utm_source=caldiscovery&utm_medium
- =ics&utm_campaign=san-francisco-ca
+ y.com/events/2026/12/18/ali-wong-live-tickets\nSource: DoTheBay
 GEO:37.7911829;-122.412938
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/30458962/e31a8b61-74cd-4920-9595-71ea58927adc.jpg
-LAST-MODIFIED:20261106T192930Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:The Masonic\, 1111 California St.\, San Francisco\, CA\, 94108
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/18/ali-wong-live-tickets
@@ -3731,22 +3691,20 @@ BEGIN:VEVENT
 SUMMARY:Rachel Feinstein
 DTSTART;TZID=America/Los_Angeles:20261218T190000
 DTEND;TZID=America/Los_Angeles:20261218T210000
-DTSTAMP:20261107T102259Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17778488@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Comedy
 DESCRIPTION:Rachel Feinstein\nFriday\, December 18 | ​Cobb's Comedy Club
  \n\n18+\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?Sha
  redId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Frachel-feinstein-san-
  francisco-california-12-18-2026%2Fevent%2F1C006519186C6308\nDetails: https
  ://dothebay.com/events/2026/12/18/rachel-feinstein-tickets\nSource: DoTheB
- ay\n\nAlso listed on:\n- https://www.ticketmaster.com/rachel-feinstein-san
- -francisco-california-12-18-2026/event/1C006519186C6308?utm_source=caldisc
- overy&utm_medium=ics&utm_campaign=san-francisco-ca
+ ay
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34120856/2a221b61-573b-4cb7-b39a-43fbfff6e5a4.png
-LAST-MODIFIED:20261107T102259Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -3957,9 +3915,9 @@ BEGIN:VEVENT
 SUMMARY:Roast Battle Bay Area
 DTSTART;TZID=America/Los_Angeles:20261218T213000
 DTEND;TZID=America/Los_Angeles:20261218T233000
-DTSTAMP:20261127T014655Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-18124692@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy
 DESCRIPTION:Roast Battle Bay Area\nWednesday\, November 11 | ​Cobb's Com
  edy Club\n\n18+\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/
@@ -3969,14 +3927,11 @@ DESCRIPTION:Roast Battle Bay Area\nWednesday\, November 11 | ​Cobb's Com
  zE3OTU2Mjc5MjgkbzEkZzEkdDE3OTU2Mjc5MzckajUxJGwwJGgw\nDetails: https://doth
  ebay.com/events/2026/12/18/roast-battle-bay-area-1795627887\nSource: DoThe
  Bay\n\nAlso listed on:\n- https://sf.funcheap.com/secret-guest-list-cobbs-
- free-comedy-nights-roast-battle-bay-area-2/\n- https://www.ticketmaster.co
- m/roast-battle-bay-area-san-francisco-california-12-18-2026/event/1C006571
- 03298755?utm_source=caldiscovery&utm_medium=ics&utm_campaign=san-francisco
- -ca
+ free-comedy-nights-roast-battle-bay-area-2/
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35685114/fcc46794-4039-4fd1-89cc-32ae7c4c62ed.png
-LAST-MODIFIED:20261127T014655Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -3987,9 +3942,9 @@ BEGIN:VEVENT
 SUMMARY:Ali Wong Live
 DTSTART;TZID=America/Los_Angeles:20261219T160000
 DTEND;TZID=America/Los_Angeles:20261219T180000
-DTSTAMP:20261106T192930Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17847467@sf-cal
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:Comedy
 DESCRIPTION:Early Show\nAli Wong Live\nSaturday\, December 19 | The Masoni
  c\n\nDoors open at 3pm\n\nTickets: https://ticketmaster.evyy.net/c/253185/
@@ -3997,16 +3952,11 @@ DESCRIPTION:Early Show\nAli Wong Live\nSaturday\, December 19 | The Masoni
  ng-live-san-francisco-california-12-19-2026%2Fevent%2F1C006528B836E1C0%3Fr
  efArtist%3DK8vZ917uNOf%26f_simplified_filter%3Dtrue%26f_enable_merch_slot%
  3Dtrue\nDetails: https://dothebay.com/events/2026/12/19/ali-wong-live-tick
- ets\nSource: DoTheBay\n\nAlso listed on:\n- https://www.ticketmaster.com/a
- li-wong-live-san-francisco-california-12-19-2026/event/1C006528B836E1C0?ut
- m_source=caldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca\n- http
- s://www.ticketmaster.com/ali-wong-live-san-francisco-california-12-19-2026
- /event/1C006452C0E39C96?utm_source=caldiscovery&utm_medium=ics&utm_campaig
- n=san-francisco-ca
+ ets\nSource: DoTheBay
 GEO:37.7911829;-122.412938
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34443747/8ea4e7d8-076a-466c-962f-91ffae29d894.jpg
-LAST-MODIFIED:20261106T192930Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:The Masonic\, 1111 California St.\, San Francisco\, CA\, 94108
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/19/ali-wong-live-tickets
@@ -4015,9 +3965,9 @@ BEGIN:VEVENT
 SUMMARY:Ali Wong Live
 DTSTART;TZID=America/Los_Angeles:20261219T190000
 DTEND;TZID=America/Los_Angeles:20261219T210000
-DTSTAMP:20261104T012711Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17006316@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Comedy
 DESCRIPTION:Ali Wong Live\nSaturday\, December 19 | The Masonic\n\nDoors o
  pen at 6pm\n\nSold out\n\nTickets: https://ticketmaster.evyy.net/c/253185/
@@ -4025,16 +3975,11 @@ DESCRIPTION:Ali Wong Live\nSaturday\, December 19 | The Masonic\n\nDoors o
  ng-live-san-francisco-california-12-19-2026%2Fevent%2F1C006452C0E39C96%3Fr
  efArtist%3DK8vZ917uNOf%26f_simplified_filter%3Dtrue%26f_enable_merch_slot%
  3Dtrue\nDetails: https://dothebay.com/events/2026/12/19/ali-wong-live-1772
- 057888\nSource: DoTheBay\n\nAlso listed on:\n- https://www.ticketmaster.co
- m/ali-wong-live-san-francisco-california-12-19-2026/event/1C006528B836E1C0
- ?utm_source=caldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca\n- h
- ttps://www.ticketmaster.com/ali-wong-live-san-francisco-california-12-19-2
- 026/event/1C006452C0E39C96?utm_source=caldiscovery&utm_medium=ics&utm_camp
- aign=san-francisco-ca
+ 057888\nSource: DoTheBay
 GEO:37.7911829;-122.412938
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/30459009/3938a736-a906-425d-9499-6ffac6dea06e.jpg
-LAST-MODIFIED:20261104T012711Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:The Masonic\, 1111 California St.\, San Francisco\, CA\, 94108
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/19/ali-wong-live-1772057888
@@ -4125,6 +4070,50 @@ LOCATION:The Function\, 1414 Market Street\, San Francisco\, CA
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/crazy-funny-asians-free-comedy-showcase-sf-109
  /
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:San Francisco Comedy Underground
+DTSTART;TZID=America/Los_Angeles:20261219T193000
+DTEND;TZID=America/Los_Angeles:20261219T213000
+DTSTAMP:20261203T023344Z
+UID:dothebay-14271512@sf-cal
+SEQUENCE:0
+CATEGORIES:Comedy
+DESCRIPTION:Best Medicine Comedy Presents\nSan Francisco Comedy Undergroun
+ d\nEvery 3rd Saturday | Noe Valley Farm\n\nLooking for a comedy experience
+  that’s truly off the grid?\n\nWelcome to Noe Valley Farm—an intimate\
+ , underground venue known for hosting unforgettable live shows. Every 3rd 
+ Saturday we’re bringing you stand-up comedy at its finest.\n\nWith a rot
+ ating lineup of top-tier comedians from across California—including perf
+ ormers seen on Conan\, James Corden\, SF Sketchfest\, and Comedy Central
+ ’s Clusterfest—this is comedy up close and personal.\n\nIt’s BYOB\, 
+ so pack your favorite drinks\, grab your friends\, and get ready for a nig
+ ht of laughs in a space that’s as unique as the show itself. Tickets are
+  limited\, and we sell out fast—don’t miss your chance to be in on the
+  secret!\n\nEarly Bird Tickets are only $10\, but we stop selling them 3 d
+ ays before the show so buy yours now!\n\nGET tickets here!!\n\nDoors open 
+ at 7:45 PM | Show starts at 8:00 PM\n\nMake sure to follow us on IG to hea
+ r about offers on free tickets and gift giveaways! @thebestmedicinecomedy\
+ n\n_______________________________________________________________________
+ __________________________________________\n\nTicket Deals\nBring friends 
+ and you can buy 2 tickets for $30\, otherwise tickets are $20 per person t
+ hrough Eventbrite\, $25 at the door.\n\nGET tickets here!!\n\nDo the Bay u
+ sers get 35% off tickets using promo code: DOTHEBAY at checkout\n\nFind Ou
+ t About Our Other Shows Here\n\n2 tickets for $30\, 1 ticket for $20\, Ear
+ ly Bird ticket for $10\nBest Medicine Comedy\nListed time is doors\n\nTick
+ ets: https://consumer.pxf.io/APvP5J?u=https%3A%2F%2Fwww.eventbrite.com%2Fe
+ %2Fsan-francisco-comedy-underground-tickets-128685037411%3Faff%3DDotheBay\
+ nDetails: https://dothebay.com/events/2026/12/19/san-francisco-comedy-unde
+ rground-tickets\nSource: DoTheBay
+GEO:37.746805;-122.433879
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/17858801/dcf6aa47-daca-44b3-ab99-e09ebe2b9a3b.jpg
+LAST-MODIFIED:20261203T023344Z
+LOCATION:Noe Valley Farm SF\, 1828 Castro Street\, San Francisco\, CA\, 94
+ 131
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2026/12/19/san-francisco-comedy-undergroun
+ d-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:“Puff Puff Laugh” SF’s Cannabis Lounge Comedy Show (Moe Gree
@@ -4364,22 +4353,19 @@ BEGIN:VEVENT
 SUMMARY:Emily Catalano
 DTSTART;TZID=America/Los_Angeles:20261220T180000
 DTEND;TZID=America/Los_Angeles:20261220T200000
-DTSTAMP:20261127T014655Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-18066903@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy
 DESCRIPTION:Emily Catalano\nSunday\, December 20 | ​Cobb's Comedy Club\n
  \n18+\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?Share
  dId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Femily-catalano-san-fran
  cisco-california-12-20-2026%2Fevent%2F1C006569DD8D3959\nDetails: https://d
- othebay.com/events/2026/12/20/emily-catalano-tickets\nSource: DoTheBay\n\n
- Also listed on:\n- https://www.ticketmaster.com/emily-catalano-san-francis
- co-california-12-20-2026/event/1C006569DD8D3959?utm_source=caldiscovery&ut
- m_medium=ics&utm_campaign=san-francisco-ca
+ othebay.com/events/2026/12/20/emily-catalano-tickets\nSource: DoTheBay
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35435302/d3994782-9d9a-46fd-a9b6-80c0a7751436.png
-LAST-MODIFIED:20261127T014655Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -4407,9 +4393,9 @@ BEGIN:VEVENT
 SUMMARY:Ali Wong Live
 DTSTART;TZID=America/Los_Angeles:20261220T190000
 DTEND;TZID=America/Los_Angeles:20261220T210000
-DTSTAMP:20261106T192930Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17006317@sf-cal
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:Comedy
 DESCRIPTION:Ali Wong Live\nSunday\, December 20 | The Masonic\n\nDoors ope
  n at 6pm\n\nSold out\n\nTickets: https://ticketmaster.evyy.net/c/253185/26
@@ -4417,13 +4403,11 @@ DESCRIPTION:Ali Wong Live\nSunday\, December 20 | The Masonic\n\nDoors ope
  -live-san-francisco-california-12-20-2026%2Fevent%2F1C006452C0E89CA7%3Fref
  Artist%3DK8vZ917uNOf%26f_simplified_filter%3Dtrue%26f_enable_merch_slot%3D
  true\nDetails: https://dothebay.com/events/2026/12/20/ali-wong-live-ticket
- s\nSource: DoTheBay\n\nAlso listed on:\n- https://www.ticketmaster.com/ali
- -wong-live-san-francisco-california-12-20-2026/event/1C006452C0E89CA7?utm_
- source=caldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca
+ s\nSource: DoTheBay
 GEO:37.7911829;-122.412938
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/30459014/03e74fd6-5b38-44a9-b9d3-1f5959c805ce.jpg
-LAST-MODIFIED:20261106T192930Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:The Masonic\, 1111 California St.\, San Francisco\, CA\, 94108
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/20/ali-wong-live-tickets
@@ -4548,22 +4532,19 @@ BEGIN:VEVENT
 SUMMARY:Ali Wong Live
 DTSTART;TZID=America/Los_Angeles:20261222T190000
 DTEND;TZID=America/Los_Angeles:20261222T210000
-DTSTAMP:20261106T192930Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17099296@sf-cal
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:Comedy
 DESCRIPTION:Ali Wong Live\nTuesday\, December 22 | The Masonic\n\nDoors op
  en at 6pm\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?S
  haredId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fali-wong-live-san-f
  rancisco-california-12-22-2026%2Fevent%2F1C006452C0F09CBF\nDetails: https:
- //dothebay.com/events/2026/12/22/ali-wong-live-tickets\nSource: DoTheBay\n
- \nAlso listed on:\n- https://www.ticketmaster.com/ali-wong-live-san-franci
- sco-california-12-22-2026/event/1C006452C0F09CBF?utm_source=caldiscovery&u
- tm_medium=ics&utm_campaign=san-francisco-ca
+ //dothebay.com/events/2026/12/22/ali-wong-live-tickets\nSource: DoTheBay
 GEO:37.7911829;-122.412938
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/30907421/db9863e8-23fe-44db-aa45-a478bc4d557d.png
-LAST-MODIFIED:20261106T192930Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:The Masonic\, 1111 California St.\, San Francisco\, CA\, 94108
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/22/ali-wong-live-tickets
@@ -4572,22 +4553,19 @@ BEGIN:VEVENT
 SUMMARY:Sammy Obeid
 DTSTART;TZID=America/Los_Angeles:20261222T190000
 DTEND;TZID=America/Los_Angeles:20261222T210000
-DTSTAMP:20261127T014655Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-18095549@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy
 DESCRIPTION:Sammy Obeid\nTuesday\, December 22 | ​Cobb's Comedy Club\n\n
  18+\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?SharedI
  d=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fsammy-obeid-san-francisco
  -california-12-22-2026%2Fevent%2F1C006571AA34E8FB\nDetails: https://dotheb
- ay.com/events/2026/12/22/sammy-obeid-tickets\nSource: DoTheBay\n\nAlso lis
- ted on:\n- https://www.ticketmaster.com/sammy-obeid-san-francisco-californ
- ia-12-22-2026/event/1C006571AA34E8FB?utm_source=caldiscovery&utm_medium=ic
- s&utm_campaign=san-francisco-ca
+ ay.com/events/2026/12/22/sammy-obeid-tickets\nSource: DoTheBay
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35557509/dc862a77-e35b-4441-92d0-a72b3d612b7a.png
-LAST-MODIFIED:20261127T014655Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -4597,9 +4575,9 @@ BEGIN:VEVENT
 SUMMARY:Joe Klocek & Friends
 DTSTART;TZID=America/Los_Angeles:20261222T193000
 DTEND;TZID=America/Los_Angeles:20261222T213000
-DTSTAMP:20261126T170128Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17909118@sf-cal
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:Comedy
 DESCRIPTION:Joe Klocek & Friends\nTuesday\, December 22 | ​Punch Line Sa
  n Francisco\n\n18+\n\nTickets: https://ticketmaster.evyy.net/c/253185/2641
@@ -4607,14 +4585,11 @@ DESCRIPTION:Joe Klocek & Friends\nTuesday\, December 22 | ​Punch Line Sa
  -friends-san-francisco-california-12-22-2026%2Fevent%2F1C00653D05C9B498\nD
  etails: https://dothebay.com/events/2026/12/22/joe-klocek-friends-tickets\
  nSource: DoTheBay\n\nAlso listed on:\n- https://sf.funcheap.com/sfs-iconic
- -punchline-comedy-club-secret-guest-list-joe-klocek-friends-3/\n- https://
- www.ticketmaster.com/joe-klocek-friends-san-francisco-california-12-22-202
- 6/event/1C00653D05C9B498?utm_source=caldiscovery&utm_medium=ics&utm_campai
- gn=san-francisco-ca
+ -punchline-comedy-club-secret-guest-list-joe-klocek-friends-3/
 GEO:37.795486;-122.4001359
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34739199/a99feb64-b066-476c-ae5e-21a3a188dd11.png
-LAST-MODIFIED:20261126T170128Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\, 
  94111
 TRANSP:TRANSPARENT
@@ -4624,22 +4599,19 @@ BEGIN:VEVENT
 SUMMARY:Ali Wong Live
 DTSTART;TZID=America/Los_Angeles:20261223T190000
 DTEND;TZID=America/Los_Angeles:20261223T210000
-DTSTAMP:20261106T192930Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17099297@sf-cal
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:Comedy
 DESCRIPTION:Ali Wong Live\nWednesday\, December 23 | The Masonic\n\nDoors 
  open at 6pm\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272
  ?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fali-wong-live-san
  -francisco-california-12-23-2026%2Fevent%2F1C006452C0F59CCE\nDetails: http
  s://dothebay.com/events/2026/12/23/ali-wong-live-tickets\nSource: DoTheBay
- \n\nAlso listed on:\n- https://www.ticketmaster.com/ali-wong-live-san-fran
- cisco-california-12-23-2026/event/1C006452C0F59CCE?utm_source=caldiscovery
- &utm_medium=ics&utm_campaign=san-francisco-ca
 GEO:37.7911829;-122.412938
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/30907422/b30c2d25-0254-49bd-bef1-406b1fce499b.png
-LAST-MODIFIED:20261106T192930Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:The Masonic\, 1111 California St.\, San Francisco\, CA\, 94108
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/23/ali-wong-live-tickets
@@ -4648,26 +4620,20 @@ BEGIN:VEVENT
 SUMMARY:Comedy Allstars
 DTSTART;TZID=America/Los_Angeles:20261223T193000
 DTEND;TZID=America/Los_Angeles:20261223T213000
-DTSTAMP:20261122T012347Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17861696@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Comedy
 DESCRIPTION:Comedy Allstars\nWednesday\, December 23 | ​Punch Line San F
  rancisco\n\n18+\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/
  4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fcomedy-allsta
  rs-san-francisco-california-12-23-2026%2Fevent%2F1C0065198C228CE3\nDetails
  : https://dothebay.com/events/2026/12/23/comedy-allstars-tickets\nSource: 
- DoTheBay\n\nAlso listed on:\n- https://sf.funcheap.com/secret-guest-list-c
- obbs-free-comedy-nights-cobbs-comedy-showcase-5/\n- https://www.ticketmast
- er.com/comedy-allstars-san-francisco-california-12-23-2026/event/1C0065198
- C228CE3?utm_source=caldiscovery&utm_medium=ics&utm_campaign=san-francisco-
- ca\n- https://www.ticketmaster.com/cobbs-comedy-showcase-san-francisco-cal
- ifornia-12-23-2026/event/1C006571032E875A?utm_source=caldiscovery&utm_medi
- um=ics&utm_campaign=san-francisco-ca
+ DoTheBay
 GEO:37.795486;-122.4001359
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34516556/d9cd3a3a-0776-4b4e-ab46-4648e96f6758.png
-LAST-MODIFIED:20261122T012347Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\, 
  94111
 TRANSP:TRANSPARENT
@@ -4677,9 +4643,9 @@ BEGIN:VEVENT
 SUMMARY:Cobb's Comedy Showcase
 DTSTART;TZID=America/Los_Angeles:20261223T193000
 DTEND;TZID=America/Los_Angeles:20261223T213000
-DTSTAMP:20261127T014655Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-18095544@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy
 DESCRIPTION:Cobb's Comedy Showcase\nWednesday\, December 23 | ​Cobb's Co
  medy Club\n\n18+\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167
@@ -4687,16 +4653,11 @@ DESCRIPTION:Cobb's Comedy Showcase\nWednesday\, December 23 | ​Cobb's Co
  -showcase-san-francisco-california-12-23-2026%2Fevent%2F1C006571032E875A\n
  Details: https://dothebay.com/events/2026/12/23/cobb-s-comedy-showcase-tic
  kets\nSource: DoTheBay\n\nAlso listed on:\n- https://sf.funcheap.com/secre
- t-guest-list-cobbs-free-comedy-nights-cobbs-comedy-showcase-5/\n- https://
- www.ticketmaster.com/comedy-allstars-san-francisco-california-12-23-2026/e
- vent/1C0065198C228CE3?utm_source=caldiscovery&utm_medium=ics&utm_campaign=
- san-francisco-ca\n- https://www.ticketmaster.com/cobbs-comedy-showcase-san
- -francisco-california-12-23-2026/event/1C006571032E875A?utm_source=caldisc
- overy&utm_medium=ics&utm_campaign=san-francisco-ca
+ t-guest-list-cobbs-free-comedy-nights-cobbs-comedy-showcase-5/
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35557477/2cd43ca0-cd1a-4719-aae5-429ea60c7f43.png
-LAST-MODIFIED:20261127T014655Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -4832,23 +4793,20 @@ BEGIN:VEVENT
 SUMMARY:Rex Navarrete
 DTSTART;TZID=America/Los_Angeles:20261226T190000
 DTEND;TZID=America/Los_Angeles:20261226T210000
-DTSTAMP:20261113T111006Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17808719@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Comedy
 DESCRIPTION:Rex Navarrete\nSaturday\, December 26 | ​​Cobb's Comedy Cl
  ub\n\n18+\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?S
  haredId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Frex-navarrete-13-wi
  th-parental-supervision-san-francisco-california-12-26-2026%2Fevent%2F1C00
  6521F74A9936\nDetails: https://dothebay.com/events/2026/12/26/rex-navarret
- e-13-with-parental-supervision-tickets\nSource: DoTheBay\n\nAlso listed on
- :\n- https://www.ticketmaster.com/rex-navarrete-13-with-parental-supervisi
- on-san-francisco-california-12-26-2026/event/1C006521F74A9936?utm_source=c
- aldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca
+ e-13-with-parental-supervision-tickets\nSource: DoTheBay
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34265522/923987dc-0698-4a53-893c-3857c4c5efe3.png
-LAST-MODIFIED:20261113T111006Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -4882,23 +4840,20 @@ BEGIN:VEVENT
 SUMMARY:Ali Wong Live
 DTSTART;TZID=America/Los_Angeles:20261226T190000
 DTEND;TZID=America/Los_Angeles:20261226T210000
-DTSTAMP:20261106T192930Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-18007864@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Comedy
 DESCRIPTION:7th Show Added!\nAli Wong Live\nSaturday\, December 26 | The M
  asonic\n\nDoors open at 6pm\n\n7th Show Added!\n\nTickets: https://ticketm
  aster.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.t
  icketmaster.com%2Fali-wong-live-san-francisco-california-12-26-2026%2Feven
  t%2F1C006452C0FD9CEB\nDetails: https://dothebay.com/events/2026/12/26/ali-
- wong-live-tickets\nSource: DoTheBay\n\nAlso listed on:\n- https://www.tick
- etmaster.com/ali-wong-live-san-francisco-california-12-26-2026/event/1C006
- 452C0FD9CEB?utm_source=caldiscovery&utm_medium=ics&utm_campaign=san-franci
- sco-ca
+ wong-live-tickets\nSource: DoTheBay
 GEO:37.7911829;-122.412938
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35189130/ab2b749a-e01d-49f2-af5d-e861b7cb3ef2.png
-LAST-MODIFIED:20261106T192930Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:The Masonic\, 1111 California St.\, San Francisco\, CA\, 94108
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/26/ali-wong-live-tickets
@@ -5121,22 +5076,19 @@ BEGIN:VEVENT
 SUMMARY:Your Next Comic - A New Faces Showcase
 DTSTART;TZID=America/Los_Angeles:20261227T160000
 DTEND;TZID=America/Los_Angeles:20261227T180000
-DTSTAMP:20261124T135243Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-18006506@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Comedy
 DESCRIPTION:S. F. Comedy Showcase\nSunday\, October 25 | ​Punch Line San
   Francisco\n\n18+\n\nTickets: https://www.punchlinecomedyclub.com/artist/K
  8vZ917O7t7/your-next-comic-a-new-faces-showcase-events\nDetails: https://d
  othebay.com/events/2026/12/27/your-next-comic-a-new-faces-showcase-1793210
- 590\nSource: DoTheBay\n\nAlso listed on:\n- https://www.ticketmaster.com/y
- our-next-comic-a-new-faces-san-francisco-california-12-27-2026/event/1C006
- 53ECAA4D638?utm_source=caldiscovery&utm_medium=ics&utm_campaign=san-franci
- sco-ca
+ 590\nSource: DoTheBay
 GEO:37.795486;-122.4001359
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35182077/b094bece-1a98-45e4-b2bf-52846d7b94ae.png
-LAST-MODIFIED:20261124T135243Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\, 
  94111
 TRANSP:TRANSPARENT
@@ -5147,22 +5099,19 @@ BEGIN:VEVENT
 SUMMARY:Ismo
 DTSTART;TZID=America/Los_Angeles:20261227T190000
 DTEND;TZID=America/Los_Angeles:20261227T210000
-DTSTAMP:20261115T064427Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17702210@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Comedy
 DESCRIPTION:Ismo\nSunday\, December 27 | ​Cobb's Comedy Club\n\n18+\n\nT
  ickets: https://ticketmaster.evyy.net/c/253185/264167/4272?SharedId=DoStuf
  f&u=https%3A%2F%2Fwww.ticketmaster.com%2Fismo-san-francisco-california-12-
  27-2026%2Fevent%2F1C0064E735046CBC\nDetails: https://dothebay.com/events/2
- 026/12/27/ismo-tickets\nSource: DoTheBay\n\nAlso listed on:\n- https://www
- .ticketmaster.com/ismo-live-san-francisco-california-12-27-2026/event/1C00
- 64E735046CBC?utm_source=caldiscovery&utm_medium=ics&utm_campaign=san-franc
- isco-ca
+ 026/12/27/ismo-tickets\nSource: DoTheBay
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/33757581/c3803964-47f8-4fab-806a-373b806d5d11.png
-LAST-MODIFIED:20261115T064427Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -5215,22 +5164,20 @@ BEGIN:VEVENT
 SUMMARY:Emily Van Dyke
 DTSTART;TZID=America/Los_Angeles:20261228T193000
 DTEND;TZID=America/Los_Angeles:20261228T213000
-DTSTAMP:20261029T100747Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17861699@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy
 DESCRIPTION:Emily Van Dyke\nMonday\, December 28 | ​Punch Line San Franc
  isco\n\n18+\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272
  ?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Femily-van-dyke-sa
  n-francisco-california-12-28-2026%2Fevent%2F1C00652EBC62FC65\nDetails: htt
  ps://dothebay.com/events/2026/12/28/emily-van-dyke-tickets\nSource: DoTheB
- ay\n\nAlso listed on:\n- https://www.ticketmaster.com/emily-van-dyke-san-f
- rancisco-california-12-28-2026/event/1C00652EBC62FC65?utm_source=caldiscov
- ery&utm_medium=ics&utm_campaign=san-francisco-ca
+ ay
 GEO:37.795486;-122.4001359
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34516576/f9dd65b3-7668-4507-9eae-dec51c25f8ce.png
-LAST-MODIFIED:20261029T100747Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\, 
  94111
 TRANSP:TRANSPARENT
@@ -5313,25 +5260,19 @@ BEGIN:VEVENT
 SUMMARY:Ruby Setnik
 DTSTART;TZID=America/Los_Angeles:20261229T193000
 DTEND;TZID=America/Los_Angeles:20261229T213000
-DTSTAMP:20261115T162545Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17778697@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Comedy
 DESCRIPTION:Ruby Setnik\nTuesday\, December 29 | ​Punch Line San Francis
  co\n\n18+\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?S
  haredId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fruby-setnik-san-fra
  ncisco-california-12-29-2026%2Fevent%2F1C0065199516B38A\nDetails: https://
- dothebay.com/events/2026/12/29/ruby-setnik-tickets\nSource: DoTheBay\n\nAl
- so listed on:\n- https://www.ticketmaster.com/ruby-setnik-san-francisco-ca
- lifornia-12-29-2026/event/1C0065199516B38A?utm_source=caldiscovery&utm_med
- ium=ics&utm_campaign=san-francisco-ca\n- https://www.ticketmaster.com/come
- dy-allstars-featuring-taylor-williamson-san-francisco-california-12-29-202
- 6/event/1C0065540D2C8E69?utm_source=caldiscovery&utm_medium=ics&utm_campai
- gn=san-francisco-ca
+ dothebay.com/events/2026/12/29/ruby-setnik-tickets\nSource: DoTheBay
 GEO:37.795486;-122.4001359
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34121931/25d32026-03d6-4a9f-9fb3-d2b2fea51681.png
-LAST-MODIFIED:20261115T162545Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\, 
  94111
 TRANSP:TRANSPARENT
@@ -5341,9 +5282,9 @@ BEGIN:VEVENT
 SUMMARY:Comedy Allstars featuring Taylor Williamson
 DTSTART;TZID=America/Los_Angeles:20261229T193000
 DTEND;TZID=America/Los_Angeles:20261229T213000
-DTSTAMP:20261115T162545Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17985537@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Comedy
 DESCRIPTION:Comedy Allstars featuring Taylor Williamson\nTuesday\, Decembe
  r 29 | ​Cobb's Comedy Club\n\n18+\n\nTickets: https://ticketmaster.evyy.
@@ -5351,16 +5292,11 @@ DESCRIPTION:Comedy Allstars featuring Taylor Williamson\nTuesday\, Decembe
  .com%2Fcomedy-allstars-featuring-taylor-williamson-san-francisco-californi
  a-12-29-2026%2Fevent%2F1C0065540D2C8E69\nDetails: https://dothebay.com/eve
  nts/2026/12/29/comedy-allstars-featuring-taylor-williamson-tickets\nSource
- : DoTheBay\n\nAlso listed on:\n- https://www.ticketmaster.com/ruby-setnik-
- san-francisco-california-12-29-2026/event/1C0065199516B38A?utm_source=cald
- iscovery&utm_medium=ics&utm_campaign=san-francisco-ca\n- https://www.ticke
- tmaster.com/comedy-allstars-featuring-taylor-williamson-san-francisco-cali
- fornia-12-29-2026/event/1C0065540D2C8E69?utm_source=caldiscovery&utm_mediu
- m=ics&utm_campaign=san-francisco-ca
+ : DoTheBay
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35095273/d5cb9fa7-405e-4321-bb88-0bcdf9d836f3.png
-LAST-MODIFIED:20261115T162545Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -5371,23 +5307,20 @@ BEGIN:VEVENT
 SUMMARY:Greg Proops: Live Album Recording
 DTSTART;TZID=America/Los_Angeles:20261230T183000
 DTEND;TZID=America/Los_Angeles:20261230T203000
-DTSTAMP:20261031T124306Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17834321@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy
 DESCRIPTION:Greg Proops: New Year's Eve Show\nWednesday\, December 30 | 
  ​Punch Line San Francisco\n\n18+\n\nTickets: https://ticketmaster.evyy.n
  et/c/253185/264167/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.
  com%2Fgreg-proops-live-album-recording-san-francisco-california-12-30-2026
  %2Fevent%2F1C006525DFC04A58\nDetails: https://dothebay.com/events/2026/12/
- 30/greg-proops-live-album-recording-tickets\nSource: DoTheBay\n\nAlso list
- ed on:\n- https://www.ticketmaster.com/greg-proops-live-album-recording-sa
- n-francisco-california-12-30-2026/event/1C006525DFC04A58?utm_source=caldis
- covery&utm_medium=ics&utm_campaign=san-francisco-ca
+ 30/greg-proops-live-album-recording-tickets\nSource: DoTheBay
 GEO:37.795486;-122.4001359
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34383610/1c08b330-0b87-4f52-aa5c-ac124f55d126.png
-LAST-MODIFIED:20261031T124306Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\, 
  94111
 TRANSP:TRANSPARENT
@@ -5423,23 +5356,20 @@ BEGIN:VEVENT
 SUMMARY:Greg Proops: Live Album Recording
 DTSTART;TZID=America/Los_Angeles:20261230T204500
 DTEND;TZID=America/Los_Angeles:20261230T224500
-DTSTAMP:20261031T124306Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17834322@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy
 DESCRIPTION:Greg Proops: New Year's Eve Show\nWednesday\, December 30 | 
  ​Punch Line San Francisco\n\n18+\n\nTickets: https://ticketmaster.evyy.n
  et/c/253185/264167/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.
  com%2Fgreg-proops-live-album-recording-san-francisco-california-12-30-2026
  %2Fevent%2F1C006525DFC54A62\nDetails: https://dothebay.com/events/2026/12/
- 30/greg-proops-live-album-recording-tickets-mmjyyqe\nSource: DoTheBay\n\nA
- lso listed on:\n- https://www.ticketmaster.com/greg-proops-live-album-reco
- rding-san-francisco-california-12-30-2026/event/1C006525DFC04A58?utm_sourc
- e=caldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca
+ 30/greg-proops-live-album-recording-tickets-mmjyyqe\nSource: DoTheBay
 GEO:37.795486;-122.4001359
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34383615/4faa333e-8d42-43d0-971c-c87bf54adbbd.png
-LAST-MODIFIED:20261031T124306Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\, 
  94111
 TRANSP:TRANSPARENT
@@ -5515,22 +5445,20 @@ BEGIN:VEVENT
 SUMMARY:Comedy Countdown
 DTSTART;TZID=America/Los_Angeles:20261231T193000
 DTEND;TZID=America/Los_Angeles:20261231T213000
-DTSTAMP:20261119T204447Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17985540@sf-cal
-SEQUENCE:3
+SEQUENCE:4
 CATEGORIES:Comedy
 DESCRIPTION:Comedy Countdown\nThursday\, December 31 | ​Cobb's Comedy Cl
  ub\n\n18+\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?S
  haredId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fcomedy-countdown-sa
  n-francisco-california-12-31-2026%2Fevent%2F1C00655412469029\nDetails: htt
  ps://dothebay.com/events/2026/12/31/comedy-countdown-tickets\nSource: DoTh
- eBay\n\nAlso listed on:\n- https://www.ticketmaster.com/comedy-countdown-s
- an-francisco-california-12-31-2026/event/1C00655412469029?utm_source=caldi
- scovery&utm_medium=ics&utm_campaign=san-francisco-ca
+ eBay
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35095292/fb818bb2-efdd-4212-aa85-694b37b0a4d5.png
-LAST-MODIFIED:20261119T204447Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -5735,22 +5663,19 @@ BEGIN:VEVENT
 SUMMARY:Jeremiah Watkins
 DTSTART;TZID=America/Los_Angeles:20270101T190000
 DTEND;TZID=America/Los_Angeles:20270101T210000
-DTSTAMP:20261123T130344Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17702213@sf-cal
-SEQUENCE:3
+SEQUENCE:4
 CATEGORIES:Comedy
 DESCRIPTION:Jeremiah Watkins\nFriday\, January 1 | ​Cobb's Comedy Club\n
  \n18+\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?Share
  dId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fjeremiah-watkins-san-fr
  ancisco-california-01-01-2027%2Fevent%2F1C0065044CC3C81B\nDetails: https:/
- /dothebay.com/events/2027/1/1/jeremiah-watkins-tickets\nSource: DoTheBay\n
- \nAlso listed on:\n- https://www.ticketmaster.com/jeremiah-watkins-san-fra
- ncisco-california-01-01-2027/event/1C0065044CC3C81B?utm_source=caldiscover
- y&utm_medium=ics&utm_campaign=san-francisco-ca
+ /dothebay.com/events/2027/1/1/jeremiah-watkins-tickets\nSource: DoTheBay
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/33757608/c2ffd274-4068-45f1-a22b-8e30748d0ac1.png
-LAST-MODIFIED:20261123T130344Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -5999,50 +5924,51 @@ BEGIN:VEVENT
 SUMMARY:Francisco Ramos
 DTSTART;TZID=America/Los_Angeles:20270103T190000
 DTEND;TZID=America/Los_Angeles:20270103T210000
-DTSTAMP:20261124T135243Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17906077@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Comedy
 DESCRIPTION:Francisco Ramos\nSunday\, January 3 | ​Cobb's Comedy Club\n\
  n18+\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?Shared
  Id=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Ffrancisco-ramos-san-fran
  cisco-california-01-03-2027%2Fevent%2F1C00653D1ACDC269\nDetails: https://d
- othebay.com/events/2027/1/3/francisco-ramos-tickets\nSource: DoTheBay\n\nA
- lso listed on:\n- https://www.ticketmaster.com/francisco-ramos-san-francis
- co-california-01-03-2027/event/1C00653D1ACDC269?utm_source=caldiscovery&ut
- m_medium=ics&utm_campaign=san-francisco-ca
+ othebay.com/events/2027/1/3/francisco-ramos-tickets\nSource: DoTheBay
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34724726/2beff7d5-de7c-4acc-a8f1-5c21182e95b4.png
-LAST-MODIFIED:20261124T135243Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/3/francisco-ramos-tickets
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Monday Night Hubba
+SUMMARY:Monday Night Hubba: Dorian's Delights
 DTSTART;TZID=America/Los_Angeles:20270104T200000
 DTEND;TZID=America/Los_Angeles:20270104T220000
-DTSTAMP:20261128T075812Z
+DTSTAMP:20261203T023344Z
 UID:caldiscovery-comedy-11918deba4e8a1eb@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:comedy,dance
-DESCRIPTION:Hubba Hubba Revue presents\nMONDAY NIGHT HUBBA\n\nPerformers T
- BA...\n\nMonday Night Hubba is the perfect way to start your week sexy: wi
- th cocktails\, tease\, comedy and a more intimate experience than Hubba's 
- big monthly extravaganzas! Each Monday night is a fun-filled\, shimmering 
- showcase of local\, national and international burlesque and variety talen
- t -- and a chance to see the most dazzling debuts before they hit it big!\
- n\nBuy tickets: https://www.dnalounge.com/calendar/2027/01-04d.html\n\nWat
- ch and listen:\nHubba Hubba Revue: Promo Reel: https://youtu.be/kCiLZYFLf7
- 8\n\nburlesque.\ndoors @ 8pm\;\nshow @ 9pm - 10:30pm.\n18+ with ID.\n\nGen
- . Adm.: $10 advance\;\n$15 door\;\nReserved Seating: $15 advance\;\n$20 do
- or.\n\nPublished by DNA Lounge\nContains information from CalDiscovery (ca
- ldiscovery.com)\, ODbL 1.0\n\nDetails: https://www.dnalounge.com/calendar/
- 2027/01-04d.html?utm_source=caldiscovery&utm_medium=ics&utm_campaign=san-f
- rancisco-ca\nSource: CalDiscovery
-LAST-MODIFIED:20261128T075812Z
+DESCRIPTION:Hubba Hubba Revue presents\nMONDAY NIGHT HUBBA: DORIAN'S DELIG
+ HTS\n\nFeaturing performances by:\n\nAnya Neez\nKawaii_QT\n'Tali Ho\nAtomi
+ c Blue\nVa Va Vee\nElle ReBelle\nPersy Galore\nMerry Jane\n\nHosted by:\n\
+ nScoby Goo & Dorian Dietrich\n\nMonday Night Hubba welcomes the spectacula
+ r student body of Dorian Dietrich's School of Burlesque!\n\nMonday Night H
+ ubba is the perfect way to start your week sexy: with cocktails\, tease\, 
+ comedy and a more intimate experience than Hubba's big monthly extravaganz
+ as! Each Monday night is a fun-filled\, shimmering showcase of local\, nat
+ ional and international burlesque and variety talent -- and a chance to se
+ e the most dazzling debuts before they hit it big!\n\nBuy tickets: https:/
+ /www.dnalounge.com/calendar/2027/01-04d.html\n\nWatch and listen:\nHubba H
+ ubba Revue: Promo Reel: https://youtu.be/kCiLZYFLf78\n\nburlesque.\ndoors 
+ @ 8pm\;\nshow @ 9pm - 10:30pm.\n18+ with ID.\n\nGen. Adm.: $12 advance\;\n
+ $17 door\;\nReserved Seating: $17 advance\;\n$22 door.\n\nPublished by DNA
+  Lounge\nContains information from CalDiscovery (caldiscovery.com)\, ODbL 
+ 1.0\n\nDetails: https://www.dnalounge.com/calendar/2027/01-04d.html?utm_so
+ urce=caldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca\nSource: Ca
+ lDiscovery
+LAST-MODIFIED:20261203T023344Z
 LOCATION:DNA Lounge\, 375 Eleventh Street\, San Francisco\, CA 94103
 TRANSP:TRANSPARENT
 URL:https://www.dnalounge.com/calendar/2027/01-04d.html?utm_source=caldisc
@@ -6203,22 +6129,19 @@ BEGIN:VEVENT
 SUMMARY:Tom Rhodes
 DTSTART;TZID=America/Los_Angeles:20270106T200000
 DTEND;TZID=America/Los_Angeles:20270106T220000
-DTSTAMP:20261107T174631Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17861700@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy
 DESCRIPTION:Tom Rhodes\nWednesday\, January 6 | ​Punch Line San Francisc
  o\n\n18+\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?Sh
  aredId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Ftom-rhodes-san-franc
  isco-california-01-06-2027%2Fevent%2F1C00652DAB6A9892\nDetails: https://do
- thebay.com/events/2027/1/6/tom-rhodes-tickets\nSource: DoTheBay\n\nAlso li
- sted on:\n- https://www.ticketmaster.com/tom-rhodes-san-francisco-californ
- ia-01-06-2027/event/1C00652DAB6A9892?utm_source=caldiscovery&utm_medium=ic
- s&utm_campaign=san-francisco-ca
+ thebay.com/events/2027/1/6/tom-rhodes-tickets\nSource: DoTheBay
 GEO:37.795486;-122.4001359
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34516580/e07762f9-ecd3-4e23-82e0-054a90e5c96a.png
-LAST-MODIFIED:20261107T174631Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\, 
  94111
 TRANSP:TRANSPARENT
@@ -6720,25 +6643,27 @@ BEGIN:VEVENT
 SUMMARY:Monday Night Hubba
 DTSTART;TZID=America/Los_Angeles:20270111T200000
 DTEND;TZID=America/Los_Angeles:20270111T220000
-DTSTAMP:20261128T075812Z
+DTSTAMP:20261203T023344Z
 UID:caldiscovery-comedy-cbc89b6d62b998a3@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:comedy,dance
-DESCRIPTION:Hubba Hubba Revue presents\nMONDAY NIGHT HUBBA\n\nPerformers T
- BA...\n\nMonday Night Hubba is the perfect way to start your week sexy: wi
- th cocktails\, tease\, comedy and a more intimate experience than Hubba's 
- big monthly extravaganzas! Each Monday night is a fun-filled\, shimmering 
- showcase of local\, national and international burlesque and variety talen
- t -- and a chance to see the most dazzling debuts before they hit it big!\
- n\nBuy tickets: https://www.dnalounge.com/calendar/2027/01-11d.html\n\nWat
- ch and listen:\nHubba Hubba Revue: Promo Reel: https://youtu.be/kCiLZYFLf7
- 8\n\nburlesque.\ndoors @ 8pm\;\nshow @ 9pm - 10:30pm.\n18+ with ID.\n\nGen
- . Adm.: $10 advance\;\n$15 door\;\nReserved Seating: $15 advance\;\n$20 do
- or.\n\nPublished by DNA Lounge\nContains information from CalDiscovery (ca
- ldiscovery.com)\, ODbL 1.0\n\nDetails: https://www.dnalounge.com/calendar/
- 2027/01-11d.html?utm_source=caldiscovery&utm_medium=ics&utm_campaign=san-f
- rancisco-ca\nSource: CalDiscovery
-LAST-MODIFIED:20261128T075812Z
+DESCRIPTION:Hubba Hubba Revue presents\nMONDAY NIGHT HUBBA\n\nFeaturing pe
+ rformances by:\n\nLilith Groseille\nRisa Rococo\nCarolina Firefly\nOpal\nT
+ az Maniak\n\nHosted by:\n\nJuicy D. Light & Red Bettie\n\nMonday Night Hub
+ ba is the perfect way to start your week sexy: with cocktails\, tease\, co
+ medy and a more intimate experience than Hubba's big monthly extravaganzas
+ ! Each Monday night is a fun-filled\, shimmering showcase of local\, natio
+ nal and international burlesque and variety talent -- and a chance to see 
+ the most dazzling debuts before they hit it big!\n\nBuy tickets: https://w
+ ww.dnalounge.com/calendar/2027/01-11d.html\n\nWatch and listen:\nHubba Hub
+ ba Revue: Promo Reel: https://youtu.be/kCiLZYFLf78\n\nburlesque.\ndoors @ 
+ 8pm\;\nshow @ 9pm - 10:30pm.\n18+ with ID.\n\nGen. Adm.: $12 advance\;\n$1
+ 7 door\;\nReserved Seating: $17 advance\;\n$22 door.\n\nPublished by DNA L
+ ounge\nContains information from CalDiscovery (caldiscovery.com)\, ODbL 1.
+ 0\n\nDetails: https://www.dnalounge.com/calendar/2027/01-11d.html?utm_sour
+ ce=caldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca\nSource: CalD
+ iscovery
+LAST-MODIFIED:20261203T023344Z
 LOCATION:DNA Lounge\, 375 Eleventh Street\, San Francisco\, CA 94103
 TRANSP:TRANSPARENT
 URL:https://www.dnalounge.com/calendar/2027/01-11d.html?utm_source=caldisc
@@ -6748,9 +6673,9 @@ BEGIN:VEVENT
 SUMMARY:Jerrod Carmichael On Stage In SAN FRANCISCO
 DTSTART;TZID=America/Los_Angeles:20270112T190000
 DTEND;TZID=America/Los_Angeles:20270112T210000
-DTSTAMP:20261127T014655Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17877346@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy
 DESCRIPTION:Doors open one hour before the show. This show is 18 & over wi
  th valid\, government-issued photo ID. There is a two beverage minimum per
@@ -6768,14 +6693,11 @@ DESCRIPTION:Doors open one hour before the show. This show is 18 & over wi
  aredId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fjerrod-carmichael-on
  -stage-in-san-san-francisco-california-01-12-2027%2Fevent%2F1C006534A09C9A
  2E\nDetails: https://dothebay.com/events/2027/1/12/jerrod-carmichael-on-st
- age-in-san-francisco-tickets\nSource: DoTheBay\n\nAlso listed on:\n- https
- ://www.ticketmaster.com/jerrod-carmichael-on-stage-in-san-san-francisco-ca
- lifornia-01-12-2027/event/1C006534A09C9A2E?utm_source=caldiscovery&utm_med
- ium=ics&utm_campaign=san-francisco-ca
+ age-in-san-francisco-tickets\nSource: DoTheBay
 GEO:37.795486;-122.4001359
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34589092/225ada39-134a-45fa-98d6-268d76c21962.png
-LAST-MODIFIED:20261127T014655Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\, 
  94111
 TRANSP:TRANSPARENT
@@ -6852,9 +6774,9 @@ BEGIN:VEVENT
 SUMMARY:Facial Recognition Comedy
 DTSTART;TZID=America/Los_Angeles:20270114T193000
 DTEND;TZID=America/Los_Angeles:20270114T213000
-DTSTAMP:20261127T014655Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-18079007@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy
 DESCRIPTION:Doors open one hour before the show. This show is 18 & over wi
  th valid\, government-issued photo ID. There is a two beverage minimum per
@@ -6867,14 +6789,11 @@ DESCRIPTION:Doors open one hour before the show. This show is 18 & over wi
  167/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fsf-sketch
  fest-presents-facial-recognition-comedy-san-francisco-california-01-14-202
  7%2Fevent%2F1C00656CA037AEA1\nDetails: https://dothebay.com/events/2027/1/
- 14/facial-recognition-comedy-tickets\nSource: DoTheBay\n\nAlso listed on:\
- n- https://www.ticketmaster.com/sf-sketchfest-presents-facial-recognition-
- comedy-san-francisco-california-01-14-2027/event/1C00656CA037AEA1?utm_sour
- ce=caldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca
+ 14/facial-recognition-comedy-tickets\nSource: DoTheBay
 GEO:37.795486;-122.4001359
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35485243/2dcec6fe-7d99-4a22-8cd9-5940fc0ba036.jpg
-LAST-MODIFIED:20261127T014655Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\, 
  94111
 TRANSP:TRANSPARENT
@@ -6919,9 +6838,9 @@ BEGIN:VEVENT
 SUMMARY:Invite Them Up with Eugene Mirman & Bobby Tisdale
 DTSTART;TZID=America/Los_Angeles:20270115T190000
 DTEND;TZID=America/Los_Angeles:20270115T210000
-DTSTAMP:20261127T014655Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-18078842@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy
 DESCRIPTION:Doors open one hour before show time. This show is 18 & over w
  ith valid\, government-issued photo ID. There is a two beverage minimum pe
@@ -6932,14 +6851,11 @@ DESCRIPTION:Doors open one hour before show time. This show is 18 & over w
  tps%3A%2F%2Fwww.ticketmaster.com%2Fsf-sketchfest-invite-them-up-with-san-f
  rancisco-california-01-15-2027%2Fevent%2F1C00656D419B180E\nDetails: https:
  //dothebay.com/events/2027/1/15/sf-sketchfest-invite-them-up-with-eugene-m
- irman-bobby-tisdale-tickets\nSource: DoTheBay\n\nAlso listed on:\n- https:
- //www.ticketmaster.com/the-sf-sketchfest-dozen-san-francisco-california-01
- -15-2027/event/1C00656CA384B4D5?utm_source=caldiscovery&utm_medium=ics&utm
- _campaign=san-francisco-ca
+ irman-bobby-tisdale-tickets\nSource: DoTheBay
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35593523/6c9ed6db-3083-4870-8a3b-562dced7806e.jpg
-LAST-MODIFIED:20261127T014655Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -6950,9 +6866,9 @@ BEGIN:VEVENT
 SUMMARY:The SF Sketchfest Dozen
 DTSTART;TZID=America/Los_Angeles:20270115T190000
 DTEND;TZID=America/Los_Angeles:20270115T210000
-DTSTAMP:20261127T014655Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-18079008@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy
 DESCRIPTION:With Meredith Casey & Ismael Loutfi. Doors open one hour befor
  e the show. This show is 18 & over with valid\, government-issued photo ID
@@ -6965,14 +6881,11 @@ DESCRIPTION:With Meredith Casey & Ismael Loutfi. Doors open one hour befor
  /c/253185/264167/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.co
  m%2Fthe-sf-sketchfest-dozen-san-francisco-california-01-15-2027%2Fevent%2F
  1C00656CA384B4D5\nDetails: https://dothebay.com/events/2027/1/15/the-sf-sk
- etchfest-dozen-tickets\nSource: DoTheBay\n\nAlso listed on:\n- https://www
- .ticketmaster.com/the-sf-sketchfest-dozen-san-francisco-california-01-15-2
- 027/event/1C00656CA384B4D5?utm_source=caldiscovery&utm_medium=ics&utm_camp
- aign=san-francisco-ca
+ etchfest-dozen-tickets\nSource: DoTheBay
 GEO:37.795486;-122.4001359
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35485249/97bd3cb8-f84c-4332-acba-18b0c2fa2252.png
-LAST-MODIFIED:20261127T014655Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\, 
  94111
 TRANSP:TRANSPARENT
@@ -7051,9 +6964,9 @@ BEGIN:VEVENT
 SUMMARY:The SF Sketchfest Dozen
 DTSTART;TZID=America/Los_Angeles:20270115T213000
 DTEND;TZID=America/Los_Angeles:20270115T233000
-DTSTAMP:20261127T014655Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-18079009@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy
 DESCRIPTION:With Meredith Casey & Ismael Loutfi. Doors open 30 minutes bef
  ore the show. This show is 18 & over with valid\, government-issued photo 
@@ -7067,13 +6980,10 @@ DESCRIPTION:With Meredith Casey & Ismael Loutfi. Doors open 30 minutes bef
  A%2F%2Fwww.ticketmaster.com%2Fthe-sf-sketchfest-dozen-san-francisco-califo
  rnia-01-15-2027%2Fevent%2F1C00656CA389B4DE\nDetails: https://dothebay.com/
  events/2027/1/15/the-sf-sketchfest-dozen-tickets-mm1qraa\nSource: DoTheBay
- \n\nAlso listed on:\n- https://www.ticketmaster.com/the-sf-sketchfest-doze
- n-san-francisco-california-01-15-2027/event/1C00656CA384B4D5?utm_source=ca
- ldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca
 GEO:37.795486;-122.4001359
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35485264/92cdcf90-acde-48f1-a8bd-1b489c09dd3a.png
-LAST-MODIFIED:20261127T014655Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\, 
  94111
 TRANSP:TRANSPARENT
@@ -7108,9 +7018,9 @@ BEGIN:VEVENT
 SUMMARY:Comedian Clash with Jacquis Neal
 DTSTART;TZID=America/Los_Angeles:20270116T160000
 DTEND;TZID=America/Los_Angeles:20270116T180000
-DTSTAMP:20261127T014655Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-18078845@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy
 DESCRIPTION:Doors open one hour before show time. This show is 18 & over w
  ith valid\, government-issued photo ID. There is a two beverage minimum pe
@@ -7121,14 +7031,11 @@ DESCRIPTION:Doors open one hour before show time. This show is 18 & over w
  tps%3A%2F%2Fwww.ticketmaster.com%2Fsf-sketchfest-presents-comedian-clash-w
  ith-san-francisco-california-01-16-2027%2Fevent%2F1C00656D41E6183D\nDetail
  s: https://dothebay.com/events/2027/1/16/comedian-clash-with-jacquis-neal-
- tickets\nSource: DoTheBay\n\nAlso listed on:\n- https://www.ticketmaster.c
- om/sf-sketchfest-presents-personal-appearances-podcast-san-francisco-calif
- ornia-01-16-2027/event/1C00656CA1B6B111?utm_source=caldiscovery&utm_medium
- =ics&utm_campaign=san-francisco-ca
+ tickets\nSource: DoTheBay
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35484409/fa4c2735-e794-41ef-b0d6-889ba3073db8.png
-LAST-MODIFIED:20261127T014655Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -7139,9 +7046,9 @@ BEGIN:VEVENT
 SUMMARY:Personal Appearances Podcast with Todd Barry
 DTSTART;TZID=America/Los_Angeles:20270116T160000
 DTEND;TZID=America/Los_Angeles:20270116T180000
-DTSTAMP:20261127T014655Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-18079010@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy
 DESCRIPTION:Doors open one hour before the show. This show is 18 & over wi
  th valid\, government-issued photo ID. There is a two beverage minimum per
@@ -7155,14 +7062,11 @@ DESCRIPTION:Doors open one hour before the show. This show is 18 & over wi
  hfest-presents-personal-appearances-podcast-san-francisco-california-01-16
  -2027%2Fevent%2F1C00656CA1B6B111\nDetails: https://dothebay.com/events/202
  7/1/16/personal-appearances-podcast-with-todd-barry-tickets\nSource: DoThe
- Bay\n\nAlso listed on:\n- https://www.ticketmaster.com/sf-sketchfest-prese
- nts-personal-appearances-podcast-san-francisco-california-01-16-2027/event
- /1C00656CA1B6B111?utm_source=caldiscovery&utm_medium=ics&utm_campaign=san-
- francisco-ca
+ Bay
 GEO:37.795486;-122.4001359
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35485270/781a5c77-9f7a-414d-856a-c962da433bc0.png
-LAST-MODIFIED:20261127T014655Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\, 
  94111
 TRANSP:TRANSPARENT
@@ -7173,21 +7077,19 @@ BEGIN:VEVENT
 SUMMARY:Tim Dillon
 DTSTART;TZID=America/Los_Angeles:20270116T190000
 DTEND;TZID=America/Los_Angeles:20270116T210000
-DTSTAMP:20261127T014655Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-18018311@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy
 DESCRIPTION:Doors open at 6pm\n\nTickets: https://ticketmaster.evyy.net/c/
  253185/264167/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2
  Ftim-dillon-san-francisco-california-01-16-2027%2Fevent%2F1C00655BE16BCC16
  \nDetails: https://dothebay.com/events/2027/1/16/tim-dillon-tickets\nSourc
- e: DoTheBay\n\nAlso listed on:\n- https://www.ticketmaster.com/tim-dillon-
- san-francisco-california-01-16-2027/event/1C00655BE16BCC16?utm_source=cald
- iscovery&utm_medium=ics&utm_campaign=san-francisco-ca
+ e: DoTheBay
 GEO:37.7911829;-122.412938
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35231492/3508e2d8-6142-40fe-b471-8eceaff8bc4b.png
-LAST-MODIFIED:20261127T014655Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:The Masonic\, 1111 California St.\, San Francisco\, CA\, 94108
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/16/tim-dillon-tickets
@@ -7525,9 +7427,9 @@ BEGIN:VEVENT
 SUMMARY:Monday Night Hubba
 DTSTART;TZID=America/Los_Angeles:20270118T200000
 DTEND;TZID=America/Los_Angeles:20270118T220000
-DTSTAMP:20261128T075812Z
+DTSTAMP:20261203T023344Z
 UID:caldiscovery-comedy-be998e2f6420696e@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:comedy,dance
 DESCRIPTION:Hubba Hubba Revue presents\nMONDAY NIGHT HUBBA\n\nPerformers T
  BA...\n\nMonday Night Hubba is the perfect way to start your week sexy: wi
@@ -7538,12 +7440,12 @@ DESCRIPTION:Hubba Hubba Revue presents\nMONDAY NIGHT HUBBA\n\nPerformers T
  n\nBuy tickets: https://www.dnalounge.com/calendar/2027/01-18d.html\n\nWat
  ch and listen:\nHubba Hubba Revue: Promo Reel: https://youtu.be/kCiLZYFLf7
  8\n\nburlesque.\ndoors @ 8pm\;\nshow @ 9pm - 10:30pm.\n18+ with ID.\n\nGen
- . Adm.: $10 advance\;\n$15 door\;\nReserved Seating: $15 advance\;\n$20 do
+ . Adm.: $12 advance\;\n$17 door\;\nReserved Seating: $17 advance\;\n$22 do
  or.\n\nPublished by DNA Lounge\nContains information from CalDiscovery (ca
  ldiscovery.com)\, ODbL 1.0\n\nDetails: https://www.dnalounge.com/calendar/
  2027/01-18d.html?utm_source=caldiscovery&utm_medium=ics&utm_campaign=san-f
  rancisco-ca\nSource: CalDiscovery
-LAST-MODIFIED:20261128T075812Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:DNA Lounge\, 375 Eleventh Street\, San Francisco\, CA 94103
 TRANSP:TRANSPARENT
 URL:https://www.dnalounge.com/calendar/2027/01-18d.html?utm_source=caldisc
@@ -7553,9 +7455,9 @@ BEGIN:VEVENT
 SUMMARY:Battle of the Magicians
 DTSTART;TZID=America/Los_Angeles:20270119T193000
 DTEND;TZID=America/Los_Angeles:20270119T213000
-DTSTAMP:20261127T014655Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-18078848@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy
 DESCRIPTION:Doors open one hour before show time. This show is 18 & over w
  ith valid\, government-issued photo ID. There is a two beverage minimum pe
@@ -7566,14 +7468,11 @@ DESCRIPTION:Doors open one hour before show time. This show is 18 & over w
  ttps%3A%2F%2Fwww.ticketmaster.com%2Fsf-sketchfest-presents-battle-of-the-s
  an-francisco-california-01-19-2027%2Fevent%2F1C00656D4314191D\nDetails: ht
  tps://dothebay.com/events/2027/1/19/battle-of-the-magicians-tickets\nSourc
- e: DoTheBay\n\nAlso listed on:\n- https://www.ticketmaster.com/sf-sketchfe
- st-presents-desi-comedy-fest-san-francisco-california-01-19-2027/event/1C0
- 0656CB30FDEE9?utm_source=caldiscovery&utm_medium=ics&utm_campaign=san-fran
- cisco-ca
+ e: DoTheBay
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35484428/ccd587b7-1e0e-427f-86f4-436c6c071d46.png
-LAST-MODIFIED:20261127T014655Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -7583,9 +7482,9 @@ BEGIN:VEVENT
 SUMMARY:Desi Comedy Fest
 DTSTART;TZID=America/Los_Angeles:20270119T193000
 DTEND;TZID=America/Los_Angeles:20270119T213000
-DTSTAMP:20261127T014655Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-18079014@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy
 DESCRIPTION:Doors open one hour before the show. This show is 18 & over wi
  th valid\, government-issued photo ID. There is a two beverage minimum per
@@ -7598,14 +7497,11 @@ DESCRIPTION:Doors open one hour before the show. This show is 18 & over wi
  4167/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fsf-sketc
  hfest-presents-desi-comedy-fest-san-francisco-california-01-19-2027%2Feven
  t%2F1C00656CB30FDEE9\nDetails: https://dothebay.com/events/2027/1/19/desi-
- comedy-fest-tickets\nSource: DoTheBay\n\nAlso listed on:\n- https://www.ti
- cketmaster.com/sf-sketchfest-presents-desi-comedy-fest-san-francisco-calif
- ornia-01-19-2027/event/1C00656CB30FDEE9?utm_source=caldiscovery&utm_medium
- =ics&utm_campaign=san-francisco-ca
+ comedy-fest-tickets\nSource: DoTheBay
 GEO:37.795486;-122.4001359
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35485296/e78385ab-a5b9-48c6-af1b-d8bc6a6ff0a5.png
-LAST-MODIFIED:20261127T014655Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\, 
  94111
 TRANSP:TRANSPARENT
@@ -7658,9 +7554,9 @@ BEGIN:VEVENT
 SUMMARY:Dulcé Sloan
 DTSTART;TZID=America/Los_Angeles:20270121T193000
 DTEND;TZID=America/Los_Angeles:20270121T213000
-DTSTAMP:20261127T014655Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-18078849@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy
 DESCRIPTION:Doors open one hour before show time. This show is 18 & over w
  ith valid\, government-issued photo ID. There is a two beverage minimum pe
@@ -7670,14 +7566,11 @@ DESCRIPTION:Doors open one hour before show time. This show is 18 & over w
  s: https://ticketmaster.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u=h
  ttps%3A%2F%2Fwww.ticketmaster.com%2Fsf-sketchfest-presents-dulce-sloan-san
  -francisco-california-01-21-2027%2Fevent%2F1C00656D435B1943\nDetails: http
- s://dothebay.com/events/2027/1/21/dulce-sloan-tickets\nSource: DoTheBay\n\
- nAlso listed on:\n- https://www.ticketmaster.com/sf-sketchfest-presents-am
- y-miller-san-francisco-california-01-21-2027/event/1C00656CB394DFA7?utm_so
- urce=caldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca
+ s://dothebay.com/events/2027/1/21/dulce-sloan-tickets\nSource: DoTheBay
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35484430/c4d6046e-095c-4a91-ae2a-ff380a8de25f.png
-LAST-MODIFIED:20261127T014655Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -7687,9 +7580,9 @@ BEGIN:VEVENT
 SUMMARY:Amy Miller
 DTSTART;TZID=America/Los_Angeles:20270121T193000
 DTEND;TZID=America/Los_Angeles:20270121T213000
-DTSTAMP:20261127T014655Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-18079016@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy
 DESCRIPTION:Doors open one hour before the show. This show is 18 & over wi
  th valid\, government-issued photo ID. There is a two beverage minimum per
@@ -7702,14 +7595,11 @@ DESCRIPTION:Doors open one hour before the show. This show is 18 & over wi
  4167/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fsf-sketc
  hfest-presents-amy-miller-san-francisco-california-01-21-2027%2Fevent%2F1C
  00656CB394DFA7\nDetails: https://dothebay.com/events/2027/1/21/amy-miller-
- tickets\nSource: DoTheBay\n\nAlso listed on:\n- https://www.ticketmaster.c
- om/sf-sketchfest-presents-amy-miller-san-francisco-california-01-21-2027/e
- vent/1C00656CB394DFA7?utm_source=caldiscovery&utm_medium=ics&utm_campaign=
- san-francisco-ca
+ tickets\nSource: DoTheBay
 GEO:37.795486;-122.4001359
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35485311/5da6faf2-ad44-4bee-9a32-9dbac6ed6c21.png
-LAST-MODIFIED:20261127T014655Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\, 
  94111
 TRANSP:TRANSPARENT
@@ -7732,9 +7622,9 @@ BEGIN:VEVENT
 SUMMARY:Jeff Arcuri
 DTSTART;TZID=America/Los_Angeles:20270122T190000
 DTEND;TZID=America/Los_Angeles:20270122T210000
-DTSTAMP:20261127T014655Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17517176@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy
 DESCRIPTION:The Road Trip Tour\nJeff Arcuri\nFriday\, January 22 | ​The 
  Masonic\n\nDoors open at 6pm\nMUST BE 16+\n\nThe Chicago Tribune hails JEF
@@ -7755,14 +7645,11 @@ DESCRIPTION:The Road Trip Tour\nJeff Arcuri\nFriday\, January 22 | ​The
  er.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.tick
  etmaster.com%2Fjeff-arcuri-the-road-trip-tour-san-francisco-california-01-
  22-2027%2Fevent%2F1C0064D1D30745C5\nDetails: https://dothebay.com/events/2
- 027/1/22/jeff-arcuri-the-road-trip-tour-tickets\nSource: DoTheBay\n\nAlso 
- listed on:\n- https://www.ticketmaster.com/jeff-arcuri-the-road-trip-tour-
- san-francisco-california-01-22-2027/event/1C0064D1D30745C5?utm_source=cald
- iscovery&utm_medium=ics&utm_campaign=san-francisco-ca
+ 027/1/22/jeff-arcuri-the-road-trip-tour-tickets\nSource: DoTheBay
 GEO:37.7911829;-122.412938
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/32883447/ee76abbf-cb73-4aaf-a7fd-9361dc0710fa.png
-LAST-MODIFIED:20261127T014655Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:The Masonic\, 1111 California St.\, San Francisco\, CA\, 94108
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/22/jeff-arcuri-the-road-trip-tour-t
@@ -8051,9 +7938,9 @@ BEGIN:VEVENT
 SUMMARY:Jeff Arcuri
 DTSTART;TZID=America/Los_Angeles:20270123T180000
 DTEND;TZID=America/Los_Angeles:20270123T200000
-DTSTAMP:20261127T014655Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17517177@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy
 DESCRIPTION:The Road Trip Tour\nJeff Arcuri\nSaturday\, January 23 | ​Th
  e Masonic\n\nDoors open at 5pm\nMUST BE 16+\n\nThe Chicago Tribune hails J
@@ -8074,17 +7961,11 @@ DESCRIPTION:The Road Trip Tour\nJeff Arcuri\nSaturday\, January 23 | ​Th
  ster.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ti
  cketmaster.com%2Fjeff-arcuri-the-road-trip-tour-san-francisco-california-0
  1-23-2027%2Fevent%2F1C0064D1D30C45CB\nDetails: https://dothebay.com/events
- /2027/1/23/jeff-arcuri-the-road-trip-tour-tickets\nSource: DoTheBay\n\nAls
- o listed on:\n- https://www.ticketmaster.com/jeff-arcuri-the-road-trip-tou
- r-san-francisco-california-01-23-2027/event/1C0064D1D30C45CB?utm_source=ca
- ldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca\n- https://www.tic
- ketmaster.com/jeff-arcuri-the-road-trip-tour-san-francisco-california-01-2
- 3-2027/event/1C0064D1D31045D8?utm_source=caldiscovery&utm_medium=ics&utm_c
- ampaign=san-francisco-ca
+ /2027/1/23/jeff-arcuri-the-road-trip-tour-tickets\nSource: DoTheBay
 GEO:37.7911829;-122.412938
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/32883452/d72c3145-38b4-4fda-bf51-ab4d5201bfd2.png
-LAST-MODIFIED:20261127T014655Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:The Masonic\, 1111 California St.\, San Francisco\, CA\, 94108
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/23/jeff-arcuri-the-road-trip-tour-t
@@ -8151,9 +8032,9 @@ BEGIN:VEVENT
 SUMMARY:Jeff Arcuri
 DTSTART;TZID=America/Los_Angeles:20270123T213000
 DTEND;TZID=America/Los_Angeles:20270123T233000
-DTSTAMP:20261127T014655Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17687367@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy
 DESCRIPTION:The Road Trip Tour\nJeff Arcuri\nSaturday\, January 23 | ​Th
  e Masonic\n\nDoors open at 9pm\nMUST BE 16+\n\nThe Chicago Tribune hails J
@@ -8176,16 +8057,11 @@ DESCRIPTION:The Road Trip Tour\nJeff Arcuri\nSaturday\, January 23 | ​Th
  1-23-2027%2Fevent%2F1C0064D1D31045D8%3F_gl%3D1%2A1cpwq90%2A_ga%2AODgxNzE3O
  DQ2LjE3NzA2ODEzNDE.%2A_ga_C1T806G4DF%2AczE3ODU3ODgzMTkkbzE5JGcxJHQxNzg1Nzg
  4ODAxJGo2MCRsMCRoMA..\nDetails: https://dothebay.com/events/2027/1/23/jeff
- -arcuri-tickets\nSource: DoTheBay\n\nAlso listed on:\n- https://www.ticket
- master.com/jeff-arcuri-the-road-trip-tour-san-francisco-california-01-23-2
- 027/event/1C0064D1D30C45CB?utm_source=caldiscovery&utm_medium=ics&utm_camp
- aign=san-francisco-ca\n- https://www.ticketmaster.com/jeff-arcuri-the-road
- -trip-tour-san-francisco-california-01-23-2027/event/1C0064D1D31045D8?utm_
- source=caldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca
+ -arcuri-tickets\nSource: DoTheBay
 GEO:37.7911829;-122.412938
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/33681696/7700707b-d482-4b01-8366-a2228f0faea9.png
-LAST-MODIFIED:20261127T014655Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:The Masonic\, 1111 California St.\, San Francisco\, CA\, 94108
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/23/jeff-arcuri-tickets
@@ -8305,9 +8181,9 @@ BEGIN:VEVENT
 SUMMARY:Jeff Arcuri
 DTSTART;TZID=America/Los_Angeles:20270124T180000
 DTEND;TZID=America/Los_Angeles:20270124T200000
-DTSTAMP:20261127T014655Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17786163@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy
 DESCRIPTION:The Road Trip Tour\nJeff Arcuri\nSunday\, January 24 | ​The 
  Masonic\n\nDoors open at 9pm\nMUST BE 16+\n\nThe Chicago Tribune hails JEF
@@ -8328,14 +8204,11 @@ DESCRIPTION:The Road Trip Tour\nJeff Arcuri\nSunday\, January 24 | ​The
  yy.net/c/253185/264167/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketmas
  ter.com%2Fjeff-arcuri-the-road-trip-tour-san-francisco-california-01-24-20
  27%2Fevent%2F1C0064D1D31445E5\nDetails: https://dothebay.com/events/2027/1
- /24/jeff-arcuri-the-road-trip-tour-tickets\nSource: DoTheBay\n\nAlso liste
- d on:\n- https://www.ticketmaster.com/jeff-arcuri-the-road-trip-tour-san-f
- rancisco-california-01-24-2027/event/1C0064D1D31445E5?utm_source=caldiscov
- ery&utm_medium=ics&utm_campaign=san-francisco-ca
+ /24/jeff-arcuri-the-road-trip-tour-tickets\nSource: DoTheBay
 GEO:37.7911829;-122.412938
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34157972/0d24ea82-909f-4c48-b7c2-6c7341b0cd31.png
-LAST-MODIFIED:20261127T014655Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:The Masonic\, 1111 California St.\, San Francisco\, CA\, 94108
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/24/jeff-arcuri-the-road-trip-tour-t
@@ -8392,28 +8265,34 @@ TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/24/janeane-garofalo-tickets
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Monday Night Hubba
+SUMMARY:Monday Night Hubba: As You Wish: Princess Bride Burlesque
 DTSTART;TZID=America/Los_Angeles:20270125T200000
 DTEND;TZID=America/Los_Angeles:20270125T220000
-DTSTAMP:20261128T075812Z
+DTSTAMP:20261203T023344Z
 UID:caldiscovery-comedy-63cde3efc943b586@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:comedy,dance
-DESCRIPTION:Hubba Hubba Revue presents\nMONDAY NIGHT HUBBA\n\nPerformers T
- BA...\n\nMonday Night Hubba is the perfect way to start your week sexy: wi
- th cocktails\, tease\, comedy and a more intimate experience than Hubba's 
- big monthly extravaganzas! Each Monday night is a fun-filled\, shimmering 
- showcase of local\, national and international burlesque and variety talen
- t -- and a chance to see the most dazzling debuts before they hit it big!\
- n\nBuy tickets: https://www.dnalounge.com/calendar/2027/01-25d.html\n\nWat
- ch and listen:\nHubba Hubba Revue: Promo Reel: https://youtu.be/kCiLZYFLf7
- 8\n\nburlesque.\ndoors @ 8pm\;\nshow @ 9pm - 10:30pm.\n18+ with ID.\n\nGen
- . Adm.: $10 advance\;\n$15 door\;\nReserved Seating: $15 advance\;\n$20 do
- or.\n\nPublished by DNA Lounge\nContains information from CalDiscovery (ca
- ldiscovery.com)\, ODbL 1.0\n\nDetails: https://www.dnalounge.com/calendar/
- 2027/01-25d.html?utm_source=caldiscovery&utm_medium=ics&utm_campaign=san-f
- rancisco-ca\nSource: CalDiscovery
-LAST-MODIFIED:20261128T075812Z
+DESCRIPTION:Hubba Hubba Revue presents\nMONDAY NIGHT HUBBA: AS YOU WISH: P
+ RINCESS BRIDE BURLESQUE\n\nFeaturing performances by:\n\nJoanna Animal\nDo
+ rian Dietrich\nOscar Velarde\nAfternoon Delight\nHoney Delight\nDame\nCora
+ l T. Gypsy\nBabraham Lincoln\n\nHosted by:\n\nMC Kingfish & Red Bettie\n\n
+ Join us as we depart the Kingdom of Florin\, cross the Fire Swamps\, scale
+  The Cliffs of Insanity\, encounter giants\, swordsmen\, Sicilians\, and R
+ odents of Unusual Size! All in quest for Twue Wuv!\n\nMonday Night Hubba i
+ s the perfect way to start your week sexy: with cocktails\, tease\, comedy
+  and a more intimate experience than Hubba's big monthly extravaganzas! Ea
+ ch Monday night is a fun-filled\, shimmering showcase of local\, national 
+ and international burlesque and variety talent -- and a chance to see the 
+ most dazzling debuts before they hit it big!\n\nBuy tickets: https://www.d
+ nalounge.com/calendar/2027/01-25d.html\n\nWatch and listen:\nHubba Hubba R
+ evue: Promo Reel: https://youtu.be/kCiLZYFLf78\n\nburlesque.\ndoors @ 8pm\
+ ;\nshow @ 9pm - 10:30pm.\n18+ with ID.\n\nGen. Adm.: $12 advance\;\n$17 do
+ or\;\nReserved Seating: $17 advance\;\n$22 door.\n\nPublished by DNA Loung
+ e\nContains information from CalDiscovery (caldiscovery.com)\, ODbL 1.0\n\
+ nDetails: https://www.dnalounge.com/calendar/2027/01-25d.html?utm_source=c
+ aldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca\nSource: CalDisco
+ very
+LAST-MODIFIED:20261203T023344Z
 LOCATION:DNA Lounge\, 375 Eleventh Street\, San Francisco\, CA 94103
 TRANSP:TRANSPARENT
 URL:https://www.dnalounge.com/calendar/2027/01-25d.html?utm_source=caldisc
@@ -8480,9 +8359,9 @@ BEGIN:VEVENT
 SUMMARY:The Bay Area Pun-Off
 DTSTART;TZID=America/Los_Angeles:20270127T193000
 DTEND;TZID=America/Los_Angeles:20270127T213000
-DTSTAMP:20261128T234411Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-18078858@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy
 DESCRIPTION:Doors open one hour before show time. This show is 18 & over w
  ith valid\, government-issued photo ID. There is a two beverage minimum pe
@@ -8494,13 +8373,11 @@ DESCRIPTION:Doors open one hour before show time. This show is 18 & over w
  n-francisco-california-01-27-2027%2Fevent%2F1C00656D460A1A48\nDetails: htt
  ps://dothebay.com/events/2027/1/27/the-bay-area-pun-off-tickets\nSource: D
  oTheBay\n\nAlso listed on:\n- https://sf.funcheap.com/bay-area-pun-sf-sket
- chfest/\n- https://www.ticketmaster.com/sf-sketchfest-presents-paco-romane
- -returns-san-francisco-california-01-27-2027/event/1C00656CB465E113?utm_so
- urce=caldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca
+ chfest/
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35716155/9fa87f88-3897-4720-9f6d-02ce39a3e42e.jpg
-LAST-MODIFIED:20261128T234411Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -8510,9 +8387,9 @@ BEGIN:VEVENT
 SUMMARY:Paco Romane Returns to the Bay
 DTSTART;TZID=America/Los_Angeles:20270127T193000
 DTEND;TZID=America/Los_Angeles:20270127T213000
-DTSTAMP:20261128T234411Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-18079023@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy
 DESCRIPTION:Doors open one hour before the show. This show is 18 & over wi
  th valid\, government-issued photo ID. There is a two beverage minimum per
@@ -8525,15 +8402,11 @@ DESCRIPTION:Doors open one hour before the show. This show is 18 & over wi
  4167/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fsf-sketc
  hfest-presents-paco-romane-returns-san-francisco-california-01-27-2027%2Fe
  vent%2F1C00656CB465E113\nDetails: https://dothebay.com/events/2027/1/27/pa
- co-romane-returns-to-the-bay-tickets\nSource: DoTheBay\n\nAlso listed on:\
- n- https://sf.funcheap.com/bay-area-pun-sf-sketchfest/\n- https://www.tick
- etmaster.com/sf-sketchfest-presents-paco-romane-returns-san-francisco-cali
- fornia-01-27-2027/event/1C00656CB465E113?utm_source=caldiscovery&utm_mediu
- m=ics&utm_campaign=san-francisco-ca
+ co-romane-returns-to-the-bay-tickets\nSource: DoTheBay
 GEO:37.795486;-122.4001359
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35485363/f93a99bb-d8e4-4192-acfd-a8860dac9455.png
-LAST-MODIFIED:20261128T234411Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\, 
  94111
 TRANSP:TRANSPARENT
@@ -9115,6 +8988,137 @@ LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/30/straightiolab-podcast-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Picture This!: "Hey Arnold!" Edition
+DTSTART;TZID=America/Los_Angeles:20270131T130000
+DTEND;TZID=America/Los_Angeles:20270131T150000
+DTSTAMP:20261203T023344Z
+UID:dothebay-18078865@sf-cal
+SEQUENCE:0
+CATEGORIES:Comedy
+DESCRIPTION:Doors open one hour before show time. This show is 18 & over w
+ ith valid\, government-issued photo ID. There is a two beverage minimum pe
+ r person. Cameras and video/audio recording devices are permitted but must
+  be checked in at our complimentary coat check upon arrival. For more info
+ rmation\, visit sfsketchfest.com\n\n18+\nSF Sketchfest Presents:\n\nTicket
+ s: https://ticketmaster.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u=h
+ ttps%3A%2F%2Fwww.ticketmaster.com%2Fsf-sketchfest-presents-picture-this-he
+ y-san-francisco-california-01-31-2027%2Fevent%2F1C00656D45F61A3F\nDetails:
+  https://dothebay.com/events/2027/1/31/picture-this-hey-arnold-edition-tic
+ kets\nSource: DoTheBay
+GEO:37.802989;-122.4143902
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35484545/c775dadd-99c1-44b6-99c3-433392ad47e2.png
+LAST-MODIFIED:20261203T023344Z
+LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
+ 3
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/31/picture-this-hey-arnold-edition-
+ tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Staying Alive with Jon Gabrus and Adam Pally
+DTSTART;TZID=America/Los_Angeles:20270131T160000
+DTEND;TZID=America/Los_Angeles:20270131T180000
+DTSTAMP:20261203T023344Z
+UID:dothebay-18078866@sf-cal
+SEQUENCE:0
+CATEGORIES:Comedy
+DESCRIPTION:Doors open one hour before show time. This show is 18 & over w
+ ith valid\, government-issued photo ID. There is a two beverage minimum pe
+ r person. Cameras and video/audio recording devices are permitted but must
+  be checked in at our complimentary coat check upon arrival. For more info
+ rmation\, visit sfsketchfest.com\n\n18+\nSF Sketchfest Presents:\n\nTicket
+ s: https://ticketmaster.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u=h
+ ttps%3A%2F%2Fwww.ticketmaster.com%2Fsf-sketchfest-presents-staying-alive-w
+ ith-san-francisco-california-01-31-2027%2Fevent%2F1C00656D46321A5B\nDetail
+ s: https://dothebay.com/events/2027/1/31/staying-alive-with-jon-gabrus-and
+ -adam-pally-tickets\nSource: DoTheBay
+GEO:37.802989;-122.4143902
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35484554/a56f7370-f4dc-4e9a-89c6-e640a7faeaa7.png
+LAST-MODIFIED:20261203T023344Z
+LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
+ 3
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/31/staying-alive-with-jon-gabrus-an
+ d-adam-pally-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:S. F. Comedy Showcase
+DTSTART;TZID=America/Los_Angeles:20270131T190000
+DTEND;TZID=America/Los_Angeles:20270131T210000
+DTSTAMP:20261203T023344Z
+UID:dothebay-17936628@sf-cal
+SEQUENCE:0
+CATEGORIES:Comedy
+DESCRIPTION:S. F. Comedy Showcase\nSunday\, January 31 | ​Punch Line San
+  Francisco\n\n18+\n\nTickets: https://ticketmaster.evyy.net/c/253185/26416
+ 7/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fs-f-comedy-
+ showcase-san-francisco-california-01-31-2027%2Fevent%2F1C006545EDD11B2C\nD
+ etails: https://dothebay.com/events/2027/1/31/s-f-comedy-showcase-tickets\
+ nSource: DoTheBay
+GEO:37.795486;-122.4001359
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/34867629/0ec5cfb1-66b1-4890-8904-6bda52b79721.png
+LAST-MODIFIED:20261203T023344Z
+LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\, 
+ 94111
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/31/s-f-comedy-showcase-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Task Mistress: A (Parody) Comedy Panel Show
+DTSTART;TZID=America/Los_Angeles:20270131T190000
+DTEND;TZID=America/Los_Angeles:20270131T210000
+DTSTAMP:20261203T023344Z
+UID:dothebay-18078867@sf-cal
+SEQUENCE:0
+CATEGORIES:Comedy
+DESCRIPTION:Doors open one hour before show time. This show is 18 & over w
+ ith valid\, government-issued photo ID. There is a two beverage minimum pe
+ r person. Cameras and video/audio recording devices are permitted but must
+  be checked in at our complimentary coat check upon arrival. For more info
+ rmation\, visit sfsketchfest.com\n\n18+\nSF Sketchfest Presents:\n\nTicket
+ s: https://ticketmaster.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u=h
+ ttps%3A%2F%2Fwww.ticketmaster.com%2Fsf-sketchfest-presents-task-mistress-a
+ -san-francisco-california-01-31-2027%2Fevent%2F1C00656D416B17D0\nDetails: 
+ https://dothebay.com/events/2027/1/31/task-mistress-a-parody-comedy-panel-
+ show-tickets\nSource: DoTheBay
+GEO:37.802989;-122.4143902
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35484562/7a75752f-9af0-4f4f-8ddb-b1a33725b8f3.png
+LAST-MODIFIED:20261203T023344Z
+LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
+ 3
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/31/task-mistress-a-parody-comedy-pa
+ nel-show-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hello From the Magic Tavern
+DTSTART;TZID=America/Los_Angeles:20270131T190000
+DTEND;TZID=America/Los_Angeles:20270131T210000
+DTSTAMP:20261203T023344Z
+UID:dothebay-18079052@sf-cal
+SEQUENCE:0
+CATEGORIES:Comedy
+DESCRIPTION:SF Sketchfest Presents\nHello From the Magic Tavern\nSunday\, 
+ January 31 | August Hall\n\nAll Ages\nSF Sketchfest Presents\n\nTickets: h
+ ttps://ticketmaster.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u=https
+ %3A%2F%2Fwww.ticketmaster.com%2Fsf-sketchfest-hello-from-the-magic-san-fra
+ ncisco-california-01-31-2027%2Fevent%2F1C00655FDCD8D9BC\nDetails: https://
+ dothebay.com/events/2027/1/31/sf-sketchfest-hello-from-the-magic-tavern-ti
+ ckets\nSource: DoTheBay
+GEO:37.7875878;-122.4096056
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35485523/ce1e6135-865f-4e41-a227-8dbe083456e8.png
+LAST-MODIFIED:20261203T023344Z
+LOCATION:August Hall\, 420 Mason St\, San Francisco\, CA\, 94102
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/31/sf-sketchfest-hello-from-the-mag
+ ic-tavern-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:First Tuesdays Free Comedy Showcase & Happy Hour | The Layover

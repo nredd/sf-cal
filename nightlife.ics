@@ -40,64 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:$1 Margaritas & “Disco Taco Tuesday” at Underdogs (SoMa)
-DTSTART;TZID=America/Los_Angeles:20261124T193000
-DTEND;TZID=America/Los_Angeles:20261124T220000
-DTSTAMP:20261007T210655Z
-UID:funcheap-1641469@sf-cal
-SEQUENCE:0
-CATEGORIES:Club Dj
-DESCRIPTION:$1 Margaritas & “Disco Taco Tuesday” at Underdogs (SoMa)\n
- Underdogs Cantina\nJoin us for a Disco Taco Tuesday at Underdogs Cantina w
- ith $1 MARGARITAS from 7:30pm – 8pm!\n$1 Margs & Disco Taco Tuesday\nEve
- ry Tuesday at 7:30pm\nUnderdogs Cantina\, 128 King St. (Across from ballpa
- rk)\, SF\nFREE (No Cover)\n$1 MARGARITAS from 7:30pm – 8:00pm\n\nMarch 1
- 7th\nMarch 24th\nMarch 31st\n\n25+ TVs // 300+ Capacity // Arcade Games\nH
- APPY HOUR ALL NIGHT LONG!\n\nUnderdogs Cantina\n\nUpcoming $1 Margaritas &
-  “Disco Taco Tuesday” at Underdogs (SoMa) Events\nTue 10/13 $1 Margari
- tas & “Disco Taco Tuesday” at Underdogs (SoMa)Tue 10/20 $1 Margaritas 
- & “Disco Taco Tuesday” at Underdogs (SoMa)Tue 10/27 $1 Margaritas & 
- “Disco Taco Tuesday” at Underdogs (SoMa)Tue 11/3 $1 Margaritas & “Di
- sco Taco Tuesday” at Underdogs (SoMa)Tue 11/10 $1 Margaritas & “Disco 
- Taco Tuesday” at Underdogs (SoMa)Tue 11/17 $1 Margaritas & “Disco Taco
-  Tuesday” at Underdogs (SoMa)Tue 11/24 $1 Margaritas & “Disco Taco Tue
- sday” at Underdogs (SoMa)Tue 12/1 $1 Margaritas & “Disco Taco Tuesday
- ” at Underdogs (SoMa)Disclaimer: Please double check event information w
- ith the event organizer as events can be canceled\, details can change aft
- er they are added to our calendar\, and errors do occur.\n\nFree\n\nTicket
- s: https://www.eventbrite.com/cc/1-margs-disco-taco-tuesday-2704929\nDetai
- ls: https://sf.funcheap.com/1-margaritas-disco-taco-tuesday-at-underdogs-s
- oma-124/\nSource: Funcheap SF
-IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2024/04/1-Marg
- s-Eventbrite-Cover.png
-LAST-MODIFIED:20261007T210655Z
-LOCATION:Underdogs Cantina\, 128 King St.\, San Francisco\, CA
-TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/1-margaritas-disco-taco-tuesday-at-underdogs-s
- oma-124/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:TransLife Drop-In
-DTSTART;TZID=America/Los_Angeles:20261125T130000
-DTEND;TZID=America/Los_Angeles:20261125T150000
-DTSTAMP:20261126T170128Z
-UID:dothebay-17732849@sf-cal
-SEQUENCE:1
-CATEGORIES:LGBTQ
-DESCRIPTION:TransLife empowers and supports group members with whatever th
- ey are going through. We understand that life as a trans woman\, trans man
- \, or gender-fluid individual can be tough. Our group brings a blend of sp
- irituality\, friendship and community to give the support you need and the
-  family you long for. Come join us.\n\nQuestions? Email Translife@sfaf.org
-  or call 415-487-8090.\n\nGroup held at 940 Howard St.\n\nDetails: https:/
- /dothebay.com/events/2026/11/25/translife-drop-in-tickets\nSource: DoTheBa
- y
-LAST-MODIFIED:20261126T170128Z
-LOCATION:San Francisco AIDS Foundation\, San Francisco\, CA\, 94102
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/11/25/translife-drop-in-tickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:$1 Wing Wednesdays at Underdogs Cantina (SoMa)
 DTSTART;TZID=America/Los_Angeles:20261125T163000
 DTEND;TZID=America/Los_Angeles:20261125T220000
@@ -887,9 +829,9 @@ BEGIN:VEVENT
 SUMMARY:Grupo de Asistencia Legal del Programa Latino
 DTSTART;TZID=America/Los_Angeles:20261201T150000
 DTEND;TZID=America/Los_Angeles:20261201T170000
-DTSTAMP:20261006T003107Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17749228@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:LGBTQ
 DESCRIPTION:¿Busca ayuda para resolver cuestiones legales\, como asuntos 
  de inmigración y problemas relacionados con la vivienda y el alquiler?\n\
@@ -904,11 +846,9 @@ DESCRIPTION:¿Busca ayuda para resolver cuestiones legales\, como asuntos
  ring with AIDS Legal Referral Panel and PODER to offer drop-in advice and 
  support for free to our clients and community.\n\nFor more information or 
  to join the group\, contact Eduardo at 415-350-3315 or esiqueiros@sfaf.org
- .\n\nTickets: https://resources.sfaf.org/event/grupo-de-asistencia-legal-d
- el-programa-latino/2026-12-01/\nDetails: https://dothebay.com/events/2026/
- 12/1/grupo-de-asistencia-legal-del-programa-latino-tickets\nSource: DoTheB
- ay
-LAST-MODIFIED:20261006T003107Z
+ .\n\nDetails: https://dothebay.com/events/2026/12/1/grupo-de-asistencia-le
+ gal-del-programa-latino-tickets\nSource: DoTheBay
+LAST-MODIFIED:20261203T023344Z
 LOCATION:San Francisco AIDS Foundation\, San Francisco\, CA\, 94102
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/1/grupo-de-asistencia-legal-del-pr
@@ -918,9 +858,9 @@ BEGIN:VEVENT
 SUMMARY:Grupos de Educación sobre Salud del Programa Latino
 DTSTART;TZID=America/Los_Angeles:20261201T150000
 DTEND;TZID=America/Los_Angeles:20261201T170000
-DTSTAMP:20261006T003107Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17749230@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:LGBTQ
 DESCRIPTION:Únase a nosotros para aprender sobre el VIH\, la prevención\
  , los servicios sociales y mucho más. Este grupo está abierto a todas la
@@ -930,11 +870,10 @@ DESCRIPTION:Únase a nosotros para aprender sobre el VIH\, la prevención\
  ion Groups\n\nJoin us to learn about HIV\, prevention\, social services\, 
  and more. This group is open to all people and will be facilitated in Span
  ish.\n\nFor more information or to join the group\, contact Eduardo at 415
- -350-3315 or esiqueiros@sfaf.org.\n\nTickets: https://resources.sfaf.org/e
- vent/grupos-de-educacion-sobre-salud-del-programa-latino/2026-12-01/\nDeta
- ils: https://dothebay.com/events/2026/12/1/grupos-de-educacion-sobre-salud
- -del-programa-latino-tickets\nSource: DoTheBay
-LAST-MODIFIED:20261006T003107Z
+ -350-3315 or esiqueiros@sfaf.org.\n\nDetails: https://dothebay.com/events/
+ 2026/12/1/grupos-de-educacion-sobre-salud-del-programa-latino-tickets\nSou
+ rce: DoTheBay
+LAST-MODIFIED:20261203T023344Z
 LOCATION:San Francisco AIDS Foundation\, San Francisco\, CA\, 94102
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/1/grupos-de-educacion-sobre-salud-
@@ -1493,6 +1432,23 @@ URL:https://dothebay.com/events/2026/12/4/salsa-lessons-with-ava-rodolfo-f
  riday-december-4-2026-tickets
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:DJ Leydis
+DTSTART;TZID=America/Los_Angeles:20261204T190000
+DTEND;TZID=America/Los_Angeles:20261204T210000
+DTSTAMP:20261203T023344Z
+UID:dothebay-18148307@sf-cal
+SEQUENCE:0
+CATEGORIES:DJ/Parties
+DESCRIPTION:Free\nBarbary Coast\n\nDetails: https://dothebay.com/events/20
+ 26/12/4/dj-leydis-tickets\nSource: DoTheBay
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35787064/65f310c5-00f9-4c02-9886-8f0c5a8aacfe.jpg
+LAST-MODIFIED:20261203T023344Z
+LOCATION:Barbary Coast\, 952 Mission Street \, San Francisco\, CA\, 94103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2026/12/4/dj-leydis-tickets
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Workshop SF First Fridays: Mini- Wreaths & Mistletoe Arrangements
 DTSTART;TZID=America/Los_Angeles:20261204T190000
 DTEND;TZID=America/Los_Angeles:20261204T220000
@@ -1602,6 +1558,30 @@ LOCATION:Madarae SF\, 46 Minna St.\, San Francisco\, CA\, 94105
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/4/the-naughty-list-a-holiday-house
  -party-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bear Trap
+DTSTART;TZID=America/Los_Angeles:20261204T210000
+DTEND;TZID=America/Los_Angeles:20261204T230000
+DTSTAMP:20261203T023344Z
+UID:dothebay-18147349@sf-cal
+SEQUENCE:0
+CATEGORIES:DJ/Parties
+DESCRIPTION:Bear Trap is about bringing friends together over the holidays
+  and having sex with them. ORRR\, you can swing by and trap yourself a new
+  friend and hibernate with them for the winter..... it's up to you. As we 
+ always say... bears know how to have a good time.\n\nDJ Paul Goodyear\n\n9
+ p - 2a\n\nTickets: https://www.lonestarsf.com/new-events-1/2026/12/4/bear-
+ trap\nDetails: https://dothebay.com/events/2026/12/4/bear-trap-tickets\nSo
+ urce: DoTheBay
+GEO:37.77216749999999;-122.4108778
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35781685/e71733e9-7bb1-4c1f-831c-807f240fadb3.jpg
+LAST-MODIFIED:20261203T023344Z
+LOCATION:The Lone Star Saloon\, 1354 Harrison St\, San Francisco\, CA\, 94
+ 103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2026/12/4/bear-trap-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Salsa Night with Live Band: Orquesta N'Rumba - Friday\, December 4
@@ -1934,6 +1914,34 @@ LOCATION:F8 Nightclub & Bar\, 1192 Folsom Street\, San Francisco\, CA\, 94
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/5/blizzard-bitch-a-bad-asstronauts
  -and-glamcocks-fundraiser-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:LOVE Day Party El Niño
+DTSTART;TZID=America/Los_Angeles:20261206T120000
+DTEND;TZID=America/Los_Angeles:20261206T140000
+DTSTAMP:20261203T023344Z
+UID:dothebay-18146085@sf-cal
+SEQUENCE:0
+CATEGORIES:DJ/Parties
+DESCRIPTION:Sunday\, December 6\, 2026 · 12pm to 8pm · SoMa\, San Franci
+ sco · 21+\nTickets from $15 at lovedayparty.com\nL.O.V.E. Day Party retur
+ ns with Edition 002: El Niño\, a party built for people who'd rather danc
+ e in daylight than wait for midnight. House\, techno and everything in bet
+ ween.\nTwo rooms\, one perfect storm:\nTsunami opens at noon. Catch the sw
+ ell and ride every wave.\nThunderstorms opens after dark. Let it pour and 
+ dance in the rain.\nStorm-ready fashion is expected. Food comes from ODETO
+ KYO\, so you can arrive hungry and stay through close.\nThis is a San Fran
+ cisco day-party series from two professional partiers who wanted an aftern
+ oon like this to exist. Edition 002 lands Sunday\, December 6.\n\n21+ / Ti
+ ckets Tier 1 - $15\, Tier 2 - $20\, Tier 3 - $25\, Tier 4 - $30\nLOVE Day 
+ Party Presents:\nListed time is doors\n\nTickets: https://lovedayparty.com
+ /events/el-nino-2026/tickets/\nDetails: https://dothebay.com/events/2026/1
+ 2/6/love-day-party-el-nino-tickets\nSource: DoTheBay
+LAST-MODIFIED:20261203T023344Z
+LOCATION:Secret Location San Francisco\, Lower Haight\, San Francisco\, CA
+ \, 94117
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2026/12/6/love-day-party-el-nino-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Programa de gestión de contingencias en español
@@ -3547,9 +3555,9 @@ BEGIN:VEVENT
 SUMMARY:Dancing Ghosts
 DTSTART;TZID=America/Los_Angeles:20261218T213000
 DTEND;TZID=America/Los_Angeles:20261218T233000
-DTSTAMP:20261122T012347Z
+DTSTAMP:20261203T023344Z
 UID:dothebay-17904892@sf-cal
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:DJ/Parties
 DESCRIPTION:Join Dancing Ghosts\, SF’s Darkwave Danceparty\n\n►The Fro
  ntroom - DJs Sage and Xander\n\n►The Backroom – DARKWAVE to DREAMPOP. 
@@ -3563,13 +3571,11 @@ DESCRIPTION:Join Dancing Ghosts\, SF’s Darkwave Danceparty\n\n►The Fro
  5kp-dk9y5-rttw6-aem46-5hg3c-zm9dt-t8m9y-4jbj8-fya5k-mxwza\nDetails: https:
  //dothebay.com/events/2026/12/18/dancing-ghosts-tickets\nSource: DoTheBay\
  n\nAlso listed on:\n- https://sf.funcheap.com/secret-guest-list-cobbs-free
- -comedy-nights-roast-battle-bay-area-2/\n- https://www.ticketmaster.com/ro
- ast-battle-bay-area-san-francisco-california-12-18-2026/event/1C0065710329
- 8755?utm_source=caldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca
+ -comedy-nights-roast-battle-bay-area-2/
 GEO:37.77541739999999;-122.409985
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34718024/bfd6be78-cb54-41a2-8f7a-e9f85a191061.jpg
-LAST-MODIFIED:20261122T012347Z
+LAST-MODIFIED:20261203T023344Z
 LOCATION:Cat Club\, 1190 Folsom Street\, San Francisco\, CA\, 94103
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/18/dancing-ghosts-tickets
@@ -5010,6 +5016,31 @@ URL:https://dothebay.com/events/2027/1/1/new-year-s-day-sunrise-street-fes
  tival-2027-tickets
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Music For The Masses
+DTSTART;TZID=America/Los_Angeles:20270101T210000
+DTEND;TZID=America/Los_Angeles:20270101T230000
+DTSTAMP:20261203T023344Z
+UID:dothebay-18144163@sf-cal
+SEQUENCE:0
+CATEGORIES:DJ/Parties
+DESCRIPTION:DJ Omar spins all the dark 80s new wave tunes we all love by t
+ he likes of:\n\nDepeche Mode\, New Order\, Joy Division\, The Cure\, Siste
+ rs Of Mercy\, Bowie\, The Smiths\, Nitzer Ebb\, Siouxsie & The Banshees\, 
+ Orchestral Manoeuvers In The Dark\, Duran Duran\, Echo & The Bunnymen\, Fr
+ ont 242 & More.\n\nTickets: https://consumer.pxf.io/APvP5J?u=https%3A%2F%2
+ Fwww.eventbrite.com%2Fe%2Fmusic-for-the-masses-dark-80s-new-wave-nite-sf-t
+ ickets-2004531474601%3Faff%3Doddtdtcreator%26keep_tld%3Dtrue\nDetails: htt
+ ps://dothebay.com/events/2027/1/1/music-for-the-masses-tickets\nSource: Do
+ TheBay
+GEO:37.77541739999999;-122.409985
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35769201/64b7ffec-106d-446b-b250-10351b5b4899.jpg
+LAST-MODIFIED:20261203T023344Z
+LOCATION:Cat Club\, 1190 Folsom Street\, San Francisco\, CA\, 94103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/1/music-for-the-masses-tickets
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Community Coffee Social (Elizabeth Taylor 50-Plus Network)
 DTSTART;TZID=America/Los_Angeles:20270102T100000
 DTEND;TZID=America/Los_Angeles:20270102T120000
@@ -5053,6 +5084,31 @@ LAST-MODIFIED:20261127T014655Z
 LOCATION:Monarch\, 101 Sixth St.\, San Francisco\, CA\, 94103
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/2/reset-2027-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bootie Mashup
+DTSTART;TZID=America/Los_Angeles:20270102T210000
+DTEND;TZID=America/Los_Angeles:20270102T230000
+DTSTAMP:20261203T023344Z
+UID:dothebay-18144162@sf-cal
+SEQUENCE:0
+CATEGORIES:DJ/Parties
+DESCRIPTION:9pm-2am\n\nTWO ROOMS of dancing to fierce diva pop\n\nShowcasi
+ ng the best mashups in the world ever\, Bootie Mashup has been throwing ge
+ nre-fluid dance parties since 2003\, shamelessly combining pop songs both 
+ throwback and current. With creative themes\, mashed-up music tributes\, a
+ nd fun drag shows\, our crew of pop pirates have helped shape nightlife in
+  San Francisco and beyond for over two decades.\n\nTickets: https://consum
+ er.pxf.io/APvP5J?u=https%3A%2F%2Fwww.eventbrite.com%2Fe%2Fslayyy-bells-boo
+ tie-mashup-tickets-2004407414534%3Faff%3Doddtdtcreator\nDetails: https://d
+ othebay.com/events/2027/1/2/bootie-mashup-tickets\nSource: DoTheBay
+GEO:37.77541739999999;-122.409985
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35784899/6ff154aa-8272-4970-b440-d9582cb55969.jpg
+LAST-MODIFIED:20261203T023344Z
+LOCATION:Cat Club\, 1190 Folsom Street\, San Francisco\, CA\, 94103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/2/bootie-mashup-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SF’s Prince vs. Michael Jackson DJ Party (NoPa)
@@ -5333,6 +5389,43 @@ URL:https://sf.funcheap.com/1-wing-wednesdays-at-underdogs-cantina-soma-80
  /
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Play X Land
+DTSTART;TZID=America/Los_Angeles:20270106T210000
+DTEND;TZID=America/Los_Angeles:20270106T230000
+DTSTAMP:20261203T023344Z
+UID:dothebay-18144161@sf-cal
+SEQUENCE:0
+CATEGORIES:DJ/Parties
+DESCRIPTION:Hello Pervy Players!\n\nPlay + Mingle + Dance\n\nClassic to Cu
+ rrent Goth + Industrial + EBM + More!\n\nDon't forget to tip your Gogos\, 
+ Djs & Bartenders as we are a Co-Op Event! A cover of $10 [in all black or 
+ F3tish Attire] - $20 [Street Clothes] helps keep this event in production!
+ \n\nPlayland is an INCLUSIVE space! All bodies\, genders\, abilities\, ide
+ ntities & cultures welcomed and celebrated\, please respect each others pr
+ onouns - we have a zero tolerance for any form of ~phobias/~isms! Nips & B
+ its of ALL genders must be covered at all times.\n\nPhotos: Photos with yo
+ urself and your friends ok with CONSENT in the FRONT ROOM ONLY. No Candid 
+ photos past the ramp.\n\n——\n\n9pm-2am\n\n$10 in Fetishwear / $20 in S
+ treet Clothes\n\n——\n\nTHE CAT CLUB\n\n1190 Folsom\, SF 21+\n\n(wednes
+ days)\n\n(more info)\n\nNO PHOTOS - No photos are allowed to be taken insi
+ de the club during this event. No photos may be taken of patrons at any ti
+ me without consent.\n\nNO TOUCHING WITHOUT CONSENT - This is a general rul
+ e for all events at Cat Club and this event is no exception. DO NOT TOUCH 
+ ANY INDIVIDUAL WITHOUT OBTAINING CONSENT. Consent means an ENTHUSIASTIC YE
+ S.Whatever it is\, the way you tell your story online can make all the dif
+ ference.\n\n$10\n\nTickets: https://www.sfcatclub.com/calendar/sgzbsw3ltzj
+ ngjx-8yj6x-hzsr2-8tx5a-bh2wx-jppm3-d23d2-rg96m-n5tyf-zelb6-hjkwx-2hefm-wkk
+ as\nDetails: https://dothebay.com/events/2027/1/6/play-x-land-tickets\nSou
+ rce: DoTheBay
+GEO:37.77541739999999;-122.409985
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35784909/5faa5aaa-be08-4a17-978a-8165a26e79c6.jpg
+LAST-MODIFIED:20261203T023344Z
+LOCATION:Cat Club\, 1190 Folsom Street\, San Francisco\, CA\, 94103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/6/play-x-land-tickets
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Programa de gestión de contingencias en español
 DTSTART;TZID=America/Los_Angeles:20270107T093000
 DTEND;TZID=America/Los_Angeles:20270107T113000
@@ -5466,6 +5559,34 @@ URL:https://dothebay.com/events/2027/1/8/yoi-toki-sf-a-future-funk-vaporwa
  ve-party-tickets
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Nightshift
+DTSTART;TZID=America/Los_Angeles:20270108T213000
+DTEND;TZID=America/Los_Angeles:20270108T233000
+DTSTAMP:20261203T023344Z
+UID:dothebay-18144160@sf-cal
+SEQUENCE:0
+CATEGORIES:DJ/Parties
+DESCRIPTION:Nightshift brings you two rooms of the best dark alternative m
+ usic including Darkwave\, Goth\, Industrial\, Synth\, Dark 80's\, Electro\
+ , Post-Punk and more. In the front room we bring you the best classic Goth
+  and Industrial favorites from a catalog of music that spans over 30 years
+ . In the back room dance to the latest music from the Darkwave\, Electro\,
+  Synth and Minimalist scenes.\n\nHosted by resident DJs Melting Girl\, Dan
+ iel Skellington\, Owen and Starr Noir.\n\nthere all night!\n\n——\n\n9:
+ 30pm-2am\n\n$10 before 10:30 / $15 after\n\n(more info)\n\n$10\n\nTickets:
+  https://www.sfcatclub.com/calendar/101124-9g9em-jwzb6-4a7cl-z8ktf-bjppb-k
+ balk-zwjpl-tmzdd-9spgt-9zbjl-kf85z-6zs4g-ttll3-g4a7m-rpd2t-h64yr-ylg88-3t6
+ 35-4kt34-nc4bl-2caez\nDetails: https://dothebay.com/events/2027/1/8/nights
+ hift-tickets\nSource: DoTheBay
+GEO:37.77541739999999;-122.409985
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35784914/7b4f1d4d-e9fe-4eac-9e0e-9db6c9a2f74b.jpg
+LAST-MODIFIED:20261203T023344Z
+LOCATION:Cat Club\, 1190 Folsom Street\, San Francisco\, CA\, 94103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/8/nightshift-tickets
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Community Coffee Social (Elizabeth Taylor 50-Plus Network)
 DTSTART;TZID=America/Los_Angeles:20270109T100000
 DTEND;TZID=America/Los_Angeles:20270109T120000
@@ -5485,6 +5606,28 @@ LOCATION:San Francisco AIDS Foundation\, San Francisco\, CA\, 94102
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/9/community-coffee-social-elizabeth
  -taylor-50-plus-network-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Club Gossip
+DTSTART;TZID=America/Los_Angeles:20270109T210000
+DTEND;TZID=America/Los_Angeles:20270109T230000
+DTSTAMP:20261203T023344Z
+UID:dothebay-18144159@sf-cal
+SEQUENCE:0
+CATEGORIES:DJ/Parties
+DESCRIPTION:We love our 80s & new wave music. Music & Video in 2 rooms of 
+ dancing all night\n\nClub Gossip at the Cat CluB\n\nClub Gossip is every s
+ econd Saturday at Cat Club.\n\n1190 Folsom Street SF near 8th.\n\n$10 befo
+ re 10pm\, $15 after.\n\n9pm-2am\, 21+ w/ID.\n\n$10\n\nTickets: https://dur
+ anmoredecember2026.eventbrite.com\nDetails: https://dothebay.com/events/20
+ 27/1/9/club-gossip-tickets\nSource: DoTheBay
+GEO:37.77541739999999;-122.409985
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35784919/63210234-0bda-4c0c-be10-f6e5ff815b81.jpg
+LAST-MODIFIED:20261203T023344Z
+LOCATION:Cat Club\, 1190 Folsom Street\, San Francisco\, CA\, 94103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/9/club-gossip-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Programa de gestión de contingencias en español
@@ -5584,6 +5727,43 @@ URL:https://dothebay.com/events/2027/1/12/grupos-de-educacion-sobre-salud-
  del-programa-latino-tickets
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Play X Land
+DTSTART;TZID=America/Los_Angeles:20270113T210000
+DTEND;TZID=America/Los_Angeles:20270113T230000
+DTSTAMP:20261203T023344Z
+UID:dothebay-18144158@sf-cal
+SEQUENCE:0
+CATEGORIES:DJ/Parties
+DESCRIPTION:Hello Pervy Players!\n\nPlay + Mingle + Dance\n\nClassic to Cu
+ rrent Goth + Industrial + EBM + More!\n\nDon't forget to tip your Gogos\, 
+ Djs & Bartenders as we are a Co-Op Event! A cover of $10 [in all black or 
+ F3tish Attire] - $20 [Street Clothes] helps keep this event in production!
+ \n\nPlayland is an INCLUSIVE space! All bodies\, genders\, abilities\, ide
+ ntities & cultures welcomed and celebrated\, please respect each others pr
+ onouns - we have a zero tolerance for any form of ~phobias/~isms! Nips & B
+ its of ALL genders must be covered at all times.\n\nPhotos: Photos with yo
+ urself and your friends ok with CONSENT in the FRONT ROOM ONLY. No Candid 
+ photos past the ramp.\n\n——\n\n9pm-2am\n\n$10 in Fetishwear / $20 in S
+ treet Clothes\n\n——\n\nTHE CAT CLUB\n\n1190 Folsom\, SF 21+\n\n(wednes
+ days)\n\n(more info)\n\nNO PHOTOS - No photos are allowed to be taken insi
+ de the club during this event. No photos may be taken of patrons at any ti
+ me without consent.\n\nNO TOUCHING WITHOUT CONSENT - This is a general rul
+ e for all events at Cat Club and this event is no exception. DO NOT TOUCH 
+ ANY INDIVIDUAL WITHOUT OBTAINING CONSENT. Consent means an ENTHUSIASTIC YE
+ S.Whatever it is\, the way you tell your story online can make all the dif
+ ference.\n\n$10\n\nTickets: https://www.sfcatclub.com/calendar/sgzbsw3ltzj
+ ngjx-8yj6x-hzsr2-8tx5a-bh2wx-jppm3-d23d2-rg96m-n5tyf-zelb6-hjkwx-2hefm-wkk
+ as-rg8gz\nDetails: https://dothebay.com/events/2027/1/13/play-x-land-ticke
+ ts\nSource: DoTheBay
+GEO:37.77541739999999;-122.409985
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35784924/3a7aafc5-2914-40e2-be2e-8eaee5b07851.jpg
+LAST-MODIFIED:20261203T023344Z
+LOCATION:Cat Club\, 1190 Folsom Street\, San Francisco\, CA\, 94103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/13/play-x-land-tickets
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Crazy Karaoke: SF’s Wild New Thursday Night Party + $3 Shots
 DTSTART;TZID=America/Los_Angeles:20270114T210000
 DTEND;TZID=America/Los_Angeles:20270115T020000
@@ -5626,6 +5806,51 @@ URL:https://sf.funcheap.com/crazy-karaoke-sfs-wild-new-thursday-night-part
  y-3-shots-sf-15/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Dancing Ghosts
+DTSTART;TZID=America/Los_Angeles:20270115T213000
+DTEND;TZID=America/Los_Angeles:20270115T233000
+DTSTAMP:20261203T023344Z
+UID:dothebay-18144157@sf-cal
+SEQUENCE:0
+CATEGORIES:DJ/Parties
+DESCRIPTION:DANCING GHOST\n\n9:30 PM to 2:30 AM\n\nCat Club SF\n\n1190 Fol
+ som @ 8th St.\n\nSan Francisco\n\n$7 before 10 pm\, $10 after\n\n$7\n\nTic
+ kets: https://www.sfcatclub.com/calendar/101824-kmymf-n3ncf-hng6c-8kajz-sd
+ lyw-hyzrf-anel3-rmxjz-gzs8r-42lhh-2rrpa-mnbeh-whrhz-cfcya-cz5kp-dk9y5-rttw
+ 6-aem46-5hg3c-zm9dt-t8m9y-4jbj8-fya5k-mxwza-c89zx\nDetails: https://dotheb
+ ay.com/events/2027/1/15/dancing-ghosts-tickets\nSource: DoTheBay
+GEO:37.77541739999999;-122.409985
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35784936/f8870562-33ac-4925-874f-99d184337b66.jpg
+LAST-MODIFIED:20261203T023344Z
+LOCATION:Cat Club\, 1190 Folsom Street\, San Francisco\, CA\, 94103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/15/dancing-ghosts-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:New Wave City
+DTSTART;TZID=America/Los_Angeles:20270116T210000
+DTEND;TZID=America/Los_Angeles:20270116T230000
+DTSTAMP:20261203T023344Z
+UID:dothebay-18144156@sf-cal
+SEQUENCE:0
+CATEGORIES:DJ/Parties
+DESCRIPTION:Saturday\, 9pm-2am\n\nCat Club\, 1190 Folsom St.\, SF\n\n$8 be
+ fore 10pm/$12 after\n\n21+ only / 2 Dance Rooms / 2 Full Bars\n\n$8\n\nTic
+ kets: https://www.sfcatclub.com/calendar/092124-fj9ap-nxmap-g6yx7-f2z4x-hs
+ b6h-crxth-zsfhk-8c7dx-llgbx-l8ac2-eewge-878h7-97c42-5jyst-5cbt4-2msbm-bzb4
+ 5-7kmgw-967h8-z3z6y-cn58r-zxted-en3fw-awel5-3n6bt-97xgt-ncda2\nDetails: ht
+ tps://dothebay.com/events/2027/1/16/new-wave-city-tickets\nSource: DoTheBa
+ y
+GEO:37.77541739999999;-122.409985
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35784946/08f8c984-f76c-4387-82db-8ccf549b140d.jpg
+LAST-MODIFIED:20261203T023344Z
+LOCATION:Cat Club\, 1190 Folsom Street\, San Francisco\, CA\, 94103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/16/new-wave-city-tickets
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:“Motown On Mondays” DJ Night (Madrone Art Bar)
 DTSTART;TZID=America/Los_Angeles:20270118T190000
 DTEND;TZID=America/Los_Angeles:20270119T020000
@@ -5661,6 +5886,95 @@ LOCATION:Madrone Art Bar\, 500 Divisadero Street\, San Francisco\, CA 9411
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/motown-on-mondays-dj-night-madrone-art-bar-297
  /
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Play X Land
+DTSTART;TZID=America/Los_Angeles:20270120T210000
+DTEND;TZID=America/Los_Angeles:20270120T230000
+DTSTAMP:20261203T023344Z
+UID:dothebay-18144155@sf-cal
+SEQUENCE:0
+CATEGORIES:DJ/Parties
+DESCRIPTION:Hello Pervy Players!\n\nPlay + Mingle + Dance\n\nClassic to Cu
+ rrent Goth + Industrial + EBM + More!\n\nDon't forget to tip your Gogos\, 
+ Djs & Bartenders as we are a Co-Op Event! A cover of $10 [in all black or 
+ F3tish Attire] - $20 [Street Clothes] helps keep this event in production!
+ \n\nPlayland is an INCLUSIVE space! All bodies\, genders\, abilities\, ide
+ ntities & cultures welcomed and celebrated\, please respect each others pr
+ onouns - we have a zero tolerance for any form of ~phobias/~isms! Nips & B
+ its of ALL genders must be covered at all times.\n\nPhotos: Photos with yo
+ urself and your friends ok with CONSENT in the FRONT ROOM ONLY. No Candid 
+ photos past the ramp.\n\n——\n\n9pm-2am\n\n$10 in Fetishwear / $20 in S
+ treet Clothes\n\n——\n\nTHE CAT CLUB\n\n1190 Folsom\, SF 21+\n\n(wednes
+ days)\n\n(more info)\n\nNO PHOTOS - No photos are allowed to be taken insi
+ de the club during this event. No photos may be taken of patrons at any ti
+ me without consent.\n\nNO TOUCHING WITHOUT CONSENT - This is a general rul
+ e for all events at Cat Club and this event is no exception. DO NOT TOUCH 
+ ANY INDIVIDUAL WITHOUT OBTAINING CONSENT. Consent means an ENTHUSIASTIC YE
+ S.Whatever it is\, the way you tell your story online can make all the dif
+ ference.\n\n$10\n\nTickets: https://www.sfcatclub.com/calendar/sgzbsw3ltzj
+ ngjx-8yj6x-hzsr2-8tx5a-bh2wx-jppm3-d23d2-rg96m-n5tyf-zelb6-hjkwx-2hefm-wkk
+ as-rg8gz-trg74\nDetails: https://dothebay.com/events/2027/1/20/play-x-land
+ -tickets\nSource: DoTheBay
+GEO:37.77541739999999;-122.409985
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35784963/9c23305d-dd92-405d-a115-3b2f59898dbe.jpg
+LAST-MODIFIED:20261203T023344Z
+LOCATION:Cat Club\, 1190 Folsom Street\, San Francisco\, CA\, 94103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/20/play-x-land-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Leisure
+DTSTART;TZID=America/Los_Angeles:20270122T210000
+DTEND;TZID=America/Los_Angeles:20270122T230000
+DTSTAMP:20261203T023344Z
+UID:dothebay-18144154@sf-cal
+SEQUENCE:0
+CATEGORIES:DJ/Parties
+DESCRIPTION:Dance to BRITPOP\, POST-PUNK & INDIE anthems from the likes of
+  THE SMITHS\, THE STROKES\, THE CURE\, YEAH YEAH YEAHS\, BLUR\, PULP & ARC
+ TIC MONKEYS PLUS OUR DJ OUIJA BOARD will channel classics from the legenda
+ ry London club The Batcave!\n\nBring on Siouxsie\, Sisters\, Specimen\, Ba
+ uhaus\, Killing Joke\, Simple Minds The Cult\, Soft Cell\, Psychedelic Fur
+ s & many more\n\n9pm-2am - 21+ - $10\n\n$10\n\nTickets: https://www.sfcatc
+ lub.com/calendar/102524-j3x6n-b2r5z-6w9gc-4lrbd-fhj2c-bwfg8-s4gwe-ct3py-lp
+ c9r-yhg8z-2erjn-f9rw7-ncm8k-t878g-hjxr9-jglk9-c2hh9-7n5tf-2tcgm-sgdab-ss9h
+ 4-a4ars-n28ay-zrbh9-d8dae\nDetails: https://dothebay.com/events/2027/1/22/
+ leisure-tickets\nSource: DoTheBay
+GEO:37.77541739999999;-122.409985
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35784968/90afb3f8-2071-489c-bd6a-a831bea4c783.jpg
+LAST-MODIFIED:20261203T023344Z
+LOCATION:Cat Club\, 1190 Folsom Street\, San Francisco\, CA\, 94103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/22/leisure-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Funkytown Sf
+DTSTART;TZID=America/Los_Angeles:20270123T210000
+DTEND;TZID=America/Los_Angeles:20270123T230000
+DTSTAMP:20261203T023344Z
+UID:dothebay-18144153@sf-cal
+SEQUENCE:0
+CATEGORIES:DJ/Parties
+DESCRIPTION:Get Funky every 4th Saturday at Cat Club!\n\n——\n\nCome ge
+ t your groove on with regular Funkytown DJ's MR. WASHINGTON\, PORTER and T
+ REE-FITTY\, plus special guests as they play all the top disco and funk hi
+ ts of the 70s in the backroom\, and all the new wave and pop hits of the 8
+ 0s in the front room.\n\n——\n\n9pm-2am\n\n$15 ($10 until 10pm)\n\n—
+ —\n\nTHE CAT CLUB\n\n1190 Folsom\, SF 21+\n\n(every 4th saturday)\n\n(mo
+ re info)\n\n$15\n\nTickets: https://www.sfcatclub.com/calendar/082424-3rbb
+ r-lj8n5-a8mfr-yxgmp-ft6xy-xgb9m-nswdm-37jra-d9l4s-8w39t-xre65-wjlfm-d7ke3\
+ nDetails: https://dothebay.com/events/2027/1/23/funkytown-sf-tickets\nSour
+ ce: DoTheBay
+GEO:37.77541739999999;-122.409985
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35784973/5536388f-e090-4852-98fd-fd07c7ea0f28.jpg
+LAST-MODIFIED:20261203T023344Z
+LOCATION:Cat Club\, 1190 Folsom Street\, San Francisco\, CA\, 94103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/23/funkytown-sf-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:“Motown On Mondays” DJ Night (Madrone Art Bar)
@@ -5700,6 +6014,43 @@ URL:https://sf.funcheap.com/motown-on-mondays-dj-night-madrone-art-bar-298
  /
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Play X Land
+DTSTART;TZID=America/Los_Angeles:20270127T210000
+DTEND;TZID=America/Los_Angeles:20270127T230000
+DTSTAMP:20261203T023344Z
+UID:dothebay-18144152@sf-cal
+SEQUENCE:0
+CATEGORIES:DJ/Parties
+DESCRIPTION:Hello Pervy Players!\n\nPlay + Mingle + Dance\n\nClassic to Cu
+ rrent Goth + Industrial + EBM + More!\n\nDon't forget to tip your Gogos\, 
+ Djs & Bartenders as we are a Co-Op Event! A cover of $10 [in all black or 
+ F3tish Attire] - $20 [Street Clothes] helps keep this event in production!
+ \n\nPlayland is an INCLUSIVE space! All bodies\, genders\, abilities\, ide
+ ntities & cultures welcomed and celebrated\, please respect each others pr
+ onouns - we have a zero tolerance for any form of ~phobias/~isms! Nips & B
+ its of ALL genders must be covered at all times.\n\nPhotos: Photos with yo
+ urself and your friends ok with CONSENT in the FRONT ROOM ONLY. No Candid 
+ photos past the ramp.\n\n——\n\n9pm-2am\n\n$10 in Fetishwear / $20 in S
+ treet Clothes\n\n——\n\nTHE CAT CLUB\n\n1190 Folsom\, SF 21+\n\n(wednes
+ days)\n\n(more info)\n\nNO PHOTOS - No photos are allowed to be taken insi
+ de the club during this event. No photos may be taken of patrons at any ti
+ me without consent.\n\nNO TOUCHING WITHOUT CONSENT - This is a general rul
+ e for all events at Cat Club and this event is no exception. DO NOT TOUCH 
+ ANY INDIVIDUAL WITHOUT OBTAINING CONSENT. Consent means an ENTHUSIASTIC YE
+ S.Whatever it is\, the way you tell your story online can make all the dif
+ ference.\n\n$10\n\nTickets: https://www.sfcatclub.com/calendar/sgzbsw3ltzj
+ ngjx-8yj6x-hzsr2-8tx5a-bh2wx-jppm3-d23d2-rg96m-n5tyf-zelb6-hjkwx-2hefm-wkk
+ as-rg8gz-trg74-glxmf\nDetails: https://dothebay.com/events/2027/1/27/play-
+ x-land-tickets\nSource: DoTheBay
+GEO:37.77541739999999;-122.409985
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35784983/3bd3ed9c-e8fa-44d8-83c3-baade9473b20.jpg
+LAST-MODIFIED:20261203T023344Z
+LOCATION:Cat Club\, 1190 Folsom Street\, San Francisco\, CA\, 94103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/27/play-x-land-tickets
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Droid9 x Jupiter Events Pres. Ruben Karapetyan
 DTSTART;TZID=America/Los_Angeles:20270130T210000
 DTEND;TZID=America/Los_Angeles:20270130T230000
@@ -5727,5 +6078,29 @@ LOCATION:Public Works Loft\, 161 Erie St\, San Francisco\, CA\, 94103
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/30/droid9-x-jupiter-events-pres-rub
  en-karapetyan-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:A day party w Marques Wyatt (Deep LA) & Zach Walker (Pink Mammoth)
+DTSTART;TZID=America/Los_Angeles:20270131T130000
+DTEND;TZID=America/Los_Angeles:20270131T150000
+DTSTAMP:20261203T023344Z
+UID:dothebay-18117294@sf-cal
+SEQUENCE:0
+CATEGORIES:DJ/Parties
+DESCRIPTION:Safra & B.A.S.S. present: A beautiful day party with talented 
+ Marques Wyatt & Zach Walker at Hotel Via Rooftop on Sunday\, January 31st.
+ \n\n20$\nSafra\n\nTickets: https://consumer.pxf.io/APvP5J?u=https%3A%2F%2F
+ www.eventbrite.com%2Fe%2Fmarques-wyatt-deep-la-zach-walker-at-via-hotel-ti
+ ckets-2005299388452%3Faff%3Ddothebay\nDetails: https://dothebay.com/events
+ /2027/1/31/a-day-party-w-marques-wyatt-deep-la-zach-walker-pink-mammoth-ti
+ ckets\nSource: DoTheBay
+GEO:37.779283;-122.390842
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35654194/421980f4-5917-4dcc-b8bb-86cf87abd0ea.jpg
+LAST-MODIFIED:20261203T023344Z
+LOCATION:Hotel VIA\, 138 King St\, San Francisco\, CA\, 94107
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/31/a-day-party-w-marques-wyatt-deep
+ -la-zach-walker-pink-mammoth-tickets
 END:VEVENT
 END:VCALENDAR
