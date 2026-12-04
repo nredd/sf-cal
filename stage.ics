@@ -40,41 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:16th & Mission Open Mic (w/out a mic)
-DTSTART;TZID=America/Los_Angeles:20261126T210000
-DTEND;TZID=America/Los_Angeles:20261126T235900
-DTSTAMP:20261030T180414Z
-UID:funcheap-1645090@sf-cal
-SEQUENCE:0
-CATEGORIES:Theater Performance
-DESCRIPTION:Submitted by the Event Organizer16th & Mission Open Mic (w/out
-  a mic)\nPhoto: Chalkvisions Nikolas Larson\nTime: 9pm to 12am\, Every Thu
- rsday\nCelebrating 20 years in May 2023 (currently 19 years strong).\nInst
- agram: @16thmission.\nFor 18 years\, this outdoor “open mic-without-a-mi
- c” has welcomed poets\, musicians\, emcees\, comedy\, and everything in 
- between. In the best of San Francisco tradition\, everyone is welcome\, al
- l forms of expression\, in any language.\n\nOn the southwest streetcorner 
- by the BART station\, amidst the pigeons\, under the stars.\nSupport your 
- local streetcorner\, and come scream at the void with us!\n\nUpcoming 16th
-  & Mission Open Mic (w/out a mic) Events\nThu 11/5 16th & Mission Open Mic
-  (w/out a mic)Thu 11/12 16th & Mission Open Mic (w/out a mic)Thu 11/19 16t
- h & Mission Open Mic (w/out a mic)Thu 11/26 16th & Mission Open Mic (w/out
-  a mic)Thu 12/3 16th & Mission Open Mic (w/out a mic)Thu 12/10 16th & Miss
- ion Open Mic (w/out a mic)Thu 12/17 16th & Mission Open Mic (w/out a mic)T
- hu 12/24 16th & Mission Open Mic (w/out a mic)Disclaimer: Please double ch
- eck event information with the event organizer as events can be canceled\,
-  details can change after they are added to our calendar\, and errors do o
- ccur.\n\nFree\n\nTickets: https://www.facebook.com/groups/103422546416088\
- nDetails: https://sf.funcheap.com/16th-mission-open-mic-w-out-a-mic-266/\n
- Source: Funcheap SF
-IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2021/09/392783
- 66_10211001254421372_4450991002458521600_n.jpg
-LAST-MODIFIED:20261030T180414Z
-LOCATION:16th & Mission BART (southwest streetcorner)\, San Francisco
-TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/16th-mission-open-mic-w-out-a-mic-266/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Water For Elephants
 DTSTART;TZID=America/Los_Angeles:20261127T130000
 DTEND;TZID=America/Los_Angeles:20261127T150000
@@ -851,20 +816,19 @@ BEGIN:VEVENT
 SUMMARY:Club Kid
 DTSTART;TZID=America/Los_Angeles:20261203T190000
 DTEND;TZID=America/Los_Angeles:20261203T210000
-DTSTAMP:20261126T170128Z
+DTSTAMP:20261204T145847Z
 UID:dothebay-18071108@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Theatre & Performing Arts
 DESCRIPTION:A hard-partying New York City club promoter sees his whirlwind
   lifestyle upended by the arrival of the 10-year-old son he never knew he 
  had.\n\nThis film can be used with loyalty cards or our 2026 annual Cinema
- SFBay passes\n\nTickets: https://ticketing.uswest.veezi.com/purchase/20406
- ?siteToken=52wkfzmjpwjjfpz3ye7tz8wscg\nDetails: https://dothebay.com/event
- s/2026/12/3/club-kid-tickets\nSource: DoTheBay
+ SFBay passes\n\nDetails: https://dothebay.com/events/2026/12/3/club-kid-ti
+ ckets\nSource: DoTheBay
 GEO:37.7760419;-122.498063
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35452338/14784ffe-fd34-49c5-90bb-e90e12201c51.jpg
-LAST-MODIFIED:20261126T170128Z
+LAST-MODIFIED:20261204T145847Z
 LOCATION:Balboa Theater\, 3630 Balboa St\, San Francisco\, CA\, 94121
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/3/club-kid-tickets
@@ -910,21 +874,20 @@ BEGIN:VEVENT
 SUMMARY:Cyanide Cabaret: A Gothic Cabaret Show
 DTSTART;TZID=America/Los_Angeles:20261203T200000
 DTEND;TZID=America/Los_Angeles:20261203T220000
-DTSTAMP:20261130T135442Z
+DTSTAMP:20261204T145847Z
 UID:dothebay-18135164@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Theatre & Performing Arts
 DESCRIPTION:Cyanide Cabaret — a Gothic cabaret show at Mayes Oyster Hous
  e. $10 entry\, tickets available at the door. 21+. 1233 Polk St\, San Fran
- cisco.\n\n$10 entry\, tickets at the door\, 21+\n\nTickets: https://www.ma
- yessf.com/upcoming-events/2026/12/3/cyanide-cabaret-a-gothic-cabaret-show\
- nDetails: https://dothebay.com/events/2026/12/3/cyanide-cabaret-a-gothic-c
- abaret-show-tickets\nSource: DoTheBay\n\nAlso listed on:\n- https://sf.fun
- cheap.com/cyanide-cabaret-gothic-cabaret-show/
+ cisco.\n\n$10 entry\, tickets at the door\, 21+\n\nDetails: https://dotheb
+ ay.com/events/2026/12/3/cyanide-cabaret-a-gothic-cabaret-show-tickets\nSou
+ rce: DoTheBay\n\nAlso listed on:\n- https://sf.funcheap.com/cyanide-cabare
+ t-gothic-cabaret-show/
 GEO:37.788296;-122.4205566
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35728908/d9f1c711-83dc-4370-9e47-44c0a0a1b664.jpg
-LAST-MODIFIED:20261130T135442Z
+LAST-MODIFIED:20261204T145847Z
 LOCATION:Mayes Oyster House\, 1233 Polk St.\, San Francisco\, CA\, 94109
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/3/cyanide-cabaret-a-gothic-cabaret
@@ -934,9 +897,9 @@ BEGIN:VEVENT
 SUMMARY:The Joy of Astonishment
 DTSTART;TZID=America/Los_Angeles:20261203T201500
 DTEND;TZID=America/Los_Angeles:20261203T221500
-DTSTAMP:20261024T160225Z
+DTSTAMP:20261204T145847Z
 UID:dothebay-17988688@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Theatre & Performing Arts
 DESCRIPTION:Magician and Mentalist Robert Goleman Brings "The Joy of Aston
  ishment" to The Lost Church Theatre in San Francisco on Thursday\, Decembe
@@ -960,13 +923,12 @@ DESCRIPTION:Magician and Mentalist Robert Goleman Brings "The Joy of Aston
   open at\n7:30pm. Tickets at: https://thelostchurch.org/san-francisco/\nLo
  st Church\, 988 Columbus Avenue\, San Francisco\, CA 94133\n(at the corner
   of Chestnut...\n\n$30 All Ages (10+ preferred)\nGoleman Magic\nListed tim
- e is doors\n\nTickets: https://thelostchurch.org/san-francisco/\nDetails: 
- https://dothebay.com/events/2026/12/3/the-joy-of-astonishment-tickets\nSou
- rce: DoTheBay
+ e is doors\n\nDetails: https://dothebay.com/events/2026/12/3/the-joy-of-as
+ tonishment-tickets\nSource: DoTheBay
 GEO:37.76578300000001;-122.418409
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35107223/8921457d-c9af-4842-8508-ed6d98dbf796.jpg
-LAST-MODIFIED:20261024T160225Z
+LAST-MODIFIED:20261204T145847Z
 LOCATION:The Lost Church San Francisco\, 988 Columbus Avenue\, San Francis
  co\, CA\, 94133
 TRANSP:TRANSPARENT
@@ -3401,9 +3363,9 @@ BEGIN:VEVENT
 SUMMARY:A Stab In The Dark\, an improvised murder mystery
 DTSTART;TZID=America/Los_Angeles:20261213T180000
 DTEND;TZID=America/Los_Angeles:20261213T200000
-DTSTAMP:20261127T014655Z
+DTSTAMP:20261204T145847Z
 UID:dothebay-18116628@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Theatre & Performing Arts
 DESCRIPTION:Its the holidays\, everyone is gathered at the manor\, but som
  eone isn't going home alive.\nA Stab in the Dark is a fully improvised mur
@@ -3411,14 +3373,15 @@ DESCRIPTION:Its the holidays\, everyone is gathered at the manor\, but som
  emble builds a complete whodunit in real time: a house full of suspects\, 
  a body\, a tangle of motives\, and a killer. As the show is improvised and
   no one knows what's going to happen and no one is safe. Join us and see i
- f you can solve the murder before we do!\n\n$25\n\nTickets: https://shows.
- secretimprov.com/checkout?performanceId=101&showSlug=stab_in_the_dark\nDet
- ails: https://dothebay.com/events/2026/12/13/a-stab-in-the-dark-an-improvi
- sed-murder-mystery-tickets\nSource: DoTheBay
+ f you can solve the murder before we do!\n\nMore information at redherring
+ simprov.com\n\n$25\n\nTickets: https://shows.secretimprov.com/checkout?per
+ formanceId=101&showSlug=stab_in_the_dark\nDetails: https://dothebay.com/ev
+ ents/2026/12/13/a-stab-in-the-dark-an-improvised-murder-mystery-tickets\nS
+ ource: DoTheBay
 GEO:37.78902490000001;-122.4091439
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35651007/55a28c93-54f6-428c-ab1e-88ba878dc186.jpg
-LAST-MODIFIED:20261127T014655Z
+LAST-MODIFIED:20261204T145847Z
 LOCATION:Shelton Theater\, 533 Sutter St.\, San Francisco\, CA\, 94102
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/13/a-stab-in-the-dark-an-improvise

@@ -4,34 +4,6 @@
  "events": [
   {
    "source": "caldiscovery-comedy",
-   "source_id": "b47d698447b94fe0",
-   "title": "Open Mic Comedy @ 620 Jones",
-   "start": "2026-12-03T19:00:00-08:00",
-   "end": "2026-12-03T20:30:00-08:00",
-   "all_day": false,
-   "bucket": "comedy",
-   "venue": null,
-   "address": "620 Jones, 620 Jones St., San Francisco, CA, 94102, United States",
-   "locality": "San Francisco",
-   "geo": null,
-   "url": "https://620-jones.com/calendar/open-mic-comedy-620-jones-5/?utm_source=caldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca",
-   "ticket_url": null,
-   "price_text": null,
-   "is_free": false,
-   "sold_out": false,
-   "description": "Every other Thursday, 620 Jones opens the mic to comedians testing new material, sharpening their sets and taking a few big swings.\nGrab a cocktail, order some bites and catch a rotating lineup of local comics in an intimate, laid-back setting. Whether you’re stepping up to the mic or just coming for the laughs, everyone is welcome. And who knows, you can try your luck too!",
-   "image_url": null,
-   "categories": [
-    "comedy",
-    "music"
-   ],
-   "notes": [
-    "Published by 620 Jones",
-    "Contains information from CalDiscovery (caldiscovery.com), ODbL 1.0"
-   ]
-  },
-  {
-   "source": "caldiscovery-comedy",
    "source_id": "46c4cd012f9da82b",
    "title": "An Evening with a Mentalist: Jay Alexander's Mind Tricks Live",
    "start": "2026-12-04T18:30:00-08:00",
@@ -192,6 +164,33 @@
    ],
    "notes": [
     "Published by KGO",
+    "Contains information from CalDiscovery (caldiscovery.com), ODbL 1.0"
+   ]
+  },
+  {
+   "source": "caldiscovery-comedy",
+   "source_id": "e0f80c8dbeffeb40",
+   "title": "Fluid Comedy (Oakland, CA)",
+   "start": "2026-12-05T19:00:00-08:00",
+   "end": "2026-12-05T22:00:00-08:00",
+   "all_day": false,
+   "bucket": "comedy",
+   "venue": "Fluid510",
+   "address": "1544 Broadway , Oakland, CA 94612",
+   "locality": "Oakland",
+   "geo": null,
+   "url": "http://www.dougcordell.com/events/2026/6/26/fluid-comedy-oakland-ca?utm_source=caldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca",
+   "ticket_url": null,
+   "price_text": null,
+   "is_free": false,
+   "sold_out": false,
+   "description": null,
+   "image_url": null,
+   "categories": [
+    "comedy"
+   ],
+   "notes": [
+    "Published by dougcordell.com",
     "Contains information from CalDiscovery (caldiscovery.com), ODbL 1.0"
    ]
   },
@@ -1329,68 +1328,6 @@
   },
   {
    "source": "caldiscovery-festival",
-   "source_id": "367366b3b5f1b4b8",
-   "title": "WINTERFEST 2026 | SFBIKE Party at SOMArts, 934 Brannan St",
-   "start": "2026-12-03T17:00:00-08:00",
-   "end": "2026-12-03T21:00:00-08:00",
-   "all_day": false,
-   "bucket": "arts-community",
-   "venue": "SOMArts",
-   "address": "934 Brannan St., San Francisco, CA, United States",
-   "locality": "San Francisco",
-   "geo": null,
-   "url": "https://sfbike.org/event/winterfest-2026-sfbike-party-at-somarts-934-brannan-st/?utm_source=caldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca",
-   "ticket_url": null,
-   "price_text": null,
-   "is_free": false,
-   "sold_out": false,
-   "description": "We’re throwing our 30th annual member party, and we want to celebrate you! Connect with the community that’s at the heart of the San Francisco Bicycle Coalition, plus enjoy prizes, local food vendors, games, art activities, and more.\nReady to reconnect with the amazing bike community that makes our movement so special? Let’s come together and celebrate! Don’t miss out on an incredible evening at SOMArts including:\nComplimentary drink ticket with every ticket purchase.\nArts & crafts.\nSilent auction is back! Bid on art, bikes, and gear.\nComplimentary snacks plus delicious food for purchase.\nNot a member? This is your perfect opportunity to dive into the biking community and join the movement. To renew your membership or become a monthly giver, please go to sfbike.org/join or email us membership@sfbike.org.\nYour ticket price supports putting on this event and our work to create safe streets and make biking an accessible option for all San Franciscans.\nTICKETS HERE!\nSPONSORSHIP OPPORTUNTIES\nWant to sponsor this event? Your cash sponsorship supports safer streets and more livable communities for all San Franciscans. Check out our sponsor benefits and contact development@sfbike.org to request more information and pledge your support!\nFor more details about the event, check out our Winterfest page.",
-   "image_url": null,
-   "categories": [
-    "festival"
-   ],
-   "notes": [
-    "Published by San Francisco Bicycle Coalition",
-    "Contains information from CalDiscovery (caldiscovery.com), ODbL 1.0"
-   ]
-  },
-  {
-   "source": "caldiscovery-festival",
-   "source_id": "c2646c439906a04e",
-   "title": "Downtown First Thursdays",
-   "start": "2026-12-03T17:00:00-08:00",
-   "end": "2026-12-03T22:00:00-08:00",
-   "all_day": false,
-   "bucket": "arts-community",
-   "venue": "Entire Venue",
-   "address": "111 Minna Street, San Francisco, CA, 94105, United States",
-   "locality": "San Francisco",
-   "geo": null,
-   "url": "https://111minnagallery.com/event/downtown-first-thursdays-3/2026-12-03/?utm_source=caldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca",
-   "ticket_url": null,
-   "price_text": null,
-   "is_free": false,
-   "sold_out": false,
-   "description": "Downtown First Thursdays (DFT) is a free monthly street party hosted in Downtown San Francisco taking place on every first Thursday of the month from 5pm to 10pm. Get ready for disco in the streets, DJs, live music, drag, fashion, street performances, and more!\nThe fun takes place on 2nd Street (between Market and Folsom) and along neighboring alleyways on Jessie, Minna, and Natoma Streets. The event will also feature two outdoor bars on Minna and Natoma.\nInterested in being a vendor? We’re looking for food, retail, and more to make the streets come to life with the best of San Francisco.\nVisit www.intothestreetssf.com/vendors to sign up for updates on vending opportunities for this event.",
-   "image_url": null,
-   "categories": [
-    "arts",
-    "community",
-    "dance",
-    "drink",
-    "festival",
-    "food",
-    "free",
-    "market",
-    "music"
-   ],
-   "notes": [
-    "Published by 111 Minna Gallery & Event Space",
-    "Contains information from CalDiscovery (caldiscovery.com), ODbL 1.0"
-   ]
-  },
-  {
-   "source": "caldiscovery-festival",
    "source_id": "93a156ab5dbdcd56",
    "title": "Winterfest 2026",
    "start": "2026-12-04T00:00:00-08:00",
@@ -2193,7 +2130,7 @@
    "price_text": null,
    "is_free": false,
    "sold_out": false,
-   "description": "Category: Art / Photography / Crafts,Community Events / Volunteerism,Festivals / ParadesContact Phone: 510-842-6876Contact Email: ebos@oaklandartmurmur.orgCost: FreeLink: https://www.eastbayopenstudios.comEast Bay Open Studios returns for two free weekends with over 180 artists opening their studios to the public. This free, self-guided event invites you to wander into local studios, galleries, and community hubs in Oakland, Berkeley, and beyond. Come curious — meet the creative minds behind the work, experience art where it's made, and leave inspired.Not sure where to start? Explore our Emerging Artists, Community Hubs, or find your favorite artwork using our Artist Directory!🗓️ Open Studios: Dec 5-6 and 12-13; 11am–5pm daily 📍 Art in your neighborhoods across the East Bay🎫 Get your free ticket: EventbriteHOW TO PARTICIPATE:1. Visit eastbayopenstudios.com2. Browse artist profiles or use the interactive maps (Weekend 1 + Weekend 2)3. Don't know where to start? Check out our Emerging Artists,Community Hubs, and Special Events.4. Choose your route and hit the studios! Open 11am–5pm each day",
+   "description": "East Bay Open Studios returns for two free weekends, bringing together over 200 artists across the East Bay.",
    "image_url": null,
    "categories": [
     "arts",
@@ -3101,116 +3038,6 @@
    "description": "International Day of Persons with Disabilities",
    "image_url": null,
    "categories": [],
-   "notes": []
-  },
-  {
-   "source": "dothebay",
-   "source_id": "16345524",
-   "title": "\"BEST OF THE BAY\" Stand-Up Comedy",
-   "start": "2026-11-26T20:30:00-08:00",
-   "end": null,
-   "all_day": false,
-   "bucket": "comedy",
-   "venue": "The Showdown",
-   "address": "10 6th Street, San Francisco, CA, 94103",
-   "locality": "San Francisco",
-   "geo": [
-    37.7817867,
-    -122.4101166
-   ],
-   "url": "https://dothebay.com/events/weekly/thu/best-of-the-bay-stand-up-comedy-the-showdown-north-beach-sf-tickets",
-   "ticket_url": "https://consumer.pxf.io/APvP5J?u=https%3A%2F%2Fwww.eventbrite.com%2Fe%2Fbest-of-the-bay-stand-up-comedy-the-showdown-north-beach-sf-tickets-1380096248029",
-   "price_text": "Free, 21+",
-   "is_free": true,
-   "sold_out": false,
-   "description": "Follow @SlightlyFunnyComedy for each week's lineups\n\nCome join us for a night of laughter at The Showdown as we showcase the best stand-up comedians in the Bay Area. Get ready for a hilarious evening filled with jokes, stories, and good vibes. Whether you're a comedy connoisseur or just looking for a good time, this event is perfect for anyone who loves to laugh. Don't miss out on this opportunity to see some of the funniest talents in the Bay Area live on stage!",
-   "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/27209927/1fd41f6c-6aba-45b9-aed6-dd7a6c65ff78.jpg",
-   "categories": [
-    "Comedy"
-   ],
-   "notes": [
-    "Slightly Funny Comedy Presents"
-   ]
-  },
-  {
-   "source": "dothebay",
-   "source_id": "18103798",
-   "title": "1984 - Gobble Gobble HEY!",
-   "start": "2026-11-26T21:00:00-08:00",
-   "end": null,
-   "all_day": false,
-   "bucket": "nightlife",
-   "venue": "Cat Club",
-   "address": "1190 Folsom Street, San Francisco, CA, 94103",
-   "locality": "San Francisco",
-   "geo": [
-    37.77541739999999,
-    -122.409985
-   ],
-   "url": "https://dothebay.com/events/2026/11/26/1984-gobble-gobble-hey-tickets",
-   "ticket_url": null,
-   "price_text": "No Cover",
-   "is_free": true,
-   "sold_out": false,
-   "description": "Join the fun and get with the best in New Wave + 80s music at Cat Club\n\nevery Thursday as the legendary party returns!\n\n——\n\nFront Room:\n\n(80s pop, rock, one hit wonders and more)\n\nw/ djs: DAMON (gossip) + SPECIAL GUESTS\n\n——\n\nHosted by Randy Maupin\n\n——\n\n9pm-Afterhours\n\nNo Cover All Night!\n\n——\n\nTHE CAT CLUB\n\n1190 Folsom, SF 21+\n\n(thursdays)\n\n(more info)",
-   "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35611747/fcd53db9-ee4f-4622-9952-32cf3826a9a5.jpg",
-   "categories": [
-    "DJ/Parties"
-   ],
-   "notes": []
-  },
-  {
-   "source": "dothebay",
-   "source_id": "18125288",
-   "title": "Swallow or Gobble — Thanksgiving Night After Party",
-   "start": "2026-11-26T21:00:00-08:00",
-   "end": null,
-   "all_day": false,
-   "bucket": "nightlife",
-   "venue": "Mayes Oyster House",
-   "address": "1233 Polk St., San Francisco, CA, 94109",
-   "locality": "San Francisco",
-   "geo": [
-    37.788296,
-    -122.4205566
-   ],
-   "url": "https://dothebay.com/events/2026/11/26/swallow-or-gobble-thanksgiving-night-after-party-tickets",
-   "ticket_url": null,
-   "price_text": "Free entry, 21+",
-   "is_free": true,
-   "sold_out": false,
-   "description": "Thanksgiving night, after the family dinner — the after party is at Mayes. Hosted by Matty, sounds by Terel. Stuff or get stuffed. Free entry, 21+.",
-   "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35688579/953ab266-d854-4aab-8b4c-4196b5cc9cca.jpg",
-   "categories": [
-    "DJ/Parties"
-   ],
-   "notes": []
-  },
-  {
-   "source": "dothebay",
-   "source_id": "17562617",
-   "title": "P L A Y E R S L A Y O V E R",
-   "start": "2026-11-26T22:00:00-08:00",
-   "end": null,
-   "all_day": false,
-   "bucket": "music",
-   "venue": "Make-Out Room",
-   "address": "3225 22nd St., San Francisco, CA, 94110",
-   "locality": "San Francisco",
-   "geo": [
-    37.7552647,
-    -122.4193588
-   ],
-   "url": "https://dothebay.com/events/2026/11/26/p-l-a-y-e-r-s-l-a-y-o-v-e-r-tickets",
-   "ticket_url": null,
-   "price_text": "FREE",
-   "is_free": true,
-   "sold_out": false,
-   "description": null,
-   "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/33112556/07a9a035-2259-4cb5-87f9-708ce961135b.jpg",
-   "categories": [
-    "Music"
-   ],
    "notes": []
   },
   {
@@ -9269,7 +9096,7 @@
     -122.418493
    ],
    "url": "https://dothebay.com/events/2026/12/3/jeremiah-chiu-tickets",
-   "ticket_url": "https://link.dice.fm/Z0f00203e7e6",
+   "ticket_url": null,
    "price_text": "$23",
    "is_free": false,
    "sold_out": false,
@@ -9293,7 +9120,7 @@
    "locality": "San Francisco",
    "geo": null,
    "url": "https://dothebay.com/events/2026/12/3/programa-de-gestion-de-contingencias-en-espanol-tickets",
-   "ticket_url": "https://resources.sfaf.org/event/programa-de-gestion-de-contingencias-en-espanol/2026-12-03/",
+   "ticket_url": null,
    "price_text": null,
    "is_free": false,
    "sold_out": false,
@@ -9317,7 +9144,7 @@
    "locality": "San Francisco",
    "geo": null,
    "url": "https://dothebay.com/events/2026/12/3/pete-mcbride-meet-greet-signing-tickets",
-   "ticket_url": "https://bookpassage.com/event/pete-mcbride-meet-greet-signing",
+   "ticket_url": null,
    "price_text": null,
    "is_free": true,
    "sold_out": false,
@@ -9343,7 +9170,7 @@
    "locality": "San Francisco",
    "geo": null,
    "url": "https://dothebay.com/events/2026/12/3/el-grupo-de-apoyo-latino-tickets",
-   "ticket_url": "https://resources.sfaf.org/event/el-grupo-de-apoyo-latino/2026-12-03/",
+   "ticket_url": null,
    "price_text": null,
    "is_free": false,
    "sold_out": false,
@@ -9370,7 +9197,7 @@
     -122.419185
    ],
    "url": "https://dothebay.com/events/2026/12/3/behemoth-tickets",
-   "ticket_url": "https://drafthouse.com/sf/show/behemoth?cinemaId=0802&sessionId=23755",
+   "ticket_url": null,
    "price_text": null,
    "is_free": false,
    "sold_out": false,
@@ -9424,7 +9251,7 @@
     -121.959476
    ],
    "url": "https://dothebay.com/events/2026/12/3/k-pop-night-at-the-ice-rink-at-city-center-bishop-ranch-tickets",
-   "ticket_url": "https://bishopranch.ticketspice.com/city-center-ice-rink-2026 ",
+   "ticket_url": null,
    "price_text": "$25.55",
    "is_free": false,
    "sold_out": false,
@@ -9453,7 +9280,7 @@
     -122.4013887
    ],
    "url": "https://dothebay.com/events/2026/12/3/downtown-first-thursdays-tickets",
-   "ticket_url": "https://consumer.pxf.io/APvP5J?u=https%3A%2F%2Fwww.eventbrite.com%2Fe%2Fdowntown-first-thursdays-dec-3-2026-tickets-1980043255679%3Faff%3Ddothebay",
+   "ticket_url": null,
    "price_text": "Free w/ RSVP, All ages",
    "is_free": true,
    "sold_out": false,
@@ -9482,7 +9309,7 @@
     -122.4093401
    ],
    "url": "https://dothebay.com/events/2026/12/3/annual-tree-lighting-ceremony-at-pier-39-tickets",
-   "ticket_url": "https://www.pier39.com/treelighting",
+   "ticket_url": null,
    "price_text": "Free, All ages",
    "is_free": true,
    "sold_out": false,
@@ -9508,7 +9335,7 @@
    "locality": "San Francisco",
    "geo": null,
    "url": "https://dothebay.com/events/2026/12/3/outliers-exhibition-original-art-unexpected-gifts-under-100-sf-art-walk-tickets",
-   "ticket_url": "https://consumer.pxf.io/APvP5J?u=https%3A%2F%2Fwww.eventbrite.com%2Fe%2Foutliers-exhibition-original-art-unexpected-gifts-under-100-tickets-2005212618922%3Faff%3Doddtdtcreator",
+   "ticket_url": null,
    "price_text": null,
    "is_free": true,
    "sold_out": false,
@@ -9561,7 +9388,7 @@
     -122.397348
    ],
    "url": "https://dothebay.com/events/2026/12/3/after-dark-rule-breakers-tickets",
-   "ticket_url": "https://www.exploratorium.edu/visit/calendar/after-dark-rule-breakers",
+   "ticket_url": null,
    "price_text": "18+",
    "is_free": false,
    "sold_out": false,
@@ -9588,7 +9415,7 @@
     -122.409738
    ],
    "url": "https://dothebay.com/events/2026/12/3/mahjong-mocktails-tickets",
-   "ticket_url": "https://www.kqed.org/event/7000/mahjong-mocktails",
+   "ticket_url": null,
    "price_text": null,
    "is_free": false,
    "sold_out": false,
@@ -9615,7 +9442,7 @@
     -122.4660947
    ],
    "url": "https://dothebay.com/events/2026/12/3/nightlife-naughty-or-nice-tickets",
-   "ticket_url": "https://www.calacademy.org/nightlife/nightlife-naughty-or-nice",
+   "ticket_url": null,
    "price_text": "$26, 21+",
    "is_free": false,
    "sold_out": false,
@@ -9642,7 +9469,7 @@
     -122.504498
    ],
    "url": "https://dothebay.com/events/2026/12/3/holiday-ornament-painting-with-artist-suzy-kopf-tickets",
-   "ticket_url": "https://consumer.pxf.io/APvP5J?u=https%3A%2F%2Fwww.eventbrite.com%2Fe%2Fholiday-ornament-painting-with-artist-suzy-kopf-tickets-2003799918497%3Futm_experiment%3Dtest_share_listing%26aff%3Debdsshios%23location",
+   "ticket_url": null,
    "price_text": "$98 adults, $50 children",
    "is_free": false,
    "sold_out": false,
@@ -9671,7 +9498,7 @@
     -122.030816
    ],
    "url": "https://dothebay.com/events/2026/12/3/wild-foraged-wreath-making-workshop-tickets",
-   "ticket_url": "https://my.montalvoarts.org/3275/3278",
+   "ticket_url": null,
    "price_text": null,
    "is_free": false,
    "sold_out": false,
@@ -9698,7 +9525,7 @@
     -122.4664619
    ],
    "url": "https://dothebay.com/events/2026/12/3/tiles-tonics-a-mahjong-soiree-tickets",
-   "ticket_url": "https://www.tixr.com/groups/kqed/events/tiles-tonics-a-mahjong-soir-e-205950",
+   "ticket_url": null,
    "price_text": "$30.10-$56.70",
    "is_free": false,
    "sold_out": false,
@@ -9725,7 +9552,7 @@
     -122.4224081
    ],
    "url": "https://dothebay.com/events/2026/12/3/theater-closed-december-3-tickets",
-   "ticket_url": "https://roxie.com/",
+   "ticket_url": null,
    "price_text": null,
    "is_free": false,
    "sold_out": false,
@@ -9752,7 +9579,7 @@
     -122.5226424
    ],
    "url": "https://dothebay.com/events/2026/12/3/bts-studio-visit-emma-fineman-the-genesis-project-tickets",
-   "ticket_url": "https://partiful.com/e/FycarKoXChvXPKEt0EVZ",
+   "ticket_url": null,
    "price_text": "Free",
    "is_free": true,
    "sold_out": false,
@@ -9781,7 +9608,7 @@
     -122.4193588
    ],
    "url": "https://dothebay.com/events/2026/12/3/dj-foodcourt-tickets",
-   "ticket_url": "http://makeoutroom.com",
+   "ticket_url": null,
    "price_text": "$20",
    "is_free": true,
    "sold_out": false,
@@ -9808,7 +9635,7 @@
     -121.739386
    ],
    "url": "https://dothebay.com/events/2026/12/3/holiday-breads-of-the-world-workshop-at-del-cielo-livermore-tickets",
-   "ticket_url": "https://www.grainbakers.com/event-details-registration/holiday-breads-of-the-world-workshop-at-del-cielo-livermore?utm_source=dothebay&utm_medium=event_listing&utm_campaign=holiday-breads-del-cielo-dec3",
+   "ticket_url": null,
    "price_text": "Tickets on grainbakers.com. Ages 14 and up.",
    "is_free": false,
    "sold_out": false,
@@ -9835,7 +9662,7 @@
     -122.407523
    ],
    "url": "https://dothebay.com/events/2026/12/3/drag-on-ice-at-the-safeway-holiday-ice-rink-in-union-square-tickets",
-   "ticket_url": "https://unionsquareicerink.com/san-francisco-events/",
+   "ticket_url": null,
    "price_text": "$35",
    "is_free": false,
    "sold_out": false,
@@ -9864,7 +9691,7 @@
     -122.513699
    ],
    "url": "https://dothebay.com/events/2026/12/3/the-pygmalion-effect-eifman-ballet-of-st-petersburg-tickets",
-   "ticket_url": "https://prod1.agileticketing.net/websales/pages/info.aspx?evtinfo=588235~93654fc6-c14e-40a7-812a-d5d2baa619e8&",
+   "ticket_url": null,
    "price_text": null,
    "is_free": false,
    "sold_out": false,
@@ -9891,7 +9718,7 @@
     -122.4347365
    ],
    "url": "https://dothebay.com/events/2026/12/3/sandra-bernhard-tickets",
-   "ticket_url": "https://ticketmaster.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fsandra-bernhard-caught-off-guard-san-francisco-california-12-03-2026%2Fevent%2F1C00649BEC2C3458%3Fcamefrom%3DCFC_ANOTHERPLANET_web%26brand%3Danotherplanet",
+   "ticket_url": null,
    "price_text": "all ages",
    "is_free": false,
    "sold_out": false,
@@ -9921,7 +9748,7 @@
     -122.2695537
    ],
    "url": "https://dothebay.com/events/2026/12/3/2026-the-moth-storyslam-tickets",
-   "ticket_url": "https://secure.thefreight.org/15616/16008-the-moth-261203",
+   "ticket_url": null,
    "price_text": null,
    "is_free": false,
    "sold_out": false,
@@ -9948,7 +9775,7 @@
     -122.2804067
    ],
    "url": "https://dothebay.com/events/2026/12/3/winemaker-dinner-with-cakebread-cellars",
-   "ticket_url": "https://www.ciagroverestaurant.com/winemaker-dinner-series/",
+   "ticket_url": null,
    "price_text": "21+",
    "is_free": false,
    "sold_out": false,
@@ -9977,7 +9804,7 @@
     -122.498063
    ],
    "url": "https://dothebay.com/events/2026/12/3/club-kid-tickets",
-   "ticket_url": "https://ticketing.uswest.veezi.com/purchase/20406?siteToken=52wkfzmjpwjjfpz3ye7tz8wscg",
+   "ticket_url": null,
    "price_text": null,
    "is_free": false,
    "sold_out": false,
@@ -10004,7 +9831,7 @@
     -122.4034061
    ],
    "url": "https://dothebay.com/events/2026/12/3/bachata-party-with-jas-latin-dance-thursday-december-3-2026-tickets",
-   "ticket_url": "https://www.cigarbarandgrill.com/index.php/entertainment",
+   "ticket_url": null,
    "price_text": "$8 advance; $10 walk-in",
    "is_free": false,
    "sold_out": false,
@@ -10033,7 +9860,7 @@
     -122.423278
    ],
    "url": "https://dothebay.com/events/2026/12/3/cool-heat-sunder-and-mint-tickets",
-   "ticket_url": "https://link.dice.fm/z1d8b6d2603d?pid=717f1d8a",
+   "ticket_url": null,
    "price_text": "Free, 21+",
    "is_free": true,
    "sold_out": false,
@@ -10062,7 +9889,7 @@
     -122.7492173
    ],
    "url": "https://dothebay.com/events/2026/12/3/a-celtic-christmas-by-a-taste-of-ireland-tickets",
-   "ticket_url": "https://lutherburbankcenter.org/event/a-celtic-christmas26/",
+   "ticket_url": null,
    "price_text": null,
    "is_free": false,
    "sold_out": false,
@@ -10088,7 +9915,7 @@
    "locality": "Santa Rosa",
    "geo": null,
    "url": "https://dothebay.com/events/2026/12/3/leo-moon-of-blitzen-trapper-lowline-and-katie-phillips-sr-tickets",
-   "ticket_url": "https://thelostchurch.my.salesforce-sites.com/ticket/#/instances/a0FUh00000ELc2DMAT",
+   "ticket_url": null,
    "price_text": "$$15",
    "is_free": false,
    "sold_out": false,
@@ -10115,7 +9942,7 @@
     -122.4143902
    ],
    "url": "https://dothebay.com/events/2026/12/3/cobb-s-comedy-showcase-1796075813",
-   "ticket_url": "https://www.cobbscomedy.com/shows/calendar/2026-12",
+   "ticket_url": null,
    "price_text": "18+",
    "is_free": false,
    "sold_out": false,
@@ -10171,7 +9998,7 @@
     -121.8883856
    ],
    "url": "https://dothebay.com/events/2026/12/3/jaime-birdman-acosta-tickets",
-   "ticket_url": "https://ticketmaster.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fjaime-birdman-acosta-san-jose-improv-tickets%2F14847803%3FREFERRAL_ID%3Dtmfeedbuyat234705%26wt.mc_id%3Daff_BUYAT_234705%26camefrom%3DCFC_BUYAT_234705",
+   "ticket_url": null,
    "price_text": "$31.14 - $83.16, 21+",
    "is_free": false,
    "sold_out": false,
@@ -10198,7 +10025,7 @@
     -122.412938
    ],
    "url": "https://dothebay.com/events/2026/12/3/fetty-wap-nostalgia-tour-tickets",
-   "ticket_url": "https://ticketmaster.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Ffetty-wap-nostalgia-tour-san-francisco-california-12-03-2026%2Fevent%2F1C0064A8D0E3E51E",
+   "ticket_url": null,
    "price_text": "$189.40-$413",
    "is_free": false,
    "sold_out": false,
@@ -10227,7 +10054,7 @@
     -122.4376556
    ],
    "url": "https://dothebay.com/events/2026/12/3/meek-tickets",
-   "ticket_url": "https://ticketmaster.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fmeek-the-independent-tickets%2F14941923%3FREFERRAL_ID%3Dtmfeedbuyat234705%26wt.mc_id%3Daff_BUYAT_234705%26camefrom%3DCFC_BUYAT_234705",
+   "ticket_url": null,
    "price_text": null,
    "is_free": false,
    "sold_out": false,
@@ -10256,7 +10083,7 @@
     -122.4001359
    ],
    "url": "https://dothebay.com/events/2026/12/3/greg-fitzsimmons-tickets",
-   "ticket_url": "https://ticketmaster.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fgreg-fitzsimmons-san-francisco-california-12-03-2026%2Fevent%2F1C006503E154993C",
+   "ticket_url": null,
    "price_text": "18+",
    "is_free": false,
    "sold_out": false,
@@ -10283,7 +10110,7 @@
     -122.2875431
    ],
    "url": "https://dothebay.com/events/2026/12/3/hannibal-buress-tickets",
-   "ticket_url": "https://ticketmaster.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fhannibal-buress-napa-california-12-03-2026%2Fevent%2F1C0064D8D43161D1",
+   "ticket_url": null,
    "price_text": null,
    "is_free": false,
    "sold_out": false,
@@ -10310,7 +10137,7 @@
     -122.4215079
    ],
    "url": "https://dothebay.com/events/2026/12/3/roa-tickets",
-   "ticket_url": "https://www.theregencyballroom.com/events/detail/?event_id=1573659",
+   "ticket_url": null,
    "price_text": "All Ages",
    "is_free": false,
    "sold_out": false,
@@ -10339,7 +10166,7 @@
     -122.243782
    ],
    "url": "https://dothebay.com/events/2026/12/3/comedy-workout-tickets",
-   "ticket_url": "https://consumer.pxf.io/APvP5J?u=https%3A%2F%2Fwww.eventbrite.com%2Fe%2Fthursday-comedy-workout-thu-dec-3-2026-tickets-2004210037173",
+   "ticket_url": null,
    "price_text": "$25",
    "is_free": false,
    "sold_out": false,
@@ -10393,7 +10220,7 @@
     -122.4205566
    ],
    "url": "https://dothebay.com/events/2026/12/3/cyanide-cabaret-a-gothic-cabaret-show-tickets",
-   "ticket_url": "https://www.mayessf.com/upcoming-events/2026/12/3/cyanide-cabaret-a-gothic-cabaret-show",
+   "ticket_url": null,
    "price_text": "$10 entry, tickets at the door, 21+",
    "is_free": false,
    "sold_out": false,
@@ -10420,7 +10247,7 @@
     -122.418409
    ],
    "url": "https://dothebay.com/events/2026/12/3/the-joy-of-astonishment-tickets",
-   "ticket_url": "https://thelostchurch.org/san-francisco/",
+   "ticket_url": null,
    "price_text": "$30 All Ages (10+ preferred)",
    "is_free": false,
    "sold_out": false,
@@ -10450,7 +10277,7 @@
     -122.4204681
    ],
    "url": "https://dothebay.com/events/2026/12/3/emancipator-tickets",
-   "ticket_url": "https://wl.eventim.us/event/emancipator/700476?afflky=POPSCENEPresents",
+   "ticket_url": null,
    "price_text": "$30-$40, All Ages",
    "is_free": false,
    "sold_out": false,
@@ -10477,7 +10304,7 @@
     -122.409985
    ],
    "url": "https://dothebay.com/events/2026/12/3/1984-cat-club-present-1st-thursdays-tickets",
-   "ticket_url": "https://www.sfcatclub.com/calendar/https/wwwfacebookcom/p/club-gossip-100063841080468",
+   "ticket_url": null,
    "price_text": "No Cover",
    "is_free": true,
    "sold_out": false,
@@ -10504,7 +10331,7 @@
     -122.4194268
    ],
    "url": "https://dothebay.com/events/2026/12/3/local-500-public-works-present-function-500-w-pulse-finder-tickets",
-   "ticket_url": "https://tixr.com/af/dostuff/215299",
+   "ticket_url": null,
    "price_text": "$5-$10, 21+",
    "is_free": false,
    "sold_out": false,
@@ -10562,7 +10389,7 @@
     -122.4193588
    ],
    "url": "https://dothebay.com/events/2026/12/3/dj-earth-angel-and-friends-tickets",
-   "ticket_url": "http://makeoutroom.com",
+   "ticket_url": null,
    "price_text": "FREE",
    "is_free": true,
    "sold_out": false,
@@ -14835,6 +14662,30 @@
    "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35739300/98fc1add-99c8-41bd-9734-f82dbc967719.jpg",
    "categories": [
     "Comedy"
+   ],
+   "notes": []
+  },
+  {
+   "source": "dothebay",
+   "source_id": "18156635",
+   "title": "One Year of MONO",
+   "start": "2026-12-05T21:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "bucket": "nightlife",
+   "venue": "Bella SF",
+   "address": "316 11th St, San Francisco, CA 94103, San Francisco , CA, 94103",
+   "locality": "San Francisco",
+   "geo": null,
+   "url": "https://dothebay.com/events/2026/12/5/one-year-of-mono-tickets",
+   "ticket_url": "https://partiful.com/e/HwPZxkSSbH2n2hDdJQAS?c=M8moIO1x",
+   "price_text": "Free",
+   "is_free": false,
+   "sold_out": false,
+   "description": null,
+   "image_url": null,
+   "categories": [
+    "DJ/Parties"
    ],
    "notes": []
   },
@@ -24564,7 +24415,7 @@
    "price_text": "$25",
    "is_free": false,
    "sold_out": false,
-   "description": "Its the holidays, everyone is gathered at the manor, but someone isn't going home alive.\nA Stab in the Dark is a fully improvised murder mystery. From a few audience suggestions, The Red Herrings Improv Ensemble builds a complete whodunit in real time: a house full of suspects, a body, a tangle of motives, and a killer. As the show is improvised and no one knows what's going to happen and no one is safe. Join us and see if you can solve the murder before we do!",
+   "description": "Its the holidays, everyone is gathered at the manor, but someone isn't going home alive.\nA Stab in the Dark is a fully improvised murder mystery. From a few audience suggestions, The Red Herrings Improv Ensemble builds a complete whodunit in real time: a house full of suspects, a body, a tangle of motives, and a killer. As the show is improvised and no one knows what's going to happen and no one is safe. Join us and see if you can solve the murder before we do!\n\nMore information at redherringsimprov.com",
    "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/35651007/55a28c93-54f6-428c-ab1e-88ba878dc186.jpg",
    "categories": [
     "Theatre & Performing Arts"
@@ -49838,222 +49689,6 @@
   },
   {
    "source": "funcheap",
-   "source_id": "1590588",
-   "title": "Thanksgiving Day Ice Skating at Union Square’s Holiday Ice Rink",
-   "start": "2026-11-26T10:00:00-08:00",
-   "end": "2026-11-26T23:00:00-08:00",
-   "all_day": false,
-   "bucket": "outdoors",
-   "venue": "Union Square Park",
-   "address": "Geary and Powell, San Francisco, CA",
-   "locality": "San Francisco",
-   "geo": null,
-   "url": "https://sf.funcheap.com/thanksgiving-day-ice-skating-at-union-squares-holiday-ice-rink/",
-   "ticket_url": "http://unionsquareicerink.com/union-square-ice-skating/",
-   "price_text": null,
-   "is_free": true,
-   "sold_out": false,
-   "description": "SF’s Holiday Ice Skating Rink at Union Square (2026-27)\nUnion Square Ice Rink\nOne of San Francisco’s favorite holiday traditions returns for its 19th season. The Safeway Holiday Ice Rink in Union Square opens November 4, 2026, bringing outdoor ice skating to the heart of downtown San Francisco through January 18, 2027.\nSkate beneath the holiday lights in Union Square, with themed nights throughout the season ranging from ’80s music and country glam to a silent disco on ice.\nThe rink is open daily, with hour-long skating sessions starting every 90 minutes. This year’s lineup includes returning favorites like Drag on Ice, Silent Skate, Flashback Fridays and Polar Bear Skate, plus a new series of Wednesday night themed skating sessions. Tickets are on sale now at unionsquareicerink.com.\n\nSpecial Events at the Union Square Ice Rink\nOpening Celebration\nWednesday, November 4, 2026 | 5-7 p.m.\nThe season kicks off with an evening celebration and on-ice performances. The first 100 guests can skate for free during the 5:30 p.m. and 7 p.m. sessions. Registration is required upon arrival.\nFlashback Fridays\nNovember 27, December 18, 2026, and January 15, 2027 | 7 p.m. and 8:30 p.m. sessions\nSkate to 1980s hits with music from Greatest Hits 103.7. Expect throwback tracks from artists like Madonna, Michael Jackson, Queen, Prince and Pat Benatar.\nDrag on Ice\nThursday, December 3, 2026 | 6:30-8 p.m. | $35\nLocal drag performers bring their show to the ice for an evening of skating and live ent...",
-   "image_url": "https://cdn.funcheap.com/wp-content/uploads/2023/09/Union-Square-Ice-Rink_Aerial-at-Night.jpg",
-   "categories": [
-    "Sports Fitness"
-   ],
-   "notes": []
-  },
-  {
-   "source": "funcheap",
-   "source_id": "1648611",
-   "title": "San Francisco Symphony’s “Black Friday Sale” Up to 50% Off (Nov. 23-30)",
-   "start": "2026-11-26T10:00:00-08:00",
-   "end": "2026-11-26T23:59:00-08:00",
-   "all_day": false,
-   "bucket": "music",
-   "venue": "Davies Symphony Hall",
-   "address": "201 Van Ness Ave, San Francisco, CA 94102",
-   "locality": "San Francisco",
-   "geo": null,
-   "url": "https://sf.funcheap.com/san-francisco-symphonys-black-friday-sale-up-to-50-off-nov-23-30-4/",
-   "ticket_url": "https://www.sfsymphony.org/Offer/black-friday?utm_source=funcheap&amp;utm_medium=referral&amp;utm_campaign=holiday_calendar",
-   "price_text": "$50.00",
-   "is_free": false,
-   "sold_out": false,
-   "description": "San Francisco Symphony’s “Black Friday Sale” Up to 50% Off (Nov. 23-30)\nSF Symphony\nBLACK FRIDAY SALE! Make your season merrier with music: Our Black Friday Sale is here!\nGet 50% Off Tickets to Select Concerts\nTickets start at just $14.50 (pending availability)\nAct now—sale ends Monday, November 30, at 11:59pm\nBlack Friday Sale\nUp to 50% off\nNovember 23-30, 2026 – Sale starts 10am on November 23rd\nSee the full list of concerts\nBlack Friday Sale 50% offer:\n\nHook in Concert\nFilm with Live Orchestra\nNovember 27–28\nHoliday Brass\nDecember 6\nDr. Seuss’s How the Grinch Stole Christmas\nFilm with Live Orchestra\nDecember 12\nHome for the Holidays\nDecember 14\nHolidays with the Tommy Dorsey Orchestra\nDecember 22\nHolly Jolly Pops with the SF Symphony\nDecember 23\nAvatar Live in Concert\nFilm with Live Orchestra\nJanuary 8–9\nElim Chan Conducts Enigma Variations\nJanuary 14–16\nChamber Music: Brahms, Schumann, and Shostakovich\nJanuary 17\nSpotlight: Dmitry Shishkin Piano Recital\nFebruary 3\nOpen Rehearsal: Rachmaninoff Piano Concerto 2\nFebruary 11\nChamber Music: Schubert’s Trout Quintet\nFebruary 21\nSF Symphony Youth Orchestra: Sibelius 2\nFebruary 28\nTchaikovsky Pathétique\nMarch 5–7\nSpotlight: Kebra-Seyoun Charles Bass Recital\nMarch 10\nAugustin Hadelich Plays Brahms\nMar 12–14\nOpen Rehearsal: Sibelius 2 and Gabriella Smith\nMarch 18\nSibelius 2 and Gabriella Smith\nMarch 18–20\nHaydn Creation\nApril 3–4\n\n*All pricing is inclusive. A limited number of tickets per concert are available at the sale price. Of...",
-   "image_url": "https://cdn.funcheap.com/wp-content/uploads/2026/11/352220-26_Email_BlackFridaySale.jpg",
-   "categories": [
-    "Live Music Event"
-   ],
-   "notes": []
-  },
-  {
-   "source": "funcheap",
-   "source_id": "1645082",
-   "title": "Oakland’s Free POC Comedy Night (Temescal)",
-   "start": "2026-11-26T19:00:00-08:00",
-   "end": "2026-11-26T20:30:00-08:00",
-   "all_day": false,
-   "bucket": "comedy",
-   "venue": "Mesa Maguey",
-   "address": "4031 Broadway, Oakland, CA",
-   "locality": "Oakland",
-   "geo": null,
-   "url": "https://sf.funcheap.com/oaklands-free-poc-comedy-night-temescal-42/",
-   "ticket_url": "https://www.eventbrite.com/e/oakland-poc-comedy-night-2026-temescal-tickets-1982894240050?aff=oddtdtcreator",
-   "price_text": null,
-   "is_free": true,
-   "sold_out": false,
-   "description": "Oakland’s Free POC Comedy Night (Temescal)\nHellaFunny\n\nDiversity takes center stage at HellaFunny’s brand new “People of Color” Comedy Night in Oakland\n\nWelcome to Oakland’s newest comedy night, spotlighting the vibrant humor of People of Color!\nRSVP for Free Tickets\nPrepare for an evening of laughter as HellaFunny showcases handpicked talent that normally performs at Cobb’s, SF Sketchfest, and the Punch Line. Our lineup celebrates the diversity of the Bay Area’s comedic scene, promising an unforgettable experience filled with wit, insight, and uproarious fun.\nJoin us for a night where inclusivity takes center stage, and comedy becomes a bridge between cultures and communities.\nPeople of Color Comedy Night gives you a night of entertainment that’s as diverse as the city itself. Come laugh with us and celebrate the richness of talent that makes Oakland’s comedy scene truly exceptional.\nOAKLAND POC COMEDY NIGHT\n70+ Minute Comedy Show w/ credits like Cobb’s, Punch Line, SF Sketchfest and more.\nSHOW DATES & TIMES\n\nMondays – 7p Show\nTuesdays – 7p Show\nThursday – 7p Show\nSundays – 6p Show – Early Show!\n\nABOUT MESA MAGUEY\nMesa Maguey, a contemporary agave bar and Oaxacan kitchen, has recently taken over the former Copper Spoon space in Oakland’s Temescal neighborhood. Known for its mezcal cocktails and happy hour specials, the restaurant offers a menu featuring dishes like mole, tacos, enchiladas, soups, and ceviche. With a welcoming dining room and bar, Mesa Maguey has quickly gain...",
-   "image_url": "https://cdn.funcheap.com/wp-content/uploads/2026/02/https___cdn.evbuc_.com_images_966628793_893605758_1_original.jpeg",
-   "categories": [
-    "Comedy Event Types Event"
-   ],
-   "notes": []
-  },
-  {
-   "source": "funcheap",
-   "source_id": "1639456",
-   "title": "Coit Comedy: Stand Up Comedy & Free Golden Boy Pizza | SF",
-   "start": "2026-11-26T20:00:00-08:00",
-   "end": "2026-11-26T22:00:00-08:00",
-   "all_day": false,
-   "bucket": "comedy",
-   "venue": "Columbus Cafe",
-   "address": "562 Green Street, San Francisco, CA 94133",
-   "locality": "San Francisco",
-   "geo": null,
-   "url": "https://sf.funcheap.com/coit-comedy-stand-up-comedy-free-golden-boy-pizza-sf-87/",
-   "ticket_url": "https://coit-comedy.eventbrite.com",
-   "price_text": "$5.00",
-   "is_free": false,
-   "sold_out": false,
-   "description": "Submitted by the Event OrganizerCoit Comedy: Stand Up Comedy & Free Golden Boy Pizza | SF\nCoit Comedy\nCoit Comedy is a stand-up comedy show every last Thursday of every month in the basement of historic bar Columbus Cafe in North Beach featuring the best comedians in the bay and free Golden Boy Pizza.\nMany of the comics you can expect to see you will have seen at Cobbs, SF Punchline, Vice Land, Comedy Central and more.\nEvery ticket requires a 1 drink minimum and includes the show and free Golden Boy Pizza (pepperoni and cheese while it lasts). Normally $10, 50% off with promo code “funcheap”. 1 drink minimum requirement.\n\nThe basement is intimate (perfect for comedy) and features a full bar. Hosted by local comedians Travis Thielen and Cole Chapman.\n\nUpcoming Coit Comedy: Stand Up Comedy & Free Golden Boy Pizza | SF Events\nThu 10/29 Coit Comedy: Stand Up Comedy & Free Golden Boy Pizza | SFThu 11/26 Coit Comedy: Stand Up Comedy & Free Golden Boy Pizza | SFThu 12/31 Coit Comedy: Stand Up Comedy & Free Golden Boy Pizza | SFDisclaimer: Please double check event information with the event organizer as events can be canceled, details can change after they are added to our calendar, and errors do occur.",
-   "image_url": "https://cdn.funcheap.com/wp-content/uploads/2019/06/Coit.png",
-   "categories": [
-    "Comedy Event Types Event"
-   ],
-   "notes": []
-  },
-  {
-   "source": "funcheap",
-   "source_id": "1595585",
-   "title": "“Class of ’84” Thanksgiving Dance Party & Cheap Drinks | SoMa",
-   "start": "2026-11-26T21:00:00-08:00",
-   "end": "2026-11-27T02:00:00-08:00",
-   "all_day": false,
-   "bucket": "nightlife",
-   "venue": "The Cat Club",
-   "address": "1190 Folsom Street, San Francisco, CA",
-   "locality": "San Francisco",
-   "geo": null,
-   "url": "https://sf.funcheap.com/class-of-84-thanksgiving-dance-party-cheap-drinks-soma/",
-   "ticket_url": "http://www.sfcatclub.com",
-   "price_text": null,
-   "is_free": true,
-   "sold_out": false,
-   "description": "“Class of ’84” Dance Party & Cheap Drinks | SoMa\nCat Club\nEvery Thursday from 9 pm to 2 am at the Cat Club, it’s the best of the ’80s in two rooms with the coolest music and the best crowd in town. DJs Damon and Mr Washington spin ’80s pop, rock, and one hit wonders in the front room, along with DJ Dangerous Dan and weekly special guests spinning the best underground ’80s, goth, industrial, synth-pop, electo music and videos in the back with two video screens.\nEnjoy $2 well drinks and $5 Jack Daniels for the first hour, and $5 Newcastle Brown Ale all night. Show your check-in at the door to get $1 off drinks after 10 pm.\nClass of ’84\nEvery Thursday | 9 pm to 2 am\nCat Club | 1190 Folsom Street, SF\nNo Cover\nCover may change for special events. Always check sfcatclub.com to confirm\nUpdated 1/20/2020 – Event info last checked via website.\n\nThursday, November 26, 2026“Class of ’84” Dance Party & Cheap Drinks | SoMa1984 – Gobble Gobble HEY! | Free Thanksgiving Night 80s Dance Party\nTrade the Thanksgiving leftovers for some New Wave nostalgia at Cat Club’s 1984: Gobble Gobble HEY! This Thanksgiving night edition of the club’s weekly party brings a soundtrack of 80s pop, rock, synth-pop, New Wave, one-hit wonders and more.\nHead to the front room for DJs Damon (Gossip) and special guests, with Randy Maupin hosting. Whether you’re a fan of Depeche Mode, Duran Duran or just love a good throwback dance floor, it’s a free way to keep the holiday night going.\nThursday, November 26, 2026 |...",
-   "image_url": "https://cdn.funcheap.com/wp-content/uploads/2015/08/12495064_1363033037055444_866114762172766131_n11.jpg",
-   "categories": [
-    "Club Dj"
-   ],
-   "notes": []
-  },
-  {
-   "source": "funcheap",
-   "source_id": "1642870",
-   "title": "Crazy Karaoke: SF’s Wild New Thursday Night Party + $3 Shots",
-   "start": "2026-11-26T21:00:00-08:00",
-   "end": "2026-11-27T02:00:00-08:00",
-   "all_day": false,
-   "bucket": "nightlife",
-   "venue": "The Function",
-   "address": "1414 Market Street, San Francisco, CA",
-   "locality": "San Francisco",
-   "geo": null,
-   "url": "https://sf.funcheap.com/crazy-karaoke-sfs-wild-new-thursday-night-party-3-shots-sf-8/",
-   "ticket_url": "https://www.eventbrite.com/e/arcade-karaoke-sfs-wild-new-thursday-party-night-free-tickets-1987841834438?aff=oddtdtcreator&amp;keep_tld=true",
-   "price_text": null,
-   "is_free": true,
-   "sold_out": false,
-   "description": "Crazy Karaoke: SF’s Wild New Thursday Night Party + $3 Shots (SF)\nHellaFunny\n\nSing all night. 1000+ songs. Crazy Hour $3 shots every hour!\n\n🎤 CRAZY KARAOKE THURSDAYS AT THE FUNCTION\nThursdays | 9PM until close\nGrab the mic and sing your heart out at San Francisco’s newest karaoke night.\nFree with RSVP – 21+\nWhether you’re a seasoned performer, a shower singer, or just there to cheer on your friends, Karaoke Thursdays is all about great songs, great drinks, and a fun, welcoming crowd.\n🎵 WHAT TO EXPECT\n• 1000+ songs spanning every genre and era\n• Solo performances, duets, and group sing-alongs\n• Big screens, great sound, and a lively late-night atmosphere\n• Live song requests throughout the night\n🛋 UPSTAIRS “NEXT LEVEL” LOUNGE\nNeed a break from the spotlight? Head upstairs to the Next Level Lounge for comfortable seating, drinks, and a live feed of the karaoke stage so you won’t miss a thing.\n🍹 DRINK SPECIALS\n• Crazy Hour – $3 shots every hour, on the hour\n🎟 TICKET OPTIONS\nGeneral Admission (Free) – 21+\nGet in free, add your name to the karaoke list, grab a drink, and get ready for your moment on stage. Seating is first come, first served.\nVIP Rockstar Pass – Fast Track ($10) – 21+\n• Skip the karaoke line and get on stage faster\n• Priority access to performances\n• VIP seating held until 10PM\n• Limited availability\nDoors at 9PM. Show up early, stay late.\nTo help support our bar and wait staff, there is a two drink minimum per person. Shots, non-alcoholic beverages, and sodas cou...",
-   "image_url": "https://cdn.funcheap.com/wp-content/uploads/2026/04/crazykaraoke.png",
-   "categories": [
-    "Club Dj"
-   ],
-   "notes": []
-  },
-  {
-   "source": "funcheap",
-   "source_id": "1645090",
-   "title": "16th & Mission Open Mic (w/out a mic)",
-   "start": "2026-11-26T21:00:00-08:00",
-   "end": "2026-11-26T23:59:00-08:00",
-   "all_day": false,
-   "bucket": "stage",
-   "venue": "16th & Mission BART (southwest streetcorner)",
-   "address": "San Francisco",
-   "locality": null,
-   "geo": null,
-   "url": "https://sf.funcheap.com/16th-mission-open-mic-w-out-a-mic-266/",
-   "ticket_url": "https://www.facebook.com/groups/103422546416088",
-   "price_text": null,
-   "is_free": true,
-   "sold_out": false,
-   "description": "Submitted by the Event Organizer16th & Mission Open Mic (w/out a mic)\nPhoto: Chalkvisions Nikolas Larson\nTime: 9pm to 12am, Every Thursday\nCelebrating 20 years in May 2023 (currently 19 years strong).\nInstagram: @16thmission.\nFor 18 years, this outdoor “open mic-without-a-mic” has welcomed poets, musicians, emcees, comedy, and everything in between. In the best of San Francisco tradition, everyone is welcome, all forms of expression, in any language.\n\nOn the southwest streetcorner by the BART station, amidst the pigeons, under the stars.\nSupport your local streetcorner, and come scream at the void with us!\n\nUpcoming 16th & Mission Open Mic (w/out a mic) Events\nThu 11/5 16th & Mission Open Mic (w/out a mic)Thu 11/12 16th & Mission Open Mic (w/out a mic)Thu 11/19 16th & Mission Open Mic (w/out a mic)Thu 11/26 16th & Mission Open Mic (w/out a mic)Thu 12/3 16th & Mission Open Mic (w/out a mic)Thu 12/10 16th & Mission Open Mic (w/out a mic)Thu 12/17 16th & Mission Open Mic (w/out a mic)Thu 12/24 16th & Mission Open Mic (w/out a mic)Disclaimer: Please double check event information with the event organizer as events can be canceled, details can change after they are added to our calendar, and errors do occur.",
-   "image_url": "https://cdn.funcheap.com/wp-content/uploads/2021/09/39278366_10211001254421372_4450991002458521600_n.jpg",
-   "categories": [
-    "Theater Performance"
-   ],
-   "notes": []
-  },
-  {
-   "source": "funcheap",
-   "source_id": "1645107",
-   "title": "Every Thursday: “Inner Circle” Dance Party at White Rabbit",
-   "start": "2026-11-26T21:00:00-08:00",
-   "end": "2026-11-27T01:00:00-08:00",
-   "all_day": false,
-   "bucket": "nightlife",
-   "venue": "White Rabbit",
-   "address": "3138 Fillmore St., San Francisco, CA",
-   "locality": "San Francisco",
-   "geo": null,
-   "url": "https://sf.funcheap.com/every-thursday-inner-circle-dance-party-at-white-rabbit-sf-98/",
-   "ticket_url": "https://innercirclesf.eventbrite.com",
-   "price_text": null,
-   "is_free": true,
-   "sold_out": false,
-   "description": "Submitted by the Event OrganizerEvery Thursday: “Inner Circle” Dance Party at White Rabbit (SF)\nWhite Rabbit\nFree Thursday Party featuring DJs spinning House, Disco, Remixes, Currents, Classics and more every Thursday at White Rabbit.\nJoin us at White Rabbit on Thursdays for Inner Circle, a weekly get-together dedicated to the DJ and a love for dance music. No cover. No worries!\n\nView this profile on Instagram\n\nInner Circle Thursdays (@innercirclesf) • Instagram photos and videos\n\nInner Circle Thursdays\nEvery Thursday | 9pm ’til late\nWhite Rabbit, 3138 Fillmore St., SF\nInner Circle is always Free with RSVP\nFollow Inner Circle on Instagram for monthly lineup, photos, mixes, and more!\nThis long-running weekly is all about celebrating our love for electrifying beats, curated by a fresh lineup of guest DJs who bring a unique energy to every set. Whether you’re looking to groove or just vibe, there’s no cover—only a space to lose yourself in the music and be part of the scene.\n\nWhite Rabbit\n\nWhite Rabbit\n\nWhite Rabbit\n\nWhite Rabbit\n\nLooking to host a private event for your next special occasion? White Rabbit features two rooms, two bars, and endless possibilities for your next personal or professional event. Learn more and contact us here: https://www.whiterabbitsf.com/private-events\n\nUpcoming Every Thursday: “Inner Circle” Dance Party at White Rabbit (SF) Events\nThu 11/5 Every Thursday: “Inner Circle” Dance Party at White Rabbit (SF)Thu 11/12 Every Thursday: “Inner Circle” Dance...",
-   "image_url": "https://cdn.funcheap.com/wp-content/uploads/2024/11/InnerCircle-FunCheap-Banner.jpg",
-   "categories": [
-    "Club Dj"
-   ],
-   "notes": []
-  },
-  {
-   "source": "funcheap",
-   "source_id": "1648881",
-   "title": "Swallow or Gobble: Thanksgiving Night After Party",
-   "start": "2026-11-26T21:00:00-08:00",
-   "end": "2026-11-27T02:00:00-08:00",
-   "all_day": false,
-   "bucket": "nightlife",
-   "venue": "Mayes Oyster House",
-   "address": "1233 Polk St. San Francisco, CA 94154",
-   "locality": null,
-   "geo": null,
-   "url": "https://sf.funcheap.com/swallow-gobble-thanksgiving-night-party-sf/",
-   "ticket_url": "https://www.mayessf.com/upcoming-events/2026/11/26/swallow-or-gobble-thanksgiving-night-after-party",
-   "price_text": null,
-   "is_free": true,
-   "sold_out": false,
-   "description": "Mayes Oyster HouseThanksgiving night, after the family dinner — the after party is at Mayes. Hosted by Matty, sounds by Terel. Stuff or get stuffed. Free entry, 21+.",
-   "image_url": "https://cdn.funcheap.com/wp-content/uploads/2026/11/swallow-or-gobble.jpg",
-   "categories": [
-    "Club Dj"
-   ],
-   "notes": []
-  },
-  {
-   "source": "funcheap",
    "source_id": "1645376",
    "title": "Japanese Tea Garden’s Free Admission Hour (Golden Gate Park)",
    "start": "2026-11-27T09:00:00-08:00",
@@ -66152,6 +65787,30 @@
   },
   {
    "source": "funcheap",
+   "source_id": "1649952",
+   "title": "Every Thursday: “Inner Circle” Dance Party at White Rabbit",
+   "start": "2026-12-31T21:00:00-08:00",
+   "end": "2027-01-01T01:00:00-08:00",
+   "all_day": false,
+   "bucket": "nightlife",
+   "venue": "White Rabbit",
+   "address": "3138 Fillmore St., San Francisco, CA",
+   "locality": "San Francisco",
+   "geo": null,
+   "url": "https://sf.funcheap.com/every-thursday-inner-circle-dance-party-at-white-rabbit-sf-103/",
+   "ticket_url": "https://innercirclesf.eventbrite.com",
+   "price_text": null,
+   "is_free": true,
+   "sold_out": false,
+   "description": "Submitted by the Event OrganizerEvery Thursday: “Inner Circle” Dance Party at White Rabbit (SF)\nWhite Rabbit\nFree Thursday Party featuring DJs spinning House, Disco, Remixes, Currents, Classics and more every Thursday at White Rabbit.\nJoin us at White Rabbit on Thursdays for Inner Circle, a weekly get-together dedicated to the DJ and a love for dance music. No cover. No worries!\n\nView this profile on Instagram\n\nInner Circle Thursdays (@innercirclesf) • Instagram photos and videos\n\nInner Circle Thursdays\nEvery Thursday | 9pm ’til late\nWhite Rabbit, 3138 Fillmore St., SF\nInner Circle is always Free with RSVP\nFollow Inner Circle on Instagram for monthly lineup, photos, mixes, and more!\nThis long-running weekly is all about celebrating our love for electrifying beats, curated by a fresh lineup of guest DJs who bring a unique energy to every set. Whether you’re looking to groove or just vibe, there’s no cover—only a space to lose yourself in the music and be part of the scene.\n\nWhite Rabbit\n\nWhite Rabbit\n\nWhite Rabbit\n\nWhite Rabbit\n\nLooking to host a private event for your next special occasion? White Rabbit features two rooms, two bars, and endless possibilities for your next personal or professional event. Learn more and contact us here: https://www.whiterabbitsf.com/private-events\n\nUpcoming Every Thursday: “Inner Circle” Dance Party at White Rabbit (SF) Events\nThu 12/10 Every Thursday: “Inner Circle” Dance Party at White Rabbit (SF)Thu 12/17 Every Thursday: “Inner Circle” Dance...",
+   "image_url": "https://cdn.funcheap.com/wp-content/uploads/2024/11/InnerCircle-FunCheap-Banner.jpg",
+   "categories": [
+    "Club Dj"
+   ],
+   "notes": []
+  },
+  {
+   "source": "funcheap",
    "source_id": "124809",
    "title": "San Francisco New Year’s Eve Fireworks at Midnight (2026/2027)",
    "start": "2026-12-31T23:59:00-08:00",
@@ -73949,6 +73608,28 @@
    "image_url": null,
    "categories": [],
    "notes": []
+  },
+  {
+   "source": "sfrecpark-main",
+   "source_id": "4206bf871436ec7e",
+   "title": "Glen Park Tuesday Movie Night",
+   "start": "2027-02-02T18:00:00-08:00",
+   "end": "2027-02-02T21:00:00-08:00",
+   "all_day": false,
+   "bucket": "outdoors",
+   "venue": "Glen Canyon Park Recreation Center - Bosworth & O'Shaughnessy 70 Elk Street San Francisco CA 94131",
+   "address": null,
+   "locality": null,
+   "geo": null,
+   "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14",
+   "ticket_url": null,
+   "price_text": null,
+   "is_free": false,
+   "sold_out": false,
+   "description": "Come out to Glen Canyon Recreation Center for Tuesday Movie Night on February 2 at 6 pm https://recpark.sf.gov/calendar.aspx?EID=10869",
+   "image_url": null,
+   "categories": [],
+   "notes": []
   }
  ],
  "source_meta": {
@@ -74098,11 +73779,8 @@
     "1642017": "2026-10-31T19:18:05",
     "1642020": "2026-10-25T16:08:25",
     "1642029": "2026-11-27T05:45:14",
-    "1642038": "2026-10-20T18:44:10",
-    "1642041": "2026-10-20T18:41:49",
     "1642056": "2026-10-31T19:15:00",
     "1642065": "2026-10-25T16:08:38",
-    "1642101": "2026-10-20T18:40:57",
     "1642116": "2026-10-25T16:42:41",
     "1642123": "2026-10-25T20:16:20",
     "1642126": "2026-10-25T16:37:14",
@@ -74113,93 +73791,61 @@
     "1642176": "2026-10-21T23:18:55",
     "1642187": "2026-11-18T02:01:48",
     "1642193": "2026-10-21T11:56:44",
-    "1642208": "2026-10-20T18:28:50",
     "1642217": "2026-10-25T16:40:27",
     "1642223": "2026-10-25T16:07:28",
     "1642230": "2026-10-21T23:17:31",
     "1642236": "2026-10-25T20:14:01",
     "1642242": "2026-10-25T20:14:18",
-    "1642245": "2026-10-20T18:38:08",
-    "1642248": "2026-10-20T18:32:42",
     "1642254": "2026-11-30T06:16:45",
     "1642263": "2026-10-31T19:17:53",
     "1642286": "2026-10-25T16:22:55",
     "1642302": "2026-11-03T17:31:50",
     "1642311": "2026-10-25T20:12:18",
-    "1642328": "2026-10-20T18:24:55",
     "1642342": "2026-10-25T16:42:27",
     "1642345": "2026-10-22T23:12:35",
     "1642348": "2026-11-03T17:06:24",
     "1642351": "2026-11-18T01:27:11",
     "1642354": "2026-11-18T02:04:38",
-    "1642363": "2026-10-20T18:23:41",
     "1642366": "2026-10-22T23:12:12",
     "1642396": "2026-11-03T17:06:36",
-    "1642401": "2026-10-20T18:23:04",
     "1642408": "2026-10-25T20:04:25",
-    "1642411": "2026-10-20T18:22:54",
-    "1642418": "2026-10-20T18:18:18",
     "1642421": "2026-10-21T23:15:38",
     "1642430": "2026-10-31T19:17:49",
     "1642464": "2026-11-11T01:52:43",
-    "1642509": "2026-10-30T21:28:26",
     "1642512": "2026-10-25T20:05:18",
-    "1642518": "2026-10-20T18:10:21",
-    "1642521": "2026-10-20T18:14:51",
     "1642532": "2026-10-22T23:12:04",
     "1642538": "2026-10-22T23:12:00",
     "1642541": "2026-10-22T23:11:50",
     "1642544": "2026-10-22T23:11:37",
-    "1642547": "2026-10-20T18:08:36",
     "1642550": "2026-10-22T23:08:31",
     "1642556": "2026-11-03T17:34:45",
     "1642562": "2026-10-22T23:05:05",
     "1642565": "2026-10-22T23:11:00",
     "1642579": "2026-10-22T23:04:23",
-    "1642588": "2026-10-20T17:59:12",
     "1642591": "2026-10-22T23:04:09",
-    "1642604": "2026-10-20T18:05:19",
-    "1642634": "2026-10-20T17:53:13",
     "1642637": "2026-10-22T23:04:04",
     "1642643": "2026-10-22T23:03:50",
     "1642659": "2026-10-21T23:15:08",
     "1642665": "2026-10-25T16:22:42",
-    "1642669": "2026-11-07T16:46:53",
     "1642673": "2026-10-25T20:12:35",
     "1642677": "2026-10-31T19:15:31",
     "1642691": "2026-11-11T01:51:16",
     "1642697": "2026-10-25T20:14:06",
-    "1642703": "2026-10-20T17:47:30",
-    "1642711": "2026-10-20T17:44:51",
     "1642717": "2026-11-18T01:47:51",
     "1642733": "2026-10-22T23:03:42",
     "1642756": "2026-10-25T16:38:07",
     "1642777": "2026-11-03T17:02:13",
     "1642783": "2026-10-22T23:03:35",
-    "1642785": "2026-10-20T17:45:45",
-    "1642788": "2026-10-20T17:11:00",
     "1642800": "2026-10-22T23:03:28",
     "1642807": "2026-10-21T23:17:40",
-    "1642818": "2026-10-20T17:07:37",
-    "1642830": "2026-10-20T17:06:57",
     "1642848": "2026-10-23T18:47:32",
-    "1642854": "2026-10-20T17:06:25",
-    "1642860": "2026-10-20T17:05:21",
     "1642879": "2026-10-22T22:57:58",
     "1642882": "2026-10-22T22:57:50",
-    "1642885": "2026-10-20T17:01:22",
-    "1642888": "2026-10-20T17:06:10",
-    "1642892": "2026-10-20T17:00:09",
     "1642895": "2026-10-22T23:00:24",
-    "1642899": "2026-10-20T17:00:00",
     "1642998": "2026-11-11T01:45:42",
-    "1643001": "2026-10-30T21:28:07",
     "1643004": "2026-10-25T20:05:07",
-    "1643007": "2026-10-20T16:56:55",
     "1643013": "2026-11-13T19:10:21",
     "1643026": "2026-10-25T16:22:58",
-    "1643030": "2026-10-20T16:50:19",
-    "1643168": "2026-10-20T16:49:20",
     "1643171": "2026-10-21T11:43:27",
     "1643190": "2026-11-03T17:31:22",
     "1643192": "2026-10-25T16:08:41",
@@ -74217,14 +73863,9 @@
     "1643286": "2026-10-22T22:57:32",
     "1643289": "2026-11-13T19:09:29",
     "1643292": "2026-10-21T11:43:03",
-    "1643297": "2026-10-20T16:48:05",
-    "1643302": "2026-10-20T16:47:38",
-    "1643308": "2026-10-20T16:47:27",
     "1643311": "2026-10-21T23:16:16",
     "1643314": "2026-10-21T11:48:05",
-    "1643321": "2026-10-20T16:45:41",
     "1643324": "2026-10-25T20:08:34",
-    "1643332": "2026-10-20T16:36:46",
     "1643337": "2026-10-25T20:09:45",
     "1643341": "2026-11-03T17:07:01",
     "1643352": "2026-10-25T16:23:44",
@@ -74232,22 +73873,9 @@
     "1643358": "2026-10-21T23:20:56",
     "1643361": "2026-10-31T19:17:51",
     "1643367": "2026-10-22T22:57:25",
-    "1643370": "2026-10-20T16:25:39",
-    "1643374": "2026-10-20T16:33:04",
     "1643380": "2026-10-25T16:42:21",
     "1643383": "2026-10-25T16:23:51",
     "1643386": "2026-10-31T19:14:37",
-    "1643400": "2026-10-20T16:30:14",
-    "1643406": "2026-10-20T15:29:18",
-    "1643409": "2026-10-20T15:34:01",
-    "1643413": "2026-10-20T15:46:47",
-    "1643416": "2026-10-20T16:35:09",
-    "1643419": "2026-10-20T15:50:00",
-    "1643422": "2026-10-20T15:54:13",
-    "1643425": "2026-10-20T15:55:36",
-    "1643428": "2026-10-20T15:57:48",
-    "1643431": "2026-10-20T18:45:07",
-    "1643488": "2026-10-20T18:04:51",
     "1643508": "2026-10-25T20:13:13",
     "1643515": "2026-11-18T01:46:12",
     "1643526": "2026-10-22T22:50:28",
@@ -75384,6 +75012,7 @@
     "1649832": "2026-12-03T15:14:39",
     "1649834": "2026-12-03T15:14:41",
     "1649836": "2026-12-03T15:14:43",
+    "1649952": "2026-12-04T09:13:43",
     "165284": "2026-10-28T22:14:53",
     "2530": "2026-11-07T00:47:01",
     "412837": "2026-11-25T09:14:35",
@@ -75506,11 +75135,6 @@
    "sequence": 2,
    "last_modified": "2026-11-29T07:38:28.900204Z"
   },
-  "caldiscovery-comedy-b47d698447b94fe0@sf-cal": {
-   "content_hash": "db36a34cdb2b7277badcd7ba1c38a4f3bc84df253c253c15b49f78e84b0d147f",
-   "sequence": 0,
-   "last_modified": "2026-11-22T19:49:55.233816Z"
-  },
   "caldiscovery-comedy-bb37e5eaeb331ac1@sf-cal": {
    "content_hash": "0f67c37b71dd06bff24c5fa4b9c5bc6b45a1411a08049f8887628654decc377f",
    "sequence": 0,
@@ -75615,11 +75239,6 @@
    "content_hash": "d757eb42c99bb0edb84c3c849c5c0ed640bd09e4a73cf298c5a200ccee424abe",
    "sequence": 0,
    "last_modified": "2026-11-17T16:11:06.391159Z"
-  },
-  "caldiscovery-festival-367366b3b5f1b4b8@sf-cal": {
-   "content_hash": "f12ff553ed3dcd9356bb60f6bb5ce44477ede9bc0a0cd8ffabc70843c65dfb28",
-   "sequence": 1,
-   "last_modified": "2026-11-30T13:54:42.145991Z"
   },
   "caldiscovery-festival-3c0b6feadee2de02@sf-cal": {
    "content_hash": "7d3283d7d40d4cc1483b2874107a7685575d64bdbfb5c83ff0d38a8fa56f42bb",
@@ -75732,9 +75351,9 @@
    "last_modified": "2026-11-29T07:38:28.900204Z"
   },
   "caldiscovery-festival-af9eb00eacf6de17@sf-cal": {
-   "content_hash": "556c36e443a7236c1121009a497ba60de8a2cbe0c954880a882579291828a634",
-   "sequence": 1,
-   "last_modified": "2026-11-29T17:56:59.075468Z"
+   "content_hash": "4b0cb1b96e90d5e68a512dcbf976c1d71a241645edbdf33c48d30181025d9765",
+   "sequence": 2,
+   "last_modified": "2026-12-04T14:58:47.546982Z"
   },
   "caldiscovery-festival-b17540e133092f68@sf-cal": {
    "content_hash": "7e5770a5c0d7d277ca7fc129cbe74f94b575b550b47f3fd473a7ee58d81a9b6a",
@@ -75750,11 +75369,6 @@
    "content_hash": "6b90ca18d4df45a338ab274a8734cd2d5affbd49ed6d07eaf64f1c60599a351e",
    "sequence": 1,
    "last_modified": "2026-11-29T07:38:28.900204Z"
-  },
-  "caldiscovery-festival-c2646c439906a04e@sf-cal": {
-   "content_hash": "307bd20fc6ef490d45d2cf6d7dd4568a9d58f0954b5cbb1a4f2802a0de1bb4eb",
-   "sequence": 1,
-   "last_modified": "2026-12-03T02:33:44.501712Z"
   },
   "caldiscovery-festival-c3e8b8ea7cb280fd@sf-cal": {
    "content_hash": "c9f13224a1c4570eff5d74e6d3f1ca40b325dd38bbe9ca8cbcdad28865ef15c3",
@@ -75890,11 +75504,6 @@
    "content_hash": "7d050f0bfe18ef132fc4828bad88bf3ae6900b694f6357c9f4c35701ac77bb53",
    "sequence": 0,
    "last_modified": "2026-11-30T00:25:03.830026Z"
-  },
-  "dothebay-16345524@sf-cal": {
-   "content_hash": "f41e2dcc2aa2ccba3d67d1623def61f1da43e2a175998606b38e97347061ade3",
-   "sequence": 0,
-   "last_modified": "2026-11-26T17:01:28.405366Z"
   },
   "dothebay-16354638@sf-cal": {
    "content_hash": "e5d19f8be61f17c25cc4f4f7261452e315349bf3454764107727fea446c05abb",
@@ -76052,9 +75661,9 @@
    "last_modified": "2026-11-29T07:38:28.900204Z"
   },
   "dothebay-17347725@sf-cal": {
-   "content_hash": "49bd7b9cc34f01b8d188d7dcfcf4bb1f6e711f08e55c221a9e6e333048613516",
-   "sequence": 0,
-   "last_modified": "2026-10-06T00:31:07.262021Z"
+   "content_hash": "5f11d35369d08953717844bd10ff6514242050721931e9fbf3cc4c1a6fcbb960",
+   "sequence": 1,
+   "last_modified": "2026-12-04T14:58:47.546982Z"
   },
   "dothebay-17350240@sf-cal": {
    "content_hash": "761d620e68168fe604023b88db4afa848276f0f2295585cdde34698ceebf129c",
@@ -76072,9 +75681,9 @@
    "last_modified": "2026-10-30T10:10:08.918206Z"
   },
   "dothebay-17354564@sf-cal": {
-   "content_hash": "5851b3c782879685863fef1689c4b33b40ab76c681dadd1c5d099caf668bd3f5",
-   "sequence": 0,
-   "last_modified": "2026-10-06T00:31:07.262021Z"
+   "content_hash": "18813c3557d80bed3cd2bbc260bfb6ff6efba656b928fb72f5778d64254b6cbb",
+   "sequence": 1,
+   "last_modified": "2026-12-04T14:58:47.546982Z"
   },
   "dothebay-17377335@sf-cal": {
    "content_hash": "27dfd1a3149b9e2a4110d7b0742e3ec1ba68a25417a29a090dd2cfc117c3d719",
@@ -76107,9 +75716,9 @@
    "last_modified": "2026-10-11T19:54:33.969705Z"
   },
   "dothebay-17415563@sf-cal": {
-   "content_hash": "74939783fdf2d9f1e7a2a56e1e0a532b1c0dfcc950a03b11f20774ae4a278c95",
-   "sequence": 0,
-   "last_modified": "2026-10-06T00:31:07.262021Z"
+   "content_hash": "b269c561da64c70b6883a9a434fd447512eea8a62c542fa20dca87d21b2e1580",
+   "sequence": 1,
+   "last_modified": "2026-12-04T14:58:47.546982Z"
   },
   "dothebay-17446594@sf-cal": {
    "content_hash": "6d82b3befeb07ee6e3063201c82eef0f2368396030e9078fb60c547c6659de9b",
@@ -76215,11 +75824,6 @@
    "content_hash": "c10d584743237be20e2c0d929a588c86af414a8cc42ae574e7fd3d57ba416877",
    "sequence": 1,
    "last_modified": "2026-11-04T19:51:00.176134Z"
-  },
-  "dothebay-17562617@sf-cal": {
-   "content_hash": "01d1fcac65ec1857624bc47a5d7117b1486af2d5eb9ca32279d464d4645935a3",
-   "sequence": 1,
-   "last_modified": "2026-11-27T12:39:54.637565Z"
   },
   "dothebay-17562618@sf-cal": {
    "content_hash": "a94fa1fc9f60d721df70b8ea4188bdf0dcebb5e8295ea91d527758a1cb88e87c",
@@ -76487,9 +76091,9 @@
    "last_modified": "2026-10-14T21:46:46.382284Z"
   },
   "dothebay-17672441@sf-cal": {
-   "content_hash": "0232d0364f1e91896db2808a0c5bf383720195ebb6e750e51008196b8fac97ab",
-   "sequence": 0,
-   "last_modified": "2026-10-06T00:31:07.262021Z"
+   "content_hash": "77588c746b3cb882fae61aeb24b0a443eff00a782171946e9f3120caafebab38",
+   "sequence": 1,
+   "last_modified": "2026-12-04T14:58:47.546982Z"
   },
   "dothebay-17673523@sf-cal": {
    "content_hash": "a788a93ffe19e6c3adcbfaecaee4115cc91453fe5db60fcdeaa4b1e6c8555a4c",
@@ -76537,14 +76141,14 @@
    "last_modified": "2026-12-03T02:33:44.501712Z"
   },
   "dothebay-17686331@sf-cal": {
-   "content_hash": "9f4a41fed47b5c95e71f0dd0f66d151d41f52ccba27fc1f0137e225266871c6f",
-   "sequence": 1,
-   "last_modified": "2026-11-27T01:46:55.681285Z"
+   "content_hash": "2662a2ec4e2bed5decdcec00ed16a0c759c45905b6d9a80862ab496ea8c9932d",
+   "sequence": 2,
+   "last_modified": "2026-12-04T14:58:47.546982Z"
   },
   "dothebay-17686332@sf-cal": {
-   "content_hash": "5b0b73f60f360dee16d6369e97ffdc1cd15656e484842ea26e0884d63dc24702",
-   "sequence": 0,
-   "last_modified": "2026-10-06T00:31:07.262021Z"
+   "content_hash": "0364f70f308c623f38e8fafa9fdf4342fca3ed012ef36fba38799e9e06187e64",
+   "sequence": 1,
+   "last_modified": "2026-12-04T14:58:47.546982Z"
   },
   "dothebay-17686336@sf-cal": {
    "content_hash": "c7b59b59bb6d1069e4566f7b95ecd437cea79a2199b19fa45946094fa35c0a49",
@@ -76667,9 +76271,9 @@
    "last_modified": "2026-11-30T13:54:42.145991Z"
   },
   "dothebay-17702485@sf-cal": {
-   "content_hash": "6a3cff372e7563c23c93bc45645961a455a874714a6a313012e79dc72b0654b8",
-   "sequence": 2,
-   "last_modified": "2026-12-03T02:33:44.501712Z"
+   "content_hash": "2cf87ad1c6d5d125026aa8472df21b33958eb4e4e705c98b11ce3daa8709b48b",
+   "sequence": 3,
+   "last_modified": "2026-12-04T14:58:47.546982Z"
   },
   "dothebay-17702487@sf-cal": {
    "content_hash": "b660a2e76a9c5d79087d3c06452ade104a934c2b4ad28760153e4672f3cdc4da",
@@ -76877,9 +76481,9 @@
    "last_modified": "2026-11-26T17:01:28.405366Z"
   },
   "dothebay-17749225@sf-cal": {
-   "content_hash": "7f7afbd9f5074262cb5c361171f7ae907030d1b1ea66726772453e06cfcb46f8",
-   "sequence": 0,
-   "last_modified": "2026-10-06T00:31:07.262021Z"
+   "content_hash": "b0ddef3c058210ef7b5a61a1b975c4283aa5d43871b4a287539d5dbdc9de6e52",
+   "sequence": 1,
+   "last_modified": "2026-12-04T14:58:47.546982Z"
   },
   "dothebay-17749226@sf-cal": {
    "content_hash": "dc53f1afdc49a87ea92bf8414b57759db1425bc5e109dd6f67525894d00ca85d",
@@ -76897,9 +76501,9 @@
    "last_modified": "2026-12-03T02:33:44.501712Z"
   },
   "dothebay-17749229@sf-cal": {
-   "content_hash": "add5efcbad61ed46ec7805acf691fc9c2ec23adb3e7984abbfe67ae5189321b3",
-   "sequence": 0,
-   "last_modified": "2026-10-06T00:31:07.262021Z"
+   "content_hash": "6745d46541d3f144089cd3c805e5c07610d64404cb59a4a34357fdb9edfaf8a7",
+   "sequence": 1,
+   "last_modified": "2026-12-04T14:58:47.546982Z"
   },
   "dothebay-17749230@sf-cal": {
    "content_hash": "c3da0c53dfda4d045e42b3565929b2698306dcdbe893a4a269696e8e01c53602",
@@ -77232,9 +76836,9 @@
    "last_modified": "2026-10-19T21:02:49.966287Z"
   },
   "dothebay-17796532@sf-cal": {
-   "content_hash": "8a577fa12ec425159816396ca2cffaa86b9dafa6be181f9d732200e38d7bd316",
-   "sequence": 1,
-   "last_modified": "2026-11-26T17:01:28.405366Z"
+   "content_hash": "a318b2f477ad9f169f053a989eb6a594e2e31bc7a2554922b90173d9139c97cf",
+   "sequence": 2,
+   "last_modified": "2026-12-04T14:58:47.546982Z"
   },
   "dothebay-17797861@sf-cal": {
    "content_hash": "427384eb5ca696c631e273bfa4d2edc191e0240ddfb0eedcf0571756f4261e4e",
@@ -77267,9 +76871,9 @@
    "last_modified": "2026-12-03T02:33:44.501712Z"
   },
   "dothebay-17810264@sf-cal": {
-   "content_hash": "0aeb97cf50bfae7622abf73534bbca43d5e2c92d8a9c83104e70060d97f4eb67",
-   "sequence": 1,
-   "last_modified": "2026-11-05T20:02:37.910796Z"
+   "content_hash": "21e51d2799452867b346a26a53917507b1f4e8c32704b9e9737cf06644b444c1",
+   "sequence": 2,
+   "last_modified": "2026-12-04T14:58:47.546982Z"
   },
   "dothebay-17810265@sf-cal": {
    "content_hash": "0a83e30e628df9b233af3ae73fd493ad2914af82c71013a59c89bd8531d2e380",
@@ -77277,9 +76881,9 @@
    "last_modified": "2026-11-27T01:46:55.681285Z"
   },
   "dothebay-17811273@sf-cal": {
-   "content_hash": "d61a789bcf2e3b16f00fd6c6d85cbc3fcbec3c3b46aefdf1b8981236c228e891",
-   "sequence": 1,
-   "last_modified": "2026-11-04T19:51:00.176134Z"
+   "content_hash": "40cd0c2b85466be14a041dcf67ca3d0b4234342e936befb701abbb053e32f066",
+   "sequence": 2,
+   "last_modified": "2026-12-04T14:58:47.546982Z"
   },
   "dothebay-17811275@sf-cal": {
    "content_hash": "70e7e5b5e847809e5c74dd538ef2de9ad6d4801c5d52bed1b254986461628621",
@@ -77482,9 +77086,9 @@
    "last_modified": "2026-10-30T10:10:08.918206Z"
   },
   "dothebay-17845412@sf-cal": {
-   "content_hash": "0b0d4686e146e6b044dfa2840273a02ce72946fc0a98bd285a41834c394db476",
-   "sequence": 0,
-   "last_modified": "2026-10-06T00:31:07.262021Z"
+   "content_hash": "7ecfa2b9743b79bf25077ba0ae66e352c4b353183ae3d06001e498553891252e",
+   "sequence": 1,
+   "last_modified": "2026-12-04T14:58:47.546982Z"
   },
   "dothebay-17847194@sf-cal": {
    "content_hash": "5aaf952dcf671c8bdce35ade9bfea201d38b55a72c53d92cf57229dfa690dc90",
@@ -78152,9 +77756,9 @@
    "last_modified": "2026-11-02T19:33:55.918958Z"
   },
   "dothebay-17945642@sf-cal": {
-   "content_hash": "0a1c8286029c78537fdf55f1f9ee842643095532e8ec08a088b54eab6f35723d",
-   "sequence": 1,
-   "last_modified": "2026-11-26T17:01:28.405366Z"
+   "content_hash": "bc883092e09f4c81de2d60e88bc3a564db221a1a459546ec9e2abaa8329ce921",
+   "sequence": 2,
+   "last_modified": "2026-12-04T14:58:47.546982Z"
   },
   "dothebay-17948456@sf-cal": {
    "content_hash": "3199a829ff69c36edc9a75a1645a75c62b701b42db2902d1c3c3f2ed4a4209ce",
@@ -78507,9 +78111,9 @@
    "last_modified": "2026-11-28T07:58:12.793519Z"
   },
   "dothebay-17982731@sf-cal": {
-   "content_hash": "cb56b976bb4b1854da472a81ba39fb3012b085d2e5fe70fc0e28adcb18c173ed",
-   "sequence": 2,
-   "last_modified": "2026-11-26T17:01:28.405366Z"
+   "content_hash": "f018661f3067cce6d5601d9faa5785c43bc17328a7f49a3e2680edc80d234641",
+   "sequence": 3,
+   "last_modified": "2026-12-04T14:58:47.546982Z"
   },
   "dothebay-17982757@sf-cal": {
    "content_hash": "7d8ffbb196860c79380e120acda5f7909589f6c664a626166eef7c2e15a43186",
@@ -78587,9 +78191,9 @@
    "last_modified": "2026-11-04T19:51:00.176134Z"
   },
   "dothebay-17988688@sf-cal": {
-   "content_hash": "90ff78f9b55fe14ee4ef38c826466f5b9dea4301cf517da708f3de92dca68837",
-   "sequence": 0,
-   "last_modified": "2026-10-24T16:02:25.399258Z"
+   "content_hash": "6e5eaf17a1c04913b34e8a54bcadbd5f376e11dd4eb4924db2ad246a0b1e42c9",
+   "sequence": 1,
+   "last_modified": "2026-12-04T14:58:47.546982Z"
   },
   "dothebay-17989155@sf-cal": {
    "content_hash": "f5d27149a11011249ff358f4e23dbe4a916acc32e0b2e88c6b422de6f7044297",
@@ -78657,9 +78261,9 @@
    "last_modified": "2026-12-03T02:33:44.501712Z"
   },
   "dothebay-18006704@sf-cal": {
-   "content_hash": "162ae18bfa9bc990345028f931464925c3c259f946110a4710f429d3fbc81f61",
-   "sequence": 2,
-   "last_modified": "2026-11-30T13:54:42.145991Z"
+   "content_hash": "c7e6bbe67ae03e0548fb6c50832c1c1945983108d839dd652666dad3ebaa219a",
+   "sequence": 3,
+   "last_modified": "2026-12-04T14:58:47.546982Z"
   },
   "dothebay-18006729@sf-cal": {
    "content_hash": "6780f06cf8a6fec0ee7c24eb919a87f7c0a8d86c4c71fe4f12a783d062d6f9bd",
@@ -78942,9 +78546,9 @@
    "last_modified": "2026-12-02T02:55:38.354352Z"
   },
   "dothebay-18051210@sf-cal": {
-   "content_hash": "5fbf714c9a6087ca3b9cb29c977eb32b7d45bd41df707c606e46b42bb3f32a4b",
-   "sequence": 1,
-   "last_modified": "2026-11-26T17:01:28.405366Z"
+   "content_hash": "022ee675e1c3497f2be8f666e5ecf07196422daa963a273a5f276cbf76be87f0",
+   "sequence": 2,
+   "last_modified": "2026-12-04T14:58:47.546982Z"
   },
   "dothebay-18051611@sf-cal": {
    "content_hash": "c6e9568c5ac039291173b2a462f3a2c222fa50991c9aff24dea0755f0bd4646c",
@@ -79027,9 +78631,9 @@
    "last_modified": "2026-11-26T17:01:28.405366Z"
   },
   "dothebay-18062213@sf-cal": {
-   "content_hash": "32020c2116f65171d2c5b9a2a7b3176be697adc3c2099980db21b43d156992e9",
-   "sequence": 0,
-   "last_modified": "2026-11-26T17:01:28.405366Z"
+   "content_hash": "0b5a61c2890e4bb906e2f3cb16c970c21e471804d239c824a54dfcfd5c656280",
+   "sequence": 1,
+   "last_modified": "2026-12-04T14:58:47.546982Z"
   },
   "dothebay-18064189@sf-cal": {
    "content_hash": "4dfc2e332115ac433004e6cb93270512809041aa45ac520b96436f5dc99d385c",
@@ -79112,9 +78716,9 @@
    "last_modified": "2026-11-27T12:39:54.637565Z"
   },
   "dothebay-18069808@sf-cal": {
-   "content_hash": "c8a14e87ac2f96404107e693e9039db2668b21163984fda97413be150e87a912",
-   "sequence": 0,
-   "last_modified": "2026-11-26T17:01:28.405366Z"
+   "content_hash": "7d330fb9fb5aedbb92e223bfcbe0585636986bc939239d7b41af7b2275d14b27",
+   "sequence": 1,
+   "last_modified": "2026-12-04T14:58:47.546982Z"
   },
   "dothebay-18069953@sf-cal": {
    "content_hash": "4119cf34af00470103b92edccff9737e7acc7553a08e93f3d87090c48f4fdea7",
@@ -79272,9 +78876,9 @@
    "last_modified": "2026-11-26T17:01:28.405366Z"
   },
   "dothebay-18071108@sf-cal": {
-   "content_hash": "558dfcdf9fd399fa923db50c441a813f1684210d691408ec870cb6947df5c4ad",
-   "sequence": 0,
-   "last_modified": "2026-11-26T17:01:28.405366Z"
+   "content_hash": "afca0d053d7162afd1411f6982befc53037df3a0b5c061b4997ed5f813288bcf",
+   "sequence": 1,
+   "last_modified": "2026-12-04T14:58:47.546982Z"
   },
   "dothebay-18071110@sf-cal": {
    "content_hash": "6e442aed5c4e5d5b64c47adf14fb7f4980bfa25bb154f1355e0fec6a20aae8ee",
@@ -79757,9 +79361,9 @@
    "last_modified": "2026-11-26T17:01:28.405366Z"
   },
   "dothebay-18084243@sf-cal": {
-   "content_hash": "5d322e156d938c4300e119c232281ae1e84fc7038c3cc9e52c8a05091274393d",
-   "sequence": 0,
-   "last_modified": "2026-11-26T17:01:28.405366Z"
+   "content_hash": "498b6fe5a9b69be683090b0ee66fd8ac1b56bbc7529421bdd3e5721800218750",
+   "sequence": 1,
+   "last_modified": "2026-12-04T14:58:47.546982Z"
   },
   "dothebay-18085478@sf-cal": {
    "content_hash": "c6d362b8a24e79ad81fbc0c4e8dfe8037e939985cd659d61429df821e8d0d912",
@@ -79802,9 +79406,9 @@
    "last_modified": "2026-11-26T17:01:28.405366Z"
   },
   "dothebay-18089046@sf-cal": {
-   "content_hash": "7156604645332de15c36556e3f9c51807cd80f7e11f5c28380ec874ab24905f3",
-   "sequence": 0,
-   "last_modified": "2026-11-26T17:01:28.405366Z"
+   "content_hash": "ec7d65fe3d05a863904e45657ed3d75c220481f52c26f386c431319b748faa67",
+   "sequence": 1,
+   "last_modified": "2026-12-04T14:58:47.546982Z"
   },
   "dothebay-18089082@sf-cal": {
    "content_hash": "a10d105c0df5fa5ae08c91aaacecd75e96fe2f84e26568909a2652d70841eefe",
@@ -79967,9 +79571,9 @@
    "last_modified": "2026-12-03T02:33:44.501712Z"
   },
   "dothebay-18099336@sf-cal": {
-   "content_hash": "07396c59e401cf5c64c3c6ea6c20f3f68d9ef34f5dba840641ffc4cfdb58a7a5",
-   "sequence": 0,
-   "last_modified": "2026-11-26T17:01:28.405366Z"
+   "content_hash": "f89826c89821727e5b1ffe557fc33d0946fa8d4eec0bb8a17994a855013225e9",
+   "sequence": 1,
+   "last_modified": "2026-12-04T14:58:47.546982Z"
   },
   "dothebay-18099342@sf-cal": {
    "content_hash": "f1c36d4331dfe9073f5dfaf541fd9b283dae4a340e201745073c9401d12fd823",
@@ -80107,19 +79711,14 @@
    "last_modified": "2026-11-30T13:54:42.145991Z"
   },
   "dothebay-18103484@sf-cal": {
-   "content_hash": "984adb2c5e7a1d9e19b4a63da8f9f5fcae17e0546ce600a38dedb0b2c0823096",
-   "sequence": 1,
-   "last_modified": "2026-11-27T12:39:54.637565Z"
+   "content_hash": "3d9b9015c9ec89d828a7c44ec93395816554d2030c7d63ab10e970ae7ae86c4e",
+   "sequence": 2,
+   "last_modified": "2026-12-04T14:58:47.546982Z"
   },
   "dothebay-18103512@sf-cal": {
    "content_hash": "d47f4b10d2513dc10d6008aefaf918a7388804f131732e6658677ad47add702f",
    "sequence": 1,
    "last_modified": "2026-12-01T05:51:48.230226Z"
-  },
-  "dothebay-18103798@sf-cal": {
-   "content_hash": "a02980f5c2b948876e829637b8dd8d2e1ac45f9671940f790f6c29222cc70611",
-   "sequence": 1,
-   "last_modified": "2026-11-27T12:39:54.637565Z"
   },
   "dothebay-18104098@sf-cal": {
    "content_hash": "7ca9dd5d0689a5779bee8da9dca7dbabeddca5152f71020c86c71bdd7e0e9fc6",
@@ -80127,9 +79726,9 @@
    "last_modified": "2026-11-27T01:46:55.681285Z"
   },
   "dothebay-18106372@sf-cal": {
-   "content_hash": "408d008cbe85ea13fb17c07f45a4e75ecadbd7e4345745f5165e9d7d26d444f3",
-   "sequence": 0,
-   "last_modified": "2026-11-26T17:01:28.405366Z"
+   "content_hash": "ad97fa58171ef2ee4be6f3a5c582e07e53e8ec6bbdaeae374630bba8e430ee87",
+   "sequence": 1,
+   "last_modified": "2026-12-04T14:58:47.546982Z"
   },
   "dothebay-18106392@sf-cal": {
    "content_hash": "dd5e3e7464dd66c89762b85cd1aa221f080a988786ee7eb98de7568c62e0c11f",
@@ -80257,9 +79856,9 @@
    "last_modified": "2026-11-26T17:01:28.405366Z"
   },
   "dothebay-18111982@sf-cal": {
-   "content_hash": "015a7e2572566e78820909330766a9fe28fb537abb0c6a6ae3fae949bd63a920",
-   "sequence": 0,
-   "last_modified": "2026-11-26T17:01:28.405366Z"
+   "content_hash": "f9bd257af4a536551dc3c03d7a826bffae41246e34ec5c075799685550316fad",
+   "sequence": 1,
+   "last_modified": "2026-12-04T14:58:47.546982Z"
   },
   "dothebay-18112017@sf-cal": {
    "content_hash": "7d0afae200013df9cab503de4445221db52384300f3045e5786bc1dcbc74746a",
@@ -80272,9 +79871,9 @@
    "last_modified": "2026-11-26T17:01:28.405366Z"
   },
   "dothebay-18112212@sf-cal": {
-   "content_hash": "be19ae33c17dae43fe28ddd551f5c5be60f88152efa6b713ce80464f688e5355",
-   "sequence": 0,
-   "last_modified": "2026-11-26T17:01:28.405366Z"
+   "content_hash": "5d47159364278d1d15e0642021e0b3356a3fb4f42c7e01414339b02395708a53",
+   "sequence": 1,
+   "last_modified": "2026-12-04T14:58:47.546982Z"
   },
   "dothebay-18112391@sf-cal": {
    "content_hash": "4e1b03ff0e6fd18e512efa2b59f5d8e912bd88bfc721e8bd6e3c974c3dd8c042",
@@ -80307,9 +79906,9 @@
    "last_modified": "2026-12-01T05:51:48.230226Z"
   },
   "dothebay-18116628@sf-cal": {
-   "content_hash": "fbb54a6364c30261c9859c8f2b7ed2bf500e5825906b1cbd576f7b3bc4df3fa9",
-   "sequence": 0,
-   "last_modified": "2026-11-27T01:46:55.681285Z"
+   "content_hash": "69c14d7385bb8dfb4f87ecbf29ad4eb4e47dfc771fe6c816bb0ed9d727977055",
+   "sequence": 1,
+   "last_modified": "2026-12-04T14:58:47.546982Z"
   },
   "dothebay-18117105@sf-cal": {
    "content_hash": "17f87ee1c382a2473b2c5ddd5959d251e79bf4b310a41069209f806662ba78cf",
@@ -80461,11 +80060,6 @@
    "sequence": 1,
    "last_modified": "2026-11-28T07:58:12.793519Z"
   },
-  "dothebay-18125288@sf-cal": {
-   "content_hash": "fc6374aa5545f44b7d843eb4726451529ebe786123fb413459c3ba2d800f73b1",
-   "sequence": 1,
-   "last_modified": "2026-11-27T12:39:54.637565Z"
-  },
   "dothebay-18128800@sf-cal": {
    "content_hash": "ded4dfe94c25a64b1d2330719ed50c3a465fa02a332bf9f4468f1e8b040e1481",
    "sequence": 0,
@@ -80572,9 +80166,9 @@
    "last_modified": "2026-11-29T07:38:28.900204Z"
   },
   "dothebay-18135164@sf-cal": {
-   "content_hash": "05e7e23e2c9905eff010571002b0e0360ee03ca2984ce1d824a924a019647860",
-   "sequence": 1,
-   "last_modified": "2026-11-30T13:54:42.145991Z"
+   "content_hash": "188eed7fb11dafa52120ef9f3de5d53e4e5bad801854c6d36064e0452142b3e0",
+   "sequence": 2,
+   "last_modified": "2026-12-04T14:58:47.546982Z"
   },
   "dothebay-18135165@sf-cal": {
    "content_hash": "a87e012af0d41e4ed667e19dd4d41360d1816783c42382444351eef2a4499989",
@@ -80712,9 +80306,9 @@
    "last_modified": "2026-12-01T05:51:48.230226Z"
   },
   "dothebay-18138505@sf-cal": {
-   "content_hash": "bf6933487235a9fe56d3fa342bdd950c2d9121dd575abc8f2185cca4d354786d",
-   "sequence": 1,
-   "last_modified": "2026-12-03T02:33:44.501712Z"
+   "content_hash": "ac823c8d2e0d77599bb5e45cd9828b5b4937daaa1a859b5fed170251d333cf54",
+   "sequence": 2,
+   "last_modified": "2026-12-04T14:58:47.546982Z"
   },
   "dothebay-18138742@sf-cal": {
    "content_hash": "64ecdd53d9505ca0c9a977470f6b0c2a35e75ecd6e72d0f0665565a7593591b0",
@@ -80937,9 +80531,9 @@
    "last_modified": "2026-12-02T02:55:38.354352Z"
   },
   "dothebay-18141803@sf-cal": {
-   "content_hash": "35be597e2bb77accf1939cb853ee34d87240edc7fcb162b8e753639a9534c99d",
-   "sequence": 0,
-   "last_modified": "2026-12-03T02:33:44.501712Z"
+   "content_hash": "bb924f656a7c11ba1472bfc04a58ad348fc1ecda0d4808bdf23117601071732e",
+   "sequence": 1,
+   "last_modified": "2026-12-04T14:58:47.546982Z"
   },
   "dothebay-18141804@sf-cal": {
    "content_hash": "86113797793bebff56638885063424ced827c6e60a0a3f9420ed2d89477c0f00",
@@ -81381,6 +80975,11 @@
    "sequence": 0,
    "last_modified": "2026-12-04T04:29:10.726173Z"
   },
+  "dothebay-18156635@sf-cal": {
+   "content_hash": "7867c7c35b0eb1981d16fddb49c7ed890c4091dc41bab83a73400ac5d262315d",
+   "sequence": 0,
+   "last_modified": "2026-12-04T14:58:47.546982Z"
+  },
   "dothebay-3333740@sf-cal": {
    "content_hash": "cb4fb540d7597219fe7f61d6a739776bda17ac2637cc4e57188d870f1d667cf2",
    "sequence": 0,
@@ -81450,11 +81049,6 @@
    "content_hash": "2b6874e3d7ad193d652f079505f02cdfeff8022345e7eef591d7ccd2717f2ea2",
    "sequence": 0,
    "last_modified": "2026-11-07T10:22:59.541231Z"
-  },
-  "funcheap-1590588@sf-cal": {
-   "content_hash": "f7dc0a50085bed0eb29dc3f1047403dd7fd3faf2bd702d079309b57855b0d7d5",
-   "sequence": 0,
-   "last_modified": "2026-10-29T01:01:45.272982Z"
   },
   "funcheap-1590590@sf-cal": {
    "content_hash": "e480bdaa06c47c701eece01e73e8f71b0a569e4e038e5b44336d54c71e87b174",
@@ -81751,11 +81345,6 @@
    "sequence": 0,
    "last_modified": "2026-10-06T00:16:46.316286Z"
   },
-  "funcheap-1639456@sf-cal": {
-   "content_hash": "f50218ad07a6d9e4bb236c694a95d2f0ec7f683f173b10da839a576a6ebfdf9e",
-   "sequence": 0,
-   "last_modified": "2026-10-06T00:16:46.316286Z"
-  },
   "funcheap-1639458@sf-cal": {
    "content_hash": "0fe747387b920fcbb226676f5a70ffc7d7d76e6da4980b604367b32ea3481032",
    "sequence": 0,
@@ -81975,11 +81564,6 @@
    "content_hash": "36a2d05a5194d007f31f73113c9546867e52145579a83cffdcb938b40f8f69ff",
    "sequence": 0,
    "last_modified": "2026-10-16T21:18:39.165786Z"
-  },
-  "funcheap-1642870@sf-cal": {
-   "content_hash": "4f843966774616ae3b7f02d393d6299b8cb3946ed95faf5cd6cee723446f9431",
-   "sequence": 0,
-   "last_modified": "2026-10-17T04:37:03.905131Z"
   },
   "funcheap-1642872@sf-cal": {
    "content_hash": "0a93d68b7e0f2f8325779a5013d887a7c3b3c954fefe7cf99385688ac77e2fcb",
@@ -82226,11 +81810,6 @@
    "sequence": 0,
    "last_modified": "2026-10-30T18:04:14.707857Z"
   },
-  "funcheap-1645090@sf-cal": {
-   "content_hash": "916ded1afced66884957eaad57c95f86515278b48bbe6def8374f7a691e10256",
-   "sequence": 0,
-   "last_modified": "2026-10-30T18:04:14.707857Z"
-  },
   "funcheap-1645092@sf-cal": {
    "content_hash": "364c9fd728879a5cb4ffc679abeacf2f26367709afa07a86adfdee81090928ba",
    "sequence": 0,
@@ -82248,11 +81827,6 @@
   },
   "funcheap-1645098@sf-cal": {
    "content_hash": "20925504146a5820238c9e7f7fcc5089e0f98074a4abb1dfe1eef821e87b6f29",
-   "sequence": 0,
-   "last_modified": "2026-10-30T18:04:14.707857Z"
-  },
-  "funcheap-1645107@sf-cal": {
-   "content_hash": "81c33533573e65c802b5e4a82519fb3482873d4fb60fb50aa9d69a36124091d8",
    "sequence": 0,
    "last_modified": "2026-10-30T18:04:14.707857Z"
   },
@@ -83726,11 +83300,6 @@
    "sequence": 0,
    "last_modified": "2026-11-27T12:39:54.637565Z"
   },
-  "funcheap-1648611@sf-cal": {
-   "content_hash": "d925465028f6d8a002b303dd218968958736765614603de9f56970961410a9fe",
-   "sequence": 0,
-   "last_modified": "2026-11-24T02:16:44.059807Z"
-  },
   "funcheap-1648612@sf-cal": {
    "content_hash": "881c5615da78745430b7f9a9fa1fedde834e4513b456201bcf41f02ce746f239",
    "sequence": 0,
@@ -84301,6 +83870,11 @@
    "sequence": 0,
    "last_modified": "2026-12-04T04:29:10.726173Z"
   },
+  "funcheap-1649952@sf-cal": {
+   "content_hash": "3567e98a730ed791bde5e369683b0dddd67856514012ac0a6121b4dec0d39551",
+   "sequence": 0,
+   "last_modified": "2026-12-04T14:58:47.546982Z"
+  },
   "funcheap-2530@sf-cal": {
    "content_hash": "ddc6385b40eb129e3adbee24a6d7511ee1167a6b72c33dd883f7ff6a66af933a",
    "sequence": 0,
@@ -84800,6 +84374,11 @@
    "content_hash": "d6be74974992a37950559b0d56d79e72e805ad500b181cc0d4f61d8667a47fe7",
    "sequence": 3,
    "last_modified": "2026-12-04T04:29:10.726173Z"
+  },
+  "sfrecpark-main-4206bf871436ec7e@sf-cal": {
+   "content_hash": "cc19df64da80d9c25327e917c357803b219ecde29de27a364fad15ede94f3671",
+   "sequence": 0,
+   "last_modified": "2026-12-04T14:58:47.546982Z"
   },
   "sfrecpark-main-5aa83311a260af73@sf-cal": {
    "content_hash": "4dae3866d211599beb45c63d6083b5ed37a416c0890e379eeaf360194a0e7537",

@@ -40,46 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Thanksgiving Day Ice Skating at Union Square’s Holiday Ice Rink
-DTSTART;TZID=America/Los_Angeles:20261126T100000
-DTEND;TZID=America/Los_Angeles:20261126T230000
-DTSTAMP:20261029T010145Z
-UID:funcheap-1590588@sf-cal
-SEQUENCE:0
-CATEGORIES:Sports Fitness
-DESCRIPTION:SF’s Holiday Ice Skating Rink at Union Square (2026-27)\nUni
- on Square Ice Rink\nOne of San Francisco’s favorite holiday traditions r
- eturns for its 19th season. The Safeway Holiday Ice Rink in Union Square o
- pens November 4\, 2026\, bringing outdoor ice skating to the heart of down
- town San Francisco through January 18\, 2027.\nSkate beneath the holiday l
- ights in Union Square\, with themed nights throughout the season ranging f
- rom ’80s music and country glam to a silent disco on ice.\nThe rink is o
- pen daily\, with hour-long skating sessions starting every 90 minutes. Thi
- s year’s lineup includes returning favorites like Drag on Ice\, Silent S
- kate\, Flashback Fridays and Polar Bear Skate\, plus a new series of Wedne
- sday night themed skating sessions. Tickets are on sale now at unionsquare
- icerink.com.\n\nSpecial Events at the Union Square Ice Rink\nOpening Celeb
- ration\nWednesday\, November 4\, 2026 | 5-7 p.m.\nThe season kicks off wit
- h an evening celebration and on-ice performances. The first 100 guests can
-  skate for free during the 5:30 p.m. and 7 p.m. sessions. Registration is 
- required upon arrival.\nFlashback Fridays\nNovember 27\, December 18\, 202
- 6\, and January 15\, 2027 | 7 p.m. and 8:30 p.m. sessions\nSkate to 1980s 
- hits with music from Greatest Hits 103.7. Expect throwback tracks from art
- ists like Madonna\, Michael Jackson\, Queen\, Prince and Pat Benatar.\nDra
- g on Ice\nThursday\, December 3\, 2026 | 6:30-8 p.m. | $35\nLocal drag per
- formers bring their show to the ice for an evening of skating and live ent
- ...\n\nFree\n\nTickets: http://unionsquareicerink.com/union-square-ice-ska
- ting/\nDetails: https://sf.funcheap.com/thanksgiving-day-ice-skating-at-un
- ion-squares-holiday-ice-rink/\nSource: Funcheap SF
-IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2023/09/Union-
- Square-Ice-Rink_Aerial-at-Night.jpg
-LAST-MODIFIED:20261029T010145Z
-LOCATION:Union Square Park\, Geary and Powell\, San Francisco\, CA
-TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/thanksgiving-day-ice-skating-at-union-squares-
- holiday-ice-rink/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Japanese Tea Garden’s Free Admission Hour (Golden Gate Park)
 DTSTART;TZID=America/Los_Angeles:20261127T090000
 DTEND;TZID=America/Los_Angeles:20261127T100000
@@ -3931,6 +3891,23 @@ LOCATION:Chase Center\, 300 South Street\, San Francisco\, CA\, 94158
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/2/1/golden-state-warriors-vs-san-anto
  nio-spurs-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Glen Park Tuesday Movie Night
+DTSTART;TZID=America/Los_Angeles:20270202T180000
+DTEND;TZID=America/Los_Angeles:20270202T210000
+DTSTAMP:20261204T145847Z
+UID:sfrecpark-main-4206bf871436ec7e@sf-cal
+SEQUENCE:0
+DESCRIPTION:Come out to Glen Canyon Recreation Center for Tuesday Movie Ni
+ ght on February 2 at 6 pm https://recpark.sf.gov/calendar.aspx?EID=10869\n
+ \nDetails: /common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+ \nSource: SF Rec & Park
+LAST-MODIFIED:20261204T145847Z
+LOCATION:Glen Canyon Park Recreation Center - Bosworth & O'Shaughnessy 70 
+ Elk Street San Francisco CA 94131
+TRANSP:TRANSPARENT
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ranch First Wednesday Open Community Day | Napa
