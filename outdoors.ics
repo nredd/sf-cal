@@ -40,70 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:San Francisco Critical Mass (Last Friday of the Month)
-DTSTART;TZID=America/Los_Angeles:20261127T180000
-DTEND;TZID=America/Los_Angeles:20261127T210000
-DTSTAMP:20261006T001646Z
-UID:funcheap-1639184@sf-cal
-SEQUENCE:0
-CATEGORIES:Bike It
-DESCRIPTION:San Francisco Critical Mass (Last Friday of the Month)\nSF Cri
- tical Mass\nCritical Mass is a mass bicycle ride that takes place on the l
- ast Friday of each month in San Francisco. Meet and 6pm\, ride at 6:30 pm 
- from Embarcadero Plaza (foot of Market Street) and in cities around the wo
- rld. Everyone is invited. No one is in charge. Bring your bike.\nPlease No
- te: Critical Mass tends to practice extreme bike power by taking to the st
- reets and riding in the car lanes causing endless annoyance to motorists.\
- nIn San Francisco especially\, this event can get HUGE. Consider this is f
- air warning to stay away from driving in the downtown SF area on the last 
- Friday of every month.\n\nUpcoming San Francisco Critical Mass (Last Frida
- y of the Month) Events\nFri 10/30 San Francisco Critical Mass (Last Friday
-  of the Month)Fri 11/27 San Francisco Critical Mass (Last Friday of the Mo
- nth)Fri 12/25 San Francisco Critical Mass (Last Friday of the Month)Discla
- imer: Please double check event information with the event organizer as ev
- ents can be canceled\, details can change after they are added to our cale
- ndar\, and errors do occur.\n\nFree\n\nTickets: https://www.facebook.com/s
- fcriticalmass/\nDetails: https://sf.funcheap.com/san-francisco-critical-ma
- ss-last-friday-of-the-month-18/\nSource: Funcheap SF
-IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2015/02/121826
- 91_10156266409110094_8906119525088742084_o.jpg
-LAST-MODIFIED:20261006T001646Z
-LOCATION:Embarcadero Plaza\, 1 Market Street\, San Francisco\, CA
-TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/san-francisco-critical-mass-last-friday-of-the
- -month-18/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Flashback Fridays
-DTSTART;TZID=America/Los_Angeles:20261127T190000
-DTEND;TZID=America/Los_Angeles:20261127T210000
-DTSTAMP:20261128T075812Z
-UID:dothebay-17982727@sf-cal
-SEQUENCE:5
-CATEGORIES:Outdoor & Recreation
-DESCRIPTION:Get ready to rewind the clock and skate to the sounds of the 1
- 980s! Join us for Flashback Fridays—a totally tubular night of throwback
-  jams\, big hair\, and even bigger energy. Greatest Hits 103.7 will be liv
- e at the rink\, spinning iconic tracks from legends like Madonna\, Michael
-  Jackson\, Queen\, Prince\, Pat Benatar and more. Break out the neon\, lac
- e up those skates\, and let’s party like it’s 1985. It’s going to be
-  radical!\n\n$17- $22\, All ages\nGreatest Hits 103.7 presents\n\nDetails:
-  https://dothebay.com/events/2026/11/27/flashback-fridays-presented-by-gre
- atest-hits-103-7-at-the-safeway-holiday-ice-rink-in-union-square-tickets\n
- Source: DoTheBay\n\nAlso listed on:\n- https://sf.funcheap.com/80s-ice-rin
- k-party-madonna-prince-union-square/
-GEO:37.787939;-122.407523
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/35081343/456b0cdd-e7e1-440b-9ab5-cf981ac8979f.jpg
-LAST-MODIFIED:20261128T075812Z
-LOCATION:The Safeway Holiday Ice Rink in Union Square\, 333 Post Street\, 
- San Francisco\, CA\, 94108
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/11/27/flashback-fridays-presented-by-
- greatest-hits-103-7-at-the-safeway-holiday-ice-rink-in-union-square-ticket
- s
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Golden Gate Park Sunday Roller Disco Party
 DTSTART;TZID=America/Los_Angeles:20261129T130000
 DTEND;TZID=America/Los_Angeles:20261129T170000
@@ -743,6 +679,31 @@ TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/san-francisco-bike-party-first-fridays-161/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Nob Hill Street Sweep
+DTSTART;TZID=America/Los_Angeles:20261205T094500
+DTEND;TZID=America/Los_Angeles:20261205T124500
+DTSTAMP:20261205T075841Z
+UID:funcheap-1649772@sf-cal
+SEQUENCE:0
+CATEGORIES:Outdoors
+DESCRIPTION:Submitted by the Event OrganizerPhuongOur next cleanup:\nSatur
+ day\, December 5\nStarts at 9:45 AM\n@ Le Beau Market\n\nWe’ll have all 
+ the cleanup supplies ready for you. Just bring yourself and a little neigh
+ borhood spirit!\nAfterward\, stick around for coffee\, fresh fruit\, and f
+ riendly conversation. While you’re at Le Beau Market\, you can even get 
+ some grocery shopping done or preorder a fresh turkey for Thanksgiving. A 
+ little volunteering\, a little socializing\, and a little holiday preparat
+ ion—all in one morning!\n\nFree\n\nTickets: https://www.instagram.com/no
+ bhillcleanup\nDetails: https://sf.funcheap.com/nob-hill-street-sweep-2/\nS
+ ource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/Screen
+ shot-2026-12-02-at-4.27.38-PM.png
+LAST-MODIFIED:20261205T075841Z
+LOCATION:Le Beau Market\, 1263 Leavenworth St\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/nob-hill-street-sweep-2/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Restorative Yoga
 DTSTART;TZID=America/Los_Angeles:20261205T100000
 DTEND;TZID=America/Los_Angeles:20261205T110000
@@ -834,6 +795,38 @@ LOCATION:Downtown San Francisco\, Howard & 2nd Streets\, San Francisco\, C
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/lets-glow-sf-2026-sfs-huge-holiday-projection-
  arts-festival-dec-4-13-10/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:50th Annual Lighted Yacht Parade 2026 (Oakland)
+DTSTART;TZID=America/Los_Angeles:20261205T173000
+DTEND;TZID=America/Los_Angeles:20261205T203000
+DTSTAMP:20261205T075841Z
+UID:funcheap-1650140@sf-cal
+SEQUENCE:0
+CATEGORIES:Outdoors
+DESCRIPTION:Lighted Yacht ParadeThe 50th Lighted Yacht Parade takes place 
+ on the Oakland-Alameda Estuary\, with decorated boats lighting up the wate
+ r beginning at 5:30 PM. The Golden Jubilee event supports the Alameda Coun
+ ty Community Food Bank and local fire department holiday programs. Attende
+ es are advised to bring warm layers and a blanket for the evening weather.
+ \nOriginal Event Description:\n_💛 TOMORROW NIGHT! 💛\nThe 50th Lighte
+ d Yacht Parade lights up the Oakland · Alameda Estuary on Saturday at 5:3
+ 0 PM. The forecast is dry\, but it’ll be in the 40s after dark\, so brin
+ g a warm layer and a blanket!\nA huge thank-you to our sponsors who make t
+ he Golden Jubilee possible\, including our wonderful supporters. Every boa
+ t and every dinner helps the Alameda County Community Food Bank and our lo
+ cal fire department holiday programs.\nSee you on the Estuary! ✨\n\n@ala
+ medalightedyachtparade\nLighted Yacht Parade\n50th Annual Lighted Yacht Pa
+ rade\nSat Dec 5 · 5:30 PM · Oakland · Alameda Estuary\nBenefiting local
+  food & toy drives\n👇 Register your boat\npci.jotform.com/form/26182571
+ 7897171\n\nFree\n\nTickets: https://www.instagram.com/p/DgizNgpBgKU/\nDeta
+ ils: https://sf.funcheap.com/50th-annual-lighted-yacht-parade-2026-oakland
+ /\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/939537
+ 684_18164619421494601_6846349967600051161_n-3-e1796457027959.jpg
+LAST-MODIFIED:20261205T075841Z
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/50th-annual-lighted-yacht-parade-2026-oakland/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Winterfest 2026 Wreath Making (Salesforce Park)
@@ -1920,9 +1913,9 @@ SUMMARY:Invisalign Bay Area Women's Classic: Cal vs. Nebraska & Stanford v
  s. Ohio State
 DTSTART;TZID=America/Los_Angeles:20261220T140000
 DTEND;TZID=America/Los_Angeles:20261220T160000
-DTSTAMP:20261202T025538Z
+DTSTAMP:20261205T075841Z
 UID:dothebay-17617000@sf-cal
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:Sports
 DESCRIPTION:Invisalign Bay Area Women's Classic\nCal vs. Nebraska\nStanfor
  d vs. Ohio State\n\nSunday\, December 20 | Chase Center\n\nReady for a dou
@@ -1952,8 +1945,8 @@ DESCRIPTION:Invisalign Bay Area Women's Classic\nCal vs. Nebraska\nStanfor
  -ohio-state-tickets\nSource: DoTheBay
 GEO:37.7688295;-122.3894164
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/33359116/3b09355d-ca16-4b3d-bf71-11ce418ea160.png
-LAST-MODIFIED:20261202T025538Z
+ et/33359116/c2f2ace4-0052-49a8-8113-e44f33a9822f.png
+LAST-MODIFIED:20261205T075841Z
 LOCATION:Chase Center\, 300 South Street\, San Francisco\, CA\, 94158
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/20/invisalign-bay-area-womens-clas
