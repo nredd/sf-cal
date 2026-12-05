@@ -41,33 +41,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Learn to Skate
-DTSTART;TZID=America/Los_Angeles:20261128T080000
-DTEND;TZID=America/Los_Angeles:20261128T100000
-DTSTAMP:20261126T170128Z
-UID:dothebay-17982772@sf-cal
-SEQUENCE:0
-CATEGORIES:Holiday Event
-DESCRIPTION:Kaiser Permanente invites skaters with little to no experience
-  to The Safeway Holiday Ice Rink in Union Square\, presented by Kaiser Per
- manente\, to learn from professional skate instructors every weekend. Less
- ons are free (including skate rental) for those who sign up in advance. Sp
- ace is limited to 50 participants per day. Reservations will be allotted t
- hrough a lottery system.\n\nFree\nKaiser Permanente Presents\n\nTickets: h
- ttps://unionsquareicerink.com/ \nDetails: https://dothebay.com/events/week
- ly/sat/learn-to-skate-at-the-safeway-holiday-ice-rink-in-union-square-tick
- ets\nSource: DoTheBay
-GEO:37.787939;-122.407523
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/35081592/f40c3f36-3e3b-43f5-8e39-f9e960e11327.jpg
-LAST-MODIFIED:20261126T170128Z
-LOCATION:The Safeway Holiday Ice Rink in Union Square\, 333 Post Street\, 
- San Francisco\, CA\, 94108
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/weekly/sat/learn-to-skate-at-the-safeway-h
- oliday-ice-rink-in-union-square-tickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Free “Legion of Honor” Museum Day for Bay Area Residents (Ever
  y Saturday)
 DTSTART;TZID=America/Los_Angeles:20261128T093000
@@ -2936,9 +2909,9 @@ BEGIN:VEVENT
 SUMMARY:Karaoke! Kim’s Birthday! Brava Fundraiser!
 DTSTART;TZID=America/Los_Angeles:20261204T183000
 DTEND;TZID=America/Los_Angeles:20261204T203000
-DTSTAMP:20261205T075841Z
+DTSTAMP:20261205T180732Z
 UID:dothebay-18082967@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Variety
 DESCRIPTION:Friday\, December 4\, 2026 @6:30PM-9:30PM\n\nBrava Cabaret\n\n
  $25: Entrance\n\n$40: Entrance + 2 beer/wine tickets\n\nJoin us in the Bra
@@ -2950,13 +2923,11 @@ DESCRIPTION:Friday\, December 4\, 2026 @6:30PM-9:30PM\n\nBrava Cabaret\n\n
   and maintain our facilities for the artists and communities who make our 
  theater home.\n\nKaraoke! Kim’s Birthday! Brava Fundraiser!\n\n$25\, $40
  \n\nDetails: https://dothebay.com/events/2026/12/4/karaoke-kim-s-birthday-
- brava-fundraiser-tickets\nSource: DoTheBay\n\nAlso listed on:\n- https://g
- o.evvnt.com/3848476-2?pid=12352&utm_source=caldiscovery&utm_medium=ics&utm
- _campaign=san-francisco-ca
+ brava-fundraiser-tickets\nSource: DoTheBay
 GEO:37.7526148;-122.4078356
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35502516/71fb7875-cc01-4f6b-a16f-cbcbe118852f.png
-LAST-MODIFIED:20261205T075841Z
+LAST-MODIFIED:20261205T180732Z
 LOCATION:Brava Theater\, 2781 24th Street\, San Francisco\, CA\, 94110
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/4/karaoke-kim-s-birthday-brava-fun

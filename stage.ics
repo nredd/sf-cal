@@ -40,39 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Ponyo
-DTSTART;TZID=America/Los_Angeles:20261128T100000
-DTEND;TZID=America/Los_Angeles:20261128T120000
-DTSTAMP:20261129T073828Z
-UID:dothebay-18017399@sf-cal
-SEQUENCE:2
-CATEGORIES:Theatre & Performing Arts
-DESCRIPTION:From the legendary Studio Ghibli\, creators of Spirited Away a
- nd My Neighbor Totoro\, and Academy Award-winning director Hayao Miyazaki\
- , comes a heartwarming family adventure. When Sosuke\, a young boy who liv
- es on a clifftop overlooking the sea\, rescues a stranded goldfish named P
- onyo\, he discovers more than he bargained for. Ponyo is a curious\, energ
- etic young creature who yearns to be human\, but even as she causes chaos 
- around the house\, her father\, a powerful sorcerer\, schemes to return Po
- nyo to the sea.\n\nCinema SF Bay is proud to announce that our Saturday & 
- Sunday morning POPCORN PALACE movie screenings at the 4 STAR will continue
-  to be presented FREE OF CHARGE in 2026!\n\nThanks to an incredibly genero
- us grant we will be showing you fantastic family-friendly movies every wee
- kend at 10:00 AM! Perfect for everything from birthday get-togethers to ca
- sual stop-ins\, so bring the whole family over to the 4 STAR THEATER for c
- ommunity movies together.\n\nReservations will be first-come-first-serve w
- hen the box office opens thirty minutes before the screening on the day of
-  the show. We look forward to seeing you at the movies!\n\nDetails: https:
- //dothebay.com/events/2026/11/28/ponyo-tickets\nSource: DoTheBay
-GEO:37.782364;-122.482951
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/35270602/e6648e9c-cf43-4938-9171-4a3edadde2f4.jpg
-LAST-MODIFIED:20261129T073828Z
-LOCATION:4 Star Theater\, 2200 Clement St\, San Francisco\, CA\, 94121
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/11/28/ponyo-tickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:ODC/Dance: Velveteen Rabbit 2026
 DTSTART;TZID=America/Los_Angeles:20261128T110000
 DTEND;TZID=America/Los_Angeles:20261128T140000
@@ -3502,6 +3469,26 @@ LOCATION:Balboa Theater\, 3630 Balboa St\, San Francisco\, CA\, 94121
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/15/hundreds-of-beavers-northwoods-
  christmas-edition-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lucky 7 at The Woodchopper's Ball feat. Allegra Bandy
+DTSTART;TZID=America/Los_Angeles:20261215T211500
+DTEND;TZID=America/Los_Angeles:20261215T231500
+DTSTAMP:20261205T180732Z
+UID:dothebay-18161008@sf-cal
+SEQUENCE:0
+CATEGORIES:Dance
+DESCRIPTION:$20\nKevin Munroe\n\nTickets: https://go.airhorn.events/r/w9zd
+ yO\nDetails: https://dothebay.com/events/2026/12/15/lucky-7-at-the-woodcho
+ pper-s-ball-feat-allegra-bandy-tickets\nSource: DoTheBay
+GEO:37.7634058;-122.4079386
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35843229/a1f55ecf-68e7-4d2c-8737-a8d03a15d941.jpg
+LAST-MODIFIED:20261205T180732Z
+LOCATION:Verdi Club\, 2424 Mariposa Street\, San Francisco\, CA\, 94110
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2026/12/15/lucky-7-at-the-woodchopper-s-ba
+ ll-feat-allegra-bandy-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:AHITH FEST 2026: Godmother + 3 Short Films
