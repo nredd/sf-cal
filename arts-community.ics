@@ -41,33 +41,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Learn to Skate
-DTSTART;TZID=America/Los_Angeles:20261129T080000
-DTEND;TZID=America/Los_Angeles:20261129T100000
-DTSTAMP:20261126T170128Z
-UID:dothebay-17982776@sf-cal
-SEQUENCE:0
-CATEGORIES:Holiday Event
-DESCRIPTION:Kaiser Permanente invites skaters with little to no experience
-  to the Safeway Holiday Ice Rink in Union Square\, presented by Kaiser Per
- manente\, to learn from professional skate instructors every weekend. Less
- ons are free (including skate rental) for those who sign up in advance. Sp
- ace is limited to 50 participants per day. Reservations will be allotted t
- hrough a lottery system.\n\nFree\nKaiser Permanente Presents\n\nTickets: h
- ttps://unionsquareicerink.com/ \nDetails: https://dothebay.com/events/week
- ly/sun/learn-to-skate-at-the-safeway-holiday-ice-rink-in-union-square-pres
- ented-by-kaiser-permanente-tickets\nSource: DoTheBay
-GEO:37.787939;-122.407523
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/35081617/6eeb9441-3c8e-42d7-89fd-011ed6d7ba34.jpg
-LAST-MODIFIED:20261126T170128Z
-LOCATION:The Safeway Holiday Ice Rink in Union Square\, 333 Post Street\, 
- San Francisco\, CA\, 94108
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/weekly/sun/learn-to-skate-at-the-safeway-h
- oliday-ice-rink-in-union-square-presented-by-kaiser-permanente-tickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Classical Sundays
 DTSTART;TZID=America/Los_Angeles:20261129T100000
 DTEND;TZID=America/Los_Angeles:20261129T120000
@@ -2980,47 +2953,6 @@ URL:https://dothebay.com/events/2026/12/5/grow-make-botanical-holiday-card
  s-presses-tickets
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:FRAME [ITALY] Film Festival – December 5
-DTSTART;TZID=America/Los_Angeles:20261205T103500
-DTEND;TZID=America/Los_Angeles:20261205T184000
-DTSTAMP:20261204T042910Z
-UID:caldiscovery-festival-907aeb45825e9f84@sf-cal
-SEQUENCE:1
-CATEGORIES:festival,film
-DESCRIPTION:A two-day Italian film and cultural event pairing films with m
- usic\, food and hands-on activities. Come enjoy "A Piece of Italy in San F
- rancisco."\n\nPublished by Jewish Community Center of San Francisco\nConta
- ins information from CalDiscovery (caldiscovery.com)\, ODbL 1.0\n\nDetails
- : https://www.jccsf.org/event/frame-italy-film-festival-december-5/?utm_so
- urce=caldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca\nSource: Ca
- lDiscovery
-LAST-MODIFIED:20261204T042910Z
-LOCATION:JCCSF\, 3200 California Street\, San Francisco\, CA\, 94118\, Uni
- ted States
-TRANSP:TRANSPARENT
-URL:https://www.jccsf.org/event/frame-italy-film-festival-december-5/?utm_
- source=caldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:East Bay Open Studios
-DTSTART;TZID=America/Los_Angeles:20261205T110000
-DTEND;TZID=America/Los_Angeles:20261206T170000
-DTSTAMP:20261202T025538Z
-UID:caldiscovery-festival-21d21896d2cbfa84@sf-cal
-SEQUENCE:2
-CATEGORIES:arts,community,festival,free
-DESCRIPTION:East Bay Open Studios returns for two free weekends\, bringing
-  together over 200 artists across the East Bay.\n\nPublished by salt-artan
- dculture.com\nContains information from CalDiscovery (caldiscovery.com)\, 
- ODbL 1.0\n\nDetails: https://www.salt-artandculture.com/event-calendar/eas
- t-bay-open-studios-2?utm_source=caldiscovery&utm_medium=ics&utm_campaign=s
- an-francisco-ca\nSource: CalDiscovery
-LAST-MODIFIED:20261202T025538Z
-TRANSP:TRANSPARENT
-URL:https://www.salt-artandculture.com/event-calendar/east-bay-open-studio
- s-2?utm_source=caldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:District 10 Bayview Family Summit
 DTSTART;TZID=America/Los_Angeles:20261205T110000
 DTEND;TZID=America/Los_Angeles:20261205T130000
@@ -4004,45 +3936,6 @@ LOCATION:Shotski's Alpine Lodge\, 239 Kearny St. San Francisco 94108
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/sleigh-give-free-charity-block-party-claude-la
  ne-sf/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:AHITH FEST 2026: Mary Kwon Mary Kwon ~ 5:15 PM
-DTSTART;TZID=America/Los_Angeles:20261205T171500
-DTEND;TZID=America/Los_Angeles:20261205T184000
-DTSTAMP:20261205T075841Z
-UID:caldiscovery-festival-43a609e723683741@sf-cal
-SEQUENCE:1
-CATEGORIES:festival,music
-DESCRIPTION:#block-yui_3_17_2_1_1794338546950_317056 { --opacity: 100%\; -
- -translate-x: 0px\; --translate-y: 0px\; --rotation: 0deg\; --scale-x: 100
- %\; --scale-y: 100%\; --skew-x: 0deg\; --skew-y: 0deg\; --origin-x: 50%\; 
- --origin-y: 50%\; --block-transform: none\; opacity: var(--opacity\, 1)\; 
- transform: var(--block-transform)\; transform-origin: var(--origin-x) var(
- --origin-y)\; } #block-yui_3_17_2_1_1794338546950_317056 { --stroke-style:
-  none\;--stroke-thickness: 6px\; --tweak-video-block-stroke-color: hsla(va
- r(--white-hsl)\, 1) \; --tweak-video-block-background-color: hsla(var(--wh
- ite-hsl)\, 1) \; } #block-yui_3_17_2_1_1794338546950_317056 .intrinsic { -
- -tweak-video-block-padding: 6% 6% 6% 6%\; --tweak-video-block-padding: ini
- tial\; } #block-yui_3_17_2_1_1794338546950_317056 { mix-blend-mode: var(--
- tweak-video-block-blend)\; border-radius: var(--tweak-video-block-radius)\
- ; } #block-yui_3_17_2_1_1794338546950_317056 { --tweak-video-block-radius:
-  0px 0px 0px 0px\; } #block-yui_3_17_2_1_1794338546950_317056 { --tweak-vi
- deo-block-blend: normal\; } #block-yui_3_17_2_1_1794338546950_317056 { --b
- lur-value: blur(15px)\;} @media screen and (max-width: 767px) { #block-yui
- _3_17_2_1_1794338546950_317056 { } } @media screen and (max-width: 767px) 
- { #block-yui_3_17_2_1_1794338546950_317056 .intrinsic { } } @media screen 
- and (max-width: 767px) { } #block-yui_3_17_2_1_1794338546950_317056 { bord
- er-width: 0\; height: auto\; } @media screen and (max-width: 767px) { #blo
- ck-yui_3_17_2_1_1794338546950_317056 { background-color: trans...\n\nPubli
- shed by Calendar of Events\nContains information from CalDiscovery (caldis
- covery.com)\, ODbL 1.0\n\nDetails: https://www.balboamovies.com/calendar-o
- f-events/ahith-2026-mary-kwon-mary-kwon?utm_source=caldiscovery&utm_medium
- =ics&utm_campaign=san-francisco-ca\nSource: CalDiscovery
-LAST-MODIFIED:20261205T075841Z
-TRANSP:TRANSPARENT
-URL:https://www.balboamovies.com/calendar-of-events/ahith-2026-mary-kwon-m
- ary-kwon?utm_source=caldiscovery&utm_medium=ics&utm_campaign=san-francisco
- -ca
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:“Let’s Glow SF” 2026: SF’s Huge Holiday Projection Arts Fe
@@ -7556,6 +7449,41 @@ TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/free-holiday-art-market-popup-haight/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:SF’s “Jingle On the Way” 2026: Caroling & Free Train Rides a
+ t Sunset Dunes
+DTSTART;TZID=America/Los_Angeles:20261212T110000
+DTEND;TZID=America/Los_Angeles:20261212T130000
+DTSTAMP:20261206T175742Z
+UID:funcheap-1650306@sf-cal
+SEQUENCE:0
+CATEGORIES:Kids Families
+DESCRIPTION:Friends of Sunset DunesJingle on the Way is an annual holiday 
+ celebration at Sunset Dunes and Judah featuring free miniature train rides
+ \, free photos with Cargo Bike Santa\, a holiday carol sing-along\, and ho
+ liday card-making. The event is presented by Friends of Sunset Dunes in pa
+ rtnership with San Francisco Recreation & Parks.\nOriginal Event Descripti
+ on:\n_🎅 🎄🌊 Join us for Jingle on the Way!\n🗓️ December 12\, 
+ 11am-2pm at Sunset Dunes and Judah.\nJingle on the Way is our annual holid
+ ay celebration featuring free miniature train rides\, holiday carol sing-a
+ long\, and free photographs with Cargo Bike Santa (a local Grandpa)._\nTex
+ t extracted from provided image:\nBrought to you by Friends of Sunset Dune
+ s\nJINGLE\non the WAY\nSat\, Dec 12th\, 11am—1pm\nJudah at Sunset Dunes\
+ nPhotos with Cargo Bike Santa Miniature train ride\nMake your own holiday 
+ cards Holiday carol sing-along\nFriends of\nSUNSET\nDUNES\nIn\npartnership
+ \nwith\nSAN FRANCISCO\nRECREATION\n& PARKS\n\n@sunsetdunespark\nFriends of
+  Sunset Dunes\nThe community-powered nonprofit behind Sunset Dunes\, Calif
+ ornia’s largest pedestrianization project.\n🌊Great Highway between Li
+ ncoln & Sloat Blvd.\nsunsetdunes.org\n\nFree\n\nTickets: https://www.insta
+ gram.com/p/DggrCwSxJQG/\nDetails: https://sf.funcheap.com/sfs-jingle-2026-
+ caroling-free-train-rides-sunset-dunes/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/935914
+ 891_18111209885206146_2459236660456849593_n.jpg
+LAST-MODIFIED:20261206T175742Z
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/sfs-jingle-2026-caroling-free-train-rides-suns
+ et-dunes/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Live on Larkin: Holiday Craft Fest
 DTSTART;TZID=America/Los_Angeles:20261212T120000
 DTEND;TZID=America/Los_Angeles:20261212T140000
@@ -9397,6 +9325,32 @@ URL:https://dothebay.com/events/2026/12/19/florencia-ramirez-the-kitchen-a
  ctivist-tickets
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:SF Ballet's Nutcracker Oral History and Chair Dance Class
+DTSTART;TZID=America/Los_Angeles:20261219T110000
+DTEND;TZID=America/Los_Angeles:20261219T130000
+DTSTAMP:20261206T175742Z
+UID:dothebay-18164769@sf-cal
+SEQUENCE:0
+CATEGORIES:Lecture/Education
+DESCRIPTION:This magical holiday tradition starts with a 30-minute talk ab
+ out San Francisco Ballet's long history of performing the "Nutcracker\," f
+ ollowed by a 30-minute fun and easy "Nutcracker"-inspired chair dance clas
+ s. Bring your friends and family and dance to the famous Tchaikovsky score
+ . Suitable for all ages and abilities.\n\nFree\n\nPresented by San Francis
+ co Public Library\n\nFree\nSan Francisco Public Library\n\nTickets: https:
+ //on.sfpl.org/SFBallet-NutcrackerClass\nDetails: https://dothebay.com/even
+ ts/2026/12/19/sf-ballet-s-nutcracker-oral-history-and-chair-dance-class-ti
+ ckets\nSource: DoTheBay
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35858565/aea687db-2ec1-400e-bf4d-1199afe8082b.jpg
+LAST-MODIFIED:20261206T175742Z
+LOCATION:San Francisco Main Library\, Latino/Hispanic Meeting Room A\, Lat
+ ino/Hispanic Meeting Room B\, 100 Larkin St\, San Francisco\, CA\, 94102
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2026/12/19/sf-ballet-s-nutcracker-oral-his
+ tory-and-chair-dance-class-tickets
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:San Francisco Ocean Avenue Winter Wonderland 2026
 DTSTART;TZID=America/Los_Angeles:20261219T120000
 DTEND;TZID=America/Los_Angeles:20261219T150000
@@ -10511,6 +10465,89 @@ URL:https://dothebay.com/events/2027/1/1/a-family-affair-after-dark-a-quee
  r-90s-00s-throwbacks-only-party-every-1st-friday-5-tickets
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Free “Legion of Honor” Museum Day for Bay Area Residents (Ever
+ y Saturday)
+DTSTART;TZID=America/Los_Angeles:20270102T093000
+DTEND;TZID=America/Los_Angeles:20270102T171500
+DTSTAMP:20261206T175742Z
+UID:funcheap-1650286@sf-cal
+SEQUENCE:0
+CATEGORIES:Art Museums
+DESCRIPTION:Free “Legion of Honor” Museum Day for Bay Area Residents (
+ Every Saturday)\n© StephanHoerold Getty Images Signature via Canva.com\nE
+ very Saturday the Legion of Honor offers free general admission to the per
+ manent galleries to Bay Area residents. Advanced tickets are required\, an
+ d capacity is limited due to COVID-19 precautions.\nPlease note that admis
+ sion to any special exhibits is not included nor discounted and will requi
+ re the full admission price.\nSaturdays feature engaging art experiences f
+ or the entire family\, including art-making\, gallery guides\, and tours w
+ ith discussion and sketching in the permanent galleries.\n\nFree Saturdays
+  for Bay Area Residents\nLegion of Honor\nLincoln Park \\ 100 34th Avenue\
+ , San Francisco\, CA 94121\n– Most Saturdays\n– Hours are typically 9:
+ 30 am–5:15 pm\nReserve tickets in advance to skip the line\n\nThis offer
+  applies only to general admission for the permanent collection galleries.
+ \nFull-priced admission to special exhibitions still applies.\nFor: Reside
+ nts of Alameda\, Contra Costa\, Marin\, Napa\, San Francisco\, San Mateo\,
+  Santa Clara\, Solano\, and Sonoma Counties with valid photo ID or postmar
+ ked envelope bearing home address\nDates and times: Every Saturday beginni
+ ng October 19\, 9:30 am–5:15 pm\n\nVisitors ages 17 and under always rec
+ eive free admission to the permanent collection galleries.\nPlease note th
+ is free Saturdays offer could be changed or canceled at anytime. Visit leg
+ ionofhonor.famsf.org for updates before attending.\nEssential and Frontlin
+ e Worke...\n\nFree\n\nTickets: https://tickets.famsf.org/events/283/detail
+ /5d94d829c1a3ef7724ff2b27\nDetails: https://sf.funcheap.com/free-legion-of
+ -honor-museum-day-for-bay-area-residents-every-saturday-349/\nSource: Func
+ heap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2020/10/legion
+ honor.png
+LAST-MODIFIED:20261206T175742Z
+LOCATION:Legion of Honor\, 100 34th Avenue\, San Francisco\, CA 94121
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/free-legion-of-honor-museum-day-for-bay-area-r
+ esidents-every-saturday-349/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Free de Young Museum Day for Bay Area Residents (Every Saturday)
+DTSTART;TZID=America/Los_Angeles:20270102T093000
+DTEND;TZID=America/Los_Angeles:20270102T171500
+DTSTAMP:20261206T175742Z
+UID:funcheap-1650296@sf-cal
+SEQUENCE:0
+CATEGORIES:Art Museums
+DESCRIPTION:Free de Young Museum Day for Bay Area Residents (Every Saturda
+ y)\nFine Arts Museums of San Francisco\nEvery Saturday\, the de Young offe
+ rs free general admission to the permanent galleries to Bay Area residents
+ . Please note that admission to any special exhibits is not included nor d
+ iscounted and will require the full admission price.\nSaturdays feature en
+ gaging art experiences for the entire family\, including art-making\, gall
+ ery guides\, and tours with discussion and sketching in the permanent gall
+ eries.\n\nFree Saturdays for Bay Area Residents\nde Young Museum\nGolden G
+ ate Park \\ 50 Hagiwara Tea Garden Drive\, San Francisco\, CA 94118\n– M
+ ost Saturdays\n– Timed ticket reservations typically from 9:30a to 4:30p
+ \nReserve tickets in advance to skip the line – timed tickets required. 
+ Limited in person tickets might be available at the membership desk\n\nThi
+ s offer applies only to general admission for the permanent collection gal
+ leries.\nFull-priced admission to special exhibitions still applies.\nFor:
+  Residents of Alameda\, Contra Costa\, Marin\, Napa\, San Francisco\, San 
+ Mateo\, Santa Clara\, Solano\, and Sonoma Counties with valid photo ID or 
+ postmarked envelope bearing home address\n\nVisitors ages 17 and under alw
+ ays receive free admission to the permanent collection galleries.\nPlease 
+ note this free Saturdays offer could be changed or canceled at anytime. Vi
+ sit deyoung.famsf.org for updates before attending.\n\nUpcoming Free de Yo
+ ung Museum Day for Bay Area Residents (Every Saturday) Events\nSat 12/12..
+ .\n\nFree\n\nTickets: https://www.famsf.org/events/free-saturdays-de-young
+ \nDetails: https://sf.funcheap.com/free-de-young-museum-day-for-bay-area-r
+ esidents-every-saturday-351/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2019/02/MUSEUM
+ _SETTING.jpg
+LAST-MODIFIED:20261206T175742Z
+LOCATION:de Young Museum\, 50 Hagiwara Tea Garden Drive\, San Francisco\, 
+ CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/free-de-young-museum-day-for-bay-area-resident
+ s-every-saturday-351/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:“Healthy Parks Healthy People”: Monthly Nature Walks | Bay Are
  a
 DTSTART;TZID=America/Los_Angeles:20270102T100000
@@ -11142,6 +11179,89 @@ URL:https://sf.funcheap.com/illuminodyssey-10-interactive-glowing-science-
  adventure-nov-14-jan-24-8/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Free “Legion of Honor” Museum Day for Bay Area Residents (Ever
+ y Saturday)
+DTSTART;TZID=America/Los_Angeles:20270109T093000
+DTEND;TZID=America/Los_Angeles:20270109T171500
+DTSTAMP:20261206T175742Z
+UID:funcheap-1650288@sf-cal
+SEQUENCE:0
+CATEGORIES:Art Museums
+DESCRIPTION:Free “Legion of Honor” Museum Day for Bay Area Residents (
+ Every Saturday)\n© StephanHoerold Getty Images Signature via Canva.com\nE
+ very Saturday the Legion of Honor offers free general admission to the per
+ manent galleries to Bay Area residents. Advanced tickets are required\, an
+ d capacity is limited due to COVID-19 precautions.\nPlease note that admis
+ sion to any special exhibits is not included nor discounted and will requi
+ re the full admission price.\nSaturdays feature engaging art experiences f
+ or the entire family\, including art-making\, gallery guides\, and tours w
+ ith discussion and sketching in the permanent galleries.\n\nFree Saturdays
+  for Bay Area Residents\nLegion of Honor\nLincoln Park \\ 100 34th Avenue\
+ , San Francisco\, CA 94121\n– Most Saturdays\n– Hours are typically 9:
+ 30 am–5:15 pm\nReserve tickets in advance to skip the line\n\nThis offer
+  applies only to general admission for the permanent collection galleries.
+ \nFull-priced admission to special exhibitions still applies.\nFor: Reside
+ nts of Alameda\, Contra Costa\, Marin\, Napa\, San Francisco\, San Mateo\,
+  Santa Clara\, Solano\, and Sonoma Counties with valid photo ID or postmar
+ ked envelope bearing home address\nDates and times: Every Saturday beginni
+ ng October 19\, 9:30 am–5:15 pm\n\nVisitors ages 17 and under always rec
+ eive free admission to the permanent collection galleries.\nPlease note th
+ is free Saturdays offer could be changed or canceled at anytime. Visit leg
+ ionofhonor.famsf.org for updates before attending.\nEssential and Frontlin
+ e Worke...\n\nFree\n\nTickets: https://tickets.famsf.org/events/283/detail
+ /5d94d829c1a3ef7724ff2b27\nDetails: https://sf.funcheap.com/free-legion-of
+ -honor-museum-day-for-bay-area-residents-every-saturday-350/\nSource: Func
+ heap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2020/10/legion
+ honor.png
+LAST-MODIFIED:20261206T175742Z
+LOCATION:Legion of Honor\, 100 34th Avenue\, San Francisco\, CA 94121
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/free-legion-of-honor-museum-day-for-bay-area-r
+ esidents-every-saturday-350/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Free de Young Museum Day for Bay Area Residents (Every Saturday)
+DTSTART;TZID=America/Los_Angeles:20270109T093000
+DTEND;TZID=America/Los_Angeles:20270109T171500
+DTSTAMP:20261206T175742Z
+UID:funcheap-1650298@sf-cal
+SEQUENCE:0
+CATEGORIES:Art Museums
+DESCRIPTION:Free de Young Museum Day for Bay Area Residents (Every Saturda
+ y)\nFine Arts Museums of San Francisco\nEvery Saturday\, the de Young offe
+ rs free general admission to the permanent galleries to Bay Area residents
+ . Please note that admission to any special exhibits is not included nor d
+ iscounted and will require the full admission price.\nSaturdays feature en
+ gaging art experiences for the entire family\, including art-making\, gall
+ ery guides\, and tours with discussion and sketching in the permanent gall
+ eries.\n\nFree Saturdays for Bay Area Residents\nde Young Museum\nGolden G
+ ate Park \\ 50 Hagiwara Tea Garden Drive\, San Francisco\, CA 94118\n– M
+ ost Saturdays\n– Timed ticket reservations typically from 9:30a to 4:30p
+ \nReserve tickets in advance to skip the line – timed tickets required. 
+ Limited in person tickets might be available at the membership desk\n\nThi
+ s offer applies only to general admission for the permanent collection gal
+ leries.\nFull-priced admission to special exhibitions still applies.\nFor:
+  Residents of Alameda\, Contra Costa\, Marin\, Napa\, San Francisco\, San 
+ Mateo\, Santa Clara\, Solano\, and Sonoma Counties with valid photo ID or 
+ postmarked envelope bearing home address\n\nVisitors ages 17 and under alw
+ ays receive free admission to the permanent collection galleries.\nPlease 
+ note this free Saturdays offer could be changed or canceled at anytime. Vi
+ sit deyoung.famsf.org for updates before attending.\n\nUpcoming Free de Yo
+ ung Museum Day for Bay Area Residents (Every Saturday) Events\nSat 12/12..
+ .\n\nFree\n\nTickets: https://www.famsf.org/events/free-saturdays-de-young
+ \nDetails: https://sf.funcheap.com/free-de-young-museum-day-for-bay-area-r
+ esidents-every-saturday-352/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2019/02/MUSEUM
+ _SETTING.jpg
+LAST-MODIFIED:20261206T175742Z
+LOCATION:de Young Museum\, 50 Hagiwara Tea Garden Drive\, San Francisco\, 
+ CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/free-de-young-museum-day-for-bay-area-resident
+ s-every-saturday-352/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:MoAD: Museum of the African Diaspora Free Museum Day
 DTSTART;TZID=America/Los_Angeles:20270109T110000
 DTEND;TZID=America/Los_Angeles:20270109T170000
@@ -11465,6 +11585,89 @@ LOCATION:El Rio\, 3158 Mission St\, San Francisco\, CA\, 94110
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/14/karaokiki-with-your-hosts-dulce-
  de-leche-frisco-pink-mojo-lambert-free-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Free “Legion of Honor” Museum Day for Bay Area Residents (Ever
+ y Saturday)
+DTSTART;TZID=America/Los_Angeles:20270116T093000
+DTEND;TZID=America/Los_Angeles:20270116T171500
+DTSTAMP:20261206T175742Z
+UID:funcheap-1650290@sf-cal
+SEQUENCE:0
+CATEGORIES:Art Museums
+DESCRIPTION:Free “Legion of Honor” Museum Day for Bay Area Residents (
+ Every Saturday)\n© StephanHoerold Getty Images Signature via Canva.com\nE
+ very Saturday the Legion of Honor offers free general admission to the per
+ manent galleries to Bay Area residents. Advanced tickets are required\, an
+ d capacity is limited due to COVID-19 precautions.\nPlease note that admis
+ sion to any special exhibits is not included nor discounted and will requi
+ re the full admission price.\nSaturdays feature engaging art experiences f
+ or the entire family\, including art-making\, gallery guides\, and tours w
+ ith discussion and sketching in the permanent galleries.\n\nFree Saturdays
+  for Bay Area Residents\nLegion of Honor\nLincoln Park \\ 100 34th Avenue\
+ , San Francisco\, CA 94121\n– Most Saturdays\n– Hours are typically 9:
+ 30 am–5:15 pm\nReserve tickets in advance to skip the line\n\nThis offer
+  applies only to general admission for the permanent collection galleries.
+ \nFull-priced admission to special exhibitions still applies.\nFor: Reside
+ nts of Alameda\, Contra Costa\, Marin\, Napa\, San Francisco\, San Mateo\,
+  Santa Clara\, Solano\, and Sonoma Counties with valid photo ID or postmar
+ ked envelope bearing home address\nDates and times: Every Saturday beginni
+ ng October 19\, 9:30 am–5:15 pm\n\nVisitors ages 17 and under always rec
+ eive free admission to the permanent collection galleries.\nPlease note th
+ is free Saturdays offer could be changed or canceled at anytime. Visit leg
+ ionofhonor.famsf.org for updates before attending.\nEssential and Frontlin
+ e Worke...\n\nFree\n\nTickets: https://tickets.famsf.org/events/283/detail
+ /5d94d829c1a3ef7724ff2b27\nDetails: https://sf.funcheap.com/free-legion-of
+ -honor-museum-day-for-bay-area-residents-every-saturday-351/\nSource: Func
+ heap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2020/10/legion
+ honor.png
+LAST-MODIFIED:20261206T175742Z
+LOCATION:Legion of Honor\, 100 34th Avenue\, San Francisco\, CA 94121
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/free-legion-of-honor-museum-day-for-bay-area-r
+ esidents-every-saturday-351/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Free de Young Museum Day for Bay Area Residents (Every Saturday)
+DTSTART;TZID=America/Los_Angeles:20270116T093000
+DTEND;TZID=America/Los_Angeles:20270116T171500
+DTSTAMP:20261206T175742Z
+UID:funcheap-1650300@sf-cal
+SEQUENCE:0
+CATEGORIES:Art Museums
+DESCRIPTION:Free de Young Museum Day for Bay Area Residents (Every Saturda
+ y)\nFine Arts Museums of San Francisco\nEvery Saturday\, the de Young offe
+ rs free general admission to the permanent galleries to Bay Area residents
+ . Please note that admission to any special exhibits is not included nor d
+ iscounted and will require the full admission price.\nSaturdays feature en
+ gaging art experiences for the entire family\, including art-making\, gall
+ ery guides\, and tours with discussion and sketching in the permanent gall
+ eries.\n\nFree Saturdays for Bay Area Residents\nde Young Museum\nGolden G
+ ate Park \\ 50 Hagiwara Tea Garden Drive\, San Francisco\, CA 94118\n– M
+ ost Saturdays\n– Timed ticket reservations typically from 9:30a to 4:30p
+ \nReserve tickets in advance to skip the line – timed tickets required. 
+ Limited in person tickets might be available at the membership desk\n\nThi
+ s offer applies only to general admission for the permanent collection gal
+ leries.\nFull-priced admission to special exhibitions still applies.\nFor:
+  Residents of Alameda\, Contra Costa\, Marin\, Napa\, San Francisco\, San 
+ Mateo\, Santa Clara\, Solano\, and Sonoma Counties with valid photo ID or 
+ postmarked envelope bearing home address\n\nVisitors ages 17 and under alw
+ ays receive free admission to the permanent collection galleries.\nPlease 
+ note this free Saturdays offer could be changed or canceled at anytime. Vi
+ sit deyoung.famsf.org for updates before attending.\n\nUpcoming Free de Yo
+ ung Museum Day for Bay Area Residents (Every Saturday) Events\nSat 12/12..
+ .\n\nFree\n\nTickets: https://www.famsf.org/events/free-saturdays-de-young
+ \nDetails: https://sf.funcheap.com/free-de-young-museum-day-for-bay-area-r
+ esidents-every-saturday-353/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2019/02/MUSEUM
+ _SETTING.jpg
+LAST-MODIFIED:20261206T175742Z
+LOCATION:de Young Museum\, 50 Hagiwara Tea Garden Drive\, San Francisco\, 
+ CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/free-de-young-museum-day-for-bay-area-resident
+ s-every-saturday-353/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Barbara Stauffacher Solomon: Why? Why Not?
@@ -11832,6 +12035,89 @@ TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/22/san-francisco-vs-madison-tickets
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Free “Legion of Honor” Museum Day for Bay Area Residents (Ever
+ y Saturday)
+DTSTART;TZID=America/Los_Angeles:20270123T093000
+DTEND;TZID=America/Los_Angeles:20270123T171500
+DTSTAMP:20261206T175742Z
+UID:funcheap-1650292@sf-cal
+SEQUENCE:0
+CATEGORIES:Art Museums
+DESCRIPTION:Free “Legion of Honor” Museum Day for Bay Area Residents (
+ Every Saturday)\n© StephanHoerold Getty Images Signature via Canva.com\nE
+ very Saturday the Legion of Honor offers free general admission to the per
+ manent galleries to Bay Area residents. Advanced tickets are required\, an
+ d capacity is limited due to COVID-19 precautions.\nPlease note that admis
+ sion to any special exhibits is not included nor discounted and will requi
+ re the full admission price.\nSaturdays feature engaging art experiences f
+ or the entire family\, including art-making\, gallery guides\, and tours w
+ ith discussion and sketching in the permanent galleries.\n\nFree Saturdays
+  for Bay Area Residents\nLegion of Honor\nLincoln Park \\ 100 34th Avenue\
+ , San Francisco\, CA 94121\n– Most Saturdays\n– Hours are typically 9:
+ 30 am–5:15 pm\nReserve tickets in advance to skip the line\n\nThis offer
+  applies only to general admission for the permanent collection galleries.
+ \nFull-priced admission to special exhibitions still applies.\nFor: Reside
+ nts of Alameda\, Contra Costa\, Marin\, Napa\, San Francisco\, San Mateo\,
+  Santa Clara\, Solano\, and Sonoma Counties with valid photo ID or postmar
+ ked envelope bearing home address\nDates and times: Every Saturday beginni
+ ng October 19\, 9:30 am–5:15 pm\n\nVisitors ages 17 and under always rec
+ eive free admission to the permanent collection galleries.\nPlease note th
+ is free Saturdays offer could be changed or canceled at anytime. Visit leg
+ ionofhonor.famsf.org for updates before attending.\nEssential and Frontlin
+ e Worke...\n\nFree\n\nTickets: https://tickets.famsf.org/events/283/detail
+ /5d94d829c1a3ef7724ff2b27\nDetails: https://sf.funcheap.com/free-legion-of
+ -honor-museum-day-for-bay-area-residents-every-saturday-352/\nSource: Func
+ heap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2020/10/legion
+ honor.png
+LAST-MODIFIED:20261206T175742Z
+LOCATION:Legion of Honor\, 100 34th Avenue\, San Francisco\, CA 94121
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/free-legion-of-honor-museum-day-for-bay-area-r
+ esidents-every-saturday-352/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Free de Young Museum Day for Bay Area Residents (Every Saturday)
+DTSTART;TZID=America/Los_Angeles:20270123T093000
+DTEND;TZID=America/Los_Angeles:20270123T171500
+DTSTAMP:20261206T175742Z
+UID:funcheap-1650302@sf-cal
+SEQUENCE:0
+CATEGORIES:Art Museums
+DESCRIPTION:Free de Young Museum Day for Bay Area Residents (Every Saturda
+ y)\nFine Arts Museums of San Francisco\nEvery Saturday\, the de Young offe
+ rs free general admission to the permanent galleries to Bay Area residents
+ . Please note that admission to any special exhibits is not included nor d
+ iscounted and will require the full admission price.\nSaturdays feature en
+ gaging art experiences for the entire family\, including art-making\, gall
+ ery guides\, and tours with discussion and sketching in the permanent gall
+ eries.\n\nFree Saturdays for Bay Area Residents\nde Young Museum\nGolden G
+ ate Park \\ 50 Hagiwara Tea Garden Drive\, San Francisco\, CA 94118\n– M
+ ost Saturdays\n– Timed ticket reservations typically from 9:30a to 4:30p
+ \nReserve tickets in advance to skip the line – timed tickets required. 
+ Limited in person tickets might be available at the membership desk\n\nThi
+ s offer applies only to general admission for the permanent collection gal
+ leries.\nFull-priced admission to special exhibitions still applies.\nFor:
+  Residents of Alameda\, Contra Costa\, Marin\, Napa\, San Francisco\, San 
+ Mateo\, Santa Clara\, Solano\, and Sonoma Counties with valid photo ID or 
+ postmarked envelope bearing home address\n\nVisitors ages 17 and under alw
+ ays receive free admission to the permanent collection galleries.\nPlease 
+ note this free Saturdays offer could be changed or canceled at anytime. Vi
+ sit deyoung.famsf.org for updates before attending.\n\nUpcoming Free de Yo
+ ung Museum Day for Bay Area Residents (Every Saturday) Events\nSat 12/12..
+ .\n\nFree\n\nTickets: https://www.famsf.org/events/free-saturdays-de-young
+ \nDetails: https://sf.funcheap.com/free-de-young-museum-day-for-bay-area-r
+ esidents-every-saturday-354/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2019/02/MUSEUM
+ _SETTING.jpg
+LAST-MODIFIED:20261206T175742Z
+LOCATION:de Young Museum\, 50 Hagiwara Tea Garden Drive\, San Francisco\, 
+ CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/free-de-young-museum-day-for-bay-area-resident
+ s-every-saturday-354/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:MANGO! Every 4th Saturday 2-8pm!
 DTSTART;TZID=America/Los_Angeles:20270123T140000
 DTEND;TZID=America/Los_Angeles:20270123T160000
@@ -12040,6 +12326,89 @@ LOCATION:El Rio\, 3158 Mission St\, San Francisco\, CA\, 94110
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/28/karaokiki-with-your-hosts-dulce-
  de-leche-frisco-pink-mojo-lambert-free-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Free “Legion of Honor” Museum Day for Bay Area Residents (Ever
+ y Saturday)
+DTSTART;TZID=America/Los_Angeles:20270130T093000
+DTEND;TZID=America/Los_Angeles:20270130T171500
+DTSTAMP:20261206T175742Z
+UID:funcheap-1650294@sf-cal
+SEQUENCE:0
+CATEGORIES:Art Museums
+DESCRIPTION:Free “Legion of Honor” Museum Day for Bay Area Residents (
+ Every Saturday)\n© StephanHoerold Getty Images Signature via Canva.com\nE
+ very Saturday the Legion of Honor offers free general admission to the per
+ manent galleries to Bay Area residents. Advanced tickets are required\, an
+ d capacity is limited due to COVID-19 precautions.\nPlease note that admis
+ sion to any special exhibits is not included nor discounted and will requi
+ re the full admission price.\nSaturdays feature engaging art experiences f
+ or the entire family\, including art-making\, gallery guides\, and tours w
+ ith discussion and sketching in the permanent galleries.\n\nFree Saturdays
+  for Bay Area Residents\nLegion of Honor\nLincoln Park \\ 100 34th Avenue\
+ , San Francisco\, CA 94121\n– Most Saturdays\n– Hours are typically 9:
+ 30 am–5:15 pm\nReserve tickets in advance to skip the line\n\nThis offer
+  applies only to general admission for the permanent collection galleries.
+ \nFull-priced admission to special exhibitions still applies.\nFor: Reside
+ nts of Alameda\, Contra Costa\, Marin\, Napa\, San Francisco\, San Mateo\,
+  Santa Clara\, Solano\, and Sonoma Counties with valid photo ID or postmar
+ ked envelope bearing home address\nDates and times: Every Saturday beginni
+ ng October 19\, 9:30 am–5:15 pm\n\nVisitors ages 17 and under always rec
+ eive free admission to the permanent collection galleries.\nPlease note th
+ is free Saturdays offer could be changed or canceled at anytime. Visit leg
+ ionofhonor.famsf.org for updates before attending.\nEssential and Frontlin
+ e Worke...\n\nFree\n\nTickets: https://tickets.famsf.org/events/283/detail
+ /5d94d829c1a3ef7724ff2b27\nDetails: https://sf.funcheap.com/free-legion-of
+ -honor-museum-day-for-bay-area-residents-every-saturday-353/\nSource: Func
+ heap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2020/10/legion
+ honor.png
+LAST-MODIFIED:20261206T175742Z
+LOCATION:Legion of Honor\, 100 34th Avenue\, San Francisco\, CA 94121
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/free-legion-of-honor-museum-day-for-bay-area-r
+ esidents-every-saturday-353/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Free de Young Museum Day for Bay Area Residents (Every Saturday)
+DTSTART;TZID=America/Los_Angeles:20270130T093000
+DTEND;TZID=America/Los_Angeles:20270130T171500
+DTSTAMP:20261206T175742Z
+UID:funcheap-1650304@sf-cal
+SEQUENCE:0
+CATEGORIES:Art Museums
+DESCRIPTION:Free de Young Museum Day for Bay Area Residents (Every Saturda
+ y)\nFine Arts Museums of San Francisco\nEvery Saturday\, the de Young offe
+ rs free general admission to the permanent galleries to Bay Area residents
+ . Please note that admission to any special exhibits is not included nor d
+ iscounted and will require the full admission price.\nSaturdays feature en
+ gaging art experiences for the entire family\, including art-making\, gall
+ ery guides\, and tours with discussion and sketching in the permanent gall
+ eries.\n\nFree Saturdays for Bay Area Residents\nde Young Museum\nGolden G
+ ate Park \\ 50 Hagiwara Tea Garden Drive\, San Francisco\, CA 94118\n– M
+ ost Saturdays\n– Timed ticket reservations typically from 9:30a to 4:30p
+ \nReserve tickets in advance to skip the line – timed tickets required. 
+ Limited in person tickets might be available at the membership desk\n\nThi
+ s offer applies only to general admission for the permanent collection gal
+ leries.\nFull-priced admission to special exhibitions still applies.\nFor:
+  Residents of Alameda\, Contra Costa\, Marin\, Napa\, San Francisco\, San 
+ Mateo\, Santa Clara\, Solano\, and Sonoma Counties with valid photo ID or 
+ postmarked envelope bearing home address\n\nVisitors ages 17 and under alw
+ ays receive free admission to the permanent collection galleries.\nPlease 
+ note this free Saturdays offer could be changed or canceled at anytime. Vi
+ sit deyoung.famsf.org for updates before attending.\n\nUpcoming Free de Yo
+ ung Museum Day for Bay Area Residents (Every Saturday) Events\nSat 12/12..
+ .\n\nFree\n\nTickets: https://www.famsf.org/events/free-saturdays-de-young
+ \nDetails: https://sf.funcheap.com/free-de-young-museum-day-for-bay-area-r
+ esidents-every-saturday-355/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2019/02/MUSEUM
+ _SETTING.jpg
+LAST-MODIFIED:20261206T175742Z
+LOCATION:de Young Museum\, 50 Hagiwara Tea Garden Drive\, San Francisco\, 
+ CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/free-de-young-museum-day-for-bay-area-resident
+ s-every-saturday-355/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Flower Market Fair
