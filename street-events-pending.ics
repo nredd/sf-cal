@@ -41,25 +41,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Block Party - Munich Street - 2026 Holiday Lighting Event
-DTSTART;TZID=America/Los_Angeles:20261128T170000
-DTEND;TZID=America/Los_Angeles:20261128T220000
-DTSTAMP:20261028T202041Z
-UID:sf-street-events-pending-1643971-2026-11-28T17:00:00-08:00@sf-cal
-SEQUENCE:0
-CATEGORIES:Special Event
-DESCRIPTION:Closed: Munich St from Naylor St to Cordova St\n\nPermit statu
- s: Pending Additional Information\nTimes are SFMTA street-closure permit t
- imes and include setup and teardown\nSource: DataSF Temporary Street Closu
- res\n\nDetails: https://data.sf.gov/d/8x25-yybr\nSource: DataSF street clo
- sures (pending permit)
-GEO:37.711136;-122.434723
-LAST-MODIFIED:20261028T202041Z
-LOCATION:Munich St between Cordova St and Naylor St\, San Francisco
-TRANSP:TRANSPARENT
-URL:https://data.sf.gov/d/8x25-yybr
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Block Party - Seal Rock Drive
 DTSTART;TZID=America/Los_Angeles:20261205T100000
 DTEND;TZID=America/Los_Angeles:20261205T160000
