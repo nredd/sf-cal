@@ -40,34 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:ODC/Dance: Velveteen Rabbit 2026
-DTSTART;TZID=America/Los_Angeles:20261128T110000
-DTEND;TZID=America/Los_Angeles:20261128T140000
-DTSTAMP:20261118T115305Z
-UID:funcheap-1646232@sf-cal
-SEQUENCE:0
-CATEGORIES:Theater Performance
-DESCRIPTION:Submitted by the Event OrganizerODC“ …a trip down memory l
- ane that children of all ages will find hard to resist.”\nSAN FRANCISCO 
- CHRONICLE\nVoted San Francisco Magazine’s Best Dance Experience\, ODC/Da
- nce returns to the stage with the 40th anniversary of the beloved Bay Area
-  holiday tradition\, The Velveteen Rabbit\, choreographed by KT Nelson and
-  featuring students from ODC’s Youth & Teen Program. Based on the belove
- d classic children’s book by Margery Williams\, The Velveteen Rabbit bri
- ms with wit\, festive costumes\, madcap characters\, and the perfect amoun
- t of holiday cheer! Featuring captivating narration\, a delightful musical
-  score by Benjamin Britten\, and larger-than-life storybook characters por
- trayed by the world-class dancers of ODC/Dance.\n\n$30.00\n\nTickets: http
- s://odc.dance/velveteenrabbit\nDetails: https://sf.funcheap.com/odcdance-v
- elveteen-rabbit-2026/\nSource: Funcheap SF
-IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/11/VR.png
-LAST-MODIFIED:20261118T115305Z
-LOCATION:Yerba Buena Center for the Arts\, 701 Mission St\, San Francisco\
- , CA
-TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/odcdance-velveteen-rabbit-2026/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:LIVE MUSIC: Stay Out\, East Brothers\, Try Harder
 DTSTART;TZID=America/Los_Angeles:20261128T200000
 DTEND;TZID=America/Los_Angeles:20261128T220000
@@ -1010,32 +982,6 @@ URL:https://dothebay.com/events/2026/12/4/live-music-the-crooked-jades-tic
  kets
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:2026 Holiday Clown Cabaret
-DTSTART;TZID=America/Los_Angeles:20261204T200000
-DTEND;TZID=America/Los_Angeles:20261204T220000
-DTSTAMP:20261130T135442Z
-UID:dothebay-18122639@sf-cal
-SEQUENCE:1
-CATEGORIES:Theatre & Performing Arts
-DESCRIPTION:It's the most wonderful time of year! Time for our merry cast 
- of glittery grinches\, disheveled elves\, chaotic snowflakes\, kooky kramp
- uses and sugar plum disasters to show you the fa-la-la-foolishness of the 
- season!\n\nLineups TBA\n\n2025 Holiday Clown Cabaret\nHosted by Bri Crabtr
- ee ~ December 4 + 5\nHosted by Alfonso and Marilee ~ December 11 + 12\nDoo
- rs at 7:30 / Show at 8pm\n\nAll Church of Clown events are NOTAFLOF. Pleas
- e email Sierra at programs@churchofclown.org for questions about volunteer
- ing\, work trade\, or scholarships.\n\n$20 to $40\, NOTAFLOF\n\nTickets: h
- ttps://www.zeffy.com/en-US/ticketing/2026-holiday-clown-cabaret\nDetails: 
- https://dothebay.com/events/weekly/fri/2026-holiday-clown-cabaret-tickets\
- nSource: DoTheBay\n\nAlso listed on:\n- https://sf.funcheap.com/2026-holid
- ay-clown-cabaret/
-LAST-MODIFIED:20261130T135442Z
-LOCATION:Church of Clown\, 2400 Bayshore Blvd\, San Francisco\, CA\, 94134
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/weekly/fri/2026-holiday-clown-cabaret-tick
- ets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:AHITH FEST 2026: The Crawling + 3 Short Films
 DTSTART;TZID=America/Los_Angeles:20261204T204500
 DTEND;TZID=America/Los_Angeles:20261204T224500
@@ -1440,9 +1386,9 @@ BEGIN:VEVENT
 SUMMARY:2026 Holiday Clown Cabaret
 DTSTART;TZID=America/Los_Angeles:20261205T200000
 DTEND;TZID=America/Los_Angeles:20261205T220000
-DTSTAMP:20261126T170128Z
+DTSTAMP:20261206T001219Z
 UID:dothebay-18122652@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Theatre & Performing Arts
 DESCRIPTION:It's the most wonderful time of year! Time for our merry cast 
  of glittery grinches\, disheveled elves\, chaotic snowflakes\, kooky kramp
@@ -1451,11 +1397,11 @@ DESCRIPTION:It's the most wonderful time of year! Time for our merry cast
  ee ~ December 4 + 5\nHosted by Alfonso and Marilee ~ December 11 + 12\nDoo
  rs at 7:30 / Show at 8pm\n\nAll Church of Clown events are NOTAFLOF. Pleas
  e email Sierra at programs@churchofclown.org for questions about volunteer
- ing\, work trade\, or scholarships.\n\n$20 - $40\, NOTAFLOF\n\nTickets: ht
- tps://www.zeffy.com/en-US/ticketing/2026-holiday-clown-cabaret\nDetails: h
- ttps://dothebay.com/events/weekly/sat/2026-holiday-clown-cabaret-tickets\n
- Source: DoTheBay
-LAST-MODIFIED:20261126T170128Z
+ ing or scholarships.\n\n$20 - $40\, NOTAFLOF\n\nTickets: https://www.zeffy
+ .com/en-US/ticketing/2026-holiday-clown-cabaret\nDetails: https://dothebay
+ .com/events/weekly/sat/2026-holiday-clown-cabaret-tickets\nSource: DoTheBa
+ y
+LAST-MODIFIED:20261206T001219Z
 LOCATION:Church of Clown\, 2400 Bayshore Blvd\, San Francisco\, CA\, 94134
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/weekly/sat/2026-holiday-clown-cabaret-tick
@@ -2507,6 +2453,31 @@ LOCATION:Balboa Theater\, 3630 Balboa St\, San Francisco\, CA\, 94121
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/11/ahith-fest-2026-variations-on-v
  iolence-1-short-film-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:2026 Holiday Clown Cabaret
+DTSTART;TZID=America/Los_Angeles:20261211T200000
+DTEND;TZID=America/Los_Angeles:20261211T220000
+DTSTAMP:20261206T001219Z
+UID:dothebay-18122639@sf-cal
+SEQUENCE:2
+CATEGORIES:Theatre & Performing Arts
+DESCRIPTION:It's the most wonderful time of year! Time for our merry cast 
+ of glittery grinches\, disheveled elves\, chaotic snowflakes\, kooky kramp
+ uses and sugar plum disasters to show you the fa-la-la-foolishness of the 
+ season!\n\nLineups TBA\n\n2025 Holiday Clown Cabaret\nHosted by Bri Crabtr
+ ee ~ December 4 + 5\nHosted by Alfonso and Marilee ~ December 11 + 12\nDoo
+ rs at 7:30 / Show at 8pm\n\nAll Church of Clown events are NOTAFLOF. Pleas
+ e email Sierra at programs@churchofclown.org for questions about volunteer
+ ing or scholarships.\n\n$20 to $40\, NOTAFLOF\n\nTickets: https://www.zeff
+ y.com/en-US/ticketing/2026-holiday-clown-cabaret\nDetails: https://dotheba
+ y.com/events/weekly/fri/2026-holiday-clown-cabaret-tickets\nSource: DoTheB
+ ay
+LAST-MODIFIED:20261206T001219Z
+LOCATION:Church of Clown\, 2400 Bayshore Blvd\, San Francisco\, CA\, 94134
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/weekly/fri/2026-holiday-clown-cabaret-tick
+ ets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:$5 Off Tix: San Francisco Playhouse’s “Rent” (Dec. 11-Feb. 6

@@ -40,26 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:$1 Oysters on Saturdays
-DTSTART;TZID=America/Los_Angeles:20261128T120000
-DTEND;TZID=America/Los_Angeles:20261128T140000
-DTSTAMP:20261130T135442Z
-UID:dothebay-18133554@sf-cal
-SEQUENCE:2
-CATEGORIES:Food & Drink
-DESCRIPTION:Aliment in Nob Hill has a great deal on $1 oysters from 12PM-3
- :30PM every Saturday. Their happy hour menu also starts at 3PM so stick ar
- ound for great deals on drinks.\n\nFor more details: Aliment on Deal Gourm
- and\nDeals are subject to change\, confirm conditions and hours on their w
- ebsite before visiting. While supplies last.\n\nTickets: https://www.dealg
- ourmand.com/sf/r/aliment-nob-hill-12330\nDetails: https://dothebay.com/eve
- nts/weekly/sat/1-oysters-on-saturdays-tickets\nSource: DoTheBay
-LAST-MODIFIED:20261130T135442Z
-LOCATION:Aliment SF\, 786 Bush St\, San Francisco\, CA\, 94108
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/weekly/sat/1-oysters-on-saturdays-tickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:“Manny’s Neighborhood Trash Cleanup” w/ $1 Beer & Free Yoga 
  Classes\, Free Fries
 DTSTART;TZID=America/Los_Angeles:20261129T100000

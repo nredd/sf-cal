@@ -40,61 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:North Beach Farmers Market 2026
-DTSTART;TZID=America/Los_Angeles:20261128T060000
-DTEND;TZID=America/Los_Angeles:20261128T150000
-DTSTAMP:20261006T193028Z
-UID:sf-street-events-1429598-2026-11-28T06:00:00-08:00@sf-cal
-SEQUENCE:1
-CATEGORIES:Special Event
-DESCRIPTION:Closed: Greenwich St from Powell St to Via Bufano\; Greenwich 
- St from Via Bufano to Columbus Ave\n\nPermit status: Permitted\nTimes are 
- SFMTA street-closure permit times and include setup and teardown\nSource: 
- DataSF Temporary Street Closures\n\nDetails: https://data.sf.gov/d/8x25-yy
- br\nSource: DataSF street closures
-GEO:37.802075;-122.411401
-LAST-MODIFIED:20261006T193028Z
-LOCATION:Greenwich St between Columbus Ave and Powell St\, San Francisco
-TRANSP:TRANSPARENT
-URL:https://data.sf.gov/d/8x25-yybr
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Fillmore Farmers' Market 2026
-DTSTART;TZID=America/Los_Angeles:20261128T070000
-DTEND;TZID=America/Los_Angeles:20261128T150000
-DTSTAMP:20261006T193028Z
-UID:sf-street-events-1365558-2026-11-28T07:00:00-08:00@sf-cal
-SEQUENCE:1
-CATEGORIES:Special Event
-DESCRIPTION:Closed: Ofarrell St from Fillmore St to Steiner St\n\nPermit s
- tatus: Permitted\nTimes are SFMTA street-closure permit times and include 
- setup and teardown\nSource: DataSF Temporary Street Closures\n\nDetails: h
- ttps://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures
-GEO:37.783188;-122.433528
-LAST-MODIFIED:20261006T193028Z
-LOCATION:Ofarrell St between Fillmore St and Steiner St\, San Francisco
-TRANSP:TRANSPARENT
-URL:https://data.sf.gov/d/8x25-yybr
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hayes Valley Farmers Market
-DTSTART;TZID=America/Los_Angeles:20261128T070000
-DTEND;TZID=America/Los_Angeles:20261128T150000
-DTSTAMP:20261006T193028Z
-UID:sf-street-events-1493851-2026-11-28T07:00:00-08:00@sf-cal
-SEQUENCE:1
-CATEGORIES:Special Event
-DESCRIPTION:Closed: Hayes St from Gough St to Octavia St\n\nPermit status:
-  Permitted\nTimes are SFMTA street-closure permit times and include setup 
- and teardown\nSource: DataSF Temporary Street Closures\n\nDetails: https:/
- /data.sf.gov/d/8x25-yybr\nSource: DataSF street closures
-GEO:37.776786;-122.423746
-LAST-MODIFIED:20261006T193028Z
-LOCATION:Hayes St between Octavia St and Gough St\, San Francisco
-TRANSP:TRANSPARENT
-URL:https://data.sf.gov/d/8x25-yybr
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Free “Legion of Honor” Museum Day for Bay Area Residents (Ever
  y Saturday)
 DTSTART;TZID=America/Los_Angeles:20261128T093000
@@ -178,24 +123,6 @@ URL:https://sf.funcheap.com/free-de-young-museum-day-for-bay-area-resident
  s-every-saturday-346/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Wedding Baraat
-DTSTART;TZID=America/Los_Angeles:20261128T093000
-DTEND;TZID=America/Los_Angeles:20261128T113000
-DTSTAMP:20261027T222129Z
-UID:sf-street-events-1577842-2026-11-28T09:30:00-08:00@sf-cal
-SEQUENCE:0
-CATEGORIES:Special Event
-DESCRIPTION:Closed: Mason St from California St to Sacramento St\n\nPermit
-  status: Permitted\nTimes are SFMTA street-closure permit times and includ
- e setup and teardown\nSource: DataSF Temporary Street Closures\n\nDetails:
-  https://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures
-GEO:37.792298;-122.410912
-LAST-MODIFIED:20261027T222129Z
-LOCATION:Mason St between Sacramento St and California St\, San Francisco
-TRANSP:TRANSPARENT
-URL:https://data.sf.gov/d/8x25-yybr
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:San Francisco Crystal Fair (Nov. 27-28)
 DTSTART;TZID=America/Los_Angeles:20261128T100000
 DTEND;TZID=America/Los_Angeles:20261128T180000
@@ -271,290 +198,6 @@ URL:https://sf.funcheap.com/san-francisco-symphonys-black-friday-sale-up-t
  o-50-off-nov-23-30-6/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:SF’s 11 Free Guided Walking Tours on Black Friday 2026
-DTSTART;TZID=America/Los_Angeles:20261128T100000
-DTEND;TZID=America/Los_Angeles:20261128T150000
-DTSTAMP:20261125T192248Z
-UID:funcheap-1648832@sf-cal
-SEQUENCE:0
-CATEGORIES:Walks Tours Event Types Event
-DESCRIPTION:2026 Thanksgiving Weekend: 50+ Free Guided Walking Tours (SF)\
- nNicolas Raymond\nRelatives in town? Show off the beautiful city by taking
-  them on one of San Francisco City Guides’ free guided walking tours of 
- San Francisco’s greatest neighborhoods. There is a full slate of free to
- urs on Thanksgiving weekend\, Thursday through Sunday\, November 26-29\, 2
- 026.\nSan Francisco City Guides will be offering nearly 60 free guided tou
- rs over the long Thanksgiving holiday weekend. It’s a great excuse to ge
- t out of the house\, learn a little more about our fabulous city and enjoy
-  something fun with out-of-town family and friends. San Francisco weather 
- is cool in November\, but it’s generally milder than much of the rest of
-  the country. It’s a great time to get outside and explore. Just bring w
- arm clothing you can layer\, along with comfortable walking shoes.\nTour s
- tarting times range from 9:30 am to 3 pm\, with a variety of walks to choo
- se from\, including the Golden Gate Bridge\, Chinatown\, the Ferry Buildin
- g\, Golden Gate Park\, the Mission\, the Presidio and more.\nTours are fre
- e\, but donations to the volunteer tour guides are greatly appreciated.\n\
- n2026 Thanksgiving Weekend Free Tours\nThursday\, November 26\, 2026: 5 To
- urs\n\n11:00 am: Gardens in the Sky: Salesforce Transit Center and Rooftop
-  Park\n11:00 am: 1906: Earthquake and Fire\n11:00 am: Welcome to San Franc
- isco\n11:00 am: Mission Murals\n12:00 pm: Mission Dolores Neighborhood\n2:
- 00 pm: Making Waves on the Waterfront\n\nFriday\, November 27\, 2026: 11 T
- our...\n\nFree\n\nTickets: https://sfcityguides.org/find-your-tour/?view=w
- eek\nDetails: https://sf.funcheap.com/sfs-11-free-guided-walking-tours-on-
- black-friday-2026-2/\nSource: Funcheap SF
-IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2017/10/142708
- 18136_2eb320ae8d_b.jpg
-LAST-MODIFIED:20261125T192248Z
-LOCATION:All Over San Francisco\, San Francisco\, CA
-TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/sfs-11-free-guided-walking-tours-on-black-frid
- ay-2026-2/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hexed
-DTSTART;TZID=America/Los_Angeles:20261128T110000
-DTEND;TZID=America/Los_Angeles:20261128T130000
-DTSTAMP:20261129T073828Z
-UID:dothebay-17979551@sf-cal
-SEQUENCE:1
-CATEGORIES:Film
-DESCRIPTION:You know what suburbia needs? More witchcraft. When teenage mi
- sfit Billie Doe discovers she has magical powers\, her perfectly ordinary 
- life takes a hard left into Hexe\, a sprawling witch realm full of family 
- secrets\, three-eyed cats\, and sentient microwaves. Arrive early for our 
- ad-free pre-show of witchy clips to get the incantations started before th
- e movie.\n\nDetails: https://dothebay.com/events/2026/11/28/hexed-tickets\
- nSource: DoTheBay
-GEO:37.7562198;-122.419185
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/35067811/b9eec6b3-a725-4cbe-93c4-a1de29cfbaa1.jpg
-LAST-MODIFIED:20261129T073828Z
-LOCATION:Alamo Drafthouse Cinema\, 2550 Mission St\, San Francisco\, CA\, 
- 94110
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/11/28/hexed-tickets
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Tarot Readings by The Southern Oracle
-DTSTART;TZID=America/Los_Angeles:20261128T110000
-DTEND;TZID=America/Los_Angeles:20261128T130000
-DTSTAMP:20261126T170128Z
-UID:dothebay-18069069@sf-cal
-SEQUENCE:0
-CATEGORIES:Experiences
-DESCRIPTION:The cards have spoken\, and apparently\, we're doing this agai
- n.\nThe Southern Oracle is returning to Paxton Gate for a third round of t
- arot readings. Whether you're looking for a little guidance\, some reassur
- ance about the future\, or just want to know if you can somehow squeeze on
- e more piece of taxidermy onto a wall that's already completely full\, the
-  cards might have some answers.\nOf course\, your questions can be a littl
- e more consequential than mine. Love\, career\, relationships\, life's gen
- eral mysteries\, or whatever else has been keeping you up at night. All qu
- estions are welcome\, and The Southern Oracle will be here to help you mak
- e sense of what the cards have to say.\nThe Southern Oracle will be offeri
- ng:\n13-Minute Tarot Readings | $35\nA quick glimpse into what the cards h
- ave in store. Perfect for exploring a specific question\, getting a little
-  guidance\, or seeing what the universe thinks you should be doing with yo
- ur life.\nPlease note: No advance booking is available for this event. All
-  readings are offered on a first-come\, first-served basis\, so we recomme
- nd arriving early to secure your spot.\n\nDetails: https://dothebay.com/ev
- ents/2026/11/28/tarot-readings-by-the-southern-oracle-tickets\nSource: DoT
- heBay
-GEO:37.7596242;-122.4217046
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/35443325/8e676b70-89ab-409f-bfb3-0f59f016c52f.jpg
-LAST-MODIFIED:20261126T170128Z
-LOCATION:Paxton Gate\, 824 Valencia Street\, San Francisco\, CA\, 94110
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/11/28/tarot-readings-by-the-southern-
- oracle-tickets
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:ODC/Dance: Velveteen Rabbit 2026
-DTSTART;TZID=America/Los_Angeles:20261128T110000
-DTEND;TZID=America/Los_Angeles:20261128T140000
-DTSTAMP:20261118T115305Z
-UID:funcheap-1646232@sf-cal
-SEQUENCE:0
-CATEGORIES:Theater Performance
-DESCRIPTION:Submitted by the Event OrganizerODC“ …a trip down memory l
- ane that children of all ages will find hard to resist.”\nSAN FRANCISCO 
- CHRONICLE\nVoted San Francisco Magazine’s Best Dance Experience\, ODC/Da
- nce returns to the stage with the 40th anniversary of the beloved Bay Area
-  holiday tradition\, The Velveteen Rabbit\, choreographed by KT Nelson and
-  featuring students from ODC’s Youth & Teen Program. Based on the belove
- d classic children’s book by Margery Williams\, The Velveteen Rabbit bri
- ms with wit\, festive costumes\, madcap characters\, and the perfect amoun
- t of holiday cheer! Featuring captivating narration\, a delightful musical
-  score by Benjamin Britten\, and larger-than-life storybook characters por
- trayed by the world-class dancers of ODC/Dance.\n\n$30.00\n\nTickets: http
- s://odc.dance/velveteenrabbit\nDetails: https://sf.funcheap.com/odcdance-v
- elveteen-rabbit-2026/\nSource: Funcheap SF
-IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/11/VR.png
-LAST-MODIFIED:20261118T115305Z
-LOCATION:Yerba Buena Center for the Arts\, 701 Mission St\, San Francisco\
- , CA
-TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/odcdance-velveteen-rabbit-2026/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:“Two Marys'” Free Holiday Makers Market: 30+ Local Vendors (Al
- ameda)
-DTSTART;TZID=America/Los_Angeles:20261128T110000
-DTEND;TZID=America/Los_Angeles:20261128T160000
-DTSTAMP:20261127T123954Z
-UID:funcheap-1648057@sf-cal
-SEQUENCE:0
-CATEGORIES:Lgbtq
-DESCRIPTION:Two Marys' Mercantile\nTwo Marys’ Mercantile and Two Marys
- ’ Makers Market are back again with our Holiday Edition!\nSaturday\, Nov
- ember 28th\, 11 AM – 4 PM.\n30+ Makers\, Artisans\, and Vintage sellers.
-  Food. Live music\, & more.\n\nEverything you need to cross off your whole
-  shopping list without setting foot in a mall. We have a carefully curated
-  roster of Bay Area makers and small businesses that you’ll absolutely w
- ant to meet!\nTwo Marys has been chosen as a Neighborhood Community Leader
-  for Small Business Saturday by American Express. Shop Small®.\nWhat does
-  this mean? Expect limited giveaways. Come early\, Bring your friends and 
- family\, Shop Small\, and leave with your hands and hearts full.\nWe can
- ’t wait to meet you.\nTwo Marys’ Mercantile\n2021 Alaska Packer Place\
- nAlameda\, CA 94501\n\nFree\n\nTickets: https://www.2marysmarket.com/\nDet
- ails: https://sf.funcheap.com/marys-free-holiday-makers-market-30-local-ve
- ndors-alameda/\nSource: Funcheap SF
-IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/11/FACEBO
- OK-EVENT-BANNER.png
-LAST-MODIFIED:20261127T123954Z
-LOCATION:Two Marys' Mercantile\, 2021 Alaska Packer Place\, Suite 112\, Al
- amdea
-TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/marys-free-holiday-makers-market-30-local-vend
- ors-alameda/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Santa’s Riverboat Arrival and Shop Small Saturday (Petaluma)
-DTSTART;TZID=America/Los_Angeles:20261128T113000
-DTEND;TZID=America/Los_Angeles:20261128T133000
-DTSTAMP:20261122T194955Z
-UID:funcheap-1648250@sf-cal
-SEQUENCE:0
-CATEGORIES:Kids Families
-DESCRIPTION:Jim JohnsonWatch Santa and Mrs. Claus cruise into town on a Li
- nd Marine tugboat Saturday\, November 28\, for photos and festivities. Arr
- ive at 11:30 am with your family and friends to enjoy live entertainment f
- rom the Pacific Empire Chorus while waiting for Santa and Mrs. Claus to ar
- rive! By noon\, the couple will disembark at the Turning Basin. Young Nutc
- racker-costumed dancers from Petaluma School of Ballet will escort the cou
- ple to their special holiday tent adjacent to Taps on the River for photos
-  with eager children. The jolly pair will leave at 1:30 pm for their next 
- stop on their holiday tour.\nNovember 28 is also Shop Small Saturday. As y
- ou queue up for photos\, grab a Shop Small bag filled with items from loca
- l merchants\, while supply lasts. Bring your holiday shopping lists and su
- pport local! Historic downtown\, filled with boutiques from chic to quirky
-  and fortifying farm-to-table dining and tasting rooms\, is just a couple 
- blocks away. The kids will love spotting Holiday Hen Hunt chickens in shop
-  windows to fill their bingo cards for a chance to win prizes!\nIf you’r
- e coming from out of town\, the festivities are just three blocks from the
-  Petaluma Downtown Smart Station\, so you can skip the parking and the tra
- ffic\, while doing a solid for the planet.\n\nFree\n\nTickets: https://pet
- alumadowntown.com/santa-riverboat-arrival\nDetails: https://sf.funcheap.co
- m/santas-riverboat-arrival-shop-small-saturday-petaluma/\nSource: Funcheap
-  SF
-IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/11/2025-S
- anta-and-Mrs-JimJohnson.jpg
-LAST-MODIFIED:20261122T194955Z
-LOCATION:River Plaza Shopping Center\, 72 E. Washington Street. Petaluma\,
-  CA. 94952
-TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/santas-riverboat-arrival-shop-small-saturday-p
- etaluma/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:$1 Oysters on Saturdays
-DTSTART;TZID=America/Los_Angeles:20261128T120000
-DTEND;TZID=America/Los_Angeles:20261128T140000
-DTSTAMP:20261130T135442Z
-UID:dothebay-18133554@sf-cal
-SEQUENCE:2
-CATEGORIES:Food & Drink
-DESCRIPTION:Aliment in Nob Hill has a great deal on $1 oysters from 12PM-3
- :30PM every Saturday. Their happy hour menu also starts at 3PM so stick ar
- ound for great deals on drinks.\n\nFor more details: Aliment on Deal Gourm
- and\nDeals are subject to change\, confirm conditions and hours on their w
- ebsite before visiting. While supplies last.\n\nTickets: https://www.dealg
- ourmand.com/sf/r/aliment-nob-hill-12330\nDetails: https://dothebay.com/eve
- nts/weekly/sat/1-oysters-on-saturdays-tickets\nSource: DoTheBay
-LAST-MODIFIED:20261130T135442Z
-LOCATION:Aliment SF\, 786 Bush St\, San Francisco\, CA\, 94108
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/weekly/sat/1-oysters-on-saturdays-tickets
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Free Author Talk: Nicole Nelson on “Family Language” (Corte Ma
- dera)
-DTSTART;TZID=America/Los_Angeles:20261128T130000
-DTEND;TZID=America/Los_Angeles:20261128T160000
-DTSTAMP:20261111T063824Z
-UID:funcheap-1646753@sf-cal
-SEQUENCE:0
-CATEGORIES:Literature
-DESCRIPTION:Submitted by the Event OrganizerIn this striking debut\, an am
- bitious academic faces difficult choices when confronted with overnight mo
- therhood. Family Language explores the misogyny behind the question of whe
- ther women can “have it all” as Mona balances her career with new resp
- onsibilities.\nNicole will be joined in conversation by Rebecca Rubenstein
- \, an editor and writer based in San Francisco.\n****\nABOUT THIS EVENT\n\
- nThis event will be hosted by Book Passage at our Corte Madera store.\nFre
- e Admission / Open Seating\nFollowing the presentation\, there will be a s
- igning line or a meet-and-greet.\nIf you are unable to attend the event\, 
- you can still get your copy by clicking the “BUY THE BOOK” button abov
- e. If you would like a signed or personalized book\, please note that in t
- he order comment field.\nFor any questions regarding our events\, please c
- ontact us at books@bookpassage.com.\n\nFree\n\nTickets: https://bookpassag
- e.com/event/nicole-nelson-family-language\nDetails: https://sf.funcheap.co
- m/free-author-talk-nicole-nelson-family-language-corte-madera/\nSource: Fu
- ncheap SF
-IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/11/Nelson
- -400-x-580-px.png
-LAST-MODIFIED:20261111T063824Z
-LOCATION:Book Passage (Corte Madera)\, 51 Tamal Vista Blvd. Corte Madera\,
-  CA
-TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/free-author-talk-nicole-nelson-family-language
- -corte-madera/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Pieces of Self: Collage Card Workshop
-DTSTART;TZID=America/Los_Angeles:20261128T130000
-DTEND;TZID=America/Los_Angeles:20261128T150000
-DTSTAMP:20261127T123954Z
-UID:funcheap-1647261@sf-cal
-SEQUENCE:0
-CATEGORIES:Art Museums
-DESCRIPTION:Submitted by the Event OrganizerTrisha MahThe holidays are a t
- ime for giving\, and the gifts that stay with us are often the ones made b
- y hand. In this workshop\, we’ll make a collage card and envelope to giv
- e to someone who matters to you. We’ll start with who you’re thinking 
- of and what you’d like them to know: a memory\, a thank you\, something 
- you’re proud of\, a blessing\, or a quiet truth.\nWe’ll work with coll
- age\, choosing pieces of paper\, images\, and colors to make something who
- le\, the way we’re all made of different parts. You get to choose which 
- parts you share.\n\nBeginners welcome. All materials will be provided: pap
- ers\, images\, supplies\, and some gentle prompts to help you think about 
- what you want to create and give.\nWhat You’ll Leave With:\nA handmade c
- ard and envelope\, ready to give this season\, to say thank you\, I love y
- ou\, I’m thinking of you\, or I’m here with you. Come as you are. Leav
- e with a gift in hand.\nClass Fee: Sliding scale $25 – $45\nSpot is rese
- rved upon payment received.\nTickets are non-refundable.\nSign up here.\n\
- n$25.00\n\nTickets: https://www.teance.com/pieces-of-self-collage-card-wor
- kshop.html\nDetails: https://sf.funcheap.com/pieces-collage-card-workshop/
- \nSource: Funcheap SF
-IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/11/Pieces
- -of-self-square.png
-LAST-MODIFIED:20261127T123954Z
-LOCATION:Teance\, 1036 Grayson Street\, Berkeley
-TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/pieces-collage-card-workshop/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Shop Original Art + Unexpected Gifts Under $100 (Nov 21-Dec 19)
 DTSTART;TZID=America/Los_Angeles:20261128T130000
 DTEND;TZID=America/Los_Angeles:20261128T180000
@@ -596,78 +239,6 @@ URL:https://sf.funcheap.com/shop-original-art-unexpected-gifts-100-nov-21d
  ec-19/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:MANGO! Every 4th Saturday 2-8pm!
-DTSTART;TZID=America/Los_Angeles:20261128T140000
-DTEND;TZID=America/Los_Angeles:20261128T160000
-DTSTAMP:20261129T073828Z
-UID:dothebay-15341905@sf-cal
-SEQUENCE:1
-CATEGORIES:Variety
-DESCRIPTION:A Day Party For Women & Their Friends\n\nDetails: https://doth
- ebay.com/events/2026/11/28/mango-every-4th-saturday-2-8pm-tickets\nSource:
-  DoTheBay
-GEO:37.7468046;-122.4194395
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/22198429/6eb3d253-055a-464a-a0ae-6d0fbdc0da9a.png
-LAST-MODIFIED:20261129T073828Z
-LOCATION:El Rio\, 3158 Mission St\, San Francisco\, CA\, 94110
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/11/28/mango-every-4th-saturday-2-8pm-
- tickets
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Hook in Concert
-DTSTART;TZID=America/Los_Angeles:20261128T140000
-DTEND;TZID=America/Los_Angeles:20261128T160000
-DTSTAMP:20261129T073828Z
-UID:dothebay-17183900@sf-cal
-SEQUENCE:3
-CATEGORIES:Film
-DESCRIPTION:Film with Live Orchestra\nHook in Concert\nSaturday\, November
-  28 | Davies Symphony Hall\n\nLights\, Camera\, Music!: Watch Steven Spiel
- berg’s Hook on the big screen at Davies Symphony Hall as John Williams
- ’s score is performed live by the SF Symphony.\n\nKids’ Tickets Half O
- ff!\n\nPlease note that we do not allow children under 3 at any performanc
- e\, except for our Music for Families and Deck the Hall programs. Everyone
-  entering Davies Symphony Hall\, regardless of age\, must have a ticket. C
- hildren under the age of 12 must be seated with an accompanying adult.\n\n
- Artists\n\nSarah Hicks\, Conductor\nSan Francisco Symphony\n\nProgram\n\nJ
- ohn Williams\, Composer\nSteven Spielberg\, Director\n\nThe Film Series is
-  presented in honor of Misty Tyree\, whose remarkable legacy gift ensures 
- her lasting commitment to the San Francisco Symphony and its artistic miss
- ion.\n\nThese concerts are presented in partnership with SF Arts Commissio
- n.\n\nFilm with Live Orchestra\n\nDetails: https://dothebay.com/events/202
- 6/11/28/hook-tickets\nSource: DoTheBay
-GEO:37.7782755;-122.4198453
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/31307881/1283466a-b658-4d41-9646-366ba08216d4.jpg
-LAST-MODIFIED:20261129T073828Z
-LOCATION:Davies Symphony Hall\, Grove Street & Van Ness Avenue\, San Franc
- isco\, CA\, 94102
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/11/28/hook-tickets
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Black Girl
-DTSTART;TZID=America/Los_Angeles:20261128T140000
-DTEND;TZID=America/Los_Angeles:20261128T160000
-DTSTAMP:20261129T073828Z
-UID:dothebay-17955877@sf-cal
-SEQUENCE:2
-CATEGORIES:Film
-DESCRIPTION:Free\nYBCA\n\nDetails: https://dothebay.com/events/2026/11/28/
- black-girl-tickets\nSource: DoTheBay\n\nAlso listed on:\n- https://sf.func
- heap.com/black-girl-free-snacks-ybca-sf/
-GEO:37.7856437;-122.4021904
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/34957786/699543b9-9817-42ff-b850-97f6cf0c05bb.jpg
-LAST-MODIFIED:20261129T073828Z
-LOCATION:Yerba Buena Center for the Arts\, 701 Mission St\, San Francisco\
- , CA\, 94103
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/11/28/black-girl-tickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:“Hook” Live in Concert with SF Symphony (Nov. 27-28)
 DTSTART;TZID=America/Los_Angeles:20261128T143000
 DTEND;TZID=America/Los_Angeles:20261128T173000
@@ -706,78 +277,37 @@ URL:https://sf.funcheap.com/hook-live-in-concert-with-sf-symphony-nov-27-2
  8/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Zhang Yimou’s Raise the Red Lantern (4K Restoration)
-DTSTART;TZID=America/Los_Angeles:20261128T151500
-DTEND;TZID=America/Los_Angeles:20261128T171500
-DTSTAMP:20261129T073828Z
-UID:dothebay-18039089@sf-cal
-SEQUENCE:1
-CATEGORIES:Film
-DESCRIPTION:Co-presented by Bay Area Chinese Culture Salon and Amoment Boo
- ks.\n\nNineteen-year-old Songlian\, a promising student whose family has b
- een destroyed by her father’s death\, is forced to abandon her studies a
- nd marry into wealth\, becoming the fourth and newest concubine of the agi
- ng\, unseen Master Chen. Inside his walled estate\, she discovers a househ
- old ruled by a merciless ritual: each night\, red lanterns are lit outside
-  the chambers of whichever wife the master chooses to visit\, granting her
-  privilege and status while the others are cast into cold irrelevance. Son
- glian is drawn into the orbit of her rivals\, each shaped by years of figh
- ting for the same scraps of attention. Determined at first to rise above t
- he games\, Songlian is gradually worn down by isolation and humiliation un
- til she strikes back\, trading secrets and favors to secure her place in M
- aster Chen’s hierarchy. As petty cruelty turns even more dire\, Songlian
-  is forced to confront what these desperate measures will cost her soul.\n
- \nOne of international cinema’s greatest stars of the era\, Gong Li is 
- “nuanced and understated” (Chicago Reader) as the stifled young woman 
- forced into a repressive world of concubinage. Newly restored\, the film s
- tands as one of the defining works of Fifth Generation Chinese cinema and 
- international film of the 1990s.\n\n“As visually striking as it is drama
- tically effective…subtly exploring the politics of power and control” 
- – Janet Maslin\, The New York Times\n\nThe 4K restoration of Raise the..
- .\n\nDetails: https://dothebay.com/events/2026/11/28/zhang-yimou-s-raise-t
- he-red-lantern-4k-restoration-tickets\nSource: DoTheBay
-GEO:37.7647103;-122.4224081
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/35317204/73d8725a-5306-4314-8f5f-b55f89d6eb66.jpg
-LAST-MODIFIED:20261129T073828Z
-LOCATION:Roxie Theater\, 3117 16th Street\, San Francisco\, CA\, 94103
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/11/28/zhang-yimou-s-raise-the-red-lan
- tern-4k-restoration-tickets
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Jones Holiday Hard Launch: SLEIIIGH! BAR
+SUMMARY:“Sleiiigh Holiday Bar” Launch Party w/ DJs + Free Cider
 DTSTART;TZID=America/Los_Angeles:20261128T160000
-DTEND;TZID=America/Los_Angeles:20261128T180000
-DTSTAMP:20261129T073828Z
-UID:dothebay-18097310@sf-cal
-SEQUENCE:1
-CATEGORIES:Holiday Event
-DESCRIPTION:Jones Holiday Hard Launch: SLEIIIGH! BAR\nSaturday\, November 
- 28 | 620 Jones\n\nOkay\, it’s official. We’re hard launching the holid
- ays. And this year\, we’re doing the absolute most.\n620 Jones is gettin
- g a full holiday makeover\, transforming into SLEIIIGH Bar: A festive wond
- erland of twinkling lights\, over-the-top decorations\, holiday cocktails\
- , and just the right amount of mischief.\n\nWe’re kicking things off wit
- h a holiday season opening party\, and you’re invited to be among the fi
- rst to experience the magic.\n\nExpect DJs bringing the heat\, cocktails f
- lowing\, a dance floor that refuses to acknowledge winter\, and enough hol
- iday cheer to make even the Grinch reconsider.\n\nBring your people\, brin
+DTEND;TZID=America/Los_Angeles:20261128T220000
+DTSTAMP:20261206T001219Z
+UID:funcheap-1648289@sf-cal
+SEQUENCE:0
+CATEGORIES:Club Dj
+DESCRIPTION:620 JonesOkay\, it’s official. We’re hard launching the ho
+ lidays. And this year\, we’re doing the absolute most.\n620 Jones is get
+ ting a full holiday makeover\, transforming into SLEIIIGH! Bar: A festive 
+ wonderland of twinkling lights\, over-the-top decorations\, holiday cockta
+ ils\, and just the right amount of mischief.\nWe’re kicking things off w
+ ith a holiday season opening party\, and you’re invited to be among the 
+ first to experience the magic.\n\nExpect DJs bringing the heat\, cocktails
+  flowing\, a dance floor that refuses to acknowledge winter\, and enough h
+ oliday cheer to make even the Grinch reconsider.\nBring your people\, brin
  g your sparkle\, and bring that plus-one you’ve been meaning to hard lau
- nch yourself.\nDress festive\, dress fabulous\, or dress like you're on Sa
- nta's VIP list. Just don't come boring.\n\nFestive is encouraged. Fabulous
-  is expected\n\nSaturday\, November 28 | 4–10 PM\n620 Jones St.\, San Fr
- ancisco\nRSVP Now.\n\nP.S. Free cider every Saturday. Santa’s already ha
- d two.\n\nFree\n\nDetails: https://dothebay.com/events/2026/11/28/jones-ho
- liday-hard-launch-tickets\nSource: DoTheBay\n\nAlso listed on:\n- https://
- sf.funcheap.com/sleiiigh-holiday-bar-launch-party-djs-free-cider-sf/
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/35610572/b02b8478-2110-43af-83bd-54404f3a7044.png
-LAST-MODIFIED:20261129T073828Z
-LOCATION:620 Jones\, San Francisco
+ nch yourself.\nDress festive\, dress fabulous\, or dress like you’re on 
+ Santa’s VIP list. Just don’t come boring.\nFestive is encouraged. Fabu
+ lous is expected.\nSaturday\, November 28 | 4–10 PM\n620 Jones St.\, San
+  Francisco\nRSVP now!\nP.S. Free cider every Saturday. Santa’s already h
+ ad two!\n\nFree\n\nTickets: https://www.tixr.com/e/215583\nDetails: https:
+ //sf.funcheap.com/sleiiigh-holiday-bar-launch-party-djs-free-cider-sf/\nSo
+ urce: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/11/620-SL
+ EIIIGH.png
+LAST-MODIFIED:20261206T001219Z
+LOCATION:620 Jones St. San Francisco
 TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/11/28/jones-holiday-hard-launch-ticke
- ts
+URL:https://sf.funcheap.com/sleiiigh-holiday-bar-launch-party-djs-free-cid
+ er-sf/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:3rd Annual Holiday Tree Lighting Ceremony
@@ -9832,32 +9362,6 @@ URL:https://dothebay.com/events/2026/12/4/live-music-the-crooked-jades-tic
  kets
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:2026 Holiday Clown Cabaret
-DTSTART;TZID=America/Los_Angeles:20261204T200000
-DTEND;TZID=America/Los_Angeles:20261204T220000
-DTSTAMP:20261130T135442Z
-UID:dothebay-18122639@sf-cal
-SEQUENCE:1
-CATEGORIES:Theatre & Performing Arts
-DESCRIPTION:It's the most wonderful time of year! Time for our merry cast 
- of glittery grinches\, disheveled elves\, chaotic snowflakes\, kooky kramp
- uses and sugar plum disasters to show you the fa-la-la-foolishness of the 
- season!\n\nLineups TBA\n\n2025 Holiday Clown Cabaret\nHosted by Bri Crabtr
- ee ~ December 4 + 5\nHosted by Alfonso and Marilee ~ December 11 + 12\nDoo
- rs at 7:30 / Show at 8pm\n\nAll Church of Clown events are NOTAFLOF. Pleas
- e email Sierra at programs@churchofclown.org for questions about volunteer
- ing\, work trade\, or scholarships.\n\n$20 to $40\, NOTAFLOF\n\nTickets: h
- ttps://www.zeffy.com/en-US/ticketing/2026-holiday-clown-cabaret\nDetails: 
- https://dothebay.com/events/weekly/fri/2026-holiday-clown-cabaret-tickets\
- nSource: DoTheBay\n\nAlso listed on:\n- https://sf.funcheap.com/2026-holid
- ay-clown-cabaret/
-LAST-MODIFIED:20261130T135442Z
-LOCATION:Church of Clown\, 2400 Bayshore Blvd\, San Francisco\, CA\, 94134
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/weekly/fri/2026-holiday-clown-cabaret-tick
- ets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:San Francisco Bike Party (First Fridays)
 DTSTART;TZID=America/Los_Angeles:20261204T200000
 DTEND;TZID=America/Los_Angeles:20261204T220000
@@ -9965,6 +9469,30 @@ LAST-MODIFIED:20261205T075841Z
 LOCATION:O'Reilly's Pub\, 1840 Haight Street\, San Francisco\, CA
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/grateful-fridays-playing-dead-haight-street/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:2026 Holiday Clown Cabaret
+DTSTART;TZID=America/Los_Angeles:20261204T200000
+DTEND;TZID=America/Los_Angeles:20261204T215500
+DTSTAMP:20261206T001219Z
+UID:funcheap-1648806@sf-cal
+SEQUENCE:0
+CATEGORIES:Comedy Event Types Event
+DESCRIPTION:Submitted by the Event OrganizerChurch of ClownIt’s the most
+  wonderful time of year! Time for our merry cast of glittery grinches\, di
+ sheveled elves\, chaotic snowflakes\, kooky krampuses and sugar plum disas
+ ters to show you the fa-la-la-foolishness of the season!\n\n2026 Holiday C
+ lown Cabaret\nHosted by Bri Crabtree ~ December 4 + 5\nHosted by Alfonso a
+ nd Marilee ~ December 11 + 12\nDoors at 7:30 / Show at 8pm\n\n$40.00\n\nTi
+ ckets: https://www.zeffy.com/en-US/ticketing/2026-holiday-clown-cabaret\nD
+ etails: https://sf.funcheap.com/2026-holiday-clown-cabaret/\nSource: Funch
+ eap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/11/Holida
+ y-Cabaret-9.png
+LAST-MODIFIED:20261206T001219Z
+LOCATION:Church of Clown\, 2400 Bayshore Blvd\, San Francisco\, CA 94134
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/2026-holiday-clown-cabaret/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Nirosta Steel
@@ -12898,27 +12426,6 @@ URL:https://dothebay.com/events/2026/12/5/marc-maron-yammering-into-the-vo
  id-tour-tickets
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Earlybirds Club
-DTSTART;TZID=America/Los_Angeles:20261205T180000
-DTEND;TZID=America/Los_Angeles:20261205T200000
-DTSTAMP:20261126T170128Z
-UID:dothebay-17906639@sf-cal
-SEQUENCE:1
-CATEGORIES:Music
-DESCRIPTION:Earlybirds Club\nSaturday\, December 5 | August Hall\n\nTicket
- s: https://ticketmaster.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u=h
- ttps%3A%2F%2Fwww.ticketmaster.com%2Fearlybirds-club-san-francisco-californ
- ia-12-05-2026%2Fevent%2F1C00653D7D47768F\nDetails: https://dothebay.com/ev
- ents/2026/12/5/earlybirds-club-tickets\nSource: DoTheBay
-GEO:37.7875878;-122.4096056
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/34727024/6f8ebcee-d862-4596-92bb-e4c9e8d49ed5.jpg
-LAST-MODIFIED:20261126T170128Z
-LOCATION:August Hall\, 420 Mason St\, San Francisco\, CA\, 94102
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/5/earlybirds-club-tickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Peter Angelo: Standup Comedy!
 DTSTART;TZID=America/Los_Angeles:20261205T180000
 DTEND;TZID=America/Los_Angeles:20261205T200000
@@ -13752,9 +13259,9 @@ BEGIN:VEVENT
 SUMMARY:2026 Holiday Clown Cabaret
 DTSTART;TZID=America/Los_Angeles:20261205T200000
 DTEND;TZID=America/Los_Angeles:20261205T220000
-DTSTAMP:20261126T170128Z
+DTSTAMP:20261206T001219Z
 UID:dothebay-18122652@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Theatre & Performing Arts
 DESCRIPTION:It's the most wonderful time of year! Time for our merry cast 
  of glittery grinches\, disheveled elves\, chaotic snowflakes\, kooky kramp
@@ -13763,11 +13270,11 @@ DESCRIPTION:It's the most wonderful time of year! Time for our merry cast
  ee ~ December 4 + 5\nHosted by Alfonso and Marilee ~ December 11 + 12\nDoo
  rs at 7:30 / Show at 8pm\n\nAll Church of Clown events are NOTAFLOF. Pleas
  e email Sierra at programs@churchofclown.org for questions about volunteer
- ing\, work trade\, or scholarships.\n\n$20 - $40\, NOTAFLOF\n\nTickets: ht
- tps://www.zeffy.com/en-US/ticketing/2026-holiday-clown-cabaret\nDetails: h
- ttps://dothebay.com/events/weekly/sat/2026-holiday-clown-cabaret-tickets\n
- Source: DoTheBay
-LAST-MODIFIED:20261126T170128Z
+ ing or scholarships.\n\n$20 - $40\, NOTAFLOF\n\nTickets: https://www.zeffy
+ .com/en-US/ticketing/2026-holiday-clown-cabaret\nDetails: https://dothebay
+ .com/events/weekly/sat/2026-holiday-clown-cabaret-tickets\nSource: DoTheBa
+ y
+LAST-MODIFIED:20261206T001219Z
 LOCATION:Church of Clown\, 2400 Bayshore Blvd\, San Francisco\, CA\, 94134
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/weekly/sat/2026-holiday-clown-cabaret-tick
@@ -22719,6 +22226,31 @@ TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/11/night-funnies-tickets
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:2026 Holiday Clown Cabaret
+DTSTART;TZID=America/Los_Angeles:20261211T200000
+DTEND;TZID=America/Los_Angeles:20261211T220000
+DTSTAMP:20261206T001219Z
+UID:dothebay-18122639@sf-cal
+SEQUENCE:2
+CATEGORIES:Theatre & Performing Arts
+DESCRIPTION:It's the most wonderful time of year! Time for our merry cast 
+ of glittery grinches\, disheveled elves\, chaotic snowflakes\, kooky kramp
+ uses and sugar plum disasters to show you the fa-la-la-foolishness of the 
+ season!\n\nLineups TBA\n\n2025 Holiday Clown Cabaret\nHosted by Bri Crabtr
+ ee ~ December 4 + 5\nHosted by Alfonso and Marilee ~ December 11 + 12\nDoo
+ rs at 7:30 / Show at 8pm\n\nAll Church of Clown events are NOTAFLOF. Pleas
+ e email Sierra at programs@churchofclown.org for questions about volunteer
+ ing or scholarships.\n\n$20 to $40\, NOTAFLOF\n\nTickets: https://www.zeff
+ y.com/en-US/ticketing/2026-holiday-clown-cabaret\nDetails: https://dotheba
+ y.com/events/weekly/fri/2026-holiday-clown-cabaret-tickets\nSource: DoTheB
+ ay
+LAST-MODIFIED:20261206T001219Z
+LOCATION:Church of Clown\, 2400 Bayshore Blvd\, San Francisco\, CA\, 94134
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/weekly/fri/2026-holiday-clown-cabaret-tick
+ ets
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:“The Stoner Comedy Jam” Friday Nights
 DTSTART;TZID=America/Los_Angeles:20261211T200000
 DTEND;TZID=America/Los_Angeles:20261211T213000
@@ -23816,6 +23348,31 @@ LOCATION:Rick & Roxy's\, 2131 Lombard Street\, San Francisco\, Ca\, 94123
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/12/santacon-2026-at-rick-roxy-s-ti
  ckets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SantaCon at Mayes Oyster House
+DTSTART;TZID=America/Los_Angeles:20261212T110000
+DTEND;TZID=America/Los_Angeles:20261212T130000
+DTSTAMP:20261206T001219Z
+UID:dothebay-18162956@sf-cal
+SEQUENCE:0
+CATEGORIES:Holiday Event
+DESCRIPTION:SantaCon takes over Mayes Oyster House on Polk Street — a fu
+ ll day and night of SantaCon partying\, Sat Dec 12\, 11 AM–2 AM. Line Ho
+ pper passes are $30 and sold ONLINE ONLY (no door sales): priority entry +
+  cover included\, limited supply. Buy before you arrive at mayessf.com/san
+ tacon. 21+.\n\n$30 Line Hopper passes — ONLINE ONLY (no door sales)\, 21
+ +\nMayes Oyster House\n\nTickets: https://www.mayessf.com/santacon\nDetail
+ s: https://dothebay.com/events/2026/12/12/santacon-at-mayes-oyster-house-t
+ ickets\nSource: DoTheBay
+GEO:37.788296;-122.4205566
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35850896/6a0eee15-2b41-4b1b-ba51-55aada3aa548.jpg
+LAST-MODIFIED:20261206T001219Z
+LOCATION:Mayes Oyster House\, 1233 Polk St.\, San Francisco\, CA\, 94109
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2026/12/12/santacon-at-mayes-oyster-house-
+ tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Authentic Open-Air German Holiday Market 2026 (Mountain View)
@@ -41453,6 +41010,49 @@ URL:https://sf.funcheap.com/rush-hour-comedy-night-w-sfs-best-black-asian-
  comedians-the-function-148/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:SF’s HellaSecret “Crazy Funny Asians” Friday Night Comedy Sh
+ owcase (7p + 9p)
+DTSTART;TZID=America/Los_Angeles:20270101T190000
+DTEND;TZID=America/Los_Angeles:20270101T220000
+DTSTAMP:20261206T001219Z
+UID:funcheap-1650229@sf-cal
+SEQUENCE:0
+CATEGORIES:Comedy Event Types Event
+DESCRIPTION:SF’s HellaSecret “Crazy Funny Asians” Friday Night Comed
+ y Showcase (7p + 9p)\nHellaFunny\nInspired by the blockbuster movie\, see 
+ some of the Bay Area’s top comedians at San Francisco’s Crazy Funny As
+ ians comedy showcase\, presented by Funcheap and HellaFunny. Let’s celeb
+ rate the Bay’s Asian-American culture and heritage with laughs at a secr
+ et location – a two-floor comedy club near BART with a full bar\, craft 
+ cocktails\, comfy seating and upstairs lounge.\nFree tickets for the first
+  50 people to RSVP\nHellaSecret “Crazy Funny Asians” Comedy Showcase\n
+ Every Friday & Saturday at 7pm + 9pm\nSecret Location – Near Hayes Valle
+ y / Civic Center\, San Francisco\nFREE with RSVP (Donations appreciated 
+ – bring cash) – limited to first 50\nTickets\n– FREE with Eventbrite
+  RSVP – Donations appreciated – bring cash\n– Maximum Two Comp Ticke
+ ts Per Person – If you have additional guests you’d like to bring\, th
+ ey must RSVP separately\n– $20 door (without RSVP)\n– Lineup subject t
+ o change\n– Admission is first come first served\n– Like most comedy c
+ lubs\, there is a two-drink minimum to help support our local bar scene.\n
+ Hosted by K. Cheng (NBC’s Stand Up for Diversity\, Khmers of Comedy\, Ho
+ st SF Chinese New Year Parade Pre-Show)\nCrazy Funny Asians Comedy Lineup\
+ nEvery week is a new lineup. Here are some of our favorites you might see
+ …\n\nJeen Yee-Tommy Ts\nChris Posadas-Tommy Ts\nShawn Felipe-WorldAsia T
+ V\, Sprint Comedy\nNicole Tran- Tommy T’s\nRyan Chan- Opened for Earthqu
+ ake\nMoon Choe- SF Sketchfest\nAndrew Orofolo-SF...\n\nFree\n\nTickets: ht
+ tps://www.eventbrite.com/e/hellasecret-crazy-funny-asians-comedy-show-live
+ -in-san-francisco-tickets-888006650797?aff=oddtdtcreator\nDetails: https:/
+ /sf.funcheap.com/sfs-hellasecret-crazy-funny-asians-friday-night-comedy-sh
+ owcase-7p-9p-88/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2018/08/CrazyF
+ unnyAsians-e1535334557269.jpg
+LAST-MODIFIED:20261206T001219Z
+LOCATION:Secret Location (SF)\, San Francisco\, CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/sfs-hellasecret-crazy-funny-asians-friday-nigh
+ t-comedy-showcase-7p-9p-88/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Beltran (Open to Close)
 DTSTART;TZID=America/Los_Angeles:20270101T200000
 DTEND;TZID=America/Los_Angeles:20270101T220000
@@ -44526,6 +44126,49 @@ URL:https://sf.funcheap.com/rush-hour-comedy-night-w-sfs-best-black-asian-
  comedians-the-function-149/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:SF’s HellaSecret “Crazy Funny Asians” Friday Night Comedy Sh
+ owcase (7p + 9p)
+DTSTART;TZID=America/Los_Angeles:20270108T190000
+DTEND;TZID=America/Los_Angeles:20270108T220000
+DTSTAMP:20261206T001219Z
+UID:funcheap-1650231@sf-cal
+SEQUENCE:0
+CATEGORIES:Comedy Event Types Event
+DESCRIPTION:SF’s HellaSecret “Crazy Funny Asians” Friday Night Comed
+ y Showcase (7p + 9p)\nHellaFunny\nInspired by the blockbuster movie\, see 
+ some of the Bay Area’s top comedians at San Francisco’s Crazy Funny As
+ ians comedy showcase\, presented by Funcheap and HellaFunny. Let’s celeb
+ rate the Bay’s Asian-American culture and heritage with laughs at a secr
+ et location – a two-floor comedy club near BART with a full bar\, craft 
+ cocktails\, comfy seating and upstairs lounge.\nFree tickets for the first
+  50 people to RSVP\nHellaSecret “Crazy Funny Asians” Comedy Showcase\n
+ Every Friday & Saturday at 7pm + 9pm\nSecret Location – Near Hayes Valle
+ y / Civic Center\, San Francisco\nFREE with RSVP (Donations appreciated 
+ – bring cash) – limited to first 50\nTickets\n– FREE with Eventbrite
+  RSVP – Donations appreciated – bring cash\n– Maximum Two Comp Ticke
+ ts Per Person – If you have additional guests you’d like to bring\, th
+ ey must RSVP separately\n– $20 door (without RSVP)\n– Lineup subject t
+ o change\n– Admission is first come first served\n– Like most comedy c
+ lubs\, there is a two-drink minimum to help support our local bar scene.\n
+ Hosted by K. Cheng (NBC’s Stand Up for Diversity\, Khmers of Comedy\, Ho
+ st SF Chinese New Year Parade Pre-Show)\nCrazy Funny Asians Comedy Lineup\
+ nEvery week is a new lineup. Here are some of our favorites you might see
+ …\n\nJeen Yee-Tommy Ts\nChris Posadas-Tommy Ts\nShawn Felipe-WorldAsia T
+ V\, Sprint Comedy\nNicole Tran- Tommy T’s\nRyan Chan- Opened for Earthqu
+ ake\nMoon Choe- SF Sketchfest\nAndrew Orofolo-SF...\n\nFree\n\nTickets: ht
+ tps://www.eventbrite.com/e/hellasecret-crazy-funny-asians-comedy-show-live
+ -in-san-francisco-tickets-888006650797?aff=oddtdtcreator\nDetails: https:/
+ /sf.funcheap.com/sfs-hellasecret-crazy-funny-asians-friday-night-comedy-sh
+ owcase-7p-9p-89/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2018/08/CrazyF
+ unnyAsians-e1535334557269.jpg
+LAST-MODIFIED:20261206T001219Z
+LOCATION:Secret Location (SF)\, San Francisco\, CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/sfs-hellasecret-crazy-funny-asians-friday-nigh
+ t-comedy-showcase-7p-9p-89/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Avatar Live in Concert
 DTSTART;TZID=America/Los_Angeles:20270108T193000
 DTEND;TZID=America/Los_Angeles:20270108T213000
@@ -47541,6 +47184,49 @@ URL:https://sf.funcheap.com/rush-hour-comedy-night-w-sfs-best-black-asian-
  comedians-the-function-150/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:SF’s HellaSecret “Crazy Funny Asians” Friday Night Comedy Sh
+ owcase (7p + 9p)
+DTSTART;TZID=America/Los_Angeles:20270115T190000
+DTEND;TZID=America/Los_Angeles:20270115T220000
+DTSTAMP:20261206T001219Z
+UID:funcheap-1650233@sf-cal
+SEQUENCE:0
+CATEGORIES:Comedy Event Types Event
+DESCRIPTION:SF’s HellaSecret “Crazy Funny Asians” Friday Night Comed
+ y Showcase (7p + 9p)\nHellaFunny\nInspired by the blockbuster movie\, see 
+ some of the Bay Area’s top comedians at San Francisco’s Crazy Funny As
+ ians comedy showcase\, presented by Funcheap and HellaFunny. Let’s celeb
+ rate the Bay’s Asian-American culture and heritage with laughs at a secr
+ et location – a two-floor comedy club near BART with a full bar\, craft 
+ cocktails\, comfy seating and upstairs lounge.\nFree tickets for the first
+  50 people to RSVP\nHellaSecret “Crazy Funny Asians” Comedy Showcase\n
+ Every Friday & Saturday at 7pm + 9pm\nSecret Location – Near Hayes Valle
+ y / Civic Center\, San Francisco\nFREE with RSVP (Donations appreciated 
+ – bring cash) – limited to first 50\nTickets\n– FREE with Eventbrite
+  RSVP – Donations appreciated – bring cash\n– Maximum Two Comp Ticke
+ ts Per Person – If you have additional guests you’d like to bring\, th
+ ey must RSVP separately\n– $20 door (without RSVP)\n– Lineup subject t
+ o change\n– Admission is first come first served\n– Like most comedy c
+ lubs\, there is a two-drink minimum to help support our local bar scene.\n
+ Hosted by K. Cheng (NBC’s Stand Up for Diversity\, Khmers of Comedy\, Ho
+ st SF Chinese New Year Parade Pre-Show)\nCrazy Funny Asians Comedy Lineup\
+ nEvery week is a new lineup. Here are some of our favorites you might see
+ …\n\nJeen Yee-Tommy Ts\nChris Posadas-Tommy Ts\nShawn Felipe-WorldAsia T
+ V\, Sprint Comedy\nNicole Tran- Tommy T’s\nRyan Chan- Opened for Earthqu
+ ake\nMoon Choe- SF Sketchfest\nAndrew Orofolo-SF...\n\nFree\n\nTickets: ht
+ tps://www.eventbrite.com/e/hellasecret-crazy-funny-asians-comedy-show-live
+ -in-san-francisco-tickets-888006650797?aff=oddtdtcreator\nDetails: https:/
+ /sf.funcheap.com/sfs-hellasecret-crazy-funny-asians-friday-night-comedy-sh
+ owcase-7p-9p-90/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2018/08/CrazyF
+ unnyAsians-e1535334557269.jpg
+LAST-MODIFIED:20261206T001219Z
+LOCATION:Secret Location (SF)\, San Francisco\, CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/sfs-hellasecret-crazy-funny-asians-friday-nigh
+ t-comedy-showcase-7p-9p-90/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Jersey Boys
 DTSTART;TZID=America/Los_Angeles:20270115T193000
 DTEND;TZID=America/Los_Angeles:20270115T213000
@@ -50391,6 +50077,49 @@ LOCATION:Bill Graham Civic Auditorium\, 99 Grove Street\, San Francisco\,
  CA\, 94102
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/22/san-francisco-vs-madison-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SF’s HellaSecret “Crazy Funny Asians” Friday Night Comedy Sh
+ owcase (7p + 9p)
+DTSTART;TZID=America/Los_Angeles:20270122T190000
+DTEND;TZID=America/Los_Angeles:20270122T220000
+DTSTAMP:20261206T001219Z
+UID:funcheap-1650235@sf-cal
+SEQUENCE:0
+CATEGORIES:Comedy Event Types Event
+DESCRIPTION:SF’s HellaSecret “Crazy Funny Asians” Friday Night Comed
+ y Showcase (7p + 9p)\nHellaFunny\nInspired by the blockbuster movie\, see 
+ some of the Bay Area’s top comedians at San Francisco’s Crazy Funny As
+ ians comedy showcase\, presented by Funcheap and HellaFunny. Let’s celeb
+ rate the Bay’s Asian-American culture and heritage with laughs at a secr
+ et location – a two-floor comedy club near BART with a full bar\, craft 
+ cocktails\, comfy seating and upstairs lounge.\nFree tickets for the first
+  50 people to RSVP\nHellaSecret “Crazy Funny Asians” Comedy Showcase\n
+ Every Friday & Saturday at 7pm + 9pm\nSecret Location – Near Hayes Valle
+ y / Civic Center\, San Francisco\nFREE with RSVP (Donations appreciated 
+ – bring cash) – limited to first 50\nTickets\n– FREE with Eventbrite
+  RSVP – Donations appreciated – bring cash\n– Maximum Two Comp Ticke
+ ts Per Person – If you have additional guests you’d like to bring\, th
+ ey must RSVP separately\n– $20 door (without RSVP)\n– Lineup subject t
+ o change\n– Admission is first come first served\n– Like most comedy c
+ lubs\, there is a two-drink minimum to help support our local bar scene.\n
+ Hosted by K. Cheng (NBC’s Stand Up for Diversity\, Khmers of Comedy\, Ho
+ st SF Chinese New Year Parade Pre-Show)\nCrazy Funny Asians Comedy Lineup\
+ nEvery week is a new lineup. Here are some of our favorites you might see
+ …\n\nJeen Yee-Tommy Ts\nChris Posadas-Tommy Ts\nShawn Felipe-WorldAsia T
+ V\, Sprint Comedy\nNicole Tran- Tommy T’s\nRyan Chan- Opened for Earthqu
+ ake\nMoon Choe- SF Sketchfest\nAndrew Orofolo-SF...\n\nFree\n\nTickets: ht
+ tps://www.eventbrite.com/e/hellasecret-crazy-funny-asians-comedy-show-live
+ -in-san-francisco-tickets-888006650797?aff=oddtdtcreator\nDetails: https:/
+ /sf.funcheap.com/sfs-hellasecret-crazy-funny-asians-friday-night-comedy-sh
+ owcase-7p-9p-91/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2018/08/CrazyF
+ unnyAsians-e1535334557269.jpg
+LAST-MODIFIED:20261206T001219Z
+LOCATION:Secret Location (SF)\, San Francisco\, CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/sfs-hellasecret-crazy-funny-asians-friday-nigh
+ t-comedy-showcase-7p-9p-91/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Professor Brian Cox
@@ -53401,6 +53130,49 @@ LAST-MODIFIED:20261201T055148Z
 LOCATION:August Hall\, 420 Mason St\, San Francisco\, CA\, 94102
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/29/sf-sketchfest-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SF’s HellaSecret “Crazy Funny Asians” Friday Night Comedy Sh
+ owcase (7p + 9p)
+DTSTART;TZID=America/Los_Angeles:20270129T190000
+DTEND;TZID=America/Los_Angeles:20270129T220000
+DTSTAMP:20261206T001219Z
+UID:funcheap-1650237@sf-cal
+SEQUENCE:0
+CATEGORIES:Comedy Event Types Event
+DESCRIPTION:SF’s HellaSecret “Crazy Funny Asians” Friday Night Comed
+ y Showcase (7p + 9p)\nHellaFunny\nInspired by the blockbuster movie\, see 
+ some of the Bay Area’s top comedians at San Francisco’s Crazy Funny As
+ ians comedy showcase\, presented by Funcheap and HellaFunny. Let’s celeb
+ rate the Bay’s Asian-American culture and heritage with laughs at a secr
+ et location – a two-floor comedy club near BART with a full bar\, craft 
+ cocktails\, comfy seating and upstairs lounge.\nFree tickets for the first
+  50 people to RSVP\nHellaSecret “Crazy Funny Asians” Comedy Showcase\n
+ Every Friday & Saturday at 7pm + 9pm\nSecret Location – Near Hayes Valle
+ y / Civic Center\, San Francisco\nFREE with RSVP (Donations appreciated 
+ – bring cash) – limited to first 50\nTickets\n– FREE with Eventbrite
+  RSVP – Donations appreciated – bring cash\n– Maximum Two Comp Ticke
+ ts Per Person – If you have additional guests you’d like to bring\, th
+ ey must RSVP separately\n– $20 door (without RSVP)\n– Lineup subject t
+ o change\n– Admission is first come first served\n– Like most comedy c
+ lubs\, there is a two-drink minimum to help support our local bar scene.\n
+ Hosted by K. Cheng (NBC’s Stand Up for Diversity\, Khmers of Comedy\, Ho
+ st SF Chinese New Year Parade Pre-Show)\nCrazy Funny Asians Comedy Lineup\
+ nEvery week is a new lineup. Here are some of our favorites you might see
+ …\n\nJeen Yee-Tommy Ts\nChris Posadas-Tommy Ts\nShawn Felipe-WorldAsia T
+ V\, Sprint Comedy\nNicole Tran- Tommy T’s\nRyan Chan- Opened for Earthqu
+ ake\nMoon Choe- SF Sketchfest\nAndrew Orofolo-SF...\n\nFree\n\nTickets: ht
+ tps://www.eventbrite.com/e/hellasecret-crazy-funny-asians-comedy-show-live
+ -in-san-francisco-tickets-888006650797?aff=oddtdtcreator\nDetails: https:/
+ /sf.funcheap.com/sfs-hellasecret-crazy-funny-asians-friday-night-comedy-sh
+ owcase-7p-9p-92/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2018/08/CrazyF
+ unnyAsians-e1535334557269.jpg
+LAST-MODIFIED:20261206T001219Z
+LOCATION:Secret Location (SF)\, San Francisco\, CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/sfs-hellasecret-crazy-funny-asians-friday-nigh
+ t-comedy-showcase-7p-9p-92/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:A Bronx Tale
