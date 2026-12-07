@@ -40,66 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Golden Gate Park Sunday Roller Disco Party
-DTSTART;TZID=America/Los_Angeles:20261129T130000
-DTEND;TZID=America/Los_Angeles:20261129T170000
-DTSTAMP:20261102T193355Z
-UID:funcheap-1645530@sf-cal
-SEQUENCE:0
-CATEGORIES:Outdoors
-DESCRIPTION:Golden Gate Park Sunday Roller Disco Party (SF)\nElliot Dumond
- e via D. Miles\nThere is a place in San Francisco’s Golden Gate Park tha
- t is heaven for Bay Area inline skaters and roller skaters who like to boo
- gie to the funky beat on wheels.\nThe Godfather of Skate brings his mobile
-  DJ unit and plays groovy tunes for you to skate to. On most Sundays\, the
- re’s usually someone willing to teach you a few choreographed roller dis
- co dance moves.\nGolden Gate Park Sunday Roller Disco Party\nMost Sundays 
- | Noon to 5 pm\n6th Ave & Kennedy Drive\, Golden Gate Park\nFREE\nThe area
-  is is called\, “Skatin’ Place.” It is located at 6th Avenue and Ken
- nedy Drive in the park. It has been officially dedicated and recognized as
-  the home for outdoor roller skating in the San Francisco.\nSkatin’ Plac
- e is available for skating every day. The group skates there every Sunday 
- from noon to 5 pm. Skaters gather on Wednesdays from about 3 to 5 pm and o
- n Saturdays from 1 to 5 pm. During Daylight Saving Time\, they extend the 
- time to 6 pm.\nUpdated 5/24/21 – Event confirmed via website.\n\nUpcomin
- g Golden Gate Park Sunday Roller Disco Party (SF) Events\nSun 11/8 Golden 
- Gate Park Sunday Roller Disco Party (SF)Sun 11/15 Golden Gate Park Sunday 
- Roller Disco Party (SF)Sun 11/22 Golden Gate Park Sunday Roller Disco Part
- y (SF)Sun 11/29 Golden Gate Park Sunday Roller Disco Party (SF)Sun 12/6 Go
- lden Gate Park Sunday Roller Disco Party (SF)Sun 12/13 Golden Gate Park Su
- nday Roller Disco Party (SF)Sun 12/20 Golden Gate Park Sunday R...\n\nFree
- \n\nTickets: https://goldengatepark.com/6th-avenue-skate-park.html\nDetail
- s: https://sf.funcheap.com/golden-gate-park-sunday-roller-disco-party-sf-3
- 06/\nSource: Funcheap SF
-IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2013/07/137318
- 11_736276556514976_6246483368894903244_o1.jpg
-LAST-MODIFIED:20261102T193355Z
-LOCATION:Skatin’ Place\, 6th Ave. and Kennedy Drive\, San Francisco\, CA
-TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/golden-gate-park-sunday-roller-disco-party-sf-
- 306/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Golden State Warriors vs. LA Clippers
-DTSTART;TZID=America/Los_Angeles:20261129T173000
-DTEND;TZID=America/Los_Angeles:20261129T193000
-DTSTAMP:20261130T135442Z
-UID:dothebay-17728004@sf-cal
-SEQUENCE:1
-CATEGORIES:Sports
-DESCRIPTION:Golden State Warriors vs. LA Clippers\n\nDetails: https://doth
- ebay.com/events/2026/11/29/golden-state-warriors-vs-la-clippers-tickets\nS
- ource: DoTheBay
-GEO:37.7688295;-122.3894164
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/33883535/a35ff52a-0a31-4a1f-9a84-eb40ace303c9.png
-LAST-MODIFIED:20261130T135442Z
-LOCATION:Chase Center\, 300 South Street\, San Francisco\, CA\, 94158
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/11/29/golden-state-warriors-vs-la-cli
- ppers-tickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Japanese Tea Garden’s Free Admission Hour (Golden Gate Park)
 DTSTART;TZID=America/Los_Angeles:20261130T090000
 DTEND;TZID=America/Los_Angeles:20261130T100000
@@ -932,9 +872,9 @@ SUMMARY:SF’s Free “Sundays at the Beach” Chair Yoga Day (Great Highw
  ay)
 DTSTART;TZID=America/Los_Angeles:20261206T140000
 DTEND;TZID=America/Los_Angeles:20261206T170000
-DTSTAMP:20261202T025538Z
+DTSTAMP:20261207T134358Z
 UID:funcheap-1636011@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Outdoors
 DESCRIPTION:SF’s Free “Sundays at the Beach” Chair Yoga Day (Great H
  ighway)\nGreat Highway Park\nWelcome to Sundays at the Beach!\nWith help f
@@ -951,13 +891,10 @@ DESCRIPTION:SF’s Free “Sundays at the Beach” Chair Yoga Day (Great H
  nts can be canceled\, details can change after they are added to our calen
  dar\, and errors do occur.\n\nFree\n\nTickets: https://www.instagram.com/p
  /CuIUasfymoW/\nDetails: https://sf.funcheap.com/sfs-free-sundays-at-the-be
- ach-chair-yoga-day-great-highway-39/\nSource: Funcheap SF\n\nAlso listed o
- n:\n- https://sanfranciscomoms.com/event/popovich-comedy-pet-theater/2026-
- 12-06/1/?utm_source=caldiscovery&utm_medium=ics&utm_campaign=san-francisco
- -ca
+ ach-chair-yoga-day-great-highway-39/\nSource: Funcheap SF
 IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2023/08/356799
  184_3412170722365527_7262830163867165123_n.jpeg
-LAST-MODIFIED:20261202T025538Z
+LAST-MODIFIED:20261207T134358Z
 LOCATION:The Great Highway\, Irving and Great Highway\, San Francisco\, CA
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/sfs-free-sundays-at-the-beach-chair-yoga-day-g
@@ -2769,6 +2706,46 @@ TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/free-monthly-yoga-class-for-beginners-sf-95/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Golden Gate Park Sunday Roller Disco Party
+DTSTART;TZID=America/Los_Angeles:20270103T130000
+DTEND;TZID=America/Los_Angeles:20270103T170000
+DTSTAMP:20261207T134358Z
+UID:funcheap-1650366@sf-cal
+SEQUENCE:0
+CATEGORIES:Outdoors
+DESCRIPTION:Golden Gate Park Sunday Roller Disco Party (SF)\nElliot Dumond
+ e via D. Miles\nThere is a place in San Francisco’s Golden Gate Park tha
+ t is heaven for Bay Area inline skaters and roller skaters who like to boo
+ gie to the funky beat on wheels.\nThe Godfather of Skate brings his mobile
+  DJ unit and plays groovy tunes for you to skate to. On most Sundays\, the
+ re’s usually someone willing to teach you a few choreographed roller dis
+ co dance moves.\nGolden Gate Park Sunday Roller Disco Party\nMost Sundays 
+ | Noon to 5 pm\n6th Ave & Kennedy Drive\, Golden Gate Park\nFREE\nThe area
+  is is called\, “Skatin’ Place.” It is located at 6th Avenue and Ken
+ nedy Drive in the park. It has been officially dedicated and recognized as
+  the home for outdoor roller skating in the San Francisco.\nSkatin’ Plac
+ e is available for skating every day. The group skates there every Sunday 
+ from noon to 5 pm. Skaters gather on Wednesdays from about 3 to 5 pm and o
+ n Saturdays from 1 to 5 pm. During Daylight Saving Time\, they extend the 
+ time to 6 pm.\nUpdated 5/24/21 – Event confirmed via website.\n\nUpcomin
+ g Golden Gate Park Sunday Roller Disco Party (SF) Events\nSun 12/13 Golden
+  Gate Park Sunday Roller Disco Party (SF)Sun 12/20 Golden Gate Park Sunday
+  Roller Disco Party (SF)Sun 12/27 Golden Gate Park Sunday Roller Disco Par
+ ty (SF)Sun 1/3 Golden Gate Park Sunday Roller Disco Party (SF)Sun 1/10 Gol
+ den Gate Park Sunday Roller Disco Party (SF)Sun 1/17 Golden Gate Park Sund
+ ay Roller Disco Party (SF)Sun 1/24 Golden Gate Park Sunday Roll...\n\nFree
+ \n\nTickets: https://goldengatepark.com/6th-avenue-skate-park.html\nDetail
+ s: https://sf.funcheap.com/golden-gate-park-sunday-roller-disco-party-sf-3
+ 11/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2013/07/137318
+ 11_736276556514976_6246483368894903244_o1.jpg
+LAST-MODIFIED:20261207T134358Z
+LOCATION:Skatin’ Place\, 6th Ave. and Kennedy Drive\, San Francisco\, CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/golden-gate-park-sunday-roller-disco-party-sf-
+ 311/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:SF’s Free “Sundays at the Beach” Chair Yoga Day (Great Highw
  ay)
 DTSTART;TZID=America/Los_Angeles:20270103T140000
@@ -3199,6 +3176,46 @@ TRANSP:TRANSPARENT
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Golden Gate Park Sunday Roller Disco Party
+DTSTART;TZID=America/Los_Angeles:20270110T130000
+DTEND;TZID=America/Los_Angeles:20270110T170000
+DTSTAMP:20261207T134358Z
+UID:funcheap-1650368@sf-cal
+SEQUENCE:0
+CATEGORIES:Outdoors
+DESCRIPTION:Golden Gate Park Sunday Roller Disco Party (SF)\nElliot Dumond
+ e via D. Miles\nThere is a place in San Francisco’s Golden Gate Park tha
+ t is heaven for Bay Area inline skaters and roller skaters who like to boo
+ gie to the funky beat on wheels.\nThe Godfather of Skate brings his mobile
+  DJ unit and plays groovy tunes for you to skate to. On most Sundays\, the
+ re’s usually someone willing to teach you a few choreographed roller dis
+ co dance moves.\nGolden Gate Park Sunday Roller Disco Party\nMost Sundays 
+ | Noon to 5 pm\n6th Ave & Kennedy Drive\, Golden Gate Park\nFREE\nThe area
+  is is called\, “Skatin’ Place.” It is located at 6th Avenue and Ken
+ nedy Drive in the park. It has been officially dedicated and recognized as
+  the home for outdoor roller skating in the San Francisco.\nSkatin’ Plac
+ e is available for skating every day. The group skates there every Sunday 
+ from noon to 5 pm. Skaters gather on Wednesdays from about 3 to 5 pm and o
+ n Saturdays from 1 to 5 pm. During Daylight Saving Time\, they extend the 
+ time to 6 pm.\nUpdated 5/24/21 – Event confirmed via website.\n\nUpcomin
+ g Golden Gate Park Sunday Roller Disco Party (SF) Events\nSun 12/13 Golden
+  Gate Park Sunday Roller Disco Party (SF)Sun 12/20 Golden Gate Park Sunday
+  Roller Disco Party (SF)Sun 12/27 Golden Gate Park Sunday Roller Disco Par
+ ty (SF)Sun 1/3 Golden Gate Park Sunday Roller Disco Party (SF)Sun 1/10 Gol
+ den Gate Park Sunday Roller Disco Party (SF)Sun 1/17 Golden Gate Park Sund
+ ay Roller Disco Party (SF)Sun 1/24 Golden Gate Park Sunday Roll...\n\nFree
+ \n\nTickets: https://goldengatepark.com/6th-avenue-skate-park.html\nDetail
+ s: https://sf.funcheap.com/golden-gate-park-sunday-roller-disco-party-sf-3
+ 12/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2013/07/137318
+ 11_736276556514976_6246483368894903244_o1.jpg
+LAST-MODIFIED:20261207T134358Z
+LOCATION:Skatin’ Place\, 6th Ave. and Kennedy Drive\, San Francisco\, CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/golden-gate-park-sunday-roller-disco-party-sf-
+ 312/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Japanese Tea Garden’s Free Admission Hour (Golden Gate Park)
 DTSTART;TZID=America/Los_Angeles:20270111T090000
 DTEND;TZID=America/Los_Angeles:20270111T100000
@@ -3524,6 +3541,46 @@ URL:https://sf.funcheap.com/sfs-free-sundays-at-the-beach-tai-chi-day-grea
  t-highway-42/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Golden Gate Park Sunday Roller Disco Party
+DTSTART;TZID=America/Los_Angeles:20270117T130000
+DTEND;TZID=America/Los_Angeles:20270117T170000
+DTSTAMP:20261207T134358Z
+UID:funcheap-1650370@sf-cal
+SEQUENCE:0
+CATEGORIES:Outdoors
+DESCRIPTION:Golden Gate Park Sunday Roller Disco Party (SF)\nElliot Dumond
+ e via D. Miles\nThere is a place in San Francisco’s Golden Gate Park tha
+ t is heaven for Bay Area inline skaters and roller skaters who like to boo
+ gie to the funky beat on wheels.\nThe Godfather of Skate brings his mobile
+  DJ unit and plays groovy tunes for you to skate to. On most Sundays\, the
+ re’s usually someone willing to teach you a few choreographed roller dis
+ co dance moves.\nGolden Gate Park Sunday Roller Disco Party\nMost Sundays 
+ | Noon to 5 pm\n6th Ave & Kennedy Drive\, Golden Gate Park\nFREE\nThe area
+  is is called\, “Skatin’ Place.” It is located at 6th Avenue and Ken
+ nedy Drive in the park. It has been officially dedicated and recognized as
+  the home for outdoor roller skating in the San Francisco.\nSkatin’ Plac
+ e is available for skating every day. The group skates there every Sunday 
+ from noon to 5 pm. Skaters gather on Wednesdays from about 3 to 5 pm and o
+ n Saturdays from 1 to 5 pm. During Daylight Saving Time\, they extend the 
+ time to 6 pm.\nUpdated 5/24/21 – Event confirmed via website.\n\nUpcomin
+ g Golden Gate Park Sunday Roller Disco Party (SF) Events\nSun 12/13 Golden
+  Gate Park Sunday Roller Disco Party (SF)Sun 12/20 Golden Gate Park Sunday
+  Roller Disco Party (SF)Sun 12/27 Golden Gate Park Sunday Roller Disco Par
+ ty (SF)Sun 1/3 Golden Gate Park Sunday Roller Disco Party (SF)Sun 1/10 Gol
+ den Gate Park Sunday Roller Disco Party (SF)Sun 1/17 Golden Gate Park Sund
+ ay Roller Disco Party (SF)Sun 1/24 Golden Gate Park Sunday Roll...\n\nFree
+ \n\nTickets: https://goldengatepark.com/6th-avenue-skate-park.html\nDetail
+ s: https://sf.funcheap.com/golden-gate-park-sunday-roller-disco-party-sf-3
+ 13/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2013/07/137318
+ 11_736276556514976_6246483368894903244_o1.jpg
+LAST-MODIFIED:20261207T134358Z
+LOCATION:Skatin’ Place\, 6th Ave. and Kennedy Drive\, San Francisco\, CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/golden-gate-park-sunday-roller-disco-party-sf-
+ 313/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Japanese Tea Garden’s Free Admission Hour (Golden Gate Park)
 DTSTART;TZID=America/Los_Angeles:20270118T090000
 DTEND;TZID=America/Los_Angeles:20270118T100000
@@ -3784,6 +3841,46 @@ URL:https://sf.funcheap.com/sfs-sundays-at-the-beach-free-yoga-day-great-h
  ighway-42/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Golden Gate Park Sunday Roller Disco Party
+DTSTART;TZID=America/Los_Angeles:20270124T130000
+DTEND;TZID=America/Los_Angeles:20270124T170000
+DTSTAMP:20261207T134358Z
+UID:funcheap-1650372@sf-cal
+SEQUENCE:0
+CATEGORIES:Outdoors
+DESCRIPTION:Golden Gate Park Sunday Roller Disco Party (SF)\nElliot Dumond
+ e via D. Miles\nThere is a place in San Francisco’s Golden Gate Park tha
+ t is heaven for Bay Area inline skaters and roller skaters who like to boo
+ gie to the funky beat on wheels.\nThe Godfather of Skate brings his mobile
+  DJ unit and plays groovy tunes for you to skate to. On most Sundays\, the
+ re’s usually someone willing to teach you a few choreographed roller dis
+ co dance moves.\nGolden Gate Park Sunday Roller Disco Party\nMost Sundays 
+ | Noon to 5 pm\n6th Ave & Kennedy Drive\, Golden Gate Park\nFREE\nThe area
+  is is called\, “Skatin’ Place.” It is located at 6th Avenue and Ken
+ nedy Drive in the park. It has been officially dedicated and recognized as
+  the home for outdoor roller skating in the San Francisco.\nSkatin’ Plac
+ e is available for skating every day. The group skates there every Sunday 
+ from noon to 5 pm. Skaters gather on Wednesdays from about 3 to 5 pm and o
+ n Saturdays from 1 to 5 pm. During Daylight Saving Time\, they extend the 
+ time to 6 pm.\nUpdated 5/24/21 – Event confirmed via website.\n\nUpcomin
+ g Golden Gate Park Sunday Roller Disco Party (SF) Events\nSun 12/13 Golden
+  Gate Park Sunday Roller Disco Party (SF)Sun 12/20 Golden Gate Park Sunday
+  Roller Disco Party (SF)Sun 12/27 Golden Gate Park Sunday Roller Disco Par
+ ty (SF)Sun 1/3 Golden Gate Park Sunday Roller Disco Party (SF)Sun 1/10 Gol
+ den Gate Park Sunday Roller Disco Party (SF)Sun 1/17 Golden Gate Park Sund
+ ay Roller Disco Party (SF)Sun 1/24 Golden Gate Park Sunday Roll...\n\nFree
+ \n\nTickets: https://goldengatepark.com/6th-avenue-skate-park.html\nDetail
+ s: https://sf.funcheap.com/golden-gate-park-sunday-roller-disco-party-sf-3
+ 14/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2013/07/137318
+ 11_736276556514976_6246483368894903244_o1.jpg
+LAST-MODIFIED:20261207T134358Z
+LOCATION:Skatin’ Place\, 6th Ave. and Kennedy Drive\, San Francisco\, CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/golden-gate-park-sunday-roller-disco-party-sf-
+ 314/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Golden State Warriors vs. Oklahoma City Thunder
 DTSTART;TZID=America/Los_Angeles:20270124T173000
 DTEND;TZID=America/Los_Angeles:20270124T193000
@@ -4000,6 +4097,46 @@ LOCATION:Chase Center\, 300 South Street\, San Francisco\, CA\, 94158
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/30/golden-state-warriors-vs-san-ant
  onio-spurs-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Golden Gate Park Sunday Roller Disco Party
+DTSTART;TZID=America/Los_Angeles:20270131T130000
+DTEND;TZID=America/Los_Angeles:20270131T170000
+DTSTAMP:20261207T134358Z
+UID:funcheap-1650374@sf-cal
+SEQUENCE:0
+CATEGORIES:Outdoors
+DESCRIPTION:Golden Gate Park Sunday Roller Disco Party (SF)\nElliot Dumond
+ e via D. Miles\nThere is a place in San Francisco’s Golden Gate Park tha
+ t is heaven for Bay Area inline skaters and roller skaters who like to boo
+ gie to the funky beat on wheels.\nThe Godfather of Skate brings his mobile
+  DJ unit and plays groovy tunes for you to skate to. On most Sundays\, the
+ re’s usually someone willing to teach you a few choreographed roller dis
+ co dance moves.\nGolden Gate Park Sunday Roller Disco Party\nMost Sundays 
+ | Noon to 5 pm\n6th Ave & Kennedy Drive\, Golden Gate Park\nFREE\nThe area
+  is is called\, “Skatin’ Place.” It is located at 6th Avenue and Ken
+ nedy Drive in the park. It has been officially dedicated and recognized as
+  the home for outdoor roller skating in the San Francisco.\nSkatin’ Plac
+ e is available for skating every day. The group skates there every Sunday 
+ from noon to 5 pm. Skaters gather on Wednesdays from about 3 to 5 pm and o
+ n Saturdays from 1 to 5 pm. During Daylight Saving Time\, they extend the 
+ time to 6 pm.\nUpdated 5/24/21 – Event confirmed via website.\n\nUpcomin
+ g Golden Gate Park Sunday Roller Disco Party (SF) Events\nSun 12/13 Golden
+  Gate Park Sunday Roller Disco Party (SF)Sun 12/20 Golden Gate Park Sunday
+  Roller Disco Party (SF)Sun 12/27 Golden Gate Park Sunday Roller Disco Par
+ ty (SF)Sun 1/3 Golden Gate Park Sunday Roller Disco Party (SF)Sun 1/10 Gol
+ den Gate Park Sunday Roller Disco Party (SF)Sun 1/17 Golden Gate Park Sund
+ ay Roller Disco Party (SF)Sun 1/24 Golden Gate Park Sunday Roll...\n\nFree
+ \n\nTickets: https://goldengatepark.com/6th-avenue-skate-park.html\nDetail
+ s: https://sf.funcheap.com/golden-gate-park-sunday-roller-disco-party-sf-3
+ 15/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2013/07/137318
+ 11_736276556514976_6246483368894903244_o1.jpg
+LAST-MODIFIED:20261207T134358Z
+LOCATION:Skatin’ Place\, 6th Ave. and Kennedy Drive\, San Francisco\, CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/golden-gate-park-sunday-roller-disco-party-sf-
+ 315/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Chair Yoga

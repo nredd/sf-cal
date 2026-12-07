@@ -1315,9 +1315,9 @@ BEGIN:VEVENT
 SUMMARY:LOVE Day Party El Niño
 DTSTART;TZID=America/Los_Angeles:20261206T120000
 DTEND;TZID=America/Los_Angeles:20261206T140000
-DTSTAMP:20261203T023344Z
+DTSTAMP:20261207T134358Z
 UID:dothebay-18146085@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:DJ/Parties
 DESCRIPTION:Sunday\, December 6\, 2026 · 12pm to 8pm · SoMa\, San Franci
  sco · 21+\nTickets from $15 at lovedayparty.com\nL.O.V.E. Day Party retur
@@ -1330,10 +1330,9 @@ DESCRIPTION:Sunday\, December 6\, 2026 · 12pm to 8pm · SoMa\, San Franci
  cisco day-party series from two professional partiers who wanted an aftern
  oon like this to exist. Edition 002 lands Sunday\, December 6.\n\n21+ / Ti
  ckets Tier 1 - $15\, Tier 2 - $20\, Tier 3 - $25\, Tier 4 - $30\nLOVE Day 
- Party Presents:\nListed time is doors\n\nTickets: https://lovedayparty.com
- /events/el-nino-2026/tickets/\nDetails: https://dothebay.com/events/2026/1
- 2/6/love-day-party-el-nino-tickets\nSource: DoTheBay
-LAST-MODIFIED:20261203T023344Z
+ Party Presents:\nListed time is doors\n\nDetails: https://dothebay.com/eve
+ nts/2026/12/6/love-day-party-el-nino-tickets\nSource: DoTheBay
+LAST-MODIFIED:20261207T134358Z
 LOCATION:Secret Location San Francisco\, Lower Haight\, San Francisco\, CA
  \, 94117
 TRANSP:TRANSPARENT
@@ -5939,6 +5938,67 @@ URL:https://sf.funcheap.com/sadderday-an-emo-pop-punk-screamo-dance-party-
  sf-106/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Music For The Masses
+DTSTART;TZID=America/Los_Angeles:20270205T210000
+DTEND;TZID=America/Los_Angeles:20270205T230000
+DTSTAMP:20261207T134358Z
+UID:dothebay-18144174@sf-cal
+SEQUENCE:0
+CATEGORIES:DJ/Parties
+DESCRIPTION:DJ Omar spins all the dark 80s new wave tunes we all love by t
+ he likes of:\n\nDepeche Mode\, New Order\, Joy Division\, The Cure\, Siste
+ rs Of Mercy\, Bowie\, The Smiths\, Nitzer Ebb\, Siouxsie & The Banshees\, 
+ Orchestral Manoeuvers In The Dark\, Duran Duran\, Echo & The Bunnymen\, Fr
+ ont 242 & More.\n\nTickets: https://consumer.pxf.io/APvP5J?u=https%3A%2F%2
+ Fwww.eventbrite.com%2Fe%2Fmusic-for-the-masses-dark-80s-new-wave-nite-sf-t
+ ickets-2004531474601%3Faff%3Doddtdtcreator%26keep_tld%3Dtrue\nDetails: htt
+ ps://dothebay.com/events/2027/2/5/music-for-the-masses-tickets\nSource: Do
+ TheBay
+GEO:37.77541739999999;-122.409985
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35769206/9a5580fb-9d25-4841-984f-84636c18d905.jpg
+LAST-MODIFIED:20261207T134358Z
+LOCATION:Cat Club\, 1190 Folsom Street\, San Francisco\, CA\, 94103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/2/5/music-for-the-masses-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SF’s Prince vs. Michael Jackson DJ Party (NoPa)
+DTSTART;TZID=America/Los_Angeles:20270206T210000
+DTEND;TZID=America/Los_Angeles:20270207T000000
+DTSTAMP:20261207T134358Z
+UID:funcheap-1650340@sf-cal
+SEQUENCE:0
+CATEGORIES:Club Dj
+DESCRIPTION:Submitted by the Event OrganizerSF’s Prince vs. Michael Jack
+ son DJ Party (NoPa)\nThe Prince and Michael Experience\nPay tribute to bot
+ h the King of Pop and the Purple One every first Saturday of the month at 
+ the Madrone Art Bar’s “The Prince and Michael Experience\,” which ce
+ lebrates their work with a healthy dose of competition as fans go head-to-
+ head on the dance floor to the music of these two cultural icons.\nThe par
+ ty starts at 9 pm with a $10 cover\, and will feature dancing to DJ album 
+ cuts\, remixes\, rare tracks\, and classics of the two artists’ greatest
+  hits. So sharpen your splits and tighten up your toe stands for a night f
+ ull of moonwalking at the Madrone\, and make sure to “Don’t Stop ‘Ti
+ l You Get Enough.”\n\nUpcoming SF’s Prince vs. Michael Jackson DJ Part
+ y (NoPa) Events\nSat 1/2 SF’s Prince vs. Michael Jackson DJ Party (NoPa)
+ Sat 2/6 SF’s Prince vs. Michael Jackson DJ Party (NoPa)Sat 3/6 SF’s Pr
+ ince vs. Michael Jackson DJ Party (NoPa)Disclaimer: Please double check ev
+ ent information with the event organizer as events can be canceled\, detai
+ ls can change after they are added to our calendar\, and errors do occur.\
+ n\n$10.00\n\nTickets: http://www.bombhiphop.com/PvsM.html\nDetails: https:
+ //sf.funcheap.com/sfs-prince-vs-michael-jackson-dj-party-nopa-63/\nSource:
+  Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2013/07/135021
+ 03_1195451920479114_7633711735200146057_n.jpg
+LAST-MODIFIED:20261207T134358Z
+LOCATION:Madrone Art Bar\, 500 Divisadero Street\, San Francisco\, CA 9411
+ 7
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/sfs-prince-vs-michael-jackson-dj-party-nopa-63
+ /
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Sadderday: An Emo/Pop-Punk/Screamo Dance Party | SF
 DTSTART;TZID=America/Los_Angeles:20270304T213000
 DTEND;TZID=America/Los_Angeles:20270305T003000
@@ -5965,5 +6025,41 @@ LOCATION:Pop’s Bar\, 2800 24th St\, San Francisco\, CA 94110
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/sadderday-an-emo-pop-punk-screamo-dance-party-
  sf-107/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SF’s Prince vs. Michael Jackson DJ Party (NoPa)
+DTSTART;TZID=America/Los_Angeles:20270306T210000
+DTEND;TZID=America/Los_Angeles:20270307T000000
+DTSTAMP:20261207T134358Z
+UID:funcheap-1650342@sf-cal
+SEQUENCE:0
+CATEGORIES:Club Dj
+DESCRIPTION:Submitted by the Event OrganizerSF’s Prince vs. Michael Jack
+ son DJ Party (NoPa)\nThe Prince and Michael Experience\nPay tribute to bot
+ h the King of Pop and the Purple One every first Saturday of the month at 
+ the Madrone Art Bar’s “The Prince and Michael Experience\,” which ce
+ lebrates their work with a healthy dose of competition as fans go head-to-
+ head on the dance floor to the music of these two cultural icons.\nThe par
+ ty starts at 9 pm with a $10 cover\, and will feature dancing to DJ album 
+ cuts\, remixes\, rare tracks\, and classics of the two artists’ greatest
+  hits. So sharpen your splits and tighten up your toe stands for a night f
+ ull of moonwalking at the Madrone\, and make sure to “Don’t Stop ‘Ti
+ l You Get Enough.”\n\nUpcoming SF’s Prince vs. Michael Jackson DJ Part
+ y (NoPa) Events\nSat 1/2 SF’s Prince vs. Michael Jackson DJ Party (NoPa)
+ Sat 2/6 SF’s Prince vs. Michael Jackson DJ Party (NoPa)Sat 3/6 SF’s Pr
+ ince vs. Michael Jackson DJ Party (NoPa)Disclaimer: Please double check ev
+ ent information with the event organizer as events can be canceled\, detai
+ ls can change after they are added to our calendar\, and errors do occur.\
+ n\n$10.00\n\nTickets: http://www.bombhiphop.com/PvsM.html\nDetails: https:
+ //sf.funcheap.com/sfs-prince-vs-michael-jackson-dj-party-nopa-64/\nSource:
+  Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2013/07/135021
+ 03_1195451920479114_7633711735200146057_n.jpg
+LAST-MODIFIED:20261207T134358Z
+LOCATION:Madrone Art Bar\, 500 Divisadero Street\, San Francisco\, CA 9411
+ 7
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/sfs-prince-vs-michael-jackson-dj-party-nopa-64
+ /
 END:VEVENT
 END:VCALENDAR
