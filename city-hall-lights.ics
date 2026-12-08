@@ -40,22 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:CHC: Light Blue
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-DTSTAMP:20261115T064427Z
-UID:city-hall-lights-ics-896e79cadf9b7cae@sf-cal
-SEQUENCE:1
-DESCRIPTION:Stomach Cancer Awareness Day\n\nDetails: https://www.sf.gov/lo
- cation--san-francisco-city-hall\nSource: SF City Hall lighting (via Robeli
- us/sf-city-hall-lighting-calendar)
-LAST-MODIFIED:20261115T064427Z
-LOCATION:San Francisco City Hall\, 1 Dr. Carlton B. Goodlett Place\, San F
- rancisco\, CA 94102
-TRANSP:TRANSPARENT
-URL:https://www.sf.gov/location--san-francisco-city-hall
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:CHC: Red/Green
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203

@@ -40,34 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Focker In-Law
-DTSTART;TZID=America/Los_Angeles:20261201T103500
-DTEND;TZID=America/Los_Angeles:20261201T123500
-DTSTAMP:20261203T023344Z
-UID:dothebay-18142133@sf-cal
-SEQUENCE:1
-CATEGORIES:Film
-DESCRIPTION:The MEET THE PARENTS series gave us one of comedy's all-time g
- reat exchanges: "I've got nipples\, Greg. Can you milk me?" Now Ben Stille
- r and Robert De Niro are back\, with Skyler Gisondo (having quite a year o
- n the big screen) playing Stiller's son\, Henry\, who's ready to pop the q
- uestion to his girlfriend Olivia (Ariana Grande)\, a former FBI hostage ne
- gotiator. The lie detector is back\, Jack Byrnes is looking pretty jacked\
- , and the concept “baby birding” is introduced.\n\nFun fact: the origi
- nal MEET THE PARENTS was based on a 1992 short film produced by comedian E
- mo Phillips. Drop that knowledge to your moviegoing pal and wait for the a
- ccolades to pour in.\n\nDetails: https://dothebay.com/events/2026/12/1/foc
- ker-in-law-tickets\nSource: DoTheBay
-GEO:37.7562198;-122.419185
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/35759901/cfab956d-58b6-44e7-97b7-b27992583350.jpg
-LAST-MODIFIED:20261203T023344Z
-LOCATION:Alamo Drafthouse Cinema\, 2550 Mission St\, San Francisco\, CA\, 
- 94110
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/1/focker-in-law-tickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Hexed
 DTSTART;TZID=America/Los_Angeles:20261201T104500
 DTEND;TZID=America/Los_Angeles:20261201T124500
@@ -1171,9 +1143,9 @@ BEGIN:VEVENT
 SUMMARY:Nuisance Bear
 DTSTART;TZID=America/Los_Angeles:20261207T180000
 DTEND;TZID=America/Los_Angeles:20261207T200000
-DTSTAMP:20261109T222818Z
+DTSTAMP:20261208T184138Z
 UID:dothebay-18060838@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Film
 DESCRIPTION:“Truly groundbreaking” – Werner Herzog\n\n“A David Att
  enborough doc shot by someone on shrooms.” – i-D Magazine\n\nFor thous
@@ -1196,14 +1168,12 @@ DESCRIPTION:“Truly groundbreaking” – Werner Herzog\n\n“A David Att
  rand Jury Prize for Documentary (U.S.) – 2026 Sundance Film Festival\n\n
  Best Cinematography – 2026 Woodstock Film Festival\n\nRuntime\n\n1h 28m\
  n\nYear\n\n2026\n\nDirector\n\nGabriela Osio Vanden & Jack Weisman\n\nForm
- at\n\nDCP\n\nCountry\n\nUnited St...\n\nTickets: https://ticketing.uswest.
- veezi.com/purchase/22544?siteToken=4m48btf3yavn7xjk5yxk6nc40c\nDetails: ht
- tps://dothebay.com/events/2026/12/7/nuisance-bear-tickets\nSource: DoTheBa
- y
+ at\n\nDCP\n\nCountry\n\nUnited St...\n\nDetails: https://dothebay.com/even
+ ts/2026/12/7/nuisance-bear-tickets\nSource: DoTheBay
 GEO:37.7647103;-122.4224081
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35406240/508b88fa-8f2f-40cd-8c13-c1c34736f0a1.jpg
-LAST-MODIFIED:20261109T222818Z
+LAST-MODIFIED:20261208T184138Z
 LOCATION:Roxie Theater\, 3117 16th Street\, San Francisco\, CA\, 94103
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/7/nuisance-bear-tickets
@@ -1213,22 +1183,21 @@ SUMMARY:Standout: The Ben Kjar Story - Free Screening of Award Winning Fea
  ture Documentary
 DTSTART;TZID=America/Los_Angeles:20261207T190000
 DTEND;TZID=America/Los_Angeles:20261207T210000
-DTSTAMP:20261208T042734Z
+DTSTAMP:20261208T184138Z
 UID:dothebay-18168857@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Film
 DESCRIPTION:7 PM Screening followed by a Q&A with film director Tanner Chr
  istensen and director of Photography T.C. Christensen\, ASC.\n\nRSVP to se
  cure your ticket at\nhttps://forms.gle/6kEEQmDXxdG1aCkp8\n\nFree\nSamuel G
- oldwyn Films Presents:\n\nTickets: https://forms.gle/6kEEQmDXxdG1aCkp8\nDe
- tails: https://dothebay.com/events/2026/12/7/standout-the-ben-kjar-story-f
- ree-screening-of-award-winning-feature-documentary-tickets\nSource: DoTheB
- ay\n\nAlso listed on:\n- https://sf.funcheap.com/free-standout-documentary
- -screening-director-qa-sf/
+ oldwyn Films Presents:\n\nDetails: https://dothebay.com/events/2026/12/7/s
+ tandout-the-ben-kjar-story-free-screening-of-award-winning-feature-documen
+ tary-tickets\nSource: DoTheBay\n\nAlso listed on:\n- https://sf.funcheap.c
+ om/free-standout-documentary-screening-director-qa-sf/
 GEO:37.7856787;-122.4305775
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35879627/d306a97d-2818-463e-9641-11821df54e5a.jpg
-LAST-MODIFIED:20261208T042734Z
+LAST-MODIFIED:20261208T184138Z
 LOCATION:New People Cinema (Japantown)\, 1746 Post Street\, San Francisco\
  , CA\, 94115
 TRANSP:TRANSPARENT
@@ -3412,6 +3381,46 @@ TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/23/die-hard-tickets
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:All of a Sudden
+DTSTART;TZID=America/Los_Angeles:20261223T181500
+DTEND;TZID=America/Los_Angeles:20261223T201500
+DTSTAMP:20261208T184138Z
+UID:dothebay-18164206@sf-cal
+SEQUENCE:0
+CATEGORIES:Film
+DESCRIPTION:Co-presented by the Japan Society of Northern California\n\nJa
+ pan’s Official Selection for Best International Feature Film at the 99th
+  Academy Awards®\n\nWINNER\, BEST ACTRESS (VIRGINIE EFIRA & TAO OKAMOTO)\
+ , 2026 CANNES FILM FESTIVAL\n\nFrom Academy Award–winning director Ryûs
+ uke Hamaguchi (DRIVE MY CAR) comes a moving exploration of time\, memory\,
+  and human connection.\n\nVirginie Efira (BENEDETTA) stars as Marie-Lou\, 
+ the progressive director of a nursing home in the Parisian suburbs\, whose
+  life takes an unexpected turn when she meets Mari (Tao Okamoto)\, a Japan
+ ese playwright. As the two women reflect on the lives they’ve lived\, th
+ ey discover new ways to understand the time that remains. Attentive to the
+  tensions between idealism and pragmatism\, Hamaguchi crafts a deeply huma
+ ne film about the delicate unfolding of thought\, feeling\, and connection
+ .\n\n“GORGEOUS… the rarest type of film\, not merely good enough to re
+ mind you what cinema can be\, but great enough to remind you what life can
+  be.” — Jessica Kiang\, Variety\n\nMORE HAMAGUCHI AT NEW PEOPLE\n\nRev
+ isit Ryûsuke Hamaguchi’s acclaimed ASAKO I & II on Sunday\, November 22
+  at 3:15 PM.\n\nCatch a special sneak preview of ALL OF A SUDDEN at New Pe
+ ople on Saturday\, December 5.\n\nRuntime\n\n3h 16m\n\nYear\n\n2026\n\nDir
+ ector\n\nRyūsuke Hamaguchi\n\nFormat\n\nDCP\n\nCountry\n\nFrance\, Japan\
+ , Germany & Belgium\n\nLanguage\n\nFrench\, Japanese & English\n\nFirst Sh
+ owing\n\nDecember 18\, 2026\n\nCategories\n\nAll of a Sudden\n\n\,\n\nFeat
+ ured\n\nTickets: https://ticketing.uswest.veezi.com/purchase/22744?siteTok
+ en=4m48btf3yavn7xjk5yxk6nc40c\nDetails: https://dothebay.com/events/2026/1
+ 2/23/all-of-a-sudden-tickets\nSource: DoTheBay
+GEO:37.7647103;-122.4224081
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35856390/c241a104-886c-447d-a411-1c5a9d352c15.jpg
+LAST-MODIFIED:20261208T184138Z
+LOCATION:Roxie Theater\, 3117 16th Street\, San Francisco\, CA\, 94103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2026/12/23/all-of-a-sudden-tickets
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Rex: A Dinosaur's Story
 DTSTART;TZID=America/Los_Angeles:20261223T200000
 DTEND;TZID=America/Los_Angeles:20261223T220000
@@ -3597,6 +3606,84 @@ LOCATION:Cinema SF\, 2200 Clement Street\, San Francisco\, CA 94121 \, San
   Francisco\, CA\, 94117
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/26/doctor-zhivago-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:All of a Sudden
+DTSTART;TZID=America/Los_Angeles:20261226T153000
+DTEND;TZID=America/Los_Angeles:20261226T173000
+DTSTAMP:20261208T184138Z
+UID:dothebay-18164207@sf-cal
+SEQUENCE:0
+CATEGORIES:Film
+DESCRIPTION:Co-presented by the Japan Society of Northern California\n\nJa
+ pan’s Official Selection for Best International Feature Film at the 99th
+  Academy Awards®\n\nWINNER\, BEST ACTRESS (VIRGINIE EFIRA & TAO OKAMOTO)\
+ , 2026 CANNES FILM FESTIVAL\n\nFrom Academy Award–winning director Ryûs
+ uke Hamaguchi (DRIVE MY CAR) comes a moving exploration of time\, memory\,
+  and human connection.\n\nVirginie Efira (BENEDETTA) stars as Marie-Lou\, 
+ the progressive director of a nursing home in the Parisian suburbs\, whose
+  life takes an unexpected turn when she meets Mari (Tao Okamoto)\, a Japan
+ ese playwright. As the two women reflect on the lives they’ve lived\, th
+ ey discover new ways to understand the time that remains. Attentive to the
+  tensions between idealism and pragmatism\, Hamaguchi crafts a deeply huma
+ ne film about the delicate unfolding of thought\, feeling\, and connection
+ .\n\n“GORGEOUS… the rarest type of film\, not merely good enough to re
+ mind you what cinema can be\, but great enough to remind you what life can
+  be.” — Jessica Kiang\, Variety\n\nMORE HAMAGUCHI AT NEW PEOPLE\n\nRev
+ isit Ryûsuke Hamaguchi’s acclaimed ASAKO I & II on Sunday\, November 22
+  at 3:15 PM.\n\nCatch a special sneak preview of ALL OF A SUDDEN at New Pe
+ ople on Saturday\, December 5.\n\nRuntime\n\n3h 16m\n\nYear\n\n2026\n\nDir
+ ector\n\nRyūsuke Hamaguchi\n\nFormat\n\nDCP\n\nCountry\n\nFrance\, Japan\
+ , Germany & Belgium\n\nLanguage\n\nFrench\, Japanese & English\n\nFirst Sh
+ owing\n\nDecember 18\, 2026\n\nCategories\n\nAll of a Sudden\n\n\,\n\nFeat
+ ured\n\nTickets: https://ticketing.uswest.veezi.com/purchase/22743?siteTok
+ en=4m48btf3yavn7xjk5yxk6nc40c\nDetails: https://dothebay.com/events/2026/1
+ 2/26/all-of-a-sudden-tickets\nSource: DoTheBay
+GEO:37.7647103;-122.4224081
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35856394/5c6b7e67-d135-4dd4-8eee-f3b9a1444354.jpg
+LAST-MODIFIED:20261208T184138Z
+LOCATION:Roxie Theater\, 3117 16th Street\, San Francisco\, CA\, 94103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2026/12/26/all-of-a-sudden-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:La Gradiva
+DTSTART;TZID=America/Los_Angeles:20261226T192000
+DTEND;TZID=America/Los_Angeles:20261226T212000
+DTSTAMP:20261208T184138Z
+UID:dothebay-18164210@sf-cal
+SEQUENCE:0
+CATEGORIES:Film
+DESCRIPTION:In the shadow of Vesuvius\, a group of French teenagers on a c
+ lass trip to Naples grapple with the anxiety and exhilaration of their upc
+ oming high school graduation amid the ancient ruins of Pompeii. Toni (Cola
+ s Quignard)\, adrift and impulsive\; his best friend\, James (Mitia Capell
+ ier-Audat)\, popular\, alluring\, and self-possessed\; and Suzanne (Suzann
+ e Gerin)\, an aspiring artist who feels rejected by her peers\, contemplat
+ e faded frescoes and debate their generation’s aspirations and shortcomi
+ ngs. While their exhausted but motivated teacher Mme. Mercier (Antonia Bur
+ esi) attempts to direct their attention to their breathtaking surroundings
+ \, the students’ passions and insecurities lead them toward an irreversi
+ ble fracture.\n\nWinner of the Cannes Critics’ Week Grand Prize\, Marine
+  Atlan’s revelatory debut feature imbues the coming-of-age story with a 
+ sense of mythic grandeur in this work of classical beauty and overwhelming
+  emotion. Working as her own co-cinematographer\, Atlan captures the dizzy
+ ing contradictions of youth with an almost documentary-like precision.\n\n
+ “Seismically sensitive and deeply moving.” —Variety\n\nMore showtime
+ s coming soon!\n\nRuntime\n\n2h 25m\n\nYear\n\n2026\n\nDirector\n\nMarine 
+ Atlan\n\nFormat\n\nDCP\n\nCountry\n\nFrance\, Italy\n\nLanguage\n\nFrench 
+ and Italian w/ English subtitles\n\nFirst Showing\n\nDecember 25\, 2026\n\
+ nCategories\n\nFeatured\n\nTickets: https://ticketing.uswest.veezi.com/pur
+ chase/22742?siteToken=4m48btf3yavn7xjk5yxk6nc40c\nDetails: https://dotheba
+ y.com/events/2026/12/26/la-gradiva-tickets\nSource: DoTheBay
+GEO:37.7647103;-122.4224081
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35856410/d87b5777-75ce-421a-b6a5-75f5be617ca0.jpg
+LAST-MODIFIED:20261208T184138Z
+LOCATION:Roxie Theater\, 3117 16th Street\, San Francisco\, CA\, 94103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2026/12/26/la-gradiva-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Thing
@@ -4428,6 +4515,42 @@ LOCATION:The Castro\, 429 Castro St\, San Francisco\, CA\, 94114
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/17/george-michael-the-faith-tour-ti
  ckets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Green Knight
+DTSTART;TZID=America/Los_Angeles:20270124T190000
+DTEND;TZID=America/Los_Angeles:20270124T210000
+DTSTAMP:20261208T184138Z
+UID:dothebay-18165111@sf-cal
+SEQUENCE:0
+CATEGORIES:Film
+DESCRIPTION:Take a Magical Mystery Tour in writer/director David Lowery’
+ s meditative masterpiece. Anchored by Dev Patel’s spectacular performanc
+ e as Gawain\, THE GREEN KNIGHT is an atmospheric trek through Arthurian En
+ gland to settle his debt with the phantasmagorical Green Knight.\n\nIt's a
+ s true an adaptation of an epic\, 700+ year-old poem as it gets. Like the 
+ folklorists of a millennia ago\, Lowery uses his skills as a storyteller t
+ o capture the elemental truth of the classic legend. By interweaving addit
+ ional pieces of Gawain lore and creating thoughtful narrative expansions\,
+  Lowery has crafted an accessible\, deeply relatable\, and often all-too-r
+ elevant story of a naive young man in a crumbling\, once-great kingdom who
+  finds himself in far over his head...and honor-bound to lose it.\n\nFeatu
+ ring lushly realized production design dampened with the rot of decay and 
+ doom through the lens of cinematographer Andrew Droz Palermo\, and set to 
+ a haunting score for the ages by Daniel Hart\, it’s Lowery’s finest wo
+ rk. It’s also a landmark work of pure cinema – recalling Tarkovsky and
+  Malick mixed with BRAM STOKER’S DRACULA and Ron Howard’s WILLOW.\n\nT
+ ickets: https://drafthouse.com/sf/show/a24-x-alamo-cinema-club-mandatory-b
+ undle-the-green-knight?cinemaId=0802&sessionId=25164\nDetails: https://dot
+ hebay.com/events/2027/1/24/the-green-knight-tickets\nSource: DoTheBay
+GEO:37.7562198;-122.419185
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35860353/9d2a4281-894c-4eba-948a-b9423f0246dd.jpg
+LAST-MODIFIED:20261208T184138Z
+LOCATION:Alamo Drafthouse Cinema\, 2550 Mission St\, San Francisco\, CA\, 
+ 94110
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/24/the-green-knight-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Cameron Winter at Carnegie Hall
