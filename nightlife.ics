@@ -40,60 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Programa de gestión de contingencias en español
-DTSTART;TZID=America/Los_Angeles:20261130T093000
-DTEND;TZID=America/Los_Angeles:20261130T113000
-DTSTAMP:20261202T025538Z
-UID:dothebay-17739819@sf-cal
-SEQUENCE:1
-CATEGORIES:LGBTQ
-DESCRIPTION:¿Le interesa cambiar\, reducir\, reevaluar o dejar de consumi
- r estimulantes como la metanfetamina o la cocaína?\n\nOfrecemos un progra
- ma de gestión de contingencias en español en nuestra agencia asociada\, 
- el Proyecto Gubbio.\n\nEste programa es un programa de refuerzo positivo d
- e 12 semanas/24 sesiones con servicios médicos\, asesoramiento individual
- \, gestión de casos y grupo de apoyo\, y todos los servicios se brindan e
- n español.\n\nPara obtener más información o unirse al grupo\, comuníq
- uese con Maricruz al 415-632-9722 o envíe un correo electrónico a mmoren
- o@sfaf.org.\n\n___________\n\nContingency management program in Spanish\n\
- nInterested in changing\, reducing\, re-evaluating\, or stopping your use 
- of stimulants such as meth or cocaine?\n\nWe offer a contingency managemen
- t program in Spanish at our partner agency\, the Gubbio Project.\n\nThis p
- rogram is a positive reinforcement 12 week/24-session program with medical
-  services\, individual counseling\, case management\, and support group wi
- th all services provided in Spanish.\n\nFor more information or to join th
- e group\, please contact Maricruz at 415-632-9722 or mmoreno@sfaf.org.\n\n
- Details: https://dothebay.com/events/2026/11/30/programa-de-gestion-de-con
- tingencias-en-espanol-tickets\nSource: DoTheBay
-LAST-MODIFIED:20261202T025538Z
-LOCATION:San Francisco AIDS Foundation\, San Francisco\, CA\, 94102
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/11/30/programa-de-gestion-de-continge
- ncias-en-espanol-tickets
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Gettin Knit
-DTSTART;TZID=America/Los_Angeles:20261130T170000
-DTEND;TZID=America/Los_Angeles:20261130T190000
-DTSTAMP:20261202T025538Z
-UID:dothebay-18065151@sf-cal
-SEQUENCE:1
-CATEGORIES:DJ/Parties
-DESCRIPTION:Get together on Monday nights with some very talented and crea
- tive knitters. If you can knit (or crochet hooker) or if you want to learn
-  come on by and enjoy the company of like minded folk.\n\n5p - whenever.\n
- \nDJ Bartender\n\nDetails: https://dothebay.com/events/2026/11/30/gettin-k
- nit-tickets\nSource: DoTheBay
-GEO:37.77216749999999;-122.4108778
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/35445939/01f2b936-2ea0-4779-b35e-7c9a221ba8dd.jpg
-LAST-MODIFIED:20261202T025538Z
-LOCATION:The Lone Star Saloon\, 1354 Harrison St\, San Francisco\, CA\, 94
- 103
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/11/30/gettin-knit-tickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Monday Bachata Class for All Levels + Salsa Party
 DTSTART;TZID=America/Los_Angeles:20261130T183000
 DTEND;TZID=America/Los_Angeles:20261130T233000
@@ -2250,6 +2196,29 @@ TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/12/club-gossip-tickets
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:EMO Night
+DTSTART;TZID=America/Los_Angeles:20261212T210000
+DTEND;TZID=America/Los_Angeles:20261212T230000
+DTSTAMP:20261208T042734Z
+UID:dothebay-18160035@sf-cal
+SEQUENCE:0
+CATEGORIES:DJ/Parties
+DESCRIPTION:Grab your darkest guyliner and blackest clothes and get down h
+ ere for Full Frontal EMO or don't come ....... whatever. Fall in love and 
+ have your own Chemical Romance\n\nDJ Wanda Doff (or is it Wanda Round?)\n\
+ nStart at 9pm ..... come through\, say hi\n\nTickets: https://www.lonestar
+ sf.com/new-events-1/2026/12/12/emo-night\nDetails: https://dothebay.com/ev
+ ents/2026/12/12/emo-night-tickets\nSource: DoTheBay
+GEO:37.77216749999999;-122.4108778
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35839457/6e66c9be-0374-4e66-b1a9-affc14098cf2.png
+LAST-MODIFIED:20261208T042734Z
+LOCATION:The Lone Star Saloon\, 1354 Harrison St\, San Francisco\, CA\, 94
+ 103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2026/12/12/emo-night-tickets
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Salsa Night with Live Band: Josh Jones Salsa Big Band - Saturday\,
   December 12\, 2026
 DTSTART;TZID=America/Los_Angeles:20261212T213000
@@ -3172,6 +3141,28 @@ LAST-MODIFIED:20261020T194441Z
 LOCATION:Cat Club\, 1190 Folsom Street\, San Francisco\, CA\, 94103
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/19/new-wave-city-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Room Party
+DTSTART;TZID=America/Los_Angeles:20261219T210000
+DTEND;TZID=America/Los_Angeles:20261219T230000
+DTSTAMP:20261208T042734Z
+UID:dothebay-18160034@sf-cal
+SEQUENCE:0
+CATEGORIES:DJ/Parties
+DESCRIPTION:"Welcome to Room party\, where furry meets puppy. Great music\
+ , great people. Fur suits\, pup hoods\, and gear of all kind encouraged."\
+ n\nTickets: https://www.lonestarsf.com/new-events-1/2026/12/19/room-party\
+ nDetails: https://dothebay.com/events/2026/12/19/room-party-tickets\nSourc
+ e: DoTheBay
+GEO:37.77216749999999;-122.4108778
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35876189/c265cbb3-2d80-4039-a0d6-615232a54bbc.jpg
+LAST-MODIFIED:20261208T042734Z
+LOCATION:The Lone Star Saloon\, 1354 Harrison St\, San Francisco\, CA\, 94
+ 103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2026/12/19/room-party-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Salsa Night with Live Band: Edgardo & Candela - Saturday\, Decembe

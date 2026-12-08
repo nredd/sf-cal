@@ -40,27 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Club Kid
-DTSTART;TZID=America/Los_Angeles:20261130T190000
-DTEND;TZID=America/Los_Angeles:20261130T210000
-DTSTAMP:20261202T025538Z
-UID:dothebay-18071060@sf-cal
-SEQUENCE:1
-CATEGORIES:Theatre & Performing Arts
-DESCRIPTION:A hard-partying New York City club promoter sees his whirlwind
-  lifestyle upended by the arrival of the 10-year-old son he never knew he 
- had.\n\nThis film can be used with loyalty cards or our 2026 annual Cinema
- SFBay passes\n\nDetails: https://dothebay.com/events/2026/11/30/club-kid-t
- ickets\nSource: DoTheBay
-GEO:37.7760419;-122.498063
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/35458175/3f445d46-8198-487e-a2f1-527bcc67d5df.jpg
-LAST-MODIFIED:20261202T025538Z
-LOCATION:Balboa Theater\, 3630 Balboa St\, San Francisco\, CA\, 94121
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/11/30/club-kid-tickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:LIVES BEYOND MOTION by Keith Glassman
 DTSTART;TZID=America/Los_Angeles:20261201T180000
 DTEND;TZID=America/Los_Angeles:20261201T200000
@@ -4072,6 +4051,36 @@ TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/20/go-tickets
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:The Muppet Christmas Carol
+DTSTART;TZID=America/Los_Angeles:20261221T171500
+DTEND;TZID=America/Los_Angeles:20261221T191500
+DTSTAMP:20261208T042734Z
+UID:dothebay-18164470@sf-cal
+SEQUENCE:0
+CATEGORIES:Theatre & Performing Arts
+DESCRIPTION:The Muppets perform the classic Dickens holiday tale\, with Ke
+ rmit the Frog playing Bob Cratchit\, the put-upon clerk of stingy Ebenezer
+  Scrooge (Michael Caine). Other Muppets -- Miss Piggy\, Gonzo\, Fozzie Bea
+ r and Sam the Eagle -- weave in and out of the story\, while Scrooge recei
+ ves visits from spirits of three Christmases -- past\, present and future.
+  They show him the error of his self-serving ways\, but the miserable old 
+ man seems to be past any hope of redemption and happiness.\n\nFor our Annu
+ al Pass Members and Loyalty Card Holders:\n\nTickets for this film can be 
+ acquired in-person at the Box Office with loyalty cards or our Annual Cine
+ ma SF Bay passes on the day of the show while supplies last.\n\nTickets: h
+ ttps://ticketing.uswest.veezi.com/purchase/20511?siteToken=d2atbcege5knqsa
+ vntt91g1250\nDetails: https://dothebay.com/events/2026/12/21/the-muppet-ch
+ ristmas-carol-tickets-x67wevo\nSource: DoTheBay
+GEO:37.782364;-122.482951
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35857583/d64e9ce4-bebe-4ffc-90d4-03969257137d.png
+LAST-MODIFIED:20261208T042734Z
+LOCATION:4 Star Theater\, 2200 Clement St\, San Francisco\, CA\, 94121
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2026/12/21/the-muppet-christmas-carol-tick
+ ets-x67wevo
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Eyes Wide Shut
 DTSTART;TZID=America/Los_Angeles:20261221T190000
 DTEND;TZID=America/Los_Angeles:20261221T210000
@@ -4128,6 +4137,35 @@ LAST-MODIFIED:20261202T025538Z
 LOCATION:Balboa Theater\, 3630 Balboa St\, San Francisco\, CA\, 94121
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/21/krampus-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Little Women
+DTSTART;TZID=America/Los_Angeles:20261221T193000
+DTEND;TZID=America/Los_Angeles:20261221T213000
+DTSTAMP:20261208T042734Z
+UID:dothebay-18164469@sf-cal
+SEQUENCE:0
+CATEGORIES:Theatre & Performing Arts
+DESCRIPTION:In this 1994 adaptation of Louisa May Alcott's classic\, the M
+ arch sisters confront growing pains\, financial shortages\, family tragedi
+ es and romantic rivalries in mid-19th-century Massachusetts. Jo (Winona Ry
+ der) struggles for independence and sometimes clashes with her beloved mot
+ her and her sisters Meg\, Amy and Beth. She also contends with their crank
+ y Aunt March\, their impulsive neighbor Laurie (Christian Bale) and kindly
+  linguistics professor Friedrich Bhaer (Gabriel Byrne).\n\nFor our Annual 
+ Pass Members and Loyalty Card Holders:\n\nTickets for this film can be acq
+ uired in-person at the Box Office with loyalty cards or our Annual Cinema 
+ SF Bay passes on the day of the show while supplies last.\n\nTickets: http
+ s://ticketing.uswest.veezi.com/purchase/20554?siteToken=d2atbcege5knqsavnt
+ t91g1250\nDetails: https://dothebay.com/events/2026/12/21/little-women-tic
+ kets\nSource: DoTheBay
+GEO:37.782364;-122.482951
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35857574/8a58ac47-ed4b-4dfe-9beb-a23d733f07a5.png
+LAST-MODIFIED:20261208T042734Z
+LOCATION:4 Star Theater\, 2200 Clement St\, San Francisco\, CA\, 94121
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2026/12/21/little-women-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Night Before

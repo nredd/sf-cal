@@ -40,26 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Steve Hofstetter
-DTSTART;TZID=America/Los_Angeles:20261130T193000
-DTEND;TZID=America/Los_Angeles:20261130T213000
-DTSTAMP:20261202T025538Z
-UID:dothebay-16887778@sf-cal
-SEQUENCE:2
-CATEGORIES:Comedy
-DESCRIPTION:Steve Hofstetter\nMonday\, November 30 | Cobb's Comedy Club\n\
- n18+\n\nDetails: https://dothebay.com/events/2026/11/30/steve-hofstetter-t
- ickets\nSource: DoTheBay
-GEO:37.802989;-122.4143902
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/29880762/106ebb87-9e87-4427-8be0-48fe952e142c.png
-LAST-MODIFIED:20261202T025538Z
-LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
- 3
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/11/30/steve-hofstetter-tickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Mirthquake: Monday Live Comedy in the Richmond w/ $5 Drinks
 DTSTART;TZID=America/Los_Angeles:20261130T200000
 DTEND;TZID=America/Los_Angeles:20261130T230000
@@ -1878,22 +1858,25 @@ URL:https://sf.funcheap.com/shame-cave-comedy-show-a-shameful-yet-shameles
  s-night-sf-100/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Maz Jobrani
+SUMMARY:Mike E. Winfield
 DTSTART;TZID=America/Los_Angeles:20261211T190000
 DTEND;TZID=America/Los_Angeles:20261211T210000
-DTSTAMP:20261203T023344Z
+DTSTAMP:20261208T042734Z
 UID:dothebay-17672094@sf-cal
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:Comedy
 DESCRIPTION:Maz Jobrani\nFriday\, December 11 | ​Cobb's Comedy Club\n\n1
  8+\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?SharedId
- =DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fmaz-jobrani-san-francisco-
- california-12-11-2026%2Fevent%2F1C0064FC0DC64513\nDetails: https://dotheba
- y.com/events/2026/12/11/maz-jobrani-tickets\nSource: DoTheBay
+ =DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fmike-e-winfield-san-franci
+ sco-california-12-12-2026%2Fevent%2F1C00658206DDA5D1%3FpreferredOfferProvi
+ der%3DLN%26_gl%3D1%2Aw1g00g%2A_ga%2AMTU2NTY1MjEwNC4xNzk1NjI3OTI4%2A_ga_C1T
+ 806G4DF%2AczE3OTY2NTMxODMkbzMkZzEkdDE3OTY2NTM0MDgkajU5JGwwJGgw\nDetails: h
+ ttps://dothebay.com/events/2026/12/11/maz-jobrani-tickets\nSource: DoTheBa
+ y
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/33617376/74f30a0d-7262-4a24-b533-3d977acff98a.png
-LAST-MODIFIED:20261203T023344Z
+ et/33617376/4b6c8685-2764-4323-babe-f034ea401db0.jpg
+LAST-MODIFIED:20261208T042734Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -2121,22 +2104,25 @@ TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/the-stoner-comedy-jam-friday-nights-sf-194/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Maz Jobrani
-DTSTART;TZID=America/Los_Angeles:20261211T211500
-DTEND;TZID=America/Los_Angeles:20261211T231500
-DTSTAMP:20261203T023344Z
+SUMMARY:Dark and Darker
+DTSTART;TZID=America/Los_Angeles:20261211T213000
+DTEND;TZID=America/Los_Angeles:20261211T233000
+DTSTAMP:20261208T042734Z
 UID:dothebay-17672095@sf-cal
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:Comedy
 DESCRIPTION:Maz Jobrani\nFriday\, December 11 | ​Cobb's Comedy Club\n\n1
  8+\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?SharedId
- =DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fmaz-jobrani-san-francisco-
- california-12-11-2026%2Fevent%2F1C0064FC0DCB451B\nDetails: https://dotheba
- y.com/events/2026/12/11/maz-jobrani-tickets-lwer63k\nSource: DoTheBay
+ =DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fdark-and-darker-san-franci
+ sco-california-12-11-2026%2Fevent%2F1C00658210F9C7A2%3FpreferredOfferProvi
+ der%3DLN%26_gl%3D1%2An9nal8%2A_ga%2AMTU2NTY1MjEwNC4xNzk1NjI3OTI4%2A_ga_C1T
+ 806G4DF%2AczE3OTY2NTMxODMkbzMkZzAkdDE3OTY2NTMxODMkajYwJGwwJGgw\nDetails: h
+ ttps://dothebay.com/events/2026/12/11/maz-jobrani-tickets-lwer63k\nSource:
+  DoTheBay
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/33617381/a70b4f13-3102-4c7b-969f-561e3d5ccf32.png
-LAST-MODIFIED:20261203T023344Z
+ et/33617381/04c66b1a-5b84-4a15-8f02-445c8ff1854d.jpg
+LAST-MODIFIED:20261208T042734Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -2165,22 +2151,25 @@ TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/11/dana-gould-tickets
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Maz Jobrani
+SUMMARY:Mike E. Winfield
 DTSTART;TZID=America/Los_Angeles:20261212T190000
 DTEND;TZID=America/Los_Angeles:20261212T210000
-DTSTAMP:20261014T214646Z
+DTSTAMP:20261208T042734Z
 UID:dothebay-17672096@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy
 DESCRIPTION:Maz Jobrani\nSaturday\, December 12 | ​Cobb's Comedy Club\n\
  n18+\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?Shared
- Id=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fmaz-jobrani-san-francisc
- o-california-12-12-2026%2Fevent%2F1C0064FC0DD14523\nDetails: https://dothe
- bay.com/events/2026/12/12/maz-jobrani-tickets\nSource: DoTheBay
+ Id=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fmike-e-winfield-san-fran
+ cisco-california-12-12-2026%2Fevent%2F1C00658206DDA5D1%3FpreferredOfferPro
+ vider%3DLN%26_gl%3D1%2Aw1g00g%2A_ga%2AMTU2NTY1MjEwNC4xNzk1NjI3OTI4%2A_ga_C
+ 1T806G4DF%2AczE3OTY2NTMxODMkbzMkZzEkdDE3OTY2NTM0MDgkajU5JGwwJGgw\nDetails:
+  https://dothebay.com/events/2026/12/12/maz-jobrani-tickets\nSource: DoThe
+ Bay
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/33617389/94ed109e-ea0b-48ee-910d-981970c885f8.png
-LAST-MODIFIED:20261014T214646Z
+ et/33617389/69d58c8c-9111-40d8-8577-7c6f9a364cdd.jpg
+LAST-MODIFIED:20261208T042734Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -2334,22 +2323,25 @@ URL:https://sf.funcheap.com/free-tix-hellasecret-desi-comedy-night-live-in
  -sf-7p-9p-97/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Maz Jobrani
+SUMMARY:Mike E. Winfield
 DTSTART;TZID=America/Los_Angeles:20261212T211500
 DTEND;TZID=America/Los_Angeles:20261212T231500
-DTSTAMP:20261014T214646Z
+DTSTAMP:20261208T042734Z
 UID:dothebay-17672097@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy
 DESCRIPTION:Maz Jobrani\nSaturday\, December 12 | ​Cobb's Comedy Club\n\
  n18+\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?Shared
- Id=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fmaz-jobrani-san-francisc
- o-california-12-12-2026%2Fevent%2F1C0064FC0DD74534\nDetails: https://dothe
- bay.com/events/2026/12/12/maz-jobrani-tickets-kezdnql\nSource: DoTheBay
+ Id=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fmike-e-winfield-san-fran
+ cisco-california-12-12-2026%2Fevent%2F1C00658206DDA5D1%3FpreferredOfferPro
+ vider%3DLN%26_gl%3D1%2Aw1g00g%2A_ga%2AMTU2NTY1MjEwNC4xNzk1NjI3OTI4%2A_ga_C
+ 1T806G4DF%2AczE3OTY2NTMxODMkbzMkZzEkdDE3OTY2NTM0MDgkajU5JGwwJGgw\nDetails:
+  https://dothebay.com/events/2026/12/12/maz-jobrani-tickets-kezdnql\nSourc
+ e: DoTheBay
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/33617393/0f6d18d8-ea9f-464c-9922-f2486410c492.png
-LAST-MODIFIED:20261014T214646Z
+ et/33617393/7b1da3a6-b9dc-48ac-9399-478ab033a20f.jpg
+LAST-MODIFIED:20261208T042734Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -2458,23 +2450,25 @@ URL:https://www.dnalounge.com/calendar/2026/12-13a.html?utm_source=caldisc
  overy&utm_medium=ics&utm_campaign=san-francisco-ca
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Maz Jobrani
+SUMMARY:Cobb's Comedy Allstars
 DTSTART;TZID=America/Los_Angeles:20261213T190000
 DTEND;TZID=America/Los_Angeles:20261213T210000
-DTSTAMP:20261014T214646Z
+DTSTAMP:20261208T042734Z
 UID:dothebay-17672098@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy
 DESCRIPTION:Maz Jobrani\nSunday\, December 13 | ​Cobb's Comedy Club\n\n1
- 6+ With Parental Supervision\n\nTickets: https://ticketmaster.evyy.net/c/2
- 53185/264167/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2F
- maz-jobrani-16-with-parental-supervision-san-francisco-california-12-13-20
- 26%2Fevent%2F1C0064FC0DDC4548\nDetails: https://dothebay.com/events/2026/1
- 2/13/maz-jobrani-16-with-parental-supervision-tickets\nSource: DoTheBay
+ 8+\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?SharedId
+ =DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fcobbs-comedy-allstars-san-
+ francisco-california-12-13-2026%2Fevent%2F1C00658210FEC7B2%3FpreferredOffe
+ rProvider%3DLN%26_gl%3D1%2Anpdw3c%2A_ga%2AMTU2NTY1MjEwNC4xNzk1NjI3OTI4%2A_
+ ga_C1T806G4DF%2AczE3OTY2NTMxODMkbzMkZzAkdDE3OTY2NTMxODUkajU4JGwwJGgw\nDeta
+ ils: https://dothebay.com/events/2026/12/13/maz-jobrani-16-with-parental-s
+ upervision-tickets\nSource: DoTheBay
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/33617402/78232ec6-d93d-43d5-8a49-c5c7d2d7d434.png
-LAST-MODIFIED:20261014T214646Z
+ et/33617402/077a74c2-607e-4920-840d-10d17cfbba54.jpg
+LAST-MODIFIED:20261208T042734Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -2828,6 +2822,28 @@ LAST-MODIFIED:20261128T234411Z
 LOCATION:Adobe Books on 24th\, 3130 24th St.\, San Francisco\, CA\, 94110
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/18/book-shop-comedy-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Festivus for the Rest of Us: A Holiday Stand-Up Comedy Showcase
+DTSTART;TZID=America/Los_Angeles:20261218T190000
+DTEND;TZID=America/Los_Angeles:20261218T210000
+DTSTAMP:20261208T042734Z
+UID:dothebay-18168949@sf-cal
+SEQUENCE:0
+CATEGORIES:Comedy
+DESCRIPTION:$25\, Includes normally members-only Weekend After-Party acces
+ s!\nAmsterdam Cafe Presents\nListed time is doors\n\nTickets: https://bit.
+ ly/amsterdamcafe-holiday-showcase\nDetails: https://dothebay.com/events/20
+ 26/12/18/festivus-for-the-rest-of-us-a-holiday-stand-up-comedy-showcase-ti
+ ckets\nSource: DoTheBay
+GEO:37.7857645;-122.4187328
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35880185/8444f1b5-0c71-4529-86d0-9464ffcb06ba.jpg
+LAST-MODIFIED:20261208T042734Z
+LOCATION:Amsterdam Cafe\, 937 Geary St\, San Francisco\, CA\, 94109
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2026/12/18/festivus-for-the-rest-of-us-a-h
+ oliday-stand-up-comedy-showcase-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SF’s HellaSecret “Crazy Funny Asians” Friday Night Comedy Sh
@@ -6662,6 +6678,33 @@ URL:https://dothebay.com/events/2027/1/16/personal-appearances-podcast-wit
  h-todd-barry-tickets
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Desi Comedy Fest | Campbell | Sat\, Jan 16\, 2027 | 7pm
+DTSTART;TZID=America/Los_Angeles:20270116T190000
+DTEND;TZID=America/Los_Angeles:20270116T220000
+DTSTAMP:20261208T042734Z
+UID:caldiscovery-comedy-5d5367cab9624031@sf-cal
+SEQUENCE:0
+CATEGORIES:comedy
+DESCRIPTION:Desi Comedy Fest\, America's Biggest South Asian Comedy Festiv
+ al\, returns to the South Bay to kick off its 2027 nationwide tour!\n\nFes
+ tival founders and comedians Abhay Nadkarni and Samson Koletkar are back i
+ n the South Bay with a hilarious lineup of talented comedians\, delivering
+  fresh perspectives\, cultural humor\, and nonstop laughs!\n\nOur mission 
+ is to showcase the funniest South Asian comedians from around the world\, 
+ creating a one-of-a-kind live comedy experience for the South Asian diaspo
+ ra and comedy lovers of all backgrounds.\n\nAll performances are in Englis
+ h.\n\nhttps://go.airhorn.events/r/ed9g2w\nhttps://www.indybay.org/newsitem
+ s/2026/12/03/18890724.php\n\nPublished by Indybay\nContains information fr
+ om CalDiscovery (caldiscovery.com)\, ODbL 1.0\n\nDetails: https://www.indy
+ bay.org/newsitems/2026/12/03/18890724.php?utm_source=caldiscovery&utm_medi
+ um=ics&utm_campaign=san-francisco-ca\nSource: CalDiscovery
+LAST-MODIFIED:20261208T042734Z
+LOCATION:Starbright Theater 1770 W Campbell Ave\, Campbell CA
+TRANSP:TRANSPARENT
+URL:https://www.indybay.org/newsitems/2026/12/03/18890724.php?utm_source=c
+ aldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Tim Dillon
 DTSTART;TZID=America/Los_Angeles:20270116T190000
 DTEND;TZID=America/Los_Angeles:20270116T210000
@@ -6848,6 +6891,33 @@ URL:https://sf.funcheap.com/puff-puff-laugh-sfs-cannabis-lounge-comedy-sho
  w-moe-greens-144/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Desi Comedy Fest | Campbell | Sat\, Jan 16\, 2027 | 9pm
+DTSTART;TZID=America/Los_Angeles:20270116T210000
+DTEND;TZID=America/Los_Angeles:20270117T000000
+DTSTAMP:20261208T042734Z
+UID:caldiscovery-comedy-138c73723d0f94db@sf-cal
+SEQUENCE:0
+CATEGORIES:comedy
+DESCRIPTION:Desi Comedy Fest\, America's Biggest South Asian Comedy Festiv
+ al\, returns to the South Bay to kick off its 2027 nationwide tour!\n\nFes
+ tival founders and comedians Abhay Nadkarni and Samson Koletkar are back i
+ n the South Bay with a hilarious lineup of talented comedians\, delivering
+  fresh perspectives\, cultural humor\, and nonstop laughs!\n\nOur mission 
+ is to showcase the funniest South Asian comedians from around the world\, 
+ creating a one-of-a-kind live comedy experience for the South Asian diaspo
+ ra and comedy lovers of all backgrounds.\n\nAll performances are in Englis
+ h.\n\nhttps://go.airhorn.events/r/DxA8Ve\nhttps://www.indybay.org/newsitem
+ s/2026/12/03/18890723.php\n\nPublished by Indybay\nContains information fr
+ om CalDiscovery (caldiscovery.com)\, ODbL 1.0\n\nDetails: https://www.indy
+ bay.org/newsitems/2026/12/03/18890723.php?utm_source=caldiscovery&utm_medi
+ um=ics&utm_campaign=san-francisco-ca\nSource: CalDiscovery
+LAST-MODIFIED:20261208T042734Z
+LOCATION:Starbright Theater
+TRANSP:TRANSPARENT
+URL:https://www.indybay.org/newsitems/2026/12/03/18890723.php?utm_source=c
+ aldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Free Tix: HellaSecret “Desi Comedy Night” Live in SF (7p + 9p)
 DTSTART;TZID=America/Los_Angeles:20270116T210000
 DTEND;TZID=America/Los_Angeles:20270116T223000
@@ -7014,6 +7084,34 @@ URL:https://dothebay.com/events/2027/1/17/your-next-comic-a-new-faces-show
  case-tickets
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Desi Comedy Fest | Walnut Creek | Sun\, Jan 17\, 2027 | 7pm
+DTSTART;TZID=America/Los_Angeles:20270117T190000
+DTEND;TZID=America/Los_Angeles:20270117T220000
+DTSTAMP:20261208T042734Z
+UID:caldiscovery-comedy-083f38005dde8274@sf-cal
+SEQUENCE:0
+CATEGORIES:comedy
+DESCRIPTION:Desi Comedy Fest\, America's Biggest South Asian Comedy Festiv
+ al\, debuts in Walnut Creek to kick off its 2027 nationwide tour!\n\nFesti
+ val founders and comedians Abhay Nadkarni and Samson Koletkar are coming t
+ o the Lesher Center for the Arts with a hilarious lineup of talented comed
+ ians\, delivering fresh perspectives\, cultural humor\, and nonstop laughs
+ !\n\nOur mission is to showcase the funniest South Asian comedians from ar
+ ound the world\, creating a one-of-a-kind live comedy experience for the S
+ outh Asian diaspora and comedy lovers of all backgrounds.\n\nAll performan
+ ces are in English.\n\nhttps://go.airhorn.events/r/OZynXw\nhttps://www.ind
+ ybay.org/newsitems/2026/12/03/18890722.php\n\nPublished by Indybay\nContai
+ ns information from CalDiscovery (caldiscovery.com)\, ODbL 1.0\n\nDetails:
+  https://www.indybay.org/newsitems/2026/12/03/18890722.php?utm_source=cald
+ iscovery&utm_medium=ics&utm_campaign=san-francisco-ca\nSource: CalDiscover
+ y
+LAST-MODIFIED:20261208T042734Z
+LOCATION:Lesher Center for the Arts
+TRANSP:TRANSPARENT
+URL:https://www.indybay.org/newsitems/2026/12/03/18890722.php?utm_source=c
+ aldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:SF Sketchfest: Drunk Shrek
 DTSTART;TZID=America/Los_Angeles:20270117T190000
 DTEND;TZID=America/Los_Angeles:20270117T210000
@@ -7126,16 +7224,18 @@ BEGIN:VEVENT
 SUMMARY:Desi Comedy Fest | San Francisco | Tue\, Jan 19\, 2027 | 7:30pm
 DTSTART;TZID=America/Los_Angeles:20270119T190000
 DTEND;TZID=America/Los_Angeles:20270119T210000
-DTSTAMP:20261205T075841Z
+DTSTAMP:20261208T042734Z
 UID:dothebay-18156314@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy
 DESCRIPTION:$40\nSamson Koletkar\n\nTickets: https://go.airhorn.events/r/w
  9zW3O\nDetails: https://dothebay.com/events/2027/1/19/desi-comedy-fest-san
- -francisco-tue-jan-19-2027-7-30pm-tickets\nSource: DoTheBay
+ -francisco-tue-jan-19-2027-7-30pm-tickets\nSource: DoTheBay\n\nAlso listed
+  on:\n- https://www.indybay.org/newsitems/2026/12/03/18890721.php?utm_sour
+ ce=caldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35820657/e912d7e7-53e3-40c3-a4e0-ba0283714db5.jpg
-LAST-MODIFIED:20261205T075841Z
+LAST-MODIFIED:20261208T042734Z
 LOCATION:Punchline Comedy Club\, 444 Battery Street\, San Francisco\, CA\,
   94111
 TRANSP:TRANSPARENT
@@ -7146,9 +7246,9 @@ BEGIN:VEVENT
 SUMMARY:Battle of the Magicians
 DTSTART;TZID=America/Los_Angeles:20270119T193000
 DTEND;TZID=America/Los_Angeles:20270119T213000
-DTSTAMP:20261203T023344Z
+DTSTAMP:20261208T042734Z
 UID:dothebay-18078848@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Comedy
 DESCRIPTION:Doors open one hour before show time. This show is 18 & over w
  ith valid\, government-issued photo ID. There is a two beverage minimum pe
@@ -7159,11 +7259,13 @@ DESCRIPTION:Doors open one hour before show time. This show is 18 & over w
  ttps%3A%2F%2Fwww.ticketmaster.com%2Fsf-sketchfest-presents-battle-of-the-s
  an-francisco-california-01-19-2027%2Fevent%2F1C00656D4314191D\nDetails: ht
  tps://dothebay.com/events/2027/1/19/battle-of-the-magicians-tickets\nSourc
- e: DoTheBay
+ e: DoTheBay\n\nAlso listed on:\n- https://www.indybay.org/newsitems/2026/1
+ 2/03/18890721.php?utm_source=caldiscovery&utm_medium=ics&utm_campaign=san-
+ francisco-ca
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35484428/ccd587b7-1e0e-427f-86f4-436c6c071d46.png
-LAST-MODIFIED:20261203T023344Z
+LAST-MODIFIED:20261208T042734Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -7173,9 +7275,9 @@ BEGIN:VEVENT
 SUMMARY:Desi Comedy Fest
 DTSTART;TZID=America/Los_Angeles:20270119T193000
 DTEND;TZID=America/Los_Angeles:20270119T213000
-DTSTAMP:20261203T023344Z
+DTSTAMP:20261208T042734Z
 UID:dothebay-18079014@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Comedy
 DESCRIPTION:Doors open one hour before the show. This show is 18 & over wi
  th valid\, government-issued photo ID. There is a two beverage minimum per
@@ -7188,11 +7290,13 @@ DESCRIPTION:Doors open one hour before the show. This show is 18 & over wi
  4167/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fsf-sketc
  hfest-presents-desi-comedy-fest-san-francisco-california-01-19-2027%2Feven
  t%2F1C00656CB30FDEE9\nDetails: https://dothebay.com/events/2027/1/19/desi-
- comedy-fest-tickets\nSource: DoTheBay
+ comedy-fest-tickets\nSource: DoTheBay\n\nAlso listed on:\n- https://www.in
+ dybay.org/newsitems/2026/12/03/18890721.php?utm_source=caldiscovery&utm_me
+ dium=ics&utm_campaign=san-francisco-ca
 GEO:37.795486;-122.4001359
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35485296/e78385ab-a5b9-48c6-af1b-d8bc6a6ff0a5.png
-LAST-MODIFIED:20261203T023344Z
+LAST-MODIFIED:20261208T042734Z
 LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\, 
  94111
 TRANSP:TRANSPARENT
