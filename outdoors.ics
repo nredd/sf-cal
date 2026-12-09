@@ -40,79 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Neighborhood Cleanup & Celebration
-DTSTART;TZID=America/Los_Angeles:20261201T163000
-DTEND;TZID=America/Los_Angeles:20261201T183000
-DTSTAMP:20261030T101008Z
-UID:dothebay-17998892@sf-cal
-SEQUENCE:1
-CATEGORIES:Outdoor & Recreation
-DESCRIPTION:Let's Come Together for a Cleaner Bay! Tuesday\, December 1\,\
- n2026\n\nJoin Aquarium of the Bay and Refuse Refuse for a special\nevening
-  of community\, conservation\, and celebration!\n\nWe're coming together t
- o show some love for San Francisco\nBay! Roll up your sleeves\, meet fello
- w community members\, and help make a\ndifference through a neighborhood c
- leanup. Every piece of litter we collect is\none less piece that could fin
- d its way into our beautiful Bay and threaten the\nmarine life that calls 
- it home.\n\nAnd after the hard work is done\, it's time to celebrate! As\n
- a thank-you to our wonderful cleanup volunteers\, we'll continue the eveni
- ng\nwith a special after-hours celebration at Aquarium of the Bay. Enjoy f
- ood and drinks\, and the opportunity to explore the Aquarium while\nconnec
- ting with others who share a love for our Bay.\n\nWhether you're passionat
- e about protecting our waterways\,\nlooking for a meaningful way to give b
- ack\, or simply want to connect with your\ncommunity\, we'd love to have y
- ou join us.\n\nBring your enthusiasm\, invite a friend\, and come spend an
-  evening doing\nsomething good for the Bay. We can't wait to see you!\n\nF
- ree\nAquarium of the Bay\n\nDetails: https://dothebay.com/events/2026/12/1
- /neighborhood-cleanup-party-tickets\nSource: DoTheBay
-GEO:37.8081343;-122.4096086
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/35149237/f46ff37d-a735-4b68-b0f7-748ca2cd8bf3.jpg
-LAST-MODIFIED:20261030T101008Z
-LOCATION:Aquarium of The Bay\, The Embarcadero and Beach St\, San Francisc
- o\, CA\, 94133
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/1/neighborhood-cleanup-party-ticke
- ts
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Glen Park Tuesday Movie Night
-DTSTART;TZID=America/Los_Angeles:20261201T180000
-DTEND;TZID=America/Los_Angeles:20261201T210000
-DTSTAMP:20261127T014655Z
-UID:sfrecpark-main-e2513b2e9653584e@sf-cal
-SEQUENCE:2
-DESCRIPTION:Come out to Glen Canyon Recreation Center for Tuesday Movie Ni
- ght on December 1 at 6 pm https://sfrecpark.org/calendar.aspx?EID=10861\n\
- nDetails: /common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14\
- nSource: SF Rec & Park
-LAST-MODIFIED:20261127T014655Z
-LOCATION:Glen Canyon Park - Elk Street and Chenery Street San Francisco CA
-  94127
-TRANSP:TRANSPARENT
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Golden State Warriors vs. Utah Jazz
-DTSTART;TZID=America/Los_Angeles:20261201T200000
-DTEND;TZID=America/Los_Angeles:20261201T220000
-DTSTAMP:20261203T023344Z
-UID:dothebay-17728018@sf-cal
-SEQUENCE:1
-CATEGORIES:Sports
-DESCRIPTION:Golden State Warriors vs. Utah Jazz\n\nDetails: https://dotheb
- ay.com/events/2026/12/1/golden-state-warriors-vs-utah-jazz-tickets\nSource
- : DoTheBay
-GEO:37.7688295;-122.3894164
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/33883600/4a41074f-8790-470d-b163-70d78e760424.png
-LAST-MODIFIED:20261203T023344Z
-LOCATION:Chase Center\, 300 South Street\, San Francisco\, CA\, 94158
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/1/golden-state-warriors-vs-utah-ja
- zz-tickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Japanese Tea Garden’s Free Admission Hour (Golden Gate Park)
 DTSTART;TZID=America/Los_Angeles:20261202T090000
 DTEND;TZID=America/Los_Angeles:20261202T100000
@@ -954,21 +881,36 @@ URL:https://sf.funcheap.com/san-francisco-botanical-gardens-free-day-2nd-t
  uesdays-66/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Glen Park Tuesday Movie Night
-DTSTART;TZID=America/Los_Angeles:20261208T180000
-DTEND;TZID=America/Los_Angeles:20261208T210000
-DTSTAMP:20261204T042910Z
-UID:sfrecpark-main-730b25ffbe25c2d3@sf-cal
-SEQUENCE:3
-DESCRIPTION:Come out to Glen Canyon Recreation Center for Tuesday Movie Ni
- ght on December\n8 at 6 pm\n\nhttps://recpark.sf.gov/calendar.aspx?EID=108
- 62\n\nDetails: /common/modules/iCalendar/iCalendar.aspx?feed=calendar&catI
- D=14\nSource: SF Rec & Park
-LAST-MODIFIED:20261204T042910Z
-LOCATION:Glen Canyon Park Recreation Center - Bosworth & O'Shaughnessy 70 
- Elk Street San Francisco CA 94131
+SUMMARY:Free Mindful Tuesdays: Embodied Mindfulness (Inner Sunset)
+DTSTART;TZID=America/Los_Angeles:20261208T183000
+DTEND;TZID=America/Los_Angeles:20261208T193000
+DTSTAMP:20261209T055323Z
+UID:funcheap-1649908@sf-cal
+SEQUENCE:0
+CATEGORIES:Sports Fitness
+DESCRIPTION:Submitted by the Event OrganizerThe Living Room on 9thTake a l
+ ittle time for yourself and discover a different approach to well-being at
+  The Living Room on 9th\, a cozy neighborhood space in the Inner Sunset.\n
+ Mindful Tuesdays is a weekly gathering featuring guest practitioners who s
+ hare their knowledge and introduce different aspects of wellness and every
+ day life.\nOne topic. One practitioner. One hour.\nThis Tuesday\, join For
+ est Franken\, Board-Certified Dance/Movement Therapist\, for an exploratio
+ n of embodied awareness\, inner listening and compassionate witnessing.\nI
+ t’s also a wonderful opportunity to meet new people who share an interes
+ t in wellness.\nCome with a friend or come on your own. Everyone is welcom
+ e.\nFree admission. Donations welcome. Only 4 spots left. Reserve your spo
+ t in advance.\nThe Living Room on 9th\n1383 9th Avenue\, San Francisco\n\n
+ Free\n\nTickets: https://www.thelivingroomon9th.com/workshops-events\nDeta
+ ils: https://sf.funcheap.com/free-mindful-tuesdays-embodied-mindfulness-su
+ nset/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/WhatsA
+ pp-Image-2026-12-03-at-14.15.16.jpg
+LAST-MODIFIED:20261209T055323Z
+LOCATION:The Living Room on 9th\, 1383 9th Avenue\, San Francisco\, CA 941
+ 22
 TRANSP:TRANSPARENT
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+URL:https://sf.funcheap.com/free-mindful-tuesdays-embodied-mindfulness-sun
+ set/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Japanese Tea Garden’s Free Admission Hour (Golden Gate Park)
