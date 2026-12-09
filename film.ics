@@ -883,9 +883,9 @@ BEGIN:VEVENT
 SUMMARY:Josephine
 DTSTART;TZID=America/Los_Angeles:20261208T180000
 DTEND;TZID=America/Los_Angeles:20261208T200000
-DTSTAMP:20261126T170128Z
+DTSTAMP:20261209T211541Z
 UID:dothebay-18111065@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Film
 DESCRIPTION:Child actor Mason Reeves and associate producer Alex Silverman
  \, a childhood friend of director Beth de Araújo\, will join us in person
@@ -896,13 +896,12 @@ DESCRIPTION:Child actor Mason Reeves and associate producer Alex Silverman
  ty of demanding justice in a world that’s lost its innocence.\n\nRuntime
  \n\n2h 1m\n\nYear\n\n2026\n\nDirector\n\nBeth de Araújo\n\nFormat\n\nDCP\
  n\nFirst Showing\n\nDecember 4\, 2026\n\nCategories\n\nBay Visions\n\n\,\n
- \nFeatured\n\nTickets: https://ticketing.uswest.veezi.com/purchase/22698?s
- iteToken=4m48btf3yavn7xjk5yxk6nc40c\nDetails: https://dothebay.com/events/
- 2026/12/8/josephine-tickets\nSource: DoTheBay
+ \nFeatured\n\nDetails: https://dothebay.com/events/2026/12/8/josephine-tic
+ kets\nSource: DoTheBay
 GEO:37.7647103;-122.4224081
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35627128/824e169f-066c-4d48-ad2d-1425d0e6811d.jpg
-LAST-MODIFIED:20261126T170128Z
+LAST-MODIFIED:20261209T211541Z
 LOCATION:Roxie Theater\, 3117 16th Street\, San Francisco\, CA\, 94103
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/8/josephine-tickets
@@ -911,9 +910,9 @@ BEGIN:VEVENT
 SUMMARY:American Psycho
 DTSTART;TZID=America/Los_Angeles:20261208T191500
 DTEND;TZID=America/Los_Angeles:20261208T211500
-DTSTAMP:20261023T171442Z
+DTSTAMP:20261209T211541Z
 UID:dothebay-17979577@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Film
 DESCRIPTION:“Look at that subtle off-white coloring. The tasteful thickn
  ess of it. Oh\, my God. It even has a watermark.”\n\nBefore Christian Ba
@@ -930,14 +929,12 @@ DESCRIPTION:“Look at that subtle off-white coloring. The tasteful thickn
  me within the teenaged female demographic\, Leo’s managers felt that a s
  tint as a sociopathic mass murderer might somehow taint his image. I guess
   a career in murders and executions isn’t for everyone.\n\nNow\, if you
- ’ll excuse me\, I have to return some videotapes.\n\nTickets: https://dr
- afthouse.com/sf/show/terror-tuesday-american-psycho-the-king-of-the-full-m
- oon-night?cinemaId=0802&sessionId=22967\nDetails: https://dothebay.com/eve
- nts/2026/12/8/american-psycho-tickets\nSource: DoTheBay
+ ’ll excuse me\, I have to return some videotapes.\n\nDetails: https://do
+ thebay.com/events/2026/12/8/american-psycho-tickets\nSource: DoTheBay
 GEO:37.7562198;-122.419185
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35067955/3e51c4f4-7822-489f-af22-35132dd69aa0.jpg
-LAST-MODIFIED:20261023T171442Z
+LAST-MODIFIED:20261209T211541Z
 LOCATION:Alamo Drafthouse Cinema\, 2550 Mission St\, San Francisco\, CA\, 
  94110
 TRANSP:TRANSPARENT
@@ -4257,6 +4254,32 @@ LOCATION:Alamo Drafthouse Cinema\, 2550 Mission St\, San Francisco\, CA\,
  94110
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/24/the-green-knight-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Loving Vincent
+DTSTART;TZID=America/Los_Angeles:20270125T180000
+DTEND;TZID=America/Los_Angeles:20270125T200000
+DTSTAMP:20261209T211541Z
+UID:dothebay-18171465@sf-cal
+SEQUENCE:0
+CATEGORIES:Film
+DESCRIPTION:In a story depicted in oil-painted animation\, a young man com
+ es to the last hometown of painter Vincent van Gogh to deliver the trouble
+ d artist’s final letter and ends up investigating his final days there.\
+ n\nRuntime\n\n1h 35m\n\nYear\n\n2017\n\nDirector\n\nDK Welchman & Hugh Wel
+ chman\n\nFormat\n\nDCP\n\nCountry\n\nPoland\, United Kingdom\, Switzerland
+ \, Netherlands & Qatar\n\nFirst Showing\n\nJanuary 25\, 2027\n\nCategories
+ \n\nSilver Screen Club\n\n\,\n\nFeatured\n\nTickets: https://ticketing.usw
+ est.veezi.com/purchase/22703?siteToken=4m48btf3yavn7xjk5yxk6nc40c\nDetails
+ : https://dothebay.com/events/2027/1/25/loving-vincent-tickets\nSource: Do
+ TheBay
+GEO:37.7647103;-122.4224081
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35890599/069165b9-d7b4-4d7e-9eb0-b373f0efb45f.jpg
+LAST-MODIFIED:20261209T211541Z
+LOCATION:Roxie Theater\, 3117 16th Street\, San Francisco\, CA\, 94103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/25/loving-vincent-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Cameron Winter at Carnegie Hall

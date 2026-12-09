@@ -40,65 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:$1 Margaritas & “Disco Taco Tuesday” at Underdogs (SoMa)
-DTSTART;TZID=America/Los_Angeles:20261201T193000
-DTEND;TZID=America/Los_Angeles:20261201T220000
-DTSTAMP:20261007T210655Z
-UID:funcheap-1641471@sf-cal
-SEQUENCE:0
-CATEGORIES:Club Dj
-DESCRIPTION:$1 Margaritas & “Disco Taco Tuesday” at Underdogs (SoMa)\n
- Underdogs Cantina\nJoin us for a Disco Taco Tuesday at Underdogs Cantina w
- ith $1 MARGARITAS from 7:30pm – 8pm!\n$1 Margs & Disco Taco Tuesday\nEve
- ry Tuesday at 7:30pm\nUnderdogs Cantina\, 128 King St. (Across from ballpa
- rk)\, SF\nFREE (No Cover)\n$1 MARGARITAS from 7:30pm – 8:00pm\n\nMarch 1
- 7th\nMarch 24th\nMarch 31st\n\n25+ TVs // 300+ Capacity // Arcade Games\nH
- APPY HOUR ALL NIGHT LONG!\n\nUnderdogs Cantina\n\nUpcoming $1 Margaritas &
-  “Disco Taco Tuesday” at Underdogs (SoMa) Events\nTue 10/13 $1 Margari
- tas & “Disco Taco Tuesday” at Underdogs (SoMa)Tue 10/20 $1 Margaritas 
- & “Disco Taco Tuesday” at Underdogs (SoMa)Tue 10/27 $1 Margaritas & 
- “Disco Taco Tuesday” at Underdogs (SoMa)Tue 11/3 $1 Margaritas & “Di
- sco Taco Tuesday” at Underdogs (SoMa)Tue 11/10 $1 Margaritas & “Disco 
- Taco Tuesday” at Underdogs (SoMa)Tue 11/17 $1 Margaritas & “Disco Taco
-  Tuesday” at Underdogs (SoMa)Tue 11/24 $1 Margaritas & “Disco Taco Tue
- sday” at Underdogs (SoMa)Tue 12/1 $1 Margaritas & “Disco Taco Tuesday
- ” at Underdogs (SoMa)Disclaimer: Please double check event information w
- ith the event organizer as events can be canceled\, details can change aft
- er they are added to our calendar\, and errors do occur.\n\nFree\n\nTicket
- s: https://www.eventbrite.com/cc/1-margs-disco-taco-tuesday-2704929\nDetai
- ls: https://sf.funcheap.com/1-margaritas-disco-taco-tuesday-at-underdogs-s
- oma-125/\nSource: Funcheap SF
-IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2024/04/1-Marg
- s-Eventbrite-Cover.png
-LAST-MODIFIED:20261007T210655Z
-LOCATION:Underdogs Cantina\, 128 King St.\, San Francisco\, CA
-TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/1-margaritas-disco-taco-tuesday-at-underdogs-s
- oma-125/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:TransLife Galaxy Mental Health Series
-DTSTART;TZID=America/Los_Angeles:20261202T130000
-DTEND;TZID=America/Los_Angeles:20261202T150000
-DTSTAMP:20261204T042910Z
-UID:dothebay-17749227@sf-cal
-SEQUENCE:1
-CATEGORIES:LGBTQ
-DESCRIPTION:Community-based mental health facilitators share coping skills
-  and trauma resiliency techniques that help develop life-rebuilding practi
- ces. This group is designed for transgender\, gender non-conforming\, non-
- binary\, and other TGNCI+ community members.\n\nTo attend\, please email a
- stephens@sfaf.org.\n\nDetails: https://dothebay.com/events/2026/12/2/trans
- life-galaxy-mental-health-series-tickets\nSource: DoTheBay
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/33985052/3504bd6b-4a89-4eb9-9a17-50819555022d.jpg
-LAST-MODIFIED:20261204T042910Z
-LOCATION:San Francisco AIDS Foundation\, San Francisco\, CA\, 94102
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/2/translife-galaxy-mental-health-s
- eries-tickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Transformaciones
 DTSTART;TZID=America/Los_Angeles:20261202T150000
 DTEND;TZID=America/Los_Angeles:20261202T170000
@@ -1159,9 +1100,9 @@ BEGIN:VEVENT
 SUMMARY:Grupo de Asistencia Legal del Programa Latino
 DTSTART;TZID=America/Los_Angeles:20261208T150000
 DTEND;TZID=America/Los_Angeles:20261208T170000
-DTSTAMP:20261009T182357Z
+DTSTAMP:20261209T211541Z
 UID:dothebay-17764653@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:LGBTQ
 DESCRIPTION:¿Busca ayuda para resolver cuestiones legales\, como asuntos 
  de inmigración y problemas relacionados con la vivienda y el alquiler?\n\
@@ -1176,11 +1117,9 @@ DESCRIPTION:¿Busca ayuda para resolver cuestiones legales\, como asuntos
  ring with AIDS Legal Referral Panel and PODER to offer drop-in advice and 
  support for free to our clients and community.\n\nFor more information or 
  to join the group\, contact Eduardo at 415-350-3315 or esiqueiros@sfaf.org
- .\n\nTickets: https://resources.sfaf.org/event/grupo-de-asistencia-legal-d
- el-programa-latino/2026-12-08/\nDetails: https://dothebay.com/events/2026/
- 12/8/grupo-de-asistencia-legal-del-programa-latino-tickets\nSource: DoTheB
- ay
-LAST-MODIFIED:20261009T182357Z
+ .\n\nDetails: https://dothebay.com/events/2026/12/8/grupo-de-asistencia-le
+ gal-del-programa-latino-tickets\nSource: DoTheBay
+LAST-MODIFIED:20261209T211541Z
 LOCATION:San Francisco AIDS Foundation\, San Francisco\, CA\, 94102
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/8/grupo-de-asistencia-legal-del-pr
@@ -1190,9 +1129,9 @@ BEGIN:VEVENT
 SUMMARY:Grupos de Educación sobre Salud del Programa Latino
 DTSTART;TZID=America/Los_Angeles:20261208T150000
 DTEND;TZID=America/Los_Angeles:20261208T170000
-DTSTAMP:20261009T182357Z
+DTSTAMP:20261209T211541Z
 UID:dothebay-17764654@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:LGBTQ
 DESCRIPTION:Únase a nosotros para aprender sobre el VIH\, la prevención\
  , los servicios sociales y mucho más. Este grupo está abierto a todas la
@@ -1202,11 +1141,10 @@ DESCRIPTION:Únase a nosotros para aprender sobre el VIH\, la prevención\
  ion Groups\n\nJoin us to learn about HIV\, prevention\, social services\, 
  and more. This group is open to all people and will be facilitated in Span
  ish.\n\nFor more information or to join the group\, contact Eduardo at 415
- -350-3315 or esiqueiros@sfaf.org.\n\nTickets: https://resources.sfaf.org/e
- vent/grupos-de-educacion-sobre-salud-del-programa-latino/2026-12-08/\nDeta
- ils: https://dothebay.com/events/2026/12/8/grupos-de-educacion-sobre-salud
- -del-programa-latino-tickets\nSource: DoTheBay
-LAST-MODIFIED:20261009T182357Z
+ -350-3315 or esiqueiros@sfaf.org.\n\nDetails: https://dothebay.com/events/
+ 2026/12/8/grupos-de-educacion-sobre-salud-del-programa-latino-tickets\nSou
+ rce: DoTheBay
+LAST-MODIFIED:20261209T211541Z
 LOCATION:San Francisco AIDS Foundation\, San Francisco\, CA\, 94102
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/8/grupos-de-educacion-sobre-salud-

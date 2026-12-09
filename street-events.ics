@@ -1336,4 +1336,104 @@ LOCATION:Ofarrell St between Fillmore St and Steiner St\, San Francisco
 TRANSP:TRANSPARENT
 URL:https://data.sf.gov/d/8x25-yybr
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Outer Sunset Farmers' Market 2026
+DTSTART;TZID=America/Los_Angeles:20270207T060000
+DTEND;TZID=America/Los_Angeles:20270207T160000
+DTSTAMP:20261209T211541Z
+UID:sf-street-events-1419904-2027-02-07T06:00:00-08:00@sf-cal
+SEQUENCE:0
+CATEGORIES:Special Event
+DESCRIPTION:Closed: 37th Ave from Ortega St to Pacheco St\; 37th Ave from 
+ Pacheco St to Quintara St\; Pacheco St from Sunset Blvd to 37th Ave\n\nPer
+ mit status: Permitted\nTimes are SFMTA street-closure permit times and inc
+ lude setup and teardown\nSource: DataSF Temporary Street Closures\n\nDetai
+ ls: https://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures
+GEO:37.750594;-122.495565
+LAST-MODIFIED:20261209T211541Z
+LOCATION:37th Ave between Ortega St and Quintara St\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://data.sf.gov/d/8x25-yybr
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Clement Street Farmers Market
+DTSTART;TZID=America/Los_Angeles:20270207T070000
+DTEND;TZID=America/Los_Angeles:20270207T153000
+DTSTAMP:20261209T211541Z
+UID:sf-street-events-1498354-2027-02-07T07:00:00-08:00@sf-cal
+SEQUENCE:0
+CATEGORIES:Special Event
+DESCRIPTION:Closed: Clement St from Arguello Blvd to 02nd Ave\; Clement St
+  from 3rd Ave to Th Ave\; Clement St from 02nd Ave to 03rd Ave\n\nPermit s
+ tatus: Permitted\nTimes are SFMTA street-closure permit times and include 
+ setup and teardown\nSource: DataSF Temporary Street Closures\n\nDetails: h
+ ttps://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures
+GEO:37.783163;-122.459568
+LAST-MODIFIED:20261209T211541Z
+LOCATION:Clement St between Arguello Blvd and 2nd Ave\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://data.sf.gov/d/8x25-yybr
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:San Francisco Half Marathon and 5K
+DTSTART;TZID=America/Los_Angeles:20270207T070000
+DTEND;TZID=America/Los_Angeles:20270207T100000
+DTSTAMP:20261209T211541Z
+UID:sf-street-events-1592180-2027-02-07T07:00:00-08:00@sf-cal
+SEQUENCE:0
+CATEGORIES:Special Event
+DESCRIPTION:Closed: Oak St from Oak Access Rd to John F Kennedy Dr\; Oak S
+ t from Central Ave to Masonic Ave\; Oak St from Cole St to Shrader St\; Oa
+ k St from Baker St to Lyon St\; Oak St from Masonic Ave to Ashbury St\; Oa
+ k St from Broderick St to Baker St\; Oak St from Clayton St to Cole St\; O
+ ak St from Shrader St to Oak Access Rd\; Oak St from Lyon St to Central Av
+ e\; Oak St from Ashbury St to Clayton St\; and 23 more\n\nPermit status: P
+ ermitted\nTimes are SFMTA street-closure permit times and include setup an
+ d teardown\nSource: DataSF Temporary Street Closures\n\nDetails: https://d
+ ata.sf.gov/d/8x25-yybr\nSource: DataSF street closures
+GEO:37.771409;-122.453637
+LAST-MODIFIED:20261209T211541Z
+LOCATION:Fell St between Broderick St and Stanyan St\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://data.sf.gov/d/8x25-yybr
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Inner Sunset Farmers Market 2027
+DTSTART;TZID=America/Los_Angeles:20270207T070000
+DTEND;TZID=America/Los_Angeles:20270207T150000
+DTSTAMP:20261209T211541Z
+UID:sf-street-events-1598191-2027-02-07T07:00:00-08:00@sf-cal
+SEQUENCE:0
+CATEGORIES:Special Event
+DESCRIPTION:Closed: Irving St from 08th Ave to 09th Ave\n\nPermit status: 
+ Permitted\nTimes are SFMTA street-closure permit times and include setup a
+ nd teardown\nSource: DataSF Temporary Street Closures\n\nDetails: https://
+ data.sf.gov/d/8x25-yybr\nSource: DataSF street closures
+GEO:37.76406;-122.465778
+LAST-MODIFIED:20261209T211541Z
+LOCATION:Irving St between 8th Ave and 9th Ave\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://data.sf.gov/d/8x25-yybr
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:San Francisco Half Marathon and 5K
+DTSTART;TZID=America/Los_Angeles:20270207T080000
+DTEND;TZID=America/Los_Angeles:20270207T120000
+DTSTAMP:20261209T211541Z
+UID:sf-street-events-1592180-2027-02-07T08:00:00-08:00@sf-cal
+SEQUENCE:0
+CATEGORIES:Special Event
+DESCRIPTION:Closed: Great Hwy from Lincoln Way to Sloat Blvd\; Great Hwy f
+ rom Fulton St to John F Kennedy Dr\; Great Hwy from John F Kennedy Dr to L
+ incoln Way\; Great Hwy from Sloat Blvd to Skyline Blvd\; Great Hwy from Ca
+ brillo St to Fulton St\n\nPermit status: Permitted\nTimes are SFMTA street
+ -closure permit times and include setup and teardown\nSource: DataSF Tempo
+ rary Street Closures\n\nDetails: https://data.sf.gov/d/8x25-yybr\nSource: 
+ DataSF street closures
+GEO:37.749735;-122.508529
+LAST-MODIFIED:20261209T211541Z
+LOCATION:Great Hwy between Fulton St and Lincoln Way\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://data.sf.gov/d/8x25-yybr
+END:VEVENT
 END:VCALENDAR

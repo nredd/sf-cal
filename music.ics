@@ -40,25 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:TECHNO TUESDAY w/ DJ GLASSJACK
-DTSTART;TZID=America/Los_Angeles:20261201T220000
-DTEND;TZID=America/Los_Angeles:20261202T000000
-DTSTAMP:20261203T023344Z
-UID:dothebay-17686330@sf-cal
-SEQUENCE:1
-CATEGORIES:Music
-DESCRIPTION:Free\n\nDetails: https://dothebay.com/events/2026/12/1/techno-
- tuesday-w-dj-glassjack-tickets\nSource: DoTheBay
-GEO:37.7552647;-122.4193588
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/33677799/124e9d7f-370b-44da-a86e-a50d38af10de.jpg
-LAST-MODIFIED:20261203T023344Z
-LOCATION:Make-Out Room\, 3225 22nd St.\, San Francisco\, CA\, 94110
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/1/techno-tuesday-w-dj-glassjack-ti
- ckets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:The Ritz-Carlton SF’s Annual Tree Lighting Ceremony 2026
 DTSTART;TZID=America/Los_Angeles:20261202T173000
 DTEND;TZID=America/Los_Angeles:20261202T193000
@@ -1901,19 +1882,18 @@ BEGIN:VEVENT
 SUMMARY:Frost Children
 DTSTART;TZID=America/Los_Angeles:20261208T190000
 DTEND;TZID=America/Los_Angeles:20261208T210000
-DTSTAMP:20261009T182357Z
+DTSTAMP:20261209T211541Z
 UID:dothebay-17728591@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Music
 DESCRIPTION:Another Planet Entertainment Presents\nFrost Children\nTuesday
  \, December 8 | The Castro\n\nAll Ages\nSold out\nAnother Planet Entertain
- ment Presents\nListed time is doors\n\nTickets: https://thecastro.com/even
- ts/frost-children-261208\nDetails: https://dothebay.com/events/2026/12/8/f
- rost-children-tickets\nSource: DoTheBay
+ ment Presents\nListed time is doors\n\nDetails: https://dothebay.com/event
+ s/2026/12/8/frost-children-tickets\nSource: DoTheBay
 GEO:37.7619917;-122.4347365
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/33886348/8574a9a8-15a5-4b97-be59-c9fe61cd518f.jpg
-LAST-MODIFIED:20261009T182357Z
+LAST-MODIFIED:20261209T211541Z
 LOCATION:The Castro\, 429 Castro St\, San Francisco\, CA\, 94114
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/8/frost-children-tickets
@@ -1922,19 +1902,18 @@ BEGIN:VEVENT
 SUMMARY:Wishy
 DTSTART;TZID=America/Los_Angeles:20261208T193000
 DTEND;TZID=America/Los_Angeles:20261208T213000
-DTSTAMP:20261030T101008Z
+DTSTAMP:20261209T211541Z
 UID:dothebay-17742732@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Music
 DESCRIPTION:Another Planet Entertainment Presents\nNature's Pill Tour\nWis
  hy\nTuesday\, December 8 | The Independent\n\nAll Ages\nAnother Planet Ent
- ertainment Presents: Nature's Pill Tour\nListed time is doors\n\nTickets: 
- https://www.theindependentsf.com/tm-event/wishy/\nDetails: https://dotheba
- y.com/events/2026/12/8/wishy-tickets\nSource: DoTheBay
+ ertainment Presents: Nature's Pill Tour\nListed time is doors\n\nDetails: 
+ https://dothebay.com/events/2026/12/8/wishy-tickets\nSource: DoTheBay
 GEO:37.7755362;-122.4376556
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/33952387/ccc32e09-ba82-44a0-8024-e216da3d9a30.jpg
-LAST-MODIFIED:20261030T101008Z
+LAST-MODIFIED:20261209T211541Z
 LOCATION:The Independent\, 628 Divisadero Street\, San Francisco\, CA\, 94
  117
 TRANSP:TRANSPARENT
@@ -1944,16 +1923,16 @@ BEGIN:VEVENT
 SUMMARY:Paradiso
 DTSTART;TZID=America/Los_Angeles:20261208T210000
 DTEND;TZID=America/Los_Angeles:20261208T230000
-DTSTAMP:20261009T182357Z
+DTSTAMP:20261209T211541Z
 UID:dothebay-17686338@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Music
-DESCRIPTION:Free\n\nTickets: http://makeoutroom.com\nDetails: https://doth
- ebay.com/events/2026/12/8/tecnologia-tickets\nSource: DoTheBay
+DESCRIPTION:Free\n\nDetails: https://dothebay.com/events/2026/12/8/tecnolo
+ gia-tickets\nSource: DoTheBay
 GEO:37.7552647;-122.4193588
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/33677531/e2f0ca0b-a3d7-4956-910c-7eccb06cb9ec.jpg
-LAST-MODIFIED:20261009T182357Z
+LAST-MODIFIED:20261209T211541Z
 LOCATION:Make-Out Room\, 3225 22nd St.\, San Francisco\, CA\, 94110
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/8/tecnologia-tickets
@@ -1962,16 +1941,16 @@ BEGIN:VEVENT
 SUMMARY:Paradiso
 DTSTART;TZID=America/Los_Angeles:20261208T210000
 DTEND;TZID=America/Los_Angeles:20261208T230000
-DTSTAMP:20261202T025538Z
+DTSTAMP:20261209T211541Z
 UID:dothebay-18141726@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Music
-DESCRIPTION:Free\n\nTickets: http://makeoutroom.com\nDetails: https://doth
- ebay.com/events/2026/12/8/paradiso-tickets\nSource: DoTheBay
+DESCRIPTION:Free\n\nDetails: https://dothebay.com/events/2026/12/8/paradis
+ o-tickets\nSource: DoTheBay
 GEO:37.7552647;-122.4193588
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35757967/deb4a141-479a-4a84-8aa5-37c756e11658.jpg
-LAST-MODIFIED:20261202T025538Z
+LAST-MODIFIED:20261209T211541Z
 LOCATION:Make-Out Room\, 3225 22nd St.\, San Francisco\, CA\, 94110
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/8/paradiso-tickets
@@ -1980,19 +1959,18 @@ BEGIN:VEVENT
 SUMMARY:Frost Children (DJ)
 DTSTART;TZID=America/Los_Angeles:20261208T220000
 DTEND;TZID=America/Los_Angeles:20261209T000000
-DTSTAMP:20261023T171442Z
+DTSTAMP:20261209T211541Z
 UID:dothebay-17987923@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Music
 DESCRIPTION:DJ Dials & 1015 Folsom Present\nFrost Children (DJ)\nTuesday\,
-  December 8 | 1015 Folsom\n\n21+\nDJ Dials & 1015 Folsom Present\n\nTicket
- s: https://wl.eventim.us/event/frost-children/709181?afflky=1015Folsom\nDe
- tails: https://dothebay.com/events/2026/12/8/frost-children-dj-tickets\nSo
- urce: DoTheBay
+  December 8 | 1015 Folsom\n\n21+\nDJ Dials & 1015 Folsom Present\n\nDetail
+ s: https://dothebay.com/events/2026/12/8/frost-children-dj-tickets\nSource
+ : DoTheBay
 GEO:37.7781117;-122.4058001
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35103250/1d9bb48b-95d1-4b8a-8c90-27abd8404d84.jpg
-LAST-MODIFIED:20261023T171442Z
+LAST-MODIFIED:20261209T211541Z
 LOCATION:1015 Folsom St\, San Francisco\, CA\, 94103
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/8/frost-children-dj-tickets
@@ -5410,30 +5388,30 @@ URL:https://dothebay.com/events/2026/12/31/thievery-corporation-nye-ticket
  s
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:BOOF: New Year's Eve
+SUMMARY:BOOF x Dreamhouse: New Year's Eve ft. Lushious Massacr
 DTSTART;TZID=America/Los_Angeles:20261231T210000
 DTEND;TZID=America/Los_Angeles:20261231T230000
-DTSTAMP:20261104T195100Z
+DTSTAMP:20261209T211541Z
 UID:dothebay-18028872@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Music
-DESCRIPTION:BOOF: New Year's Eve\nThursday\, December 31 | Public Works\n\
- nThursday\, December 31st\, 9:00pm - 3am\nMain Room / 21+ / Limited Capaci
- ty\n\nBOOF NEW YEAR’S EVE\nTHU DEC 31\n\nFT. LUSHIOUS MASSACR\n\n++ Naom
- i Smalls\, Fashion b2b Dangerous Rose\, Cali Rose b2b Jasmine Infiniti\, K
- YRUH\, MS. BITCH (MS. SMITH b2b Just Another Bitch)\, Trade Center (Lonald
-  J. Bandz b2b Discnogirl)\, Muñeca\, Del\, Kochina Rude\, & Per Sia\n\nWH
- O ARE WE? BOOF is a queer-led underground brand with a focus on world-buil
- ding. Through high-production design and a dance floor-first mindset\, we 
- shape environments that feel cohesive\, immersive\, and intentional. In tw
- o years\, BOOF has grown into one of San Francisco’s most vital queer ni
- ghtlife spaces.\n\n$50.45-$89.33\, 21+\n\nTickets: https://tixr.com/af/dos
- tuff/212130\nDetails: https://dothebay.com/events/2026/12/31/boof-new-year
- -s-eve-tickets\nSource: DoTheBay
+DESCRIPTION:BOOF x Dreamhouse: New Year's Eve ft. Lushious Massacr\nThursd
+ ay\, December 31 | Public Works\n\nThursday\, December 31st\, 9:00pm - 3am
+ \nMain Room / 21+ / Limited Capacity\n\nBOOF NEW YEAR’S EVE\nFT. LUSHIOU
+ S MASSACR\n\n++ Naomi Smalls\, Fashion b2b Dangerous Rose\, Cali Rose b2b 
+ Jasmine Infiniti\, KYRUH\, MS. BITCH (MS. SMITH b2b Just Another Bitch)\, 
+ Trade Center (Lonald J. Bandz b2b Discnogirl)\, Muñeca\, Del\, Kochina Ru
+ de\, & Per Sia\n\nWHO ARE WE? BOOF is a queer-led underground brand with a
+  focus on world-building. Through high-production design and a dance floor
+ -first mindset\, we shape environments that feel cohesive\, immersive\, an
+ d intentional. In two years\, BOOF has grown into one of San Francisco’s
+  most vital queer nightlife spaces.\n\n$50.45-$89.33\, 21+\n\nTickets: htt
+ ps://tixr.com/af/dostuff/212130\nDetails: https://dothebay.com/events/2026
+ /12/31/boof-new-year-s-eve-tickets\nSource: DoTheBay
 GEO:37.7688759;-122.4194268
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35271885/051ecf56-7d06-4e20-a695-6dca0a032ddb.jpg
-LAST-MODIFIED:20261104T195100Z
+LAST-MODIFIED:20261209T211541Z
 LOCATION:Public Works\, 161 Erie Street\, San Francisco\, CA\, 94103
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/31/boof-new-year-s-eve-tickets
@@ -5539,6 +5517,48 @@ LOCATION:The Regency Ballroom\, 1290 Sutter Street\, San Francisco\, CA\,
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/31/moany-new-years-eve-2027-ticket
  s
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:New Bohemia NYE 2027
+DTSTART;TZID=America/Los_Angeles:20261231T210000
+DTEND;TZID=America/Los_Angeles:20261231T230000
+DTSTAMP:20261209T211541Z
+UID:dothebay-18176735@sf-cal
+SEQUENCE:0
+CATEGORIES:Music
+DESCRIPTION:Vau de Vire Society & Opel Productions present\nNew Bohemia NY
+ E 2027\nThursday\, December 31 | The Mint\n\nThe party that makes it worth
+  it to go out on NYE\, New Bohemia at the Mint. Step back in with us\, int
+ o a world like no other.\n\nDECEMBER 31st: NYE 2027\n\nCo-created by the V
+ au de Vire Society & Opel Productions now in its 14th incarnation. The his
+ toric Mint is transformed into a Playground for the senses. 23 immersive e
+ nvironments to explore over 6.5 hours. 7 dance floors with International G
+ uest DJ’s and locals\, Shibari Lounge\, Live Music\, Variety and Sidesho
+ w stage\, Themed karaoke\, Cirque performances\, interactive rooms\, Art W
+ alls\, Chill Spaces\, Game rooms\, Dancers and art galleries throughout. T
+ here’s nothing like it!\n\nINCLUDING\nVau de Vire Variety Live & Perform
+ ance\nvaudeviresociety.com\n\nIn the Rave Cave with Opel Productions\nCasm
+ alia\n(Box of Cats\, Insomniac Records)\nsoundcloud.com/casmalia\nSyd Gris
+ \n(Opel / Opulent Temple)\nsoundcloud.com/syd-gris\nAMPRS&ND\n(Dirty Bird 
+ Records)\nsoundcloud.com/amprsndmusic\nCat Liu\nsoundcloud.com/catliu\nLuk
+ e Shedd\n\nIn the Parlor with the Church of Drum n Bass\nDJ Q*Bert\n(Thud 
+ Rumble | Invisibl Skratch Piklz)\ndjqbert.com\, soundcloud.com/djqbert\nDJ
+  TikTak\n(Church of Drum and Bass)\nsoundcloud.com/mrtiktak\nJungle Cruise
+  With Corrine & Duchess\n(Church of Drum and Bass)\nsoundcloud.com/duchess
+ ofdnb\, soundcloud.com/corrineisadj\nNāstë\n(Church of Drum and Bass)\ns
+ oundcloud.com/therealnaste\nNadia Lex\n(Church of Drum and Bass)\nsoundclo
+ ud.com/nadia_lex\nScrewt...\n\n21+\nVau de Vire Society & Opel Productions
+  present\n\nTickets: https://consumer.pxf.io/APvP5J?u=https%3A%2F%2Fwww.ev
+ entbrite.com%2Fe%2Fnew-bohemia-nye-2027-at-the-mint-tickets-2004497075713%
+ 3Faff%3Doddtdtcreator\nDetails: https://dothebay.com/events/2026/12/31/new
+ -bohemia-nye-2027-tickets\nSource: DoTheBay
+GEO:37.7827662;-122.4071276
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35914066/65bfbf07-4989-4060-9607-29d1e324ee54.png
+LAST-MODIFIED:20261209T211541Z
+LOCATION:The San Francisco Mint\, 88 5th St\, San Francisco\, CA\, 94103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2026/12/31/new-bohemia-nye-2027-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ILLENIUM
@@ -6466,25 +6486,32 @@ URL:https://dothebay.com/events/2027/1/15/sister-nancy-the-steady-rock-ban
  d-tickets
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Artifakts x parkbreezy x Late Night Radio
+SUMMARY:Artifakts x parkbreezy w/ Late Night Radio
 DTSTART;TZID=America/Los_Angeles:20270115T210000
 DTEND;TZID=America/Los_Angeles:20270115T230000
-DTSTAMP:20261127T014655Z
+DTSTAMP:20261209T211541Z
 UID:dothebay-17918924@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Music
-DESCRIPTION:Public Works & Bicycle Day Present\nRare Foam Tour\nArtifakts 
- x parkbreezy x Late Night Radio\nFriday\, January 15 | Public Works\n\n$23
- -$35\, 21+\nPublic Works & Bicycle Day Present: Rare Foam Tour\n\nTickets:
-  https://www.tixr.com/groups/publicsf/events/artifakts-x-parkbreezy-x-late
- -night-radio-presented-by-public-works-bicycle-day-209419?utm_source=publi
- csf&utm_medium=venuewebsite\nDetails: https://dothebay.com/events/2027/1/1
- 5/artifakts-x-parkbreezy-x-late-night-radio-presented-by-public-works-bicy
- cle-day-tickets\nSource: DoTheBay
+DESCRIPTION:Public Works & Bicycle Day Present\nRare Form Tour\nArtifakts 
+ x parkbreezy x Late Night Radio\nFriday\, January 15 | Public Works\n\nFri
+ day\, January 15th\, 9:00pm - 3am\nFull Space / 21+ / Limited Capacity\n\n
+ Want free entry? Check out the PW Union where members get event access\, d
+ rinks\, skip the line\, and more starting at just $12/month or $10 with an
+  annual plan: www.publicsf.com/membership\n\nARTIFAKTS x Parkbreezy x Late
+  Night Radio Presented by Public Works & Bicycle Day\n\nLINEUP:\n\nArtifak
+ ts x parkbreezy x Late Night Radio\nKeramel\nKyra Collective Takeover in T
+ he Loft with:\nBaby Kush\nWhatever Dude (Meeshroom B2B Ratchaelbeats)\nJes
+ siecat\n\n$35\, 21+\nPublic Works & Bicycle Day Present: Rare Form Tour\n\
+ nTickets: https://www.tixr.com/groups/publicsf/events/artifakts-x-parkbree
+ zy-x-late-night-radio-presented-by-public-works-bicycle-day-209419?utm_sou
+ rce=publicsf&utm_medium=venuewebsite\nDetails: https://dothebay.com/events
+ /2027/1/15/artifakts-x-parkbreezy-x-late-night-radio-presented-by-public-w
+ orks-bicycle-day-tickets\nSource: DoTheBay
 GEO:37.7688759;-122.4194268
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34783448/cfe13a85-02ca-45b2-976b-6b259fbc0753.png
-LAST-MODIFIED:20261127T014655Z
+LAST-MODIFIED:20261209T211541Z
 LOCATION:Public Works\, 161 Erie Street\, San Francisco\, CA\, 94103
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/15/artifakts-x-parkbreezy-x-late-ni
@@ -8338,6 +8365,88 @@ LOCATION:Market & Noe\, Market and Castro\, San Francisco\, CA
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/castro-art-mart-mini-block-party-on-noe-st-eve
  ry-first-sunday-55/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wolf Parade
+DTSTART;TZID=America/Los_Angeles:20270207T180000
+DTEND;TZID=America/Los_Angeles:20270207T200000
+DTSTAMP:20261209T211541Z
+UID:dothebay-18071915@sf-cal
+SEQUENCE:0
+CATEGORIES:Music
+DESCRIPTION:Another Planet Entertainment presents\nWolf Parade\nSunday\, F
+ ebruary 7 | The Castro\n\nall ages\nAnother Planet Entertainment presents\
+ nListed time is doors\n\nTickets: https://thecastro.com/events/wolf-parade
+ \nDetails: https://dothebay.com/events/2027/2/7/wolf-parade-prairie-prince
+ ss-tickets\nSource: DoTheBay
+GEO:37.7619917;-122.4347365
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35455910/2faa28ab-4873-435d-b2cc-ca42d69a3695.jpg
+LAST-MODIFIED:20261209T211541Z
+LOCATION:The Castro\, 429 Castro St\, San Francisco\, CA\, 94114
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/2/7/wolf-parade-prairie-princess-tick
+ ets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dopamine Drive\, Odds & Ends and The End
+DTSTART;TZID=America/Los_Angeles:20270207T190000
+DTEND;TZID=America/Los_Angeles:20270207T210000
+DTSTAMP:20261209T211541Z
+UID:dothebay-18062086@sf-cal
+SEQUENCE:0
+CATEGORIES:Music
+DESCRIPTION:FREE LIVE LOCAL MUSIC AT KILOWATT.\n\nPresented by Kilowatt.\n
+ \nThis is a 21+ event\n\nFree\nPresented by Kilowatt.\n\nTickets: https://
+ link.dice.fm/Ae7a6485180c?pid=717f1d8a\nDetails: https://dothebay.com/even
+ ts/2027/2/7/dopamine-drive-odds-ends-and-the-end-tickets\nSource: DoTheBay
+GEO:37.7650767;-122.423278
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35412810/92913636-067f-4a15-8b95-d5d76a23a75c.jpg
+LAST-MODIFIED:20261209T211541Z
+LOCATION:Kilowatt\, 3160 16th St\, San Francisco\, CA\, 94103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/2/7/dopamine-drive-odds-ends-and-the-
+ end-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wolves in the Throne Room
+DTSTART;TZID=America/Los_Angeles:20270207T200000
+DTEND;TZID=America/Los_Angeles:20270207T220000
+DTSTAMP:20261209T211541Z
+UID:dothebay-17934614@sf-cal
+SEQUENCE:0
+CATEGORIES:Music
+DESCRIPTION:$29.50-$33\n\nTickets: https://wl.seetickets.us/event/wolves-i
+ n-the-throne-room/707231?afflky=GreatAmericanMusicHall\nDetails: https://d
+ othebay.com/events/2027/2/7/wolves-in-the-throne-room-tickets\nSource: DoT
+ heBay
+GEO:37.7848325;-122.418809
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/34867253/d2a107a9-d3ef-4c18-957b-cc85bc5f1cbf.jpg
+LAST-MODIFIED:20261209T211541Z
+LOCATION:Great American Music Hall\, 859 O'farrell Street\, San Francisco\
+ , CA\, 94109
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/2/7/wolves-in-the-throne-room-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:DIMENSIONS w/ DJ 2NITE
+DTSTART;TZID=America/Los_Angeles:20270207T220000
+DTEND;TZID=America/Los_Angeles:20270208T000000
+DTSTAMP:20261209T211541Z
+UID:dothebay-17914773@sf-cal
+SEQUENCE:0
+CATEGORIES:Music
+DESCRIPTION:Free\n\nTickets: http://makeoutroom.com\nDetails: https://doth
+ ebay.com/events/2027/2/7/dimensions-w-dj-2nite-tickets\nSource: DoTheBay
+GEO:37.7552647;-122.4193588
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/34764618/4dc93ef1-fc34-418d-a857-2a02c9ae66ac.jpg
+LAST-MODIFIED:20261209T211541Z
+LOCATION:Make-Out Room\, 3225 22nd St.\, San Francisco\, CA\, 94110
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/2/7/dimensions-w-dj-2nite-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Mardi Gras Gumbo Festival 2027
