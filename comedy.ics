@@ -40,25 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Coit Comedy
-DTSTART;TZID=America/Los_Angeles:20261203T193000
-DTEND;TZID=America/Los_Angeles:20261203T223000
-DTSTAMP:20261130T135442Z
-UID:funcheap-1649223@sf-cal
-SEQUENCE:0
-CATEGORIES:Comedy Event Types Event
-DESCRIPTION:Submitted by the Event OrganizerCoit Comedy: Stand-up Comedy i
- n the Secret Basement Bar at Columbus Cafe in North Beach https://go.airho
- rn.events/r/eyRRMw\n\n$14.36\n\nTickets: https://go.airhorn.events/r/eyRRM
- w\nDetails: https://sf.funcheap.com/coit-comedy/\nSource: Funcheap SF
-IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/11/Screen
- -Shot-2026-11-29-at-3.37.16-PM.png
-LAST-MODIFIED:20261130T135442Z
-LOCATION:Columbus Cafe\, 562 Green Street\, San Francisco\, CA 94133
-TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/coit-comedy/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Spill the Tea on the T-Line: An Open Mic Series
 DTSTART;TZID=America/Los_Angeles:20261204T180000
 DTEND;TZID=America/Los_Angeles:20261204T210000
@@ -1417,19 +1398,17 @@ BEGIN:VEVENT
 SUMMARY:Jeffrey Keller
 DTSTART;TZID=America/Los_Angeles:20261210T190000
 DTEND;TZID=America/Los_Angeles:20261210T210000
-DTSTAMP:20261203T023344Z
+DTSTAMP:20261211T234151Z
 UID:dothebay-17110421@sf-cal
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:Comedy
 DESCRIPTION:Jeffrey Keller\nThursday\, December 10 | Cobb's Comedy Club\n\
- n18+\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?Shared
- Id=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fjeffrey-keller-san-franc
- isco-california-12-10-2026%2Fevent%2F1C00647276314D13\nDetails: https://do
- thebay.com/events/2026/12/10/jeffrey-keller-tickets\nSource: DoTheBay
+ n18+\n\nDetails: https://dothebay.com/events/2026/12/10/jeffrey-keller-tic
+ kets\nSource: DoTheBay
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/30961055/235f42d1-ea2d-4699-a16a-2c8b8e07f674.png
-LAST-MODIFIED:20261203T023344Z
+LAST-MODIFIED:20261211T234151Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -1472,19 +1451,17 @@ BEGIN:VEVENT
 SUMMARY:Dana Gould
 DTSTART;TZID=America/Los_Angeles:20261210T200000
 DTEND;TZID=America/Los_Angeles:20261210T220000
-DTSTAMP:20261203T023344Z
+DTSTAMP:20261211T234151Z
 UID:dothebay-17752424@sf-cal
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:Comedy
 DESCRIPTION:Dana Gould\nThursday\, December 10 | ​Punch Line San Francis
- co\n\n18+\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?S
- haredId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fdana-gould-san-fran
- cisco-california-12-10-2026%2Fevent%2F1C006511F853F21D\nDetails: https://d
- othebay.com/events/2026/12/10/dana-gould-tickets\nSource: DoTheBay
+ co\n\n18+\n\nDetails: https://dothebay.com/events/2026/12/10/dana-gould-ti
+ ckets\nSource: DoTheBay
 GEO:37.795486;-122.4001359
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34000127/c34fe0cd-f07b-4129-88ab-51e65f5635c9.png
-LAST-MODIFIED:20261203T023344Z
+LAST-MODIFIED:20261211T234151Z
 LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\, 
  94111
 TRANSP:TRANSPARENT
@@ -1705,6 +1682,35 @@ LOCATION:Secret Location (SF)\, San Francisco\, CA
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/sfs-hellasecret-crazy-funny-asians-friday-nigh
  t-comedy-showcase-7p-9p-85/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Stand-Up Comedy Show at de Vine Wine & Beer
+DTSTART;TZID=America/Los_Angeles:20261211T190000
+DTEND;TZID=America/Los_Angeles:20261211T210000
+DTSTAMP:20261211T234151Z
+UID:funcheap-1650627@sf-cal
+SEQUENCE:0
+CATEGORIES:Comedy Event Types Event
+DESCRIPTION:Submitted by the Event OrganizerEmon DismoreWelcome to the New
+ est Stand-Up Comedy Show in Downtown Redwood City!\nPeninsula Comedy bring
+ s their Brand of Comedy to a New Venue: de Vine Wine & Beer in Downtown Re
+ dwood City. de Vine Wine & Beer offers a wide selection of exquisite Wines
+  & they have local beer on tap. We’re bringing a hot lineup of comedians
+  to this very elegant & intimate space. Come on by for great drinks and to
+ p-notch entertainment.\n\nFeature Comedians: Keanu Carmona (Don’t Tell C
+ omedy) Emon Dismore (Peninsula Comedy)\, Miles Olson (The Function)\, Matt
+  Kennedy (Rooster T Feathers Comedy Club)\, Jordan Murty (The Function)\, 
+ Israel Medina (San Jose Improv)\, and our headliner is Shivaan Nadan (Cobb
+ s Comedy Club).\nFollow Us on instagram: @peninsulacomedy and @emondismore
+ \n\nFree\n\nTickets: https://www.eventbrite.com/e/2006247317734?aff=oddtdt
+ creator\nDetails: https://sf.funcheap.com/standup-comedy-show-de-vine-wine
+ -beer-3/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/943440
+ 300_1788650318896384_1407357694343817713_n.jpg
+LAST-MODIFIED:20261211T234151Z
+LOCATION:de Vine Wine & Beer\, 2627 Broadway\, Redwood City
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/standup-comedy-show-de-vine-wine-beer-3/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Dana Gould

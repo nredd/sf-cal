@@ -39,20 +39,4 @@ TZOFFSETFROM:-0700
 TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-SUMMARY:CHC: Purple
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-DTSTAMP:20261203T023344Z
-UID:city-hall-lights-ics-f6393dc9734de5aa@sf-cal
-SEQUENCE:0
-DESCRIPTION:International Day of Persons with Disabilities\n\nDetails: htt
- ps://www.sf.gov/location--san-francisco-city-hall\nSource: SF City Hall li
- ghting (via Robelius/sf-city-hall-lighting-calendar)
-LAST-MODIFIED:20261203T023344Z
-LOCATION:San Francisco City Hall\, 1 Dr. Carlton B. Goodlett Place\, San F
- rancisco\, CA 94102
-TRANSP:TRANSPARENT
-URL:https://www.sf.gov/location--san-francisco-city-hall
-END:VEVENT
 END:VCALENDAR
