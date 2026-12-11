@@ -40,40 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:What We Carry: Free Artist Panel w/ 5 Bay Area Artists (USF)
-DTSTART;TZID=America/Los_Angeles:20261203T173000
-DTEND;TZID=America/Los_Angeles:20261203T190000
-DTSTAMP:20261118T115305Z
-UID:funcheap-1647597@sf-cal
-SEQUENCE:0
-CATEGORIES:Free Food
-DESCRIPTION:Image: Rupy C. Tut\, (detail) Beeji da Ghar (My Grandmother’
- s Home)\, 2023 (Photo by Phillip Maisel)Join us for an artist panel and ce
- lebration for the exhibition\, What We Carry\, featuring artists Al-An deS
- ouza\, Angela Hennessy\, Stephanie Syjuco\, Rupy C. Tut\, and Maryam Yousi
- f.\nFive Bay Area artists explore questions of inheritance from those who 
- came before us–in our bodies\, in our materials\, and in our shared reco
- rd–and what we make of what we choose to keep.\nWhat We Carry is on view
-  in Thacher Gallery from December 3\, 2026–February 14\, 2027\, closed f
- rom Dec. 24-Jan.3. Presented by the MA in Museum Studies program in collab
- oration with guest curator and instructor Deena Chalabi.\n\nLocated in USF
- ’s Gleeson Library-Geschke Center\, the Thacher Gallery is free and open
-  to the public from noon to 6 pm daily at 2130 Fulton Street. usfca.edu/th
- acher-gallery\nHoliday hours.\n\nImage: Rupy C. Tut\, (detail) Beeji da Gh
- ar (My Grandmother’s Home)\, 2023 (Photo by Phillip Maisel)\n\nFree\n\nT
- ickets: https://www.usfca.edu/event/what-we-carry-artist-panel/13663273\nD
- etails: https://sf.funcheap.com/carry-free-artist-panel-5-bay-area-artists
- -usf/\nSource: Funcheap SF
-IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/11/Rupy-C
- -Tut-detail.jpg
-LAST-MODIFIED:20261118T115305Z
-LOCATION:Xavier Hall\, Fromm Building\, University of San Francisco\, 2497
-  Golden Gate Ave\, San Francisco\, CA 94118
-TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/carry-free-artist-panel-5-bay-area-artists-usf
- /
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:“Pay-What-You-Can” Taco Day at SF’s Tato (Every Friday)
 DTSTART;TZID=America/Los_Angeles:20261204T110000
 DTEND;TZID=America/Los_Angeles:20261204T170000
@@ -669,6 +635,48 @@ LOCATION:Mission District
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/12/official-santacon-san-francisco
  -pub-crawl-2026-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SF’s SantaCon-Style 2026 Pub Crawl: 10-Hours\, 14 Bars (The Miss
+ ion)
+DTSTART;TZID=America/Los_Angeles:20261212T120000
+DTEND;TZID=America/Los_Angeles:20261212T200000
+DTSTAMP:20261211T055657Z
+UID:funcheap-1597035@sf-cal
+SEQUENCE:0
+CATEGORIES:Eating Drinking
+DESCRIPTION:santaconsf.comSan Francisco’s SantaCon is always a blast\, b
+ ut the classic version can also feel like one big\, unstructured holiday f
+ ree-for-all.\n\nIf you’d prefer something a little more coordinated – 
+ with guaranteed bar access\, wristband entry\, and a clear crawl route –
+ this ticketed SantaCon-style pub crawl is a great alternative.\n\nThis yea
+ r’s event is expecting 4\,000-5\,000 Santas and is expanding to 14+ bars
+  in the Mission for the first time.\n\nSantaCon-Style Pub Crawl in The Mis
+ sion\nSaturday\, December 12\, 2026 | Noon – 8p (hours may vary by venue
+ )\nThe Mission\, San Francisco$17.85 $23.18 – Get Tickets – $5 off w/ 
+ exclusive code FUNCHEAP\nTier 1 Tickets – $7.18 $12.51 – SOLD OUT\nTie
+ r 2 Tickets – $17.85 $23.18\nTier 3 Tickets – $28.52 $33.85\nYou’ll 
+ get access to all participating bars on the crawl\, drink specials\, multi
+ ple DJs\, and venues that are actually eager to welcome tons of costumed S
+ antas. And you’ll get $5 off with code FUNCHEAP.\nTickets Include:\n🚨
+ Free Entry to 14+ Festive Bars & Nightclubs\n🕺Live DJs and Entertainmen
+ t at Select Venues\n🎄 Join the Jolliest Bar Crawl Around\n🍹 Exclusiv
+ e Holiday Drink Specials\nCostumes of all kinds are welcome – Santa suit
+ s\, elves\, reindeer\, ugly sweaters\, or full holiday mayhem.\n\n🍻 Par
+ ticipating Bars Include\n\nSkylark\nSoundtrack\nBrick & Mortar\nDahlia\nSt
+ andard Deviant\nBruno’s\nTeeth Bar\nKilowatt\nDelirium\nElixir\nGestalt\
+ nBeauty Bar\nThe Hall\nBar Tza\n\n…more may be added\n\nsantaconsf.com\n
+ \nsantaconsf.com\n\nsantaconsf.com\n\nsantaconsf.com\n\nsantaconsf.com\n\n
+ $17.85\n\nTickets: https://www.eventbrite.com/e/official-santa-con-san-fra
+ ncisco-pub-crawl-2026-tickets-1978354414309?discount=FUNCHEAP\nDetails: ht
+ tps://sf.funcheap.com/sfs-santacon-style-pub-crawl-mission/\nSource: Funch
+ eap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2025/12/176003
+ 2166018-scaled.jpg
+LAST-MODIFIED:20261211T055657Z
+LOCATION:Soundtrack\, 3192 16th Street San Francisco\, CA 94103
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/sfs-santacon-style-pub-crawl-mission/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Good VBZ × TIMBRI Holiday R&B Brunch & Toy Drive
@@ -1944,5 +1952,46 @@ LAST-MODIFIED:20261205T075841Z
 LOCATION:The Knockout\, 3223 Mission St\, San Francisco\, CA
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/drink-draw-art-event-raffle-the-knockout-151/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:$2 Off: San Francisco Spring Chocolate Salon and Festival (2027)
+DTSTART;TZID=America/Los_Angeles:20270404T110000
+DTEND;TZID=America/Los_Angeles:20270404T170000
+DTSTAMP:20261211T055657Z
+UID:funcheap-1650769@sf-cal
+SEQUENCE:0
+CATEGORIES:Eating Drinking
+DESCRIPTION:Courtesy of TasteTVDO YOU LOVE CHOCOLATE? Discover\, taste and
+  savor the finest artisan\, gourmet and premium chocolates & confections t
+ his spring at the 21st Annual CHOCOLATE SALON\, the original and premier a
+ rtisan chocolate festival on the West Coast.\nSan Francisco Spring Chocola
+ te Salon and Festival\nSunday\, April 4\, 2027 | 11am-5pm\nSan Francisco C
+ ounty Fair Building / Hall of Flowers\n1199 9th Avenue at Lincoln Way (Gol
+ den Gate Park)\, SF\nBuy Tickets – $19.89 $21.99 – save $2 with exclus
+ ive code FUNCHEAP (we know it’s not much\, but every $2 counts!)\nEarly 
+ Bird Tickets – $19.89 $21.99 (Thru Jan. 31st)\nAdvanced Tickets – $23 
+ $25\n– Tickets include all chocolate tastings\, demos\, etc.\n\nChocolat
+ e lovers\, get ready for a world of premium chocolate!\nThe original and p
+ remier artisan chocolate festival on the West Coast takes place this Sprin
+ g at the 21st Annual San Francisco International CHOCOLATE FESTIVAL & SALO
+ N\, in San Francisco. Chocolate aficionados\, fanatics\, buyers and journa
+ lists can experience the finest in artisan\, gourmet & premium chocolate i
+ n one of the world’s great culinary metropolitan areas.\nFeaturing a del
+ icious selection chosen and curated by the Organizers\, the Annual Interna
+ tional CHOCOLATE FESTIVAL & SALON participants have included master chocol
+ atiers\, confectioners\, and other culinary artisans.\nSalon highlights fe
+ ature chocolate tasting\, demonstrations – (Salon Entry includes all cho
+ colate tastings\, demos\, etc.). The is the international chocolate festiv
+ al not...\n\n$19.89\n\nTickets: https://www.eventbrite.com/e/2006077300207
+ /?discount=Funcheap\nDetails: https://sf.funcheap.com/san-francisco-chocol
+ ate-salon-golden-gate-park-fall-2027/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2024/12/chocol
+ ates-salon-promo-image2.jpg
+LAST-MODIFIED:20261211T055657Z
+LOCATION:San Francisco County Fair Building\, 9th and Lincoln Street\, San
+  Francisco\, CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/san-francisco-chocolate-salon-golden-gate-park
+ -fall-2027/
 END:VEVENT
 END:VCALENDAR
