@@ -41,25 +41,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:St. Brendan Parish School Christmas Boutique and Carnival 2026
-DTSTART;TZID=America/Los_Angeles:20261204T150000
-DTEND;TZID=America/Los_Angeles:20261204T230000
-DTSTAMP:20261202T025538Z
-UID:sf-street-events-1641309-2026-12-04T15:00:00-08:00@sf-cal
-SEQUENCE:0
-CATEGORIES:Special Event
-DESCRIPTION:Closed: Ulloa St from Rockaway Ave to Waithman Way\n\nPermit s
- tatus: Permitted\nTimes are SFMTA street-closure permit times and include 
- setup and teardown\nSource: DataSF Temporary Street Closures\n\nDetails: h
- ttps://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures
-GEO:37.742816;-122.456343
-LAST-MODIFIED:20261202T025538Z
-LOCATION:Ulloa St between Waithman Way and Laguna Honda Blvd\, San Francis
- co
-TRANSP:TRANSPARENT
-URL:https://data.sf.gov/d/8x25-yybr
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:North Beach Farmers Market 2026
 DTSTART;TZID=America/Los_Angeles:20261205T060000
 DTEND;TZID=America/Los_Angeles:20261205T150000
