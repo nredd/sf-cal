@@ -41,44 +41,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Block Party - Seal Rock Drive
-DTSTART;TZID=America/Los_Angeles:20261205T100000
-DTEND;TZID=America/Los_Angeles:20261205T160000
-DTSTAMP:20261202T025538Z
-UID:sf-street-events-pending-1652412-2026-12-05T10:00:00-08:00@sf-cal
-SEQUENCE:0
-CATEGORIES:Special Event
-DESCRIPTION:Closed: Seal Rock Dr from Clement St to Alta Mar Way\n\nPermit
-  status: Application In Review\nTimes are SFMTA street-closure permit time
- s and include setup and teardown\nSource: DataSF Temporary Street Closures
- \n\nDetails: https://data.sf.gov/d/8x25-yybr\nSource: DataSF street closur
- es (pending permit)
-GEO:37.780858;-122.507096
-LAST-MODIFIED:20261202T025538Z
-LOCATION:Seal Rock Dr between Alta Mar Way and 45th Ave\, San Francisco
-TRANSP:TRANSPARENT
-URL:https://data.sf.gov/d/8x25-yybr
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Block Party - Rivoli Street Holiday Party
-DTSTART;TZID=America/Los_Angeles:20261205T110000
-DTEND;TZID=America/Los_Angeles:20261205T180000
-DTSTAMP:20261027T222129Z
-UID:sf-street-events-pending-1634539-2026-12-05T11:00:00-08:00@sf-cal
-SEQUENCE:0
-CATEGORIES:Special Event
-DESCRIPTION:Closed: Rivoli St from Cole St to Shrader St\n\nPermit status:
-  Application In Review\nTimes are SFMTA street-closure permit times and in
- clude setup and teardown\nSource: DataSF Temporary Street Closures\n\nDeta
- ils: https://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures (pend
- ing permit)
-GEO:37.762431;-122.450016
-LAST-MODIFIED:20261027T222129Z
-LOCATION:Rivoli St between Cole St and Shrader St\, San Francisco
-TRANSP:TRANSPARENT
-URL:https://data.sf.gov/d/8x25-yybr
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:NPU - Replit Holiday Party
 DTSTART;TZID=America/Los_Angeles:20261211T060000
 DTEND;TZID=America/Los_Angeles:20261211T235900
