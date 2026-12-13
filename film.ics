@@ -40,67 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:The Polar Express
-DTSTART;TZID=America/Los_Angeles:20261206T114500
-DTEND;TZID=America/Los_Angeles:20261206T134500
-DTSTAMP:20261207T134358Z
-UID:dothebay-17979562@sf-cal
-SEQUENCE:1
-CATEGORIES:Film
-DESCRIPTION:Join us for a family adventure aboard THE POLAR EXPRESS! Tom H
- anks and director Robert Zemeckis (FORREST GUMP\, CAST AWAY) reunite for T
- HE POLAR EXPRESS\, an inspiring adventure based on the beloved children's 
- book by Chris Van Allsburg. When a doubting young boy takes an extraordina
- ry train ride to the North Pole\, he embarks on a journey of self-discover
- y that shows him that the wonder of life never fades for those who believe
- .\n\nWe believe...do you?\n\nDetails: https://dothebay.com/events/2026/12/
- 6/the-polar-express-tickets\nSource: DoTheBay
-GEO:37.7562198;-122.419185
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/35067871/6199da37-8e79-4233-af9d-3491dd7b5d9d.jpg
-LAST-MODIFIED:20261207T134358Z
-LOCATION:Alamo Drafthouse Cinema\, 2550 Mission St\, San Francisco\, CA\, 
- 94110
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/6/the-polar-express-tickets
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Cameron Winter at Carnegie Hall (35mm)
-DTSTART;TZID=America/Los_Angeles:20261206T130000
-DTEND;TZID=America/Los_Angeles:20261206T150000
-DTSTAMP:20261207T134358Z
-UID:dothebay-17856343@sf-cal
-SEQUENCE:1
-CATEGORIES:Film
-DESCRIPTION:Cameron Winter\, in December 2025\, after a months-long sold-o
- ut tour with his band Geese\, returned to New York to play a single show a
- t Carnegie Hall. This is the movie.\n\nDirected and shot on 35mm and 16mm 
- by Oscar-winning filmmaker Paul Thomas Anderson (One Battle After Another)
- \, the crew includes filmmaker and actor Benny Safdie (The Smashing Machin
- e) and music producer Ariel Rechtshaid (Grammy winner for albums with Vamp
- ire Weekend and Adele).\n\nGQ praised Cameron Winter’s show at Carnegie 
- Hall as “staggeringly good\,” and Nick Cave said he has a “a gloriou
- s\, emotive voice with brilliant\, blistering words\, a racked and wondrou
- s thing.” Winter’s solo album Heavy Metal was named one of the best of
-  the year by Pitchfork\, Rolling Stone\, Paste and Mojo and Geese’s last
-  record Getting Killed was named the best album of 2025 by The New Yorker\
- , NME\, and Stereogum.\n\nTickets for Saturday\, December 5 at 4 PM availa
- ble here\n\nTickets for Sunday\, December 6 at 1 PM available here\n\nMore
-  showtimes will be added.\n\nRuntime\n\n1h 15m\n\nYear\n\n2026\n\nDirector
- \n\nPaul Thomas Anderson\n\nFormat\n\n35mm\n\nCountry\n\nUSA\n\nLanguage\n
- \nEnglish\n\nFirst Showing\n\nDecember 5\, 2026\n\nCategories\n\nFeatured\
- n\nDetails: https://dothebay.com/events/2026/12/6/cameron-winter-at-carneg
- ie-hall-35mm-tickets\nSource: DoTheBay
-GEO:37.7647103;-122.4224081
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/34488743/ac9f2502-a939-47b6-8363-b9e4c1784d6f.jpg
-LAST-MODIFIED:20261207T134358Z
-LOCATION:Roxie Theater\, 3117 16th Street\, San Francisco\, CA\, 94103
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/6/cameron-winter-at-carnegie-hall-
- 35mm-tickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Kwentuhan Sunday: Free Filipino-Alaskan Film + Meet Filipino Creat
  ors\, Builders & Founders
 DTSTART;TZID=America/Los_Angeles:20261206T130000
@@ -859,9 +798,9 @@ BEGIN:VEVENT
 SUMMARY:Eyes Wide Shut
 DTSTART;TZID=America/Los_Angeles:20261212T120000
 DTEND;TZID=America/Los_Angeles:20261212T140000
-DTSTAMP:20261023T171442Z
+DTSTAMP:20261213T215219Z
 UID:dothebay-17979576@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Film
 DESCRIPTION:In IT’S A WONDERFUL LIFE\, Jimmy Stewart’s George Bailey\,
   at the height of his suicidal despair and panic\, imagines a world in whi
@@ -880,14 +819,12 @@ DESCRIPTION:In IT’S A WONDERFUL LIFE\, Jimmy Stewart’s George Bailey\,
   the film poses more questions than it answers. For certain\, EYES WIDE SH
  UT is a brutally funny sexscapade that puts an ellipses at the end of Kubr
  ick’s storied career – and\, most importantly – stands as a crucial 
- text for our modern world. Fidelio!\n\nTickets: https://drafthouse.com/sf/
- show/queer-film-theory-101-eyes-wide-shut?cinemaId=0802&sessionId=23199\nD
- etails: https://dothebay.com/events/2026/12/12/eyes-wide-shut-tickets\nSou
- rce: DoTheBay
+ text for our modern world. Fidelio!\n\nDetails: https://dothebay.com/event
+ s/2026/12/12/eyes-wide-shut-tickets\nSource: DoTheBay
 GEO:37.7562198;-122.419185
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35067950/9ff46f3b-5714-45b3-84f1-15d71ba0b774.jpg
-LAST-MODIFIED:20261023T171442Z
+LAST-MODIFIED:20261213T215219Z
 LOCATION:Alamo Drafthouse Cinema\, 2550 Mission St\, San Francisco\, CA\, 
  94110
 TRANSP:TRANSPARENT
@@ -898,9 +835,9 @@ SUMMARY:Dr. Seuss's How the Grinch Stole Christmas—Film with Live Orches
  tra
 DTSTART;TZID=America/Los_Angeles:20261212T140000
 DTEND;TZID=America/Los_Angeles:20261212T160000
-DTSTAMP:20261127T014655Z
+DTSTAMP:20261213T215219Z
 UID:dothebay-17568473@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Film
 DESCRIPTION:[RESCHEDULED FROM THURSDAY\, DECEMBER 10 AT 7:30PM]\n\nHoliday
  s with the SF Symphony\nDr. Seuss's How the Grinch Stole Christmas—Film 
@@ -918,15 +855,13 @@ DESCRIPTION:[RESCHEDULED FROM THURSDAY\, DECEMBER 10 AT 7:30PM]\n\nHoliday
  st with sparkling wine\, enjoy holiday desserts\, and swing by the hot-cho
  colate cart all month long.\n\nArtists\n\nJoshua Gersen\, Conductor\nSan F
  rancisco Symphony\n\nFilm\n\nJanes Horner\, Composer\nRon Howard\, Directo
- r\n\n[RESCHEDULED FROM 12/10] Holidays with the SF Symphony\n\nTickets: ht
- tps://www.sfsymphony.org/Buy-Tickets/2026-27/Grinch?utm_source=dothebay&ut
- m_medium=email&utm_campaign=grinch\nDetails: https://dothebay.com/events/2
- 026/12/12/dr-seuss-s-how-the-grinch-stole-christmas-tickets\nSource: DoThe
- Bay
+ r\n\n[RESCHEDULED FROM 12/10] Holidays with the SF Symphony\n\nDetails: ht
+ tps://dothebay.com/events/2026/12/12/dr-seuss-s-how-the-grinch-stole-chris
+ tmas-tickets\nSource: DoTheBay
 GEO:37.7782755;-122.4198453
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/33611551/92f01ab8-a117-472c-81e1-8a8e03071784.jpg
-LAST-MODIFIED:20261127T014655Z
+LAST-MODIFIED:20261213T215219Z
 LOCATION:Davies Symphony Hall\, Grove Street & Van Ness Avenue\, San Franc
  isco\, CA\, 94102
 TRANSP:TRANSPARENT
@@ -937,17 +872,17 @@ BEGIN:VEVENT
 SUMMARY:Sambizanga
 DTSTART;TZID=America/Los_Angeles:20261212T140000
 DTEND;TZID=America/Los_Angeles:20261212T160000
-DTSTAMP:20261201T055148Z
+DTSTAMP:20261213T215219Z
 UID:dothebay-18085501@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Film
-DESCRIPTION:FREE\nYBCA\n\nTickets: https://bit.ly/4y2Pmwo \nDetails: https
- ://dothebay.com/events/2026/12/12/sambizanga-tickets\nSource: DoTheBay\n\n
- Also listed on:\n- https://sf.funcheap.com/sambizanga/
+DESCRIPTION:FREE\nYBCA\n\nDetails: https://dothebay.com/events/2026/12/12/
+ sambizanga-tickets\nSource: DoTheBay\n\nAlso listed on:\n- https://sf.func
+ heap.com/sambizanga/
 GEO:37.7856437;-122.4021904
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35512108/9b219a51-cf6d-4735-9026-9d0a0fb31274.jpg
-LAST-MODIFIED:20261201T055148Z
+LAST-MODIFIED:20261213T215219Z
 LOCATION:Yerba Buena Center for the Arts\, 701 Mission St\, San Francisco\
  , CA\, 94103
 TRANSP:TRANSPARENT
@@ -957,23 +892,21 @@ BEGIN:VEVENT
 SUMMARY:Dazed and Confused
 DTSTART;TZID=America/Los_Angeles:20261212T143000
 DTEND;TZID=America/Los_Angeles:20261212T163000
-DTSTAMP:20261104T195100Z
+DTSTAMP:20261213T215219Z
 UID:dothebay-17962347@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Film
 DESCRIPTION:Dazed and Confused\, 1993 Directed by Richard Linklater\n\nSEE
   IT WITH A BUD.\n\nThe adventures of a group of Texas teens on their last 
  day of school in 1976\, centering on student Randall Floyd\, who moves eas
  ily among stoners\, jocks and geeks. Floyd is a star athlete\, but he also
   likes smoking weed\, which presents a conundrum when his football coach d
- emands he sign a no drugs pledge.\n\nTickets: https://ticketing.uswest.vee
- zi.com/purchase/20215?siteToken=d2atbcege5knqsavntt91g1250\nDetails: https
- ://dothebay.com/events/2026/12/12/dazed-and-confused-tickets\nSource: DoTh
- eBay
+ emands he sign a no drugs pledge.\n\nDetails: https://dothebay.com/events/
+ 2026/12/12/dazed-and-confused-tickets\nSource: DoTheBay
 GEO:37.782364;-122.482951
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34989043/362d716d-c414-4c77-9354-0ec54dd3f656.jpg
-LAST-MODIFIED:20261104T195100Z
+LAST-MODIFIED:20261213T215219Z
 LOCATION:Cinema SF\, 2200 Clement Street\, San Francisco\, CA 94121 \, San
   Francisco\, CA\, 94117
 TRANSP:TRANSPARENT
@@ -983,9 +916,9 @@ BEGIN:VEVENT
 SUMMARY:National Lampoon's Christmas Vacation
 DTSTART;TZID=America/Los_Angeles:20261212T160000
 DTEND;TZID=America/Los_Angeles:20261212T180000
-DTSTAMP:20261023T171442Z
+DTSTAMP:20261213T215219Z
 UID:dothebay-17979559@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Film
 DESCRIPTION:Mele-ki-liki-maka is Hawaii's way to say Merry Christmas to yo
  u.\n\nBad luck seems to follow Clark Griswold and his family no matter whe
@@ -994,15 +927,13 @@ DESCRIPTION:Mele-ki-liki-maka is Hawaii's way to say Merry Christmas to yo
  opping down the biggest tree in the forest\, hanging a million Christmas l
  ights\, and dealing with his obnoxious visiting family members. He does th
  is all while banking on his holiday bonus – but will it come?\n\nIs NATI
- ONAL LAMPOON'S CHRISTMAS VACATION a perfect Christmas movie? Yes.\n\nTicke
- ts: https://drafthouse.com/sf/show/movie-party-national-lampoons-christmas
- -vacation?cinemaId=0802&sessionId=22968\nDetails: https://dothebay.com/eve
- nts/2026/12/12/national-lampoon-s-christmas-vacation-tickets\nSource: DoTh
- eBay
+ ONAL LAMPOON'S CHRISTMAS VACATION a perfect Christmas movie? Yes.\n\nDetai
+ ls: https://dothebay.com/events/2026/12/12/national-lampoon-s-christmas-va
+ cation-tickets\nSource: DoTheBay
 GEO:37.7562198;-122.419185
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35067856/5919613d-d01d-4c00-8999-1d5c8cb97149.jpg
-LAST-MODIFIED:20261023T171442Z
+LAST-MODIFIED:20261213T215219Z
 LOCATION:Alamo Drafthouse Cinema\, 2550 Mission St\, San Francisco\, CA\, 
  94110
 TRANSP:TRANSPARENT
@@ -1013,9 +944,9 @@ BEGIN:VEVENT
 SUMMARY:Floating Features: National Lampoon’s Christmas Vacation
 DTSTART;TZID=America/Los_Angeles:20261212T183000
 DTEND;TZID=America/Los_Angeles:20261212T203000
-DTSTAMP:20261014T214646Z
+DTSTAMP:20261213T215219Z
 UID:dothebay-17757309@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Film
 DESCRIPTION:The Griswolds have planned all year for a great summer vacatio
  n. From their suburban Chicago home\, across America\, to the wonders of W
@@ -1031,14 +962,13 @@ DESCRIPTION:The Griswolds have planned all year for a great summer vacatio
  a totally unique al fresco movie experience.\n\nFull schedule available he
  re.\n\nRuntime\n\n1h 38m\n\nYear\n\n1983\n\nDirector\n\nHarold Ramis\n\nFo
  rmat\n\nDCP\n\nFirst Showing\n\nDecember 12\, 2026\n\nCategories\n\nFloati
- ng Features\n\n\,\n\nFeatured\, Floating Features\n\nTickets: https://www.
- redandwhite.com/floating-features\nDetails: https://dothebay.com/events/20
- 26/12/12/floating-features-national-lampoon-s-christmas-vacation-tickets\n
- Source: DoTheBay
+ ng Features\n\n\,\n\nFeatured\, Floating Features\n\nDetails: https://doth
+ ebay.com/events/2026/12/12/floating-features-national-lampoon-s-christmas-
+ vacation-tickets\nSource: DoTheBay
 GEO:37.7647103;-122.4224081
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34022734/61972364-ef0f-4cf5-9a11-791bddf89b03.jpg
-LAST-MODIFIED:20261014T214646Z
+LAST-MODIFIED:20261213T215219Z
 LOCATION:Roxie Theater\, 3117 16th Street\, San Francisco\, CA\, 94103
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/12/floating-features-national-lamp

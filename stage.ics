@@ -40,30 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:The Room
-DTSTART;TZID=America/Los_Angeles:20261205T230000
-DTEND;TZID=America/Los_Angeles:20261206T010000
-DTSTAMP:20261126T170128Z
-UID:dothebay-18071098@sf-cal
-SEQUENCE:0
-CATEGORIES:Theatre & Performing Arts
-DESCRIPTION:Johnny is a successful banker who lives happily in a San Franc
- isco townhouse with his fiancée\, Lisa. One day\, inexplicably\, she gets
-  bored of him and decides to seduce Johnny's best friend\, Mark. From ther
- e\, nothing will be the same again.\n\nThis film can be used with loyalty 
- cards or our 2026 annual CinemaSFBay passes\n\nTickets: https://ticketing.
- uswest.veezi.com/purchase/20412?siteToken=52wkfzmjpwjjfpz3ye7tz8wscg\nDeta
- ils: https://dothebay.com/events/2026/12/5/the-room-tickets\nSource: DoThe
- Bay
-GEO:37.7760419;-122.498063
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/35452266/efc1b47e-1b1a-42b3-939e-529f94eb8144.jpg
-LAST-MODIFIED:20261126T170128Z
-LOCATION:Balboa Theater\, 3630 Balboa St\, San Francisco\, CA\, 94121
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/5/the-room-tickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:“Lindy in the Park” Swing Dance Party (Golden Gate Park)
 DTSTART;TZID=America/Los_Angeles:20261206T110000
 DTEND;TZID=America/Los_Angeles:20261206T140000
@@ -103,64 +79,6 @@ LOCATION:JFK Drive Lindy Hop Spot\, JFK Dr. & Music Concourse Dr\, San Fra
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/lindy-in-the-park-swing-dance-party-golden-gat
  e-park-282/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:AHITH FEST 2026: Short Film Collection
-DTSTART;TZID=America/Los_Angeles:20261206T123000
-DTEND;TZID=America/Los_Angeles:20261206T143000
-DTSTAMP:20261207T134358Z
-UID:dothebay-18071097@sf-cal
-SEQUENCE:1
-CATEGORIES:Theatre & Performing Arts
-DESCRIPTION:A curated collection of genre films highlighting the LGBTQ+ co
- mmunity.\n\nTitles are listed alphabetically\, not in their screening orde
- r.\n\nBad Dad (12 Minutes)\n\nWith his divorce barely finalized\, Warren r
- etreats from the city he always resented to a quiet lake house\, hoping to
-  find some peace with his young son\, KJ. But when a stranger named David 
- turns up at the door asking for help\, the night takes a turn Warren never
-  could have anticipated.\n\nGET INTO THE SPIRIT (5 Minutes)\n\nWhile attem
- pting to communicate with a handsome ghost haunting their house\, two husb
- ands discover there are many ways a spirit can reach out from beyond the g
- rave.\n\ni love zombies (7 Minutes)\n\nA Latina influencer survives the zo
- mbie apocalypse by hosting a rogue walkie-talkie podcast to find supplies 
- and other sapphics. When her ex shows up with a new girlfriend and learns 
- zombies are bilingual\, survival gets complicated.\n\nThe Inheritance (15 
- Minutes)\n\nVenus\, a Black violinist\, accompanies her wife\, Harley\, to
-  clear out a family estate. Once there\, Venus begins experiencing disturb
- ing visions that blur the line between past and present\, drawing her into
-  the house’s dark history. As the haunting intensifies\, she uncovers bu
- ried secrets of generational trauma\, ancestral legacies\, and unspoken fa
- mily pain.\n\nJack $hack (15 Minutes)\n\nJack $hack is a comedic and fanta
- stical exploration of hustle culture.\n\nDesperate to raise funds for thei
- r church\, a trio of color-run participants attempt a short cut to win pri
- z...\n\nDetails: https://dothebay.com/events/2026/12/6/ahith-fest-2026-sho
- rt-film-collection-tickets\nSource: DoTheBay
-GEO:37.7760419;-122.498063
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/35452263/f7261b2f-e1cc-49e0-8188-4f4586a21d84.jpg
-LAST-MODIFIED:20261207T134358Z
-LOCATION:Balboa Theater\, 3630 Balboa St\, San Francisco\, CA\, 94121
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/6/ahith-fest-2026-short-film-colle
- ction-tickets
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Wiz
-DTSTART;TZID=America/Los_Angeles:20261206T130000
-DTEND;TZID=America/Los_Angeles:20261206T150000
-DTSTAMP:20261207T134358Z
-UID:dothebay-17648104@sf-cal
-SEQUENCE:1
-CATEGORIES:Theatre & Performing Arts
-DESCRIPTION:Details: https://dothebay.com/events/2026/12/6/the-wiz-tickets
- \nSource: DoTheBay
-GEO:37.779246;-122.4145712
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/33506824/a55f8bd5-3879-4c3d-9bc8-30adac61dc44.jpg
-LAST-MODIFIED:20261207T134358Z
-LOCATION:Orpheum Theatre\, 1192 Market Street\, San Francisco\, CA\, 94102
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/6/the-wiz-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Presentation: Eugene O’Neill: 51 Plays in 51 Minutes
@@ -1217,9 +1135,9 @@ BEGIN:VEVENT
 SUMMARY:AHITH FEST 2026: Short Film Collection Seven
 DTSTART;TZID=America/Los_Angeles:20261212T120000
 DTEND;TZID=America/Los_Angeles:20261212T140000
-DTSTAMP:20261127T014655Z
+DTSTAMP:20261213T215219Z
 UID:dothebay-18082074@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Theatre & Performing Arts
 DESCRIPTION:A diverse collection of non-Feature films from varied genres.\
  n\nTitles are listed alphabetically\, not in their screening order.\n\n3:0
@@ -1242,13 +1160,12 @@ DESCRIPTION:A diverse collection of non-Feature films from varied genres.\
  tion\, he struggles to prove his worth and reclaim his place in the spotli
  ght.\n\nWithin Laws (14 Minutes)\n\nA couple\, on a journey to visit rural
   in-laws\, are terrorized by screams from the woods and a mysterious stalk
- er....\n\nTickets: https://www.balboamovies.com/calendar-of-events/ahith-2
- 026-short-films-seven\nDetails: https://dothebay.com/events/2026/12/12/ahi
- th-fest-2026-short-film-collection-seven-tickets\nSource: DoTheBay
+ er....\n\nDetails: https://dothebay.com/events/2026/12/12/ahith-fest-2026-
+ short-film-collection-seven-tickets\nSource: DoTheBay
 GEO:37.7760419;-122.498063
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35498562/06e5a05d-b186-4826-9579-7d376965cb9c.jpg
-LAST-MODIFIED:20261127T014655Z
+LAST-MODIFIED:20261213T215219Z
 LOCATION:Balboa Theater\, 3630 Balboa St\, San Francisco\, CA\, 94121
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/12/ahith-fest-2026-short-film-coll
@@ -1258,9 +1175,9 @@ BEGIN:VEVENT
 SUMMARY:The Outsiders
 DTSTART;TZID=America/Los_Angeles:20261212T130000
 DTEND;TZID=America/Los_Angeles:20261212T150000
-DTSTAMP:20261014T214646Z
+DTSTAMP:20261213T215219Z
 UID:dothebay-17665322@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Theatre & Performing Arts
 DESCRIPTION:US Tour - 2 venues\n\nThe winner of four 2024 Tony Awards®\, 
  including Best Musical.\n\nAdapted from S.E. Hinton’s seminal novel and 
@@ -1271,13 +1188,12 @@ DESCRIPTION:US Tour - 2 venues\n\nThe winner of four 2024 Tony Awards®\,
   Kuperman & Jeff Kuperman\, and direction by Tony Award® winner Danya Tay
  mor. Entertainment Weekly says\, "It has the power to inspire an entire ge
  neration."\n\nOrpheum Theatre\n\nWed\, Dec 9 - Sun\, Dec 27\, 2026\n\nSaen
- ger Theatre\n\nTue\, Mar 30 - Sun\, Apr 4\, 2027\n\nTickets: https://us.at
- gtickets.com/events/the-outsiders/\nDetails: https://dothebay.com/events/2
- 026/12/12/the-outsiders-tickets\nSource: DoTheBay
+ ger Theatre\n\nTue\, Mar 30 - Sun\, Apr 4\, 2027\n\nDetails: https://dothe
+ bay.com/events/2026/12/12/the-outsiders-tickets\nSource: DoTheBay
 GEO:37.779246;-122.4145712
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/33588569/133eb722-4c5c-42a2-b21a-66b26de265b9.jpg
-LAST-MODIFIED:20261014T214646Z
+LAST-MODIFIED:20261213T215219Z
 LOCATION:Orpheum Theatre\, 1192 Market Street\, San Francisco\, CA\, 94102
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/12/the-outsiders-tickets
@@ -1286,9 +1202,9 @@ BEGIN:VEVENT
 SUMMARY:AHITH FEST 2026: Short Film Collection Eight
 DTSTART;TZID=America/Los_Angeles:20261212T140000
 DTEND;TZID=America/Los_Angeles:20261212T160000
-DTSTAMP:20261127T014655Z
+DTSTAMP:20261213T215219Z
 UID:dothebay-18082073@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Theatre & Performing Arts
 DESCRIPTION:A diverse collection of non-Feature films from varied genres.\
  n\nTitles are listed alphabetically\, not in their screening order.\n\nAll
@@ -1311,13 +1227,12 @@ DESCRIPTION:A diverse collection of non-Feature films from varied genres.\
  gain\, he takes it and is briefly reunited with her through vivid visions.
   But after misreading the instructions and ingesting it incorrectly\, the 
  experience turns into a physical nightmare as his body begins viole...\n\n
- Tickets: https://www.balboamovies.com/calendar-of-events/ahith-2026-short-
- films-8\nDetails: https://dothebay.com/events/2026/12/12/ahith-fest-2026-s
- hort-film-collection-eight-tickets\nSource: DoTheBay
+ Details: https://dothebay.com/events/2026/12/12/ahith-fest-2026-short-film
+ -collection-eight-tickets\nSource: DoTheBay
 GEO:37.7760419;-122.498063
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35498538/3ac5e394-22a4-4c5c-b129-c926a8077358.jpg
-LAST-MODIFIED:20261127T014655Z
+LAST-MODIFIED:20261213T215219Z
 LOCATION:Balboa Theater\, 3630 Balboa St\, San Francisco\, CA\, 94121
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/12/ahith-fest-2026-short-film-coll
@@ -1327,17 +1242,16 @@ BEGIN:VEVENT
 SUMMARY:The Compton's Cafeteria Riot
 DTSTART;TZID=America/Los_Angeles:20261212T160000
 DTEND;TZID=America/Los_Angeles:20261212T180000
-DTSTAMP:20261201T055148Z
+DTSTAMP:20261213T215219Z
 UID:dothebay-18139273@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Theatre & Performing Arts
 DESCRIPTION:See an immersive play about the 1966 Compton’s Cafeteria Rio
  t\, a landmark transgender uprising against police harassment\, with $15 o
  ff tickets using code CCRxIHRD26 (case-sensitive).\n\n$15 with code CCRxIH
- RD26\n\nTickets: https://www.tickettailor.com/events/comptonscafeteriariot
- play/1511421\nDetails: https://dothebay.com/events/2026/12/12/the-compton-
- s-cafeteria-riot-tickets\nSource: DoTheBay
-LAST-MODIFIED:20261201T055148Z
+ RD26\n\nDetails: https://dothebay.com/events/2026/12/12/the-compton-s-cafe
+ teria-riot-tickets\nSource: DoTheBay
+LAST-MODIFIED:20261213T215219Z
 LOCATION:The Compton's Cafeteria Riot\, 835 Larkin St.\, San Francisco\, C
  A\, 94109
 TRANSP:TRANSPARENT
@@ -1389,9 +1303,9 @@ BEGIN:VEVENT
 SUMMARY:AHITH FEST 2026: Frankenstein
 DTSTART;TZID=America/Los_Angeles:20261212T184500
 DTEND;TZID=America/Los_Angeles:20261212T204500
-DTSTAMP:20261127T014655Z
+DTSTAMP:20261213T215219Z
 UID:dothebay-18082072@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Theatre & Performing Arts
 DESCRIPTION:Sleepbomb returns to Another Hole in the Head Film Festival wi
  th an all-new live score for the original 1931 horror classic Frankenstein
@@ -1404,14 +1318,13 @@ DESCRIPTION:Sleepbomb returns to Another Hole in the Head Film Festival wi
  d original live scores for genre classics throughout the West Coast\, incl
  uding The Cabinet of Dr. Caligari\, Nosferatu\, Metropolis\, George A. Rom
  ero's Night of the Living Dead (1968)\, and John Milius' Conan the Barbari
- an (1982).\n\nPlaying as part of Another Hole in the Head 2026\n\nTickets:
-  https://www.balboamovies.com/calendar-of-events/ahith-2026-frankenstein\n
- Details: https://dothebay.com/events/2026/12/12/ahith-fest-2026-frankenste
- in-tickets\nSource: DoTheBay
+ an (1982).\n\nPlaying as part of Another Hole in the Head 2026\n\nDetails:
+  https://dothebay.com/events/2026/12/12/ahith-fest-2026-frankenstein-ticke
+ ts\nSource: DoTheBay
 GEO:37.7760419;-122.498063
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35520863/03eb8b75-5196-402b-a3b2-f33883166938.jpg
-LAST-MODIFIED:20261127T014655Z
+LAST-MODIFIED:20261213T215219Z
 LOCATION:Balboa Theater\, 3630 Balboa St\, San Francisco\, CA\, 94121
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/12/ahith-fest-2026-frankenstein-ti
@@ -1450,9 +1363,9 @@ BEGIN:VEVENT
 SUMMARY:SALSON Live Salsa + Live Bachata | Dance Saturdays Holiday Party
 DTSTART;TZID=America/Los_Angeles:20261212T194500
 DTEND;TZID=America/Los_Angeles:20261212T214500
-DTSTAMP:20261204T223336Z
+DTSTAMP:20261213T215219Z
 UID:dothebay-18159494@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Dance
 DESCRIPTION:Dance Saturdays Holiday Party: SALSON plays live salsa AND liv
  e bachata on the main floor\, with a dedicated bachata room too. Beginner 
@@ -1461,15 +1374,12 @@ DESCRIPTION:Dance Saturdays Holiday Party: SALSON plays live salsa AND liv
  :30 AM. Space 550\, 550 Barneveld Ave\, San Francisco. 21+. Tickets: https
  ://www.eventbrite.com/e/salson-live-salsa-live-bachata-dance-saturdays-hol
  iday-party-tickets-2002759987034\n\n$21.99 - $40. 21+\nDance Crazy Product
- ions\n\nTickets: https://consumer.pxf.io/APvP5J?u=https%3A%2F%2Fwww.eventb
- rite.com%2Fe%2Fsalson-live-salsa-live-bachata-dance-saturdays-holiday-part
- y-tickets-2002759987034\nDetails: https://dothebay.com/events/2026/12/12/s
- alson-live-salsa-live-bachata-dance-saturdays-holiday-party-tickets\nSourc
- e: DoTheBay
+ ions\n\nDetails: https://dothebay.com/events/2026/12/12/salson-live-salsa-
+ live-bachata-dance-saturdays-holiday-party-tickets\nSource: DoTheBay
 GEO:37.73995;-122.404709
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35836243/e0da5703-04b3-4efe-866c-d15e17ca5eae.jpg
-LAST-MODIFIED:20261204T223336Z
+LAST-MODIFIED:20261213T215219Z
 LOCATION:Space 550\, 550 Barneveld Avenue\, San Francisco\, CA\, 94102
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/12/salson-live-salsa-live-bachata-
@@ -1479,9 +1389,9 @@ BEGIN:VEVENT
 SUMMARY:LIVE MUSIC: June McDoom
 DTSTART;TZID=America/Los_Angeles:20261212T200000
 DTEND;TZID=America/Los_Angeles:20261212T220000
-DTSTAMP:20261104T195100Z
+DTSTAMP:20261213T215219Z
 UID:dothebay-17696032@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Theatre & Performing Arts
 DESCRIPTION:Throwin’ Bo’s presents:\n\nJune McDoom\n\nThere is a hush 
  most of us only knew as children\, the warm drift between familiar househo
@@ -1504,13 +1414,12 @@ DESCRIPTION:Throwin’ Bo’s presents:\n\nJune McDoom\n\nThere is a hush
  \, the music was already in the air. Her grandfather\, Colin Smith\, is a 
  distinguished mento man who played banjo and guitar and built his own rumb
  a boxes\, worked to keep Jamaica's oldest acoustic folk form alive....\n\n
- Tickets: https://consumer.pxf.io/APvP5J?u=https%3A%2F%2Fwww.eventbrite.com
- %2Fe%2F1996177913876%3Faff%3Doddtdtcreator\nDetails: https://dothebay.com/
- events/2026/12/12/live-music-june-mcdoom-tickets\nSource: DoTheBay
+ Details: https://dothebay.com/events/2026/12/12/live-music-june-mcdoom-tic
+ kets\nSource: DoTheBay
 GEO:37.782364;-122.482951
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/33726444/3995ced8-f5b8-4b9c-a535-6b0f822402a2.png
-LAST-MODIFIED:20261104T195100Z
+LAST-MODIFIED:20261213T215219Z
 LOCATION:4 Star Theater\, 2200 Clement St\, San Francisco\, CA\, 94121
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/12/live-music-june-mcdoom-tickets
@@ -1592,17 +1501,17 @@ BEGIN:VEVENT
 SUMMARY:Duran Mode New Wave Dance Party
 DTSTART;TZID=America/Los_Angeles:20261212T210000
 DTEND;TZID=America/Los_Angeles:20261212T230000
-DTSTAMP:20261211T055657Z
+DTSTAMP:20261213T215219Z
 UID:dothebay-18180743@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Dance
-DESCRIPTION:$12.51\nDuran Mode new wave dance party\n\nTickets: https://go
- .airhorn.events/r/wvAAke\nDetails: https://dothebay.com/events/2026/12/12/
- duran-mode-new-wave-dance-party-tickets\nSource: DoTheBay
+DESCRIPTION:$12.51\nDuran Mode new wave dance party\n\nDetails: https://do
+ thebay.com/events/2026/12/12/duran-mode-new-wave-dance-party-tickets\nSour
+ ce: DoTheBay
 GEO:37.77541739999999;-122.409985
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35931403/a2f36732-9a02-469f-a89c-24447f766e88.jpg
-LAST-MODIFIED:20261211T055657Z
+LAST-MODIFIED:20261213T215219Z
 LOCATION:Cat Club\, 1190 Folsom Street\, San Francisco\, CA\, 94103
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/12/duran-mode-new-wave-dance-party
@@ -1612,9 +1521,9 @@ BEGIN:VEVENT
 SUMMARY:AHITH FEST 2026: Sleepaway Camp + 1 Short Film
 DTSTART;TZID=America/Los_Angeles:20261212T214500
 DTEND;TZID=America/Los_Angeles:20261212T234500
-DTSTAMP:20261127T014655Z
+DTSTAMP:20261213T215219Z
 UID:dothebay-18082071@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Theatre & Performing Arts
 DESCRIPTION:Some summer camps are unforgettable. Others are downright dead
  ly. Welcome to Camp Arawak — where the summer of your nightmares begins 
@@ -1636,14 +1545,13 @@ DESCRIPTION:Some summer camps are unforgettable. Others are downright dead
  s\, and the unmistakable atmosphere of watching a forbidden horror movie o
  n a worn-out rental tape.\n\nWhether you're a longtime fan or experiencing
   the madness of Camp Arawak for the very first time\, this is the perfect 
- way to revisit one of the strangest\, sleaziest\, and most unfor...\n\nTic
- kets: https://www.balboamovies.com/calendar-of-events/ahith-2026-sleepaway
- -camp\nDetails: https://dothebay.com/events/2026/12/12/ahith-fest-2026-sle
- epaway-camp-1-short-film-tickets\nSource: DoTheBay
+ way to revisit one of the strangest\, sleaziest\, and most unfor...\n\nDet
+ ails: https://dothebay.com/events/2026/12/12/ahith-fest-2026-sleepaway-cam
+ p-1-short-film-tickets\nSource: DoTheBay
 GEO:37.7760419;-122.498063
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35498537/0ef6ee46-acef-41e3-9b6d-db85e8dc1b1b.jpg
-LAST-MODIFIED:20261127T014655Z
+LAST-MODIFIED:20261213T215219Z
 LOCATION:Balboa Theater\, 3630 Balboa St\, San Francisco\, CA\, 94121
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/12/ahith-fest-2026-sleepaway-camp-
@@ -6287,6 +6195,25 @@ LOCATION:San Francisco Playhouse\, 450 Post St.\, San Francisco\, CA
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/5-off-tix-san-francisco-playhouses-rent-dec-11
  -feb-6-5/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Bodyguard
+DTSTART;TZID=America/Los_Angeles:20270211T193000
+DTEND;TZID=America/Los_Angeles:20270211T213000
+DTSTAMP:20261213T215219Z
+UID:dothebay-17815282@sf-cal
+SEQUENCE:0
+CATEGORIES:Theatre & Performing Arts
+DESCRIPTION:Tickets: https://us.atgtickets.com/events/the-bodyguard/\nDeta
+ ils: https://dothebay.com/events/2027/2/11/the-bodyguard-tickets\nSource: 
+ DoTheBay
+GEO:37.7825715;-122.4110742
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/34324571/6e864f2e-0a48-4d41-bac5-d3c53f97ff75.jpg
+LAST-MODIFIED:20261213T215219Z
+LOCATION:Golden Gate Theatre\, 1 Taylor St\, San Francisco\, CA\, 94102
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/2/11/the-bodyguard-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Golden Gate Park “Singing in the Park” Community Party
