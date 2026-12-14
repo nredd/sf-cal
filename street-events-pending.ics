@@ -327,4 +327,27 @@ LOCATION:Maiden Ln between Stockton St and Grant Ave\, San Francisco
 TRANSP:TRANSPARENT
 URL:https://data.sf.gov/d/8x25-yybr
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunset Night Market 2027
+DTSTART;TZID=America/Los_Angeles:20270212T120000
+DTEND;TZID=America/Los_Angeles:20270212T235900
+DTSTAMP:20261214T142416Z
+UID:sf-street-events-pending-1668204-2027-02-12T12:00:00-08:00@sf-cal
+SEQUENCE:0
+CATEGORIES:Special Event
+DESCRIPTION:Closed: Irving St from 24th Ave to 25th Ave\; Irving St from 2
+ 3rd Ave to 24th Ave\; 24th Ave from Lincoln Way to Irving St\; 24th Ave fr
+ om Irving St to Judah St\; 21st Ave from Lincoln Way to Irving St\; Irving
+  St from 21st Ave to 22nd Ave\; 21st Ave from Irving St to Judah St\; Irvi
+ ng St from 22nd Ave to 23rd Ave\; Irving St from 20th Ave to 21st Ave\n\nP
+ ermit status: Submitted\nTimes are SFMTA street-closure permit times and i
+ nclude setup and teardown\nSource: DataSF Temporary Street Closures\n\nDet
+ ails: https://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures (pen
+ ding permit)
+GEO:37.763302;-122.483018
+LAST-MODIFIED:20261214T142416Z
+LOCATION:Irving St between 20th Ave and 25th Ave\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://data.sf.gov/d/8x25-yybr
+END:VEVENT
 END:VCALENDAR
