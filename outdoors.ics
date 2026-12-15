@@ -40,47 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Japanese Tea Garden’s Free Admission Hour (Golden Gate Park)
-DTSTART;TZID=America/Los_Angeles:20261207T090000
-DTEND;TZID=America/Los_Angeles:20261207T100000
-DTSTAMP:20261027T152452Z
-UID:funcheap-1644518@sf-cal
-SEQUENCE:0
-CATEGORIES:Outdoors
-DESCRIPTION:Japanese Tea Garden’s Free Admission Hour (Golden Gate Park)
- \nJapanese Tea Garden\nThe Japanese Tea Garden provides visitors from arou
- nd the world with an opportunity to experience the natural beauty\, tranqu
- ility\, and harmony of a Japanese-style garden in the heart of San Francis
- co’s Golden Gate Park.\nOriginally created as a “Japanese Village” e
- xhibit for the 1894 California Midwinter International Exposition\, the Ja
- panese Tea Garden endures as one of the most popular attractions in San Fr
- ancisco\, featuring classic elements such as an arched drum bridge\, pagod
- as\, stone lanterns\, stepping stone paths\, native Japanese plants\, sere
- ne koi ponds\, and a zen garden. Cherry blossom trees bloom throughout the
-  garden in March and April.\nAdmission to the Japanese Tea Garden is free 
- for San Francisco residents with valid ID. Free hours for everyone (even n
- on-residents) are 9-10 am every Monday\, Wednesday and Friday.\n\nPlease n
- ote that hours and costs change frequently.\nJapanese Tea Garden\n75 Hagiw
- ara Tea Garden\, Golden Gate Park\, SF\nFREE for San Francisco Residents w
- / ID\nFREE for Everyone from 9-10 am on Mondays\, Wednesdays and Fridays\n
- Non Resident Fees\nAdults: $12-16 (depends on season)\n(February – Novem
- ber) $14\n(December – January) $12\n(Weekends year-round) $16\nSeniors (
- ages 65+ w/ID) $7\nYouth (ages 12-17) $7\nChildren (ages 5-11) $3\nChildre
- n (under 5) FREE\nHours Of Operation\nLast entry 30 minutes before closing
- \nSpring – Summer Hours\nMarch – October\n9am – 5:45pm\nFall – Win
- ter Hours\nNovembe...\n\nFree\n\nTickets: https://www.japaneseteagardensf.
- com/vist\nDetails: https://sf.funcheap.com/japanese-tea-gardens-free-admis
- sion-hour-golden-gate-park-462/\nSource: Funcheap SF
-IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2020/07/japane
- seteagarden-scaled-e1595352236641.jpeg
-LAST-MODIFIED:20261027T152452Z
-LOCATION:Japanese Tea Garden\, 75 Hagiwara Tea Garden Dr\, San Francisco\,
-  CA
-TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/japanese-tea-gardens-free-admission-hour-golde
- n-gate-park-462/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:San Francisco Botanical Garden’s Free Day (2nd Tuesdays)
 DTSTART;TZID=America/Los_Angeles:20261208T073000
 DTEND;TZID=America/Los_Angeles:20261208T180000
@@ -652,6 +611,46 @@ URL:https://sf.funcheap.com/japanese-tea-gardens-free-admission-hour-golde
  n-gate-park-463/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:SF’s New 5-Acre Embarcadero Park Groundbreaking Ceremony
+DTSTART;TZID=America/Los_Angeles:20261214T103000
+DTEND;TZID=America/Los_Angeles:20261214T111000
+DTSTAMP:20261215T120353Z
+UID:funcheap-1651140@sf-cal
+SEQUENCE:0
+CATEGORIES:Outdoors
+DESCRIPTION:Submitted by the Event OrganizerSan Francisco city leaders\, p
+ roject partners and community members will mark the groundbreaking of Emba
+ rcadero Park at Market Street and The Embarcadero. The planned five-acre w
+ aterfront park will unite the former Embarcadero Plaza and Sue Bierman Par
+ k with lawns\, performance and recreation spaces\, seating\, Bay views and
+  year-round programming. A ceremonial groundbreaking is scheduled for 10:3
+ 5 a.m.\nEmbarcadero Park Project to Break Ground\nWHAT:\nCity leaders and 
+ philanthropic\, business and community partners will celebrate the groundb
+ reaking of Embarcadero Park\, a five-acre public space that will transform
+  San Francisco’s downtown waterfront.\nWHO:\nMayor Daniel Lurie\nDistric
+ t 5 Supervisor Danny Sauter\nRecreation and Park General Manager Sarah Mad
+ land\nCrankstart Chairman Michael Moritz\nDowntown SF Partnership CEO Robb
+ ie Silver\nSan Francisco Downtown Development Corporation Interim CEO TJ W
+ enzel\nHarborview Founder Kinson Wong\nSan Francisco Recreation and Park c
+ ommissioners\nRepresentatives from public and private project partners\nCo
+ mmunity members and park supporters\nWHEN:\nMonday\, Dec. 14\, 2026\n10:30
+ –11:10 a.m.\n10:35 a.m. – Ceremonial groundbreaking and photo opportun
+ ity\nWHERE:\nMarket Street at The Embarcadero\, San Francisco\nBACKGROUND:
+  The project will unite the former Embarcadero Plaza and Sue Bierman Park 
+ into a five-acre waterfront destination featuring sweeping lawns\, outdoor
+  performance spaces\, new recreation opportunities\, shaded seating and...
+ \n\nFree\n\nTickets: https://sf.funcheap.com/city-guide/sf-unveils-final-d
+ esign-5acre-embarcadero-waterfront-park/\nDetails: https://sf.funcheap.com
+ /sfs-5acre-embarcadero-park-groundbreaking-ceremony/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/Screen
+ shot-2026-12-14-9.08.09-AM.png
+LAST-MODIFIED:20261215T120353Z
+LOCATION:Market Street at The Embarcadero\, San Francisco\, CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/sfs-5acre-embarcadero-park-groundbreaking-cere
+ mony/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Glen Park Tuesday Movie Night
 DTSTART;TZID=America/Los_Angeles:20261215T180000
 DTEND;TZID=America/Los_Angeles:20261215T210000
@@ -788,6 +787,35 @@ LOCATION:Mission Dolores Park\, Dolores St.\, and 19th St.\, San Francisco
  \, CA
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/unsilent-night-sf-mission/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:“Red\, White and Green” SF Bay Brunch Cruise
+DTSTART;TZID=America/Los_Angeles:20261219T103000
+DTEND;TZID=America/Los_Angeles:20261219T120000
+DTSTAMP:20261215T120353Z
+UID:funcheap-1650815@sf-cal
+SEQUENCE:0
+CATEGORIES:Outdoors
+DESCRIPTION:Submitted by the Event OrganizerSan Francisco CruisesWho says 
+ the holidays have to be perfectly behaved? Join us for a 90-minute holiday
+  celebration on San Francisco Bay!\nBring your favorite people for festive
+  flavors\, family fun\, and a special appearance by a mischievous green gu
+ est who might need a little help finding his holiday cheer.\n\n​​Brunc
+ h Buffet — Come hungry and get into the holiday spirit.\nPhoto Booth Fun
+  — Capture smiles\, silly faces\, and holiday memories.\nOrnament Making
+  — Create a festive keepsake to take home.\nLetters to Santa — There
+ ’s still time to make the nice list!\n\nWear your favorite holiday sweat
+ er and bring your favorite people aboard.\nEven the holiday grouch in your
+  group might find something to smile about.\n\n$80.00\n\nTickets: https://
+ www.redandwhite.com/red-white-and-green\nDetails: https://sf.funcheap.com/
+ red-white-green-sf-bay-brunch-cruise/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/Red-Wh
+ ite-and-Green.jpg
+LAST-MODIFIED:20261215T120353Z
+LOCATION:San Francisco Cruises (The Red and White Fleet)\, Pier 43 1/2\, F
+ isherman's Wharf\, San Francisco CA 94133
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/red-white-green-sf-bay-brunch-cruise/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Top Rank Boxing Haney vs Paro
@@ -966,6 +994,46 @@ LOCATION:Chase Center\, 300 South Street\, San Francisco\, CA\, 94158
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/20/invisalign-bay-area-womens-clas
  sic-cal-vs-nebraska-stanford-vs-ohio-state-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:$30 Tix: Women’s College Basketball w/ Cal & Stanford “Bay Are
+ a Women’s Classic” (Chase Center)
+DTSTART;TZID=America/Los_Angeles:20261220T150000
+DTEND;TZID=America/Los_Angeles:20261220T180000
+DTSTAMP:20261215T120353Z
+UID:funcheap-1650447@sf-cal
+SEQUENCE:0
+CATEGORIES:Sports Fitness
+DESCRIPTION:Thrive CityReady for a double dose of elite collegiate hoops? 
+ Join Chase Center for the Invisalign Bay Area Women’s Classic featuring 
+ four teams in a women’s college basketball doubleheader:\n\nGame 1: Cal 
+ vs. Nebraska — 3:00 PM\nGame 2: Stanford vs. Ohio State — 5:30 PM\n\nD
+ oors open: 2:00 PM\nABOUT THE MATCHUPS:\n\nUnder Head Coach Charmin Smith\
+ , who is entering her eighth season at the helm\, Cal returns seven player
+ s from last season’s roster\, including four of the team’s top five le
+ ading scorers. Among the returners is All-ACC Second Team selection Lulu T
+ widale\, who last season set program records for both single-season and ca
+ reer 3-pointers\, finished 5th in the NCAA in triples\, and will enter the
+  2026-27 season ranked second in the country for career 3-pointers. The Go
+ lden Bears finished the 2025–26 season with an overall record of 21–15
+ \, marking the team’s third consecutive winning season\, while advancing
+  to the quarterfinals of the Women’s Basketball Invitation Tournament (W
+ BIT). The Bears are making their second consecutive appearance in the Invi
+ salign® Bay Area Women’s Classic.\nThe Nebraska Cornhuskers earned thei
+ r third consecutive NCAA Tournament bid last season\, finishing with a 19
+ –13 overall record after opening the season with 12 straight wins\, tied
+  for the second-longest winning streak in school history. Nebraska welcome
+ s back six players from its 2025–26 campaign\, including starters Amiah 
+ Hargrove and Logan Nissley and first-team All-Big Ten guard Britt Prince. 
+ 2024 B...\n\n$30.00\n\nTickets: https://eventvesta.com/events/175947/t/tic
+ kets\nDetails: https://sf.funcheap.com/invisalign-bay-area-womens-classic/
+ \nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/Invisa
+ lign-Bay-Area.png
+LAST-MODIFIED:20261215T120353Z
+LOCATION:Chase Center\, 300 South Street\, San Francisco\, CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/invisalign-bay-area-womens-classic/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Japanese Tea Garden’s Free Admission Hour (Golden Gate Park)
@@ -1308,6 +1376,41 @@ URL:https://dothebay.com/events/2026/12/25/golden-state-warriors-vs-denver
  -nuggets-tickets
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Free “SF History Puzzle Hunt” at Rooftop Salesforce Park (Dec.
+  26-30)
+DTSTART;TZID=America/Los_Angeles:20261226T110000
+DTEND;TZID=America/Los_Angeles:20261226T160000
+DTSTAMP:20261215T120353Z
+UID:funcheap-1650432@sf-cal
+SEQUENCE:0
+CATEGORIES:Outdoors
+DESCRIPTION:Public Domain image from 1908\nWho’s the woman on top of the
+  Union Square memorial pillar? How did a model ship collection and a heire
+ ss’ turf war found one of the city’s museums? What’s the real shorel
+ ine of San Francisco?\nThis winter\, join us for Skyline Sprint\, a short 
+ puzzle hunt taking you from landmark to landmark. Solve riddles about the 
+ strange stories behind these buildings\, and how icons that seem to stand 
+ alone have the strangest links. San Francisco has seen cults\, world’s f
+ airs and great disasters – we’ll give you that with a side of society 
+ scandal\, crime and the many oddballs this city’s seen over the century.
+ \n\n26th December\, 11:30AM: Kick-off at the Salesforce Park\nMeet up fell
+ ow nerds\, join up in new teams and get the first couple of clues earlier 
+ than everyone else.\nComplete the hunt asynchronously!\nComplete the hunt 
+ on your own time\, over the next couple of days. Bring your own team\, or 
+ make friends at the kick-off event.\n30th December\, 4PM: Wrap-up at the S
+ alesforce Park\nSee how you did\, learn the answers\, share your whacky ad
+ ventures.\nTo sign up\, show up to the kick off\, and/or complete the form
+  here: https://forms.gle/ufwQvSvn3d5YPPwL8\n\nFree\n\nTickets: https://lum
+ a.com/8m6fzb57\nDetails: https://sf.funcheap.com/free-sf-history-puzzle-hu
+ nt-rooftop-salesforce-park-dec-2630/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/SF.jpg
+LAST-MODIFIED:20261215T120353Z
+LOCATION:Salesforce Park\, 425 Mission St.\, San Francisco\, CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/free-sf-history-puzzle-hunt-rooftop-salesforce
+ -park-dec-2630/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:SF’s “Sundays at the Beach” Free Yoga Day (Great Highway)
 DTSTART;TZID=America/Los_Angeles:20261227T120000
 DTEND;TZID=America/Los_Angeles:20261227T150000
@@ -1404,6 +1507,47 @@ LOCATION:Chase Center\, 300 South Street\, San Francisco\, CA\, 94158
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/27/golden-state-warriors-vs-minnes
  ota-timberwolves-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Free Night Walking Tour “From Asia to Europe”: Chinatown & Lit
+ tle Italy
+DTSTART;TZID=America/Los_Angeles:20261227T180000
+DTEND;TZID=America/Los_Angeles:20261227T193000
+DTSTAMP:20261215T120353Z
+UID:funcheap-1650955@sf-cal
+SEQUENCE:0
+CATEGORIES:Outdoors
+DESCRIPTION:Filip ToddSpend the last Sunday evening of the year walking fr
+ om Asia to Europe without leaving San Francisco. Free SF Tour is back on F
+ uncheap for a second\, and final\, night tour of 2026: a 1.5-hour storytel
+ ling walk from Chinatown to Little Italy during the holiday week.\nWe meet
+  at 6 pm at the Dragon Gate (Bush St at Grant Ave) and finish around 7:30 
+ pm in North Beach. Along the way your guide tells the story of two neighbo
+ rhoods that grew up side by side\, from the old tongs and gambling alleywa
+ ys of Chinatown to the Beat-era landmarks of North Beach.\nStops along the
+  route\n\nDragon Gate (meeting point)\nOld St. Mary’s Park\nBruce Lee mu
+ ral\nThe old tongs on Waverly Place\nChinatown’s gambling alleyways\nJac
+ k Kerouac Alley\nCity Lights Bookstore\nCity Lights installation at Broadw
+ ay and Columbus\nThe Saloon\nBank of America\nGolden Boy Pizza (final stop
+ )\n\nGood to know\n\nSunday\, December 27\, 2026\, 6 pm to 7:30 pm\nMeet a
+ t the Dragon Gate\, 500 Bush St at Grant Ave. Look for the guide with the 
+ orange and white umbrella.\nThe tour is in English.\nPay what you wish –
+  you decide at the end.\nPlease reserve a spot in advance on our website\,
+  and dress warm for a December evening.\n\nFree SF Tour has been running w
+ alking tours in San Francisco since October 2015. We are passionate storyt
+ ellers who have spent half of our lives ( the better halves!) living in Sa
+ n Francisco.\nHope we all meet at the Dragon Gate at 6 PM on the last Sund
+ ay of the year!\n\nFree\n\nTickets: https://freesftour.com/chinatown-to-li
+ ttle-italy-walking-tour/\nDetails: https://sf.funcheap.com/free-night-walk
+ ing-tour-asia-europe-chinatown-italy-sf/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/225998
+ 35-8265-4C4C-A51B-53BB0C89F53F.jpg
+LAST-MODIFIED:20261215T120353Z
+LOCATION:Dragon Gate (Chinatown Gate)\, 500 Bush St at Grant Ave\, San Fra
+ ncisco\, CA 94108
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/free-night-walking-tour-asia-europe-chinatown-
+ italy-sf/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Japanese Tea Garden’s Free Admission Hour (Golden Gate Park)
@@ -1670,6 +1814,48 @@ LOCATION:Union Square Park\, Geary and Powell\, San Francisco\, CA
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/sfs-holiday-ice-skating-session-at-union-squar
  e-new-years-day-2/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:11th Annual New Years Day Polar Plunge + World Naked Bike Ride & B
+ each Party (2027)
+DTSTART;TZID=America/Los_Angeles:20270101T103000
+DTEND;TZID=America/Los_Angeles:20270101T150000
+DTSTAMP:20261215T120353Z
+UID:funcheap-1651067@sf-cal
+SEQUENCE:0
+CATEGORIES:Outdoors
+DESCRIPTION:WNBR-SF\nIt’s the 11th Annual New Years Day Polar Plunge and
+  World Naked Bike Ride-San Francisco\, Plunge & Beach Party.\n\nThe high k
+ ing tides and the Kelvin Wave have made our coastline very risky this year
+ \, so the Polar Plunge will be contingent on the waves at Ocean Beach. But
+  we will still gather and do the World Naked Bike Ride up and down the Gre
+ at Highway\, with the hopes the waters will be suitable for a safe Polar P
+ lunge.\n\nSince 2011\, the Riptide Bar on Taraval sponsored Polar Plunge t
+ hat has drawn 400 or more people every year. It stands to reason several h
+ undred will show up to plunge\, whether or not the sponsors are there to h
+ ost it. So let’s do this. On New Years Day\, starting at 10:30 am\, begi
+ n gathering at the intersection of Taraval and the Great Highway. Beginnin
+ g and ending at Taraval has worked out well and gives us two laps on the G
+ reat Highway\, so this is where we will continue to meet for the New Years
+  Day Polar Plunge World Naked Bike Ride. If it isn’t raining\, then we
+ ’ll ride down to the Lincoln end of the Great Highway up to the Cliff Ho
+ use\, turn around and head to Sloat by the zoo and back to Taraval. Then w
+ e will go down onto Ocean Beach to participate in the Polar Plunge. If the
+  weather is good\, we’ll stay around afterwards for our Annual WNBR-SF N
+ ew Years Day Beach Party. If it is raining\; we’ll plunge and we’re do
+ ne. In past years\, many of us have headed up Taraval to some warm libatio
+ ns at the Riptide. It’s a great place to meet new friends and intr...\n\
+ nFree\n\nTickets: https://www.facebook.com/events/1595701855920417\nDetail
+ s: https://sf.funcheap.com/11th-annual-years-day-polar-plunge-world-naked-
+ bike-ride-beach-party-2027/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/polar_
+ plunge_002.jpg
+LAST-MODIFIED:20261215T120353Z
+LOCATION:Ocean Beach\, The Great Highway & Taraval\, San Francisco\, CA\, 
+ The Great Highway and Taraval Street\, San Francisco\, CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/11th-annual-years-day-polar-plunge-world-naked
+ -bike-ride-beach-party-2027/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Chair Yoga
@@ -2508,6 +2694,30 @@ URL:https://dothebay.com/events/2027/1/13/golden-state-warriors-vs-charlot
  te-hornets-tickets
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:NightLife x Off the Grid
+DTSTART;TZID=America/Los_Angeles:20270114T180000
+DTEND;TZID=America/Los_Angeles:20270114T200000
+DTSTAMP:20261215T120353Z
+UID:dothebay-18188716@sf-cal
+SEQUENCE:0
+CATEGORIES:Outdoor & Recreation
+DESCRIPTION:For our first event of the year we invite you to see your futu
+ re\, according to science. Explore tarot\, astrology\, and the science of 
+ luck\, odds\, and prediction. All programming for the night is brought to 
+ you by our partner Off the Grid. Stay tuned for more programming info!\n\n
+ Tickets: https://www.calacademy.org/nightlife/nightlife-x-off-the-grid\nDe
+ tails: https://dothebay.com/events/2027/1/14/nightlife-x-off-the-grid-tick
+ ets\nSource: DoTheBay
+GEO:37.7698646;-122.4660947
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35968559/b6d62429-0871-4e5d-bf0f-58f6c6c280b7.png
+LAST-MODIFIED:20261215T120353Z
+LOCATION:California Academy of Sciences\, 55 Music Concourse Drive\, San F
+ rancisco\, CA\, 94118
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/14/nightlife-x-off-the-grid-tickets
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Japanese Tea Garden’s Free Admission Hour (Golden Gate Park)
 DTSTART;TZID=America/Los_Angeles:20270115T090000
 DTEND;TZID=America/Los_Angeles:20270115T100000
@@ -2799,6 +3009,29 @@ URL:https://sf.funcheap.com/japanese-tea-gardens-free-admission-hour-golde
  n-gate-park-483/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Fungus Among Us NightLife
+DTSTART;TZID=America/Los_Angeles:20270121T180000
+DTEND;TZID=America/Los_Angeles:20270121T200000
+DTSTAMP:20261215T120353Z
+UID:dothebay-18188717@sf-cal
+SEQUENCE:0
+CATEGORIES:Outdoor & Recreation
+DESCRIPTION:Let your curiosity grow wild in the world of mycology during o
+ ur annual fungus-filled extravaganza. Stay tuned for more programming info
+ !\n\nTickets: https://www.calacademy.org/nightlife/fungus-among-us-nightli
+ fe\nDetails: https://dothebay.com/events/2027/1/21/fungus-among-us-nightli
+ fe-tickets\nSource: DoTheBay
+GEO:37.7698646;-122.4660947
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35968566/bbe21567-cbf4-41be-8530-d4a0fe62b4d7.png
+LAST-MODIFIED:20261215T120353Z
+LOCATION:California Academy of Sciences\, 55 Music Concourse Drive\, San F
+ rancisco\, CA\, 94118
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/21/fungus-among-us-nightlife-ticket
+ s
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Golden State Warriors vs. Los Angeles Lakers
 DTSTART;TZID=America/Los_Angeles:20270121T190000
 DTEND;TZID=America/Los_Angeles:20270121T210000
@@ -3079,6 +3312,29 @@ LOCATION:Japanese Tea Garden\, 75 Hagiwara Tea Garden Dr\, San Francisco\,
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/japanese-tea-gardens-free-admission-hour-golde
  n-gate-park-484/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:NightLife: Lunar Underground
+DTSTART;TZID=America/Los_Angeles:20270128T180000
+DTEND;TZID=America/Los_Angeles:20270128T200000
+DTSTAMP:20261215T120353Z
+UID:dothebay-18188718@sf-cal
+SEQUENCE:0
+CATEGORIES:Outdoor & Recreation
+DESCRIPTION:Our Lunar New Year celebration is goated. Welcome the Year of 
+ the Goat during this magical annual celebration. Stay tuned for more progr
+ amming info!\n\nTickets: https://www.calacademy.org/nightlife/nightlife-lu
+ nar-underground\nDetails: https://dothebay.com/events/2027/1/28/nightlife-
+ lunar-underground-tickets\nSource: DoTheBay
+GEO:37.7698646;-122.4660947
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35968573/d8fe8515-d7db-4529-93f8-c09412242967.png
+LAST-MODIFIED:20261215T120353Z
+LOCATION:California Academy of Sciences\, 55 Music Concourse Drive\, San F
+ rancisco\, CA\, 94118
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/28/nightlife-lunar-underground-tick
+ ets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Japanese Tea Garden’s Free Admission Hour (Golden Gate Park)
@@ -3455,6 +3711,28 @@ URL:https://sf.funcheap.com/sfs-free-sundays-at-the-beach-chair-yoga-day-g
  reat-highway-41/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:NightLife: Mix & Mingle
+DTSTART;TZID=America/Los_Angeles:20270211T180000
+DTEND;TZID=America/Los_Angeles:20270211T200000
+DTSTAMP:20261215T120353Z
+UID:dothebay-18188719@sf-cal
+SEQUENCE:0
+CATEGORIES:Outdoor & Recreation
+DESCRIPTION:Let’s romanticize the night. From friend dates to first date
+ s\, celebrate love in all its forms. Stay tuned for more programming info!
+ \n\nTickets: https://www.calacademy.org/nightlife/nightlife-mix-mingle\nDe
+ tails: https://dothebay.com/events/2027/2/11/nightlife-mix-mingle-tickets\
+ nSource: DoTheBay
+GEO:37.7698646;-122.4660947
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35968580/434453e8-efd8-4386-9129-27a090667140.png
+LAST-MODIFIED:20261215T120353Z
+LOCATION:California Academy of Sciences\, 55 Music Concourse Drive\, San F
+ rancisco\, CA\, 94118
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/2/11/nightlife-mix-mingle-tickets
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Trail & Habitat Volunteer Work: Restoring Laguna Honda’s Lost Tr
  ails | SF
 DTSTART;TZID=America/Los_Angeles:20270213T090000
@@ -3494,6 +3772,23 @@ LOCATION:Laguna Honda Hospital\, 375 Laguna Honda Blvd\, San Francisco\, C
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/trail-habitat-volunteer-work-restoring-laguna-
  hondas-lost-trails-sf-111/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Zumba and Shake The Fog
+DTSTART;TZID=America/Los_Angeles:20270213T103000
+DTEND;TZID=America/Los_Angeles:20270213T111500
+DTSTAMP:20261215T120353Z
+UID:sfrecpark-main-6fca7793a2587ef0@sf-cal
+SEQUENCE:0
+DESCRIPTION:Come out to Sunset Dunes on every 2nd Saturday of the month fo
+ r Zumba and Shake The Fog https://recpark.sf.gov/calendar.aspx?EID=10466\n
+ \nDetails: /common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+ \nSource: SF Rec & Park
+LAST-MODIFIED:20261215T120353Z
+LOCATION:Sunset Dunes - Great Highway\, between Lincoln and Sloat San Fran
+ cisco CA 94122
+TRANSP:TRANSPARENT
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Free Beginner Parkour “Urban Ninja” Class

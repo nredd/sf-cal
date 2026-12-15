@@ -40,95 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:John Fullerton on Rebuilding SF’s Economy w/ Live Music
-DTSTART;TZID=America/Los_Angeles:20261207T180000
-DTEND;TZID=America/Los_Angeles:20261207T210000
-DTSTAMP:20261205T075841Z
-UID:funcheap-1649766@sf-cal
-SEQUENCE:0
-CATEGORIES:Live Music Event
-DESCRIPTION:Submitted by the Event OrganizerEvent artwork supplied by Mabu
- hay GardensThe economy is the water we swim in\, so familiar that we rarel
- y question it. After two decades at what he calls “the old JPMorgan\,”
-  John Fullerton walked away in 2001 to ask what an economy designed to wor
- k the way living systems do would look like. His book\, Regenerative Econo
- mics: Revolutionary Thinking for a World in Crisis\, lays out the science 
- behind that answer.\nJoin John at Mabuhay Gardens for a regenerative happy
-  hour with live music from Zinggflower\, a book talk\, a fireside chat and
-  audience Q&A\, and a book signing. What would it take for the people who 
- make San Francisco’s culture to afford to live and work here? This eveni
- ng grew out of the Solarpunkification series at Mabuhay Gardens.\n\nMonday
- \, December 7\, 2026 • Free admission with RSVP\n6:00–7:00 p.m. • Re
- generative Happy Hour with Zinggflower\, 443 Broadway (ground floor)\n7:00
- –7:45 p.m. • John Fullerton’s book talk\, 435 Broadway (upstairs)\n7
- :45–8:30 p.m. • Fireside chat and audience Q&A\, 435 Broadway (upstair
- s)\n8:30–9:00 p.m. • Book signing and regenerative mixer\, 443 Broadwa
- y (ground floor)\n\nFree\n\nTickets: https://luma.com/gm2wsvzv\nDetails: h
- ttps://sf.funcheap.com/john-fullerton-rebuilding-sfs-economy-live-music-sf
- /\nSource: Funcheap SF
-IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/John-F
- ullerton-Regenerative-Economics.jpg
-LAST-MODIFIED:20261205T075841Z
-LOCATION:Mabuhay Gardens\, 435 and 443 Broadway\, San Francisco\, CA 94133
-TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/john-fullerton-rebuilding-sfs-economy-live-mus
- ic-sf/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Angine de Poitrine
-DTSTART;TZID=America/Los_Angeles:20261207T190000
-DTEND;TZID=America/Los_Angeles:20261207T210000
-DTSTAMP:20261208T184138Z
-UID:dothebay-17377335@sf-cal
-SEQUENCE:1
-CATEGORIES:Music
-DESCRIPTION:Another Planet Entertainment presents\nAngine de Poitrine\n\nM
- onday\, December 7 | The Castro\n\nDisciples of planet Earth’s rock deit
- ies\, space-time voyagers Klek and Khn de Poitrine gaze in wonder at hot d
- ogs\, pyramids\, and rock music in all its glorious excess.\n\nAsymmetrica
- l and dissonant\, Angine de Poitrine’s music makes hearts race and bodie
- s move with ecstatic abandon. Through tight\, pulsing drum grooves and int
- ricate tangles of double-neck microtonal guitar\, the band summons swirlin
- g vortices of hypnotic sound and vision.\n\nSince the release of Vol. 1 in
-  2024\, Angine de Poitrine are in the eye of an ever-growing storm of enth
- usiasm from audiences\, critics\, and music industry’s main actors. Afte
- r delivering electrifying performances at Quebec’s major festivals\, inc
- luding the Festival International de Jazz de Montréal\, Angine de Poitrin
- e now sets their sights on the prestigious Trans Musicales in Rennes.\n\nA
- ll these facts are strictly reserved to the humanoids: Angine de Poitrine 
- are simply thrilled to play rock ’n’ roll.\n\nall ages\nSold out\nAnot
- her Planet Entertainment presents\nListed time is doors\n\nDetails: https:
- //dothebay.com/events/2026/12/7/angine-de-poitrine-tickets\nSource: DoTheB
- ay
-GEO:37.7619917;-122.4347365
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/32211949/019bf92f-9c2c-490d-a1fc-d630c0cd39ba.jpg
-LAST-MODIFIED:20261208T184138Z
-LOCATION:The Castro\, 429 Castro St\, San Francisco\, CA\, 94114
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/7/angine-de-poitrine-tickets
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lazer Dim 700
-DTSTART;TZID=America/Los_Angeles:20261207T200000
-DTEND;TZID=America/Los_Angeles:20261207T220000
-DTSTAMP:20261208T184138Z
-UID:dothebay-18007906@sf-cal
-SEQUENCE:1
-CATEGORIES:Music
-DESCRIPTION:Please note - there is a delivery delay set for 2 weeks prior 
- to show.\n\nAnother Planet Entertainment Presents\n\nDetails: https://doth
- ebay.com/events/2026/12/7/lazer-dim-700-tickets\nSource: DoTheBay
-GEO:37.7755362;-122.4376556
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/35189364/614da1d7-867a-4854-8305-8895cd05c992.jpg
-LAST-MODIFIED:20261208T184138Z
-LOCATION:The Independent\, 628 Divisadero Street\, San Francisco\, CA\, 94
- 117
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/7/lazer-dim-700-tickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Union Square’s “Winter Walk” 2026: European-Style Holiday Ma
  rket (Dec. 8-27)
 DTSTART;TZID=America/Los_Angeles:20261208T110000
@@ -1844,24 +1755,51 @@ URL:https://dothebay.com/events/2026/12/14/french-cafe-music-dinner-concer
  t-with-bistro-moustache-tickets
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Live Music with Freeway Frank Bohan at Red Rooster Brick Oven
+DTSTART;TZID=America/Los_Angeles:20261214T180000
+DTEND;TZID=America/Los_Angeles:20261214T210000
+DTSTAMP:20261215T120353Z
+UID:funcheap-1650812@sf-cal
+SEQUENCE:0
+CATEGORIES:Live Music Event
+DESCRIPTION:Submitted by the Event OrganizerJoin us for another wonderful 
+ evening of live music featuring talented guitarist and singer Freeway Fran
+ k Bohan!\nEnjoy soulful vocals\, captivating guitar melodies\, and timeles
+ s favorites as Frank brings his musical talent and passion to Downtown San
+  Rafael!\n\nMonday\, December 14\, 2026\n⏰ 6:00 PM\nRed Rooster Brick Ov
+ en\n901 B Street\, Downtown San Rafael\, CA\nCelebrate the holiday season 
+ with wonderful live music\, award-winning brick-oven pizzas\, delicious fr
+ ied chicken\, and your favorite drinks!\nBring your family and friends\, u
+ nwind\, and make your Monday evening a little more special.\n\nFree\n\nTic
+ kets: https://www.facebook.com/events/1658673592654151/\nDetails: https://
+ sf.funcheap.com/live-music-freeway-frank-bohan-red-rooster-brick-oven/\nSo
+ urce: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/Freewa
+ y-Frank-Bohan-Live-Music-Poster-1.png
+LAST-MODIFIED:20261215T120353Z
+LOCATION:Red Rooster Brick Oven\, 901 B St\, San Rafael
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/live-music-freeway-frank-bohan-red-rooster-bri
+ ck-oven/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:An Evening with podcast host & co-creator Phoebe Judge
 DTSTART;TZID=America/Los_Angeles:20261214T190000
 DTEND;TZID=America/Los_Angeles:20261214T210000
-DTSTAMP:20261102T193355Z
+DTSTAMP:20261215T120353Z
 UID:dothebay-17870916@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Music
 DESCRIPTION:Another Planet Entertainment and Criminal: A Podcast present\n
  An Evening with podcast host & co-creator Phoebe Judge\nMonday\, December 
- 14 | Bimbo's 365 Club\n\n21+\nAnother Planet Entertainment and Criminal: A
-  Podcast present\nListed time is doors\n\nTickets: https://bimbos365club.c
- om/tm-event/criminal-presents-an-evening-with-phoebe-judge/\nDetails: http
- s://dothebay.com/events/2026/12/14/an-evening-with-phoebe-judge-tickets\nS
- ource: DoTheBay
+ 14 | Bimbo's 365 Club\n\n21+\nSold out\nAnother Planet Entertainment and C
+ riminal: A Podcast present\nListed time is doors\n\nDetails: https://dothe
+ bay.com/events/2026/12/14/an-evening-with-phoebe-judge-tickets\nSource: Do
+ TheBay
 GEO:37.8036989;-122.4156675
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34559660/d80c75b7-8a32-4de6-ba56-4d95f5a548ca.jpg
-LAST-MODIFIED:20261102T193355Z
+LAST-MODIFIED:20261215T120353Z
 LOCATION:Bimbo's 365 Club\, 1025 Columbus Ave\, San Francisco\, CA\, 94133
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/14/an-evening-with-phoebe-judge-ti
@@ -1871,21 +1809,18 @@ BEGIN:VEVENT
 SUMMARY:Willi Carlisle
 DTSTART;TZID=America/Los_Angeles:20261214T200000
 DTEND;TZID=America/Los_Angeles:20261214T220000
-DTSTAMP:20261015T212936Z
+DTSTAMP:20261215T120353Z
 UID:dothebay-17614469@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Music
-DESCRIPTION:Please note - there is a delivery delay set for 2 weeks prior 
- to show.\n\nAnother Planet Entertainment Presents\n\nTickets: https://tick
- etmaster.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u=https%3A%2F%2Fww
- w.ticketweb.com%2Fevent%2Fwilli-carlisle-the-independent-tickets%2F1424968
- 4%3FREFERRAL_ID%3Dtmfeedbuyat234705%26wt.mc_id%3Daff_BUYAT_234705%26camefr
- om%3DCFC_BUYAT_234705\nDetails: https://dothebay.com/events/2026/12/14/wil
- li-carlisle-tickets\nSource: DoTheBay
+DESCRIPTION:Another Planet Entertainment Presents\nThe Universal Bubba Tou
+ r\nWilli Carlisle\nMonday\, December 14 | The Independent\n\nAnother Plane
+ t Entertainment Presents: The Universal Bubba Tour\n\nDetails: https://dot
+ hebay.com/events/2026/12/14/willi-carlisle-tickets\nSource: DoTheBay
 GEO:37.7755362;-122.4376556
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/33346782/47ab167c-4a8f-41ff-a612-ddee36ad8e63.jpg
-LAST-MODIFIED:20261015T212936Z
+LAST-MODIFIED:20261215T120353Z
 LOCATION:The Independent\, 628 Divisadero Street\, San Francisco\, CA\, 94
  117
 TRANSP:TRANSPARENT
@@ -1895,22 +1830,49 @@ BEGIN:VEVENT
 SUMMARY:Hunxho
 DTSTART;TZID=America/Los_Angeles:20261214T200000
 DTEND;TZID=America/Los_Angeles:20261214T220000
-DTSTAMP:20261023T171442Z
+DTSTAMP:20261215T120353Z
 UID:dothebay-17877378@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Music
-DESCRIPTION:Hunxho\nMonday\, December 14 | August Hall\n\nAll Ages\n\nTick
- ets: https://ticketmaster.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u
- =https%3A%2F%2Fwww.ticketmaster.com%2Fhunxho-san-francisco-california-12-1
- 4-2026%2Fevent%2F1C006536D0E89103\nDetails: https://dothebay.com/events/20
- 26/12/14/hunxho-tickets\nSource: DoTheBay
+DESCRIPTION:Hunxho\nMonday\, December 14 | August Hall\n\nAll Ages\nSold o
+ ut\n\nDetails: https://dothebay.com/events/2026/12/14/hunxho-tickets\nSour
+ ce: DoTheBay
 GEO:37.7875878;-122.4096056
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34589266/7151c72b-3af4-42b7-a472-04fabb5cc5f4.jpg
-LAST-MODIFIED:20261023T171442Z
+LAST-MODIFIED:20261215T120353Z
 LOCATION:August Hall\, 420 Mason St\, San Francisco\, CA\, 94102
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/14/hunxho-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Holiday Tunes + Brick-Oven Pizza w/ Patrick Winningham (San Rafael
+ )
+DTSTART;TZID=America/Los_Angeles:20261215T180000
+DTEND;TZID=America/Los_Angeles:20261215T210000
+DTSTAMP:20261215T120353Z
+UID:funcheap-1650829@sf-cal
+SEQUENCE:0
+CATEGORIES:Live Music Event
+DESCRIPTION:Submitted by the Event OrganizerCelebrate the holiday season w
+ ith another wonderful evening of live music featuring Patrick Winningham w
+ ith the Tuesday Guild at Red Rooster Brick Oven!\nEnjoy captivating melodi
+ es\, timeless favorites\, and the incredible talent of local musicians in 
+ a warm and festive atmosphere!\n\nTuesday\, December 15\, 2026\n⏰ 6:00 P
+ M\nRed Rooster Brick Oven\n901 B Street\, Downtown San Rafael\, CA\nGather
+  your family and friends\, enjoy our award-winning brick-oven pizzas\, fam
+ ous fried chicken\, and your favorite drinks while soaking up the sounds o
+ f live music!\n❤️ Great Music. Great Food. Holiday Cheer!\n\nFree\n\nT
+ ickets: https://www.facebook.com/events/1658771715989671/\nDetails: https:
+ //sf.funcheap.com/holiday-tunes-brickoven-pizza-patrick-winningham-san-raf
+ ael/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/Red-Ro
+ oster-Live-Music-Poster-18.png
+LAST-MODIFIED:20261215T120353Z
+LOCATION:Red Rooster Brick Oven\, 901 B St\, San Rafael
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/holiday-tunes-brickoven-pizza-patrick-winningh
+ am-san-rafael/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:JAZZ at the MAKE OUT ROOM!
@@ -1982,9 +1944,9 @@ BEGIN:VEVENT
 SUMMARY:John Coltrane Centennial Celebration
 DTSTART;TZID=America/Los_Angeles:20261215T190000
 DTEND;TZID=America/Los_Angeles:20261215T210000
-DTSTAMP:20261205T075841Z
+DTSTAMP:20261215T120353Z
 UID:dothebay-18160407@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Music
 DESCRIPTION:Jazz at the Make-Out Room (formerly the Monday Make-Out) conti
  nues! A wily evening of cutting-edge jazz\, free improvisation\, and creat
@@ -1996,11 +1958,12 @@ DESCRIPTION:Jazz at the Make-Out Room (formerly the Monday Make-Out) conti
   - keyboard\, Derek Barber - guitar\, Noah Zisser - double bass\, Eli Know
  les- drums\, Rent Romus - alto sax)\n\nFree\nJazz at the Make-Out Presents
  :\n\nDetails: https://dothebay.com/events/2026/12/15/john-coltrane-centenn
- ial-celebration-tickets\nSource: DoTheBay
+ ial-celebration-tickets\nSource: DoTheBay\n\nAlso listed on:\n- https://sf
+ .funcheap.com/jazz-makeout-john-coltrane-centennial-celebration-sf/
 GEO:37.7552647;-122.4193588
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35840852/f5f110b6-ce99-4df6-9342-6e797d7520b0.jpg
-LAST-MODIFIED:20261205T075841Z
+LAST-MODIFIED:20261215T120353Z
 LOCATION:Make-Out Room\, 3225 22nd St.\, San Francisco\, CA\, 94110
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/15/john-coltrane-centennial-celebr
@@ -2271,17 +2234,18 @@ BEGIN:VEVENT
 SUMMARY:Sunset Village Holiday Jam
 DTSTART;TZID=America/Los_Angeles:20261217T180000
 DTEND;TZID=America/Los_Angeles:20261217T200000
-DTSTAMP:20261213T215219Z
+DTSTAMP:20261215T120353Z
 UID:dothebay-18191580@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Music
 DESCRIPTION:Free\nLyrical Opposition\n\nTickets: https://consumer.pxf.io/A
  PvP5J?u=https%3A%2F%2Fwww.eventbrite.com%2Fe%2Fhip-hop-holiday-jam-tickets
  -2006468101103\nDetails: https://dothebay.com/events/2026/12/17/sunset-vil
- lage-holiday-jam-tickets\nSource: DoTheBay
+ lage-holiday-jam-tickets\nSource: DoTheBay\n\nAlso listed on:\n- https://s
+ f.funcheap.com/sunset-village-holiday-jam-sf/
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35980052/689e7c17-1d0a-40ae-bc41-7815d6d404bf.jpg
-LAST-MODIFIED:20261213T215219Z
+LAST-MODIFIED:20261215T120353Z
 LOCATION:Sunset Village Music Hall\, 4114 Judah Street\, San Francisco\, C
  A\, 94122
 TRANSP:TRANSPARENT
@@ -2292,9 +2256,9 @@ BEGIN:VEVENT
 SUMMARY:Victoria Monét
 DTSTART;TZID=America/Los_Angeles:20261217T190000
 DTEND;TZID=America/Los_Angeles:20261217T210000
-DTSTAMP:20261212T145329Z
+DTSTAMP:20261215T120353Z
 UID:dothebay-17834335@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Music
 DESCRIPTION:Frequency Of Love Tour\nVictoria Monét\nThursday\, December 1
  7 | Bill Graham Civic Auditorium\n\nMulti-hyphenate superstar and 3x Gramm
@@ -2321,13 +2285,14 @@ DESCRIPTION:Frequency Of Love Tour\nVictoria Monét\nThursday\, December 1
  ed time is doors\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167
  /4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fvictoria-mon
  et-frequency-of-love-tour-san-francisco-california-12-17-2026%2Fevent%2F1C
- 006523E4C75D1A%3Futm_campaign%3DAdv-3809097%26utm_source%3Ddo%2Bthe%2Bbay%
- 26utm_medium%3Dother_med_ln_digital\nDetails: https://dothebay.com/events/
- 2026/12/17/victoria-monet-tickets\nSource: DoTheBay
+ 006523E4C75D1A%3FpreferredOfferProvider%3DLN%26_gl%3D1%2A429teo%2A_ga%2ANz
+ Q5Njg1OTIzLjE3OTAxODU1MTA.%2A_ga_C1T806G4DF%2AczE3OTI2MjMxODgkbzMkZzAkdDE3
+ OTI2MjMyMjckaj\nDetails: https://dothebay.com/events/2026/12/17/victoria-m
+ onet-tickets\nSource: DoTheBay
 GEO:37.77814499999999;-122.4174374
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34383720/8400c701-5ed9-4b04-bc8c-02ad1cc4a373.jpg
-LAST-MODIFIED:20261212T145329Z
+LAST-MODIFIED:20261215T120353Z
 LOCATION:Bill Graham Civic Auditorium\, 99 Grove Street\, San Francisco\, 
  CA\, 94102
 TRANSP:TRANSPARENT
@@ -2418,6 +2383,25 @@ TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/17/the-polish-ambassador-tickets
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Guajirón: Cuban Son and Latin Jazz
+DTSTART;TZID=America/Los_Angeles:20261217T193000
+DTEND;TZID=America/Los_Angeles:20261217T213000
+DTSTAMP:20261215T120353Z
+UID:dothebay-18195491@sf-cal
+SEQUENCE:0
+CATEGORIES:Music
+DESCRIPTION:Free\nFREE · Close to 16th Street Mission BART\n\nTickets: ht
+ tps://consumer.pxf.io/APvP5J?u=https%3A%2F%2Fwww.eventbrite.com%2Fe%2Fmudd
+ ys-cuban-jazz-tickets-2001029212240\nDetails: https://dothebay.com/events/
+ 2026/12/17/guajiron-cuban-son-and-latin-jazz-tickets\nSource: DoTheBay
+LAST-MODIFIED:20261215T120353Z
+LOCATION:Muddy Waters Coffee and Lounge\, 521 Valencia Street\, San Franci
+ sco\, CA\, 94110
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2026/12/17/guajiron-cuban-son-and-latin-ja
+ zz-tickets
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:New Monthly!
 DTSTART;TZID=America/Los_Angeles:20261217T220000
 DTEND;TZID=America/Los_Angeles:20261218T000000
@@ -2476,6 +2460,34 @@ LOCATION:Maiden Lane\, Union Square\, Maiden Lane\, San Francisco\, CA
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/union-squares-winter-walk-2026-european-style-
  holiday-market-dec-8-27-5/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Excelsior Variety Show + Open Mic
+DTSTART;TZID=America/Los_Angeles:20261218T183000
+DTEND;TZID=America/Los_Angeles:20261218T213000
+DTSTAMP:20261215T120353Z
+UID:funcheap-1650516@sf-cal
+SEQUENCE:0
+CATEGORIES:Live Music Event
+DESCRIPTION:Submitted by the Event OrganizerChristina Li + artistsThe Chec
+ k-In Lounge is a very special neighborhood watering hole full of locals an
+ d laughter. This is a space where we can come together every month or two 
+ to be entertained\, laugh\, and try new material. My hope is that you can 
+ return whenever you have a new song\, joke\, or interpretive dance you wan
+ t to try out.\n\nThis month’s theme – SPARKLES\nLineup:\n6:00 open mic
+  signups\n6:30 open mic starts\n7:30 cloudFM (music)\n7:50 wavesnatural (b
+ urlesque)\n8:10 Christina’s Christmas Set (music)\n~8:20 hydration break
+ ~\n8:30 Madeline Kuhnt (drag)\n8:50 Fair Laren (music)\n9:10 Soul Repair (
+ music)\n\nFree\n\nTickets: https://partiful.com/e/iQhFMX7n7u6Ib0Z9XZCH\nDe
+ tails: https://sf.funcheap.com/excelsior-variety-show-open-mic-2/\nSource:
+  Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/12_18-
+ variety-show-poster-1.png
+LAST-MODIFIED:20261215T120353Z
+LOCATION:The Check-In Lounge\, 201 Ocean Ave\, San Francisco\, CA 94112\, 
+ United States
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/excelsior-variety-show-open-mic-2/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Venna
@@ -2718,6 +2730,36 @@ LOCATION:Maiden Lane\, Union Square\, Maiden Lane\, San Francisco\, CA
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/union-squares-winter-walk-2026-european-style-
  holiday-market-dec-8-27-6/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Vinyl Record Pop Up Shop: Holiday Spotlight
+DTSTART;TZID=America/Los_Angeles:20261219T113000
+DTEND;TZID=America/Los_Angeles:20261219T160000
+DTSTAMP:20261215T120353Z
+UID:funcheap-1649860@sf-cal
+SEQUENCE:0
+CATEGORIES:Live Music Event
+DESCRIPTION:Submitted by the Event Organizervictory hall & parlorStill hol
+ iday shopping? Wrap up your list with wax and waffles.\n​The last Saturd
+ ay before the holidays is your chance to shop for the music lovers on your
+  list. Spotlight independent record seller\, surprise vendors\, announcing
+  soon\, takes over the Parlor Bar with crates of vinyl to buy\, sell\, and
+  trade: rare finds\, classics\, and gift-worthy records.\n\n​It all happ
+ ens during Soul Kitchen Saturdays. Little Skillet serves Southern-inspired
+  favorites\, brunch specials\, and signature fried chicken & waffles. Our 
+ resident DJs spin soul\, funk\, jazz\, hip-hop\, and holiday grooves on vi
+ nyl\, and the bar pours festive cocktails and zero-proof options.\n​ Pop
+ -up 11:30am–4pm · Brunch 11am–4pm\nFree entry | All ages\nVictory Hal
+ l\, 360 Ritch St\, San Francisco\, CA 94107\n​ Independent record seller
+ s: this date is open. There’s no vendor fee. DM @victoryhallsf to apply.
+ \n\nFree\n\nTickets: https://luma.com/bxsykrwo\nDetails: https://sf.funche
+ ap.com/vinyl-record-pop-shop-holiday-spotlight-sf/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/VINYL-
+ POP-1-moshed-11-28-11-00-32-0512.png
+LAST-MODIFIED:20261215T120353Z
+LOCATION:Victory Hall\, 330 Ritch Street\, SoMa\, San Francisco\, Ca
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/vinyl-record-pop-shop-holiday-spotlight-sf/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Free 5th Annual Holiday Caroling w/ Cider + Treats (Novato)
@@ -2991,6 +3033,32 @@ LAST-MODIFIED:20261127T014655Z
 LOCATION:1015 Folsom St\, San Francisco\, CA\, 94103
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/19/pura-saturdays-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:No Basic & Friends at Privé San Francisco (SoMa)
+DTSTART;TZID=America/Los_Angeles:20261219T220000
+DTEND;TZID=America/Los_Angeles:20261220T020000
+DTSTAMP:20261215T120353Z
+UID:funcheap-1650946@sf-cal
+SEQUENCE:0
+CATEGORIES:Live Music Event
+DESCRIPTION:Submitted by the Event OrganizerPrivé San FranciscoNo Basic S
+ F takes over Privé for the night\, with a Thank Me Later set worked into 
+ the party.\n\nNo Basic is a Bay Area party brand built on taste: fashion\,
+  culture\, and the records everywhere else is not playing. Privé is the n
+ ew nightclub at 1535 Folsom in SoMa\, open since late November. Two bars\,
+  a DJ booth set into the floor\, curved banquettes along every wall\, and 
+ an open-air patio out back where the night slows down.\n\nDoors at 10 PM. 
+ Free guest list before 11:30 PM. Upscale attire. 21 and over with valid go
+ vernment photo ID.\n\n1535 Folsom Street\, between 11th and 12th.\n\nFree\
+ n\nTickets: https://privesflounge.com\nDetails: https://sf.funcheap.com/ba
+ sic-friends-priv-san-francisco-soma/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/prive-
+ event-nobasic-dec19.jpg
+LAST-MODIFIED:20261215T120353Z
+LOCATION:Privé San Francisco\, 1535 Folsom Street\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/basic-friends-priv-san-francisco-soma/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Union Square’s “Winter Walk” 2026: European-Style Holiday Ma
@@ -3284,6 +3352,26 @@ TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/23/ray-and-paul-tickets
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:DJ Pin Drop
+DTSTART;TZID=America/Los_Angeles:20261223T200000
+DTEND;TZID=America/Los_Angeles:20261223T220000
+DTSTAMP:20261215T120353Z
+UID:dothebay-18183442@sf-cal
+SEQUENCE:0
+CATEGORIES:Music
+DESCRIPTION:FREE DANCE NIGHT AT KILOWATT.\n\nPresented by Kilowatt.\n\nThi
+ s is a 21+ event\n\nFree\nPresented by Kilowatt.\n\nTickets: https://link.
+ dice.fm/a01b49a37eef?pid=717f1d8a\nDetails: https://dothebay.com/events/20
+ 26/12/23/dj-pin-drop-tickets\nSource: DoTheBay
+GEO:37.7650767;-122.423278
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35945024/fe405ded-a94f-4f11-a048-c5e3ac4c12ba.jpg
+LAST-MODIFIED:20261215T120353Z
+LOCATION:Kilowatt\, 3160 16th St\, San Francisco\, CA\, 94103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2026/12/23/dj-pin-drop-tickets
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:CALITALO DISCO - DJ Nino Msk & Friends Afro\, Italo\, Funky\, Nu\,
   Tropical Disco & House On Wax
 DTSTART;TZID=America/Los_Angeles:20261223T220000
@@ -3496,6 +3584,41 @@ LAST-MODIFIED:20261211T234151Z
 LOCATION:Make-Out Room\, 3225 22nd St.\, San Francisco\, CA\, 94110
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/25/holiday-happy-hour-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:27th Annual “BlackXMass” Christmas/ Solstice Variety Show
+DTSTART;TZID=America/Los_Angeles:20261225T210000
+DTEND;TZID=America/Los_Angeles:20261226T013000
+DTSTAMP:20261215T120353Z
+UID:funcheap-1649809@sf-cal
+SEQUENCE:0
+CATEGORIES:Live Music Event
+DESCRIPTION:fsc int’l. (First Satanic Church)Karla LaVey’s First Satan
+ ic Church presents the 27th Annual Black X Mass\nA San Francisco tradition
+  on Christmas night\nActs in this year’s variety show will include: The 
+ Temple Beautiful Band – a punk\, new wave cover band founded by actor\, 
+ singer Geoffrey Pond\, CHARM WORLD – indie rock\, punk\, “jangle core
+ ” with Bruce Rayburn\, Cynthia Louise\, CL and drummer Troy Norman\, SUI
+ CIDE QUEEN – Satanic\, industrial\, goth metal featuring Kay Delores –
+  programming and vocals and Scarr Kevorkian on bass\, Stoo Odom/ Myles Boi
+ sen/ Hello Skinny – from the Bay Area and New Orleans\, an avant-garde j
+ azz\, improv and experimental rock collaboration accompanied by Odom’s s
+ inging celebrity dog\, “Hello Skinny”.\n\nTheremin Barney will kick of
+ f the evening with eerie sounds and DJ KROB will play an eclectic mix of u
+ nique recordings. Karla LaVey emcees this yearly event.\nThere will be the
+  usual free snacks and giveaways.\nWhere: The Knockout\, 3223 Mission Stre
+ et\, San Francisco\nWhen: Friday\, December 25\, 2026. Christmas night.\nT
+ ime: Doors at 8:30 – show at 9 P.M. open until 1:30 A.M.\nAdmission: $13
+ .\, Age: 21 and over\n\n$13.00\n\nTickets: https://www.facebook.com/BlackX
+ Mass/\nDetails: https://sf.funcheap.com/27th-annual-blackxmass-christmas-s
+ olstice-variety-show-sf/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/BD697E
+ 50-C185-4D2A-905E-BB8FC8DCA97E.jpg
+LAST-MODIFIED:20261215T120353Z
+LOCATION:The Knockout\, 3223 Mission St\, San Francisco\, CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/27th-annual-blackxmass-christmas-solstice-vari
+ ety-show-sf/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Union Square’s “Winter Walk” 2026: European-Style Holiday Ma
@@ -3902,9 +4025,9 @@ BEGIN:VEVENT
 SUMMARY:MainStage 2: Rising Stars
 DTSTART;TZID=America/Los_Angeles:20261230T193000
 DTEND;TZID=America/Los_Angeles:20261230T213000
-DTSTAMP:20261127T014655Z
+DTSTAMP:20261215T120353Z
 UID:dothebay-17681893@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Music
 DESCRIPTION:MainStage 2: Rising Stars\nWednesday\, December 30 | ​Herbst
   Theatre\n\nRising Stars\, A New Year’s Celebration\n\nPROGRAM:\n\nLili 
@@ -3921,11 +4044,12 @@ DESCRIPTION:MainStage 2: Rising Stars\nWednesday\, December 30 | ​Herbst
  No1 in G minor.\n\nFree\n\nTickets: https://consumer.pxf.io/APvP5J?u=https
  %3A%2F%2Fwww.eventbrite.com%2Fe%2F1991879435010%3Faff%3Ddothebay\nDetails:
   https://dothebay.com/events/2026/12/30/mainstage-2-rising-stars-tickets\n
- Source: DoTheBay
+ Source: DoTheBay\n\nAlso listed on:\n- https://sf.funcheap.com/sf-chamber-
+ orchestra-rising-stars-years-celebration-sf/
 GEO:37.7795368;-122.4210212
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/33658598/61493431-cef1-4fb2-97df-e8af1f273077.jpg
-LAST-MODIFIED:20261127T014655Z
+LAST-MODIFIED:20261215T120353Z
 LOCATION:Herbst Theatre\, 401 Van Ness Ave\, San Francisco\, CA\, 94102
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/30/mainstage-2-rising-stars-ticket
@@ -4148,9 +4272,9 @@ BEGIN:VEVENT
 SUMMARY:New Year's Eve with Tainted Love
 DTSTART;TZID=America/Los_Angeles:20261231T210000
 DTEND;TZID=America/Los_Angeles:20261231T230000
-DTSTAMP:20261101T160546Z
+DTSTAMP:20261215T120353Z
 UID:dothebay-17975801@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Music
 DESCRIPTION:Please join us for a very special New Year's Eve with Tainted 
  Love\, a Special Guest\, DJ Omar and appearances by Dolphina\, the Girl in
@@ -4160,11 +4284,12 @@ DESCRIPTION:Please join us for a very special New Year's Eve with Tainted
  /ticketmaster.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u=https%3A%2F
  %2Fwww.ticketweb.com%2Fevent%2Fnew-years-eve-with-tainted-bimbos-365-club-
  tickets%2F14386334\nDetails: https://dothebay.com/events/2026/12/31/new-ye
- ar-s-eve-with-tainted-love-tickets\nSource: DoTheBay
+ ar-s-eve-with-tainted-love-tickets\nSource: DoTheBay\n\nAlso listed on:\n-
+  https://sf.funcheap.com/years-eve-brunos/
 GEO:37.8036989;-122.4156675
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35050885/1f525af8-2c79-4001-8e22-0df4896ab5d2.png
-LAST-MODIFIED:20261101T160546Z
+LAST-MODIFIED:20261215T120353Z
 LOCATION:Bimbo's 365 Club\, 1025 Columbus Ave\, San Francisco\, CA\, 94133
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/31/new-year-s-eve-with-tainted-lov
@@ -4392,6 +4517,27 @@ TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/31/new-bohemia-nye-2027-tickets
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Supper of Survivors XIV
+DTSTART;TZID=America/Los_Angeles:20270101T160000
+DTEND;TZID=America/Los_Angeles:20270101T180000
+DTSTAMP:20261215T120353Z
+UID:dothebay-18183673@sf-cal
+SEQUENCE:0
+CATEGORIES:Music
+DESCRIPTION:Brass Tax presents\nSupper of Survivors XIV\nFriday\, January 
+ 1 | Public Works\n\n$15-$40\, 21+\nBrass Tax presents\n\nTickets: https://
+ tixr.com/af/dostuff/217766\nDetails: https://dothebay.com/events/2027/1/1/
+ brass-tax-presents-supper-of-survivors-xiv-tickets\nSource: DoTheBay
+GEO:37.7688759;-122.4194268
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35946385/17d5a98e-3690-4981-980f-607644968022.jpg
+LAST-MODIFIED:20261215T120353Z
+LOCATION:Public Works\, 161 Erie Street\, San Francisco\, CA\, 94103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/1/brass-tax-presents-supper-of-surv
+ ivors-xiv-tickets
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:ILLENIUM
 DTSTART;TZID=America/Los_Angeles:20270101T190000
 DTEND;TZID=America/Los_Angeles:20270101T210000
@@ -4498,20 +4644,22 @@ BEGIN:VEVENT
 SUMMARY:Strings of Tomorrow: Youth Guzheng Concert
 DTSTART;TZID=America/Los_Angeles:20270102T140000
 DTEND;TZID=America/Los_Angeles:20270102T160000
-DTSTAMP:20261213T215219Z
+DTSTAMP:20261215T120353Z
 UID:dothebay-18191937@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Music
 DESCRIPTION:Young students of guzheng educator Fang Yi share traditional C
  hinese music on the guzheng\, a plucked zither\, in this free community co
  ncert.\n\nFree admission with RSVP.\n\nPresented by Great Star Theater\n\n
  Free\nGreat Star Theater\n\nTickets: https://www.greatstartheater.org/\nDe
  tails: https://dothebay.com/events/2027/1/2/strings-of-tomorrow-youth-guzh
- eng-concert-tickets\nSource: DoTheBay
+ eng-concert-tickets\nSource: DoTheBay\n\nAlso listed on:\n- https://sf.fun
+ cheap.com/strings-tomorrow-free-youth-guzheng-concert-great-star-theater-s
+ f/
 GEO:37.7962257;-122.4059258
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35982092/d38e79dc-b8f6-4e85-a042-7e533a369404.jpg
-LAST-MODIFIED:20261213T215219Z
+LAST-MODIFIED:20261215T120353Z
 LOCATION:Great Star Theater\, 636 Jackson St\, San Francisco\, CA\, 94133
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/2/strings-of-tomorrow-youth-guzheng
@@ -4652,6 +4800,27 @@ LOCATION:Pier 80 Warehouse\, 401 Cesar Chavez St\, San Francisco\, CA\, 94
  124
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/3/rufus-du-sol-dj-set-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Slider\, Stain Coalition and $10 Cash Reward
+DTSTART;TZID=America/Los_Angeles:20270103T190000
+DTEND;TZID=America/Los_Angeles:20270103T210000
+DTSTAMP:20261215T120353Z
+UID:dothebay-18183443@sf-cal
+SEQUENCE:0
+CATEGORIES:Music
+DESCRIPTION:**FREE SHOW!**\n\nPresented by Kilowatt.\n\nThis is a 21+ even
+ t\n\nFree\nPresented by Kilowatt.\n\nTickets: https://link.dice.fm/Ib206e0
+ 905a7?pid=717f1d8a\nDetails: https://dothebay.com/events/2027/1/3/slider-s
+ tain-coalition-and-10-cash-reward-tickets\nSource: DoTheBay
+GEO:37.7650767;-122.423278
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35945026/8a8ea3f6-9678-4c89-aa00-ab2e6e86ca22.jpg
+LAST-MODIFIED:20261215T120353Z
+LOCATION:Kilowatt\, 3160 16th St\, San Francisco\, CA\, 94103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/3/slider-stain-coalition-and-10-cas
+ h-reward-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:DIMENSIONS w/ DJ 2NITE
@@ -4797,6 +4966,39 @@ LOCATION:Market & 2nd\, Market St. & 2nd St. \, San Francisco\, CA\, 94111
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/7/downtown-first-thursdays-w-ruby-i
  barra-x-fijiana-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:SF’s “Downtown First Thursdays” Free Monthly Street Party w/
+  Ruby Ibarra (January 2027)
+DTSTART;TZID=America/Los_Angeles:20270107T170000
+DTEND;TZID=America/Los_Angeles:20270107T220000
+DTSTAMP:20261215T120353Z
+UID:funcheap-1650809@sf-cal
+SEQUENCE:0
+CATEGORIES:Live Music Event
+DESCRIPTION:Into the Streets SFDowntown SF’s FREE massive monthly street
+  party is back for 2027!\nDFT returns on 1/7 with special guest Ruby Ibarr
+ a.\nAll-ages fun every first Thursday of the month\, sprinkle or shine. Wi
+ th drag\, DJ and live music performances\, food and retail vendors\, free 
+ activities\, games and crafts\, outdoor bars\, dance parties and more on 2
+ nd Street!\n1/7 Special Guest: Ruby Ibarra (and the Balikbayans) | 8-9PM\n
+ \nwith support from Fijiana | 6:50-7:30PM\nFollow us on Instagram\n_______
+ ________________________________\nADA seating available by request: info@i
+ ntothestreetssf.com\nDFT is presented by Into The Streets and Civic Joy Fu
+ nd in partnership The East Cut CBD\, Yerba Buena Partnership\, Natoma Caba
+ na\, and 111 Minna Gallery. DFT is made possible with support from San Fra
+ ncisco Downtown Development Corporation.\n\nFree\n\nTickets: https://www.e
+ ventbrite.com/e/downtown-first-thursdays-with-ruby-ibarra-x-fijiana-jan-7-
+ 2027-tickets-2006213124461?aff=oddtdtcreator#location\nDetails: https://sf
+ .funcheap.com/sfs-downtown-thursdays-free-monthly-street-party-ruby-ibarra
+ -january-2027/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/Artist
+ -Example.jpg
+LAST-MODIFIED:20261215T120353Z
+LOCATION:Natoma Caban\, 90 Natoma St.\, San Francisco\, CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/sfs-downtown-thursdays-free-monthly-street-par
+ ty-ruby-ibarra-january-2027/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Dj Foodcourt
@@ -6747,6 +6949,48 @@ TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/29/dumb-nathan-fielder-rave-tickets
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Kidnap
+DTSTART;TZID=America/Los_Angeles:20270129T210000
+DTEND;TZID=America/Los_Angeles:20270129T230000
+DTSTAMP:20261215T120353Z
+UID:dothebay-18189070@sf-cal
+SEQUENCE:0
+CATEGORIES:Music
+DESCRIPTION:Public Works & Polaris Present\nKidnap\nFriday\, January 29 | 
+ Public Works\n\n$38.02\nPublic Works & Polaris Present\n\nTickets: https:/
+ /www.tixr.com/groups/publicsf/events/kidnap-presented-by-public-works-pola
+ ris-216967?utm_source=publicsf&utm_medium=venuewebsite\nDetails: https://d
+ othebay.com/events/2027/1/29/kidnap-presented-by-public-works-polaris-tick
+ ets\nSource: DoTheBay
+GEO:37.7688759;-122.4194268
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35993372/db8e174a-7d69-4178-b0a2-c6901b7e9725.png
+LAST-MODIFIED:20261215T120353Z
+LOCATION:Public Works\, 161 Erie Street\, San Francisco\, CA\, 94103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/29/kidnap-presented-by-public-works
+ -polaris-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:House of Disco
+DTSTART;TZID=America/Los_Angeles:20270129T213000
+DTEND;TZID=America/Los_Angeles:20270129T233000
+DTSTAMP:20261215T120353Z
+UID:dothebay-18183683@sf-cal
+SEQUENCE:0
+CATEGORIES:Music
+DESCRIPTION:House of Disco\nFriday\, January 29 | Public Works\n\n$15-$20\
+ , 21+\n\nTickets: https://tixr.com/af/dostuff/218322\nDetails: https://dot
+ hebay.com/events/2027/1/29/house-of-disco-tickets\nSource: DoTheBay
+GEO:37.7688759;-122.4194268
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35946455/2f88a554-8b5f-4a18-8f31-18792f7486c0.jpg
+LAST-MODIFIED:20261215T120353Z
+LOCATION:Public Works\, 161 Erie Street\, San Francisco\, CA\, 94103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/29/house-of-disco-tickets
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:The California Honeydrops
 DTSTART;TZID=America/Los_Angeles:20270130T200000
 DTEND;TZID=America/Los_Angeles:20270130T220000
@@ -7801,37 +8045,87 @@ TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/2/11/pillow-talk-tickets
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Mardi Gras Gumbo Festival 2027
-DTSTART;TZID=America/Los_Angeles:20270213T110000
-DTEND;TZID=America/Los_Angeles:20270213T170000
-DTSTAMP:20261122T194955Z
-UID:funcheap-1647662@sf-cal
+SUMMARY:The Hip Abduction
+DTSTART;TZID=America/Los_Angeles:20270212T190000
+DTEND;TZID=America/Los_Angeles:20270212T210000
+DTSTAMP:20261215T120353Z
+UID:dothebay-17954711@sf-cal
 SEQUENCE:0
-CATEGORIES:Live Music Event
-DESCRIPTION:Gumbo SocialGet ready for an all-day celebration of gumbo\, mu
- sic\, fashion\, Black culture\, and community!\nFor the first time ever\, 
- Gumbo Social is bringing its Mardi Gras celebration to The Midway for our 
- largest event yet. Mardi Gras Gumbo Festival 2027 will fill the venue with
-  the flavors\, sounds\, and creative energy of the Bay Area.\nCome ready t
- o:\n\nTaste gumbo and gumbo-inspired dishes from Gumbo Social and particip
- ating food vendors\nShop from a lineup of local marketplace vendors\nEnjoy
-  DJs and live musical performances\nCatch a fashion show celebrating local
-  style and creativity\nExperience the Hey\, Auntie! gumbo cooking contest\
- nCelebrate Black American food and culture during Black History Month\nDis
- cover even more experiences to be announced\nPre-sale tickets are $20 thro
- ugh the end of 2026! Get your tickets before prices go up. Children under 
- 13 attend free.\nAdditional details about participating vendors\, performe
- rs\, contest programming\, and festival experiences will be announced soon
- .\nFood and beverages will be available for purchase and are not included 
- with admission.\n\n$20.00\n\nTickets: https://events.humanitix.com/mardi-g
- ras-gumbo-festival-2027\nDetails: https://sf.funcheap.com/mardi-gras-gumbo
- -festival-2027-sf/\nSource: Funcheap SF
-IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/11/02417f
- ba-2dba-4ec2-9832-47304bb536ec.jpg@responsive-1250.png
-LAST-MODIFIED:20261122T194955Z
-LOCATION:The Midway\, 900 Marin St\, San Francisco\, CA
+CATEGORIES:Music
+DESCRIPTION:Another Planet Entertainment presents\nLost Coast Tour\nThe Hi
+ p Abduction\nFriday\, February 12 | The Castro\n\nEvoking the ocean and gu
+ ided by the spirit of travel\, The Hip Abduction pilot a sonic expedition 
+ past genre barriers. The band is the moniker for singer/songwriter David N
+ ew who writes and produces music in between travel excursions and touring.
+  Live shows morph into a versatile musical ensemble consisting of Matt Poy
+ nter (drums)\, Chris Powers (bass)\, Justino Walker (guitar\, vocals\, ngo
+ ni)\, and Cody Moore (keys\, sax)\; each of whom have a mutual appreciatio
+ n for African (Afrobeat/Soukous/Malian Blues)\, Reggae\, and American (jam
+ /electronic/indie) music. Since 2012\, the band has played almost every no
+ teworthy music festival in the country\, has landed major TV/Movie syncs a
+ nd Sirius Xm radio spins\, have 750k+ mo listeners on Spotify\, have provi
+ ded direct cross country tour support for artists like Dirty Heads\, Galac
+ tic\, Slightly Stoopid\, The Revivalists\, and who’s highly energized li
+ ve show have landed the 5-piece a sizable fanbase across the US and Canada
+ .\n\nall ages\nAnother Planet Entertainment presents: Lost Coast Tour\nLis
+ ted time is doors\n\nTickets: https://thecastro.com/events/the-hip-abducti
+ on-270212\nDetails: https://dothebay.com/events/2027/2/12/the-hip-abductio
+ n-surf-hat-tickets\nSource: DoTheBay
+GEO:37.7619917;-122.4347365
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/34951068/ade561c2-16b7-4c05-9fab-ecff2c9871ee.jpg
+LAST-MODIFIED:20261215T120353Z
+LOCATION:The Castro\, 429 Castro St\, San Francisco\, CA\, 94114
 TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/mardi-gras-gumbo-festival-2027-sf/
+URL:https://dothebay.com/events/2027/2/12/the-hip-abduction-surf-hat-ticke
+ ts
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Michael Shannon & Jason Narducy and Friends play R.E.M.'s Document
+DTSTART;TZID=America/Los_Angeles:20270212T200000
+DTEND;TZID=America/Los_Angeles:20270212T220000
+DTSTAMP:20261215T120353Z
+UID:dothebay-17906605@sf-cal
+SEQUENCE:0
+CATEGORIES:Music
+DESCRIPTION:OPEN DANCE FLOOR / STANDING ROOM ONLY Doors 7:00pm / Show 8:00
+ pm\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?SharedId
+ =DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fmichael-shannon-jason-nard
+ ucy-and-friends-san-francisco-california-02-12-2027%2Fevent%2F1C006538DE2F
+ C5AF\nDetails: https://dothebay.com/events/2027/2/12/michael-shannon-jason
+ -narducy-and-friends-play-r-e-m-s-document-tickets\nSource: DoTheBay
+GEO:37.7840042;-122.4331332
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/34726858/6fb1abc9-0a65-43c4-99f4-f9f9af99b1ce.png
+LAST-MODIFIED:20261215T120353Z
+LOCATION:The Fillmore\, 1805 Geary Boulevard\, San Francisco\, CA\, 94115
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/2/12/michael-shannon-jason-narducy-an
+ d-friends-play-r-e-m-s-document-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ely Oaks
+DTSTART;TZID=America/Los_Angeles:20270212T210000
+DTEND;TZID=America/Los_Angeles:20270212T230000
+DTSTAMP:20261215T120353Z
+UID:dothebay-17883058@sf-cal
+SEQUENCE:0
+CATEGORIES:Music
+DESCRIPTION:Please note - there is a delivery delay set for 2 weeks prior 
+ to show.\n\n18+\nAnother Planet Entertainment Presents\n\nTickets: https:/
+ /ticketmaster.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u=https%3A%2F
+ %2Fwww.ticketweb.com%2Fevent%2Fely-oaks-the-independent-tickets%2F14334634
+ %3FREFERRAL_ID%3Dtmfeedbuyat234705%26wt.mc_id%3Daff_BUYAT_234705%26camefro
+ m%3DCFC_BUYAT_234705\nDetails: https://dothebay.com/events/2027/2/12/ely-o
+ aks-tickets\nSource: DoTheBay
+GEO:37.7755362;-122.4376556
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/34615704/ed2728ea-fd24-47d7-935a-381ffeec0582.jpg
+LAST-MODIFIED:20261215T120353Z
+LOCATION:The Independent\, 628 Divisadero Street\, San Francisco\, CA\, 94
+ 117
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/2/12/ely-oaks-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:“Sketchboard”: Figure Drawing Art Class & Live Music | SF
@@ -7863,6 +8157,196 @@ LOCATION:Monument\, 140 9th St\, San Francisco\, CA
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/sketchboard-figure-drawing-art-class-live-musi
  c-sf-111/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Richard Thompson & Band
+DTSTART;TZID=America/Los_Angeles:20270213T190000
+DTEND;TZID=America/Los_Angeles:20270213T210000
+DTSTAMP:20261215T120353Z
+UID:dothebay-17954712@sf-cal
+SEQUENCE:0
+CATEGORIES:Music
+DESCRIPTION:Another Planet Entertainment presents\nRichard Thompson & Band
+ \nSaturday\, February 13 | The Castro\n\nRichard Thompson’s musical infl
+ uence cannot be overstated. Having co-founded the groundbreaking group Fai
+ rport Convention as a teenager in the ‘60s\, he and his bandmates invent
+ ed the distinctive strain of British Folk Rock. He left the group by the a
+ ge of21 which was followed by a decade long musical partnership with his t
+ hen-wife Linda\, to over 30 years as a highly successful solo artist. In 2
+ 011\, Thompson received an OBE (Order of the British Empire) personally be
+ stowed upon him by Queen Elizabeth II at Buckingham Palace. The Los Angele
+ s Times called him “the finest rock songwriter after Dylan and the best 
+ electric guitarist since Hendrix” and Rolling Stone has named him one of
+  the Top 100 Guitarists of All Time. He has received lifetime achievement 
+ awards for songwriting from the BBC Radio 2 Awards\, the Americana Music A
+ ssociation\, and was awarded the prestigious Ivor Novello Award. His song 
+ “1952 Vincent Black Lightning” was named one of TIME Magazine’s “1
+ 00 Greatest Songs Since 1923.”A wide range of musicians have recorded Th
+ ompson’s songs including Robert Plant\, Elvis Costello\, R.E.M.\, Sleate
+ r-Kinney\, Del McCoury\, Bonnie Raitt\, Tom Jones\, David Byrne\, Don Henl
+ ey\, Los Lobos\, and many more. His massive body of work includes many Gra
+ mmy nominated albums as well as numerous soundtracks\, including Werner He
+ rzog’s Grizzly Man and 2019’sThe Cold Blue. His genre defying mastery 
+ of...\n\nall ages\nAnother Planet Entertainment presents\nListed time is d
+ oors\n\nTickets: https://thecastro.com/events/richard-thompson-270213\nDet
+ ails: https://dothebay.com/events/2027/2/13/richard-thompson-band-clayton-
+ linthicum-and-quinn-bachand-tickets\nSource: DoTheBay
+GEO:37.7619917;-122.4347365
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/34951081/0a60829e-fe7d-4cad-a47f-bd3b826910c7.jpg
+LAST-MODIFIED:20261215T120353Z
+LOCATION:The Castro\, 429 Castro St\, San Francisco\, CA\, 94114
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/2/13/richard-thompson-band-clayton-li
+ nthicum-and-quinn-bachand-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sweet Relief Benefit: A Night to Honor Elvis Costello
+DTSTART;TZID=America/Los_Angeles:20270213T190000
+DTEND;TZID=America/Los_Angeles:20270213T210000
+DTSTAMP:20261215T120353Z
+UID:dothebay-18092003@sf-cal
+SEQUENCE:0
+CATEGORIES:Music
+DESCRIPTION:Sweet Relief Benefit: A Night to Honor Elvis Costello\nSaturda
+ y\, February 13 | The Masonic\n\nSweet Relief Presents: A Night Honoring E
+ lvis Costello\n\nSweet Relief Musicians Fund\, in partnership with Harper 
+ House Music Foundation\, has announced its 2027 benefit concert\, celebrat
+ ing the music and legacy of legendary singer-songwriter Elvis Costello\, t
+ aking place February 13 at Masonic Auditorium in San Francisco.\n\nThe eve
+ ning will feature performances & appearances by Elvis Costello\, Taylor Mo
+ msen (The Pretty Reckless)\, Tina Fey\, Fred Armisen\, Stephen Colbert\, T
+ aylor Goldsmith (Dawes)\, Ben Gibbard (Death Cab for Cutie\, The Postal Se
+ rvice)\, T-Bone Burnett\, Margaret Glaspy\, Suki Waterhouse\, Nick Lowe\, 
+ Joe Henry\, Jakob Dylan\, Marcus King\, Adrian Young (No Doubt)\, Rufus Wa
+ inwright\, Martha Wainwright\, Jesse Malin\, Charlie Sexton (joining house
+  band)\, and Victoria Williams\, with special guests and additional perfor
+ mers to be announced. Tickets go on sale this Friday\, November 20th at 10
+ AM PT.\n\nDoors open at 6pm\n\n***ARTISTS SUBJECT TO CHANGE***\n\nHouse Ba
+ nd: Joe Henry (Musical Director)\, Greg Leisz\, Jason Crosby\, David Piltc
+ h\, Charlie Sexton\, Jay Bellerose\, Gabe Harris\n\nSweet Relief Musicians
+  Fund & Harper House Music Foundation present\n\nTickets: https://ticketma
+ ster.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ti
+ cketmaster.com%2Fevent%2F1C006569D19C168A\nDetails: https://dothebay.com/e
+ vents/2027/2/13/sweet-relief-benefit-a-night-to-honor-elvis-costello-ticke
+ ts\nSource: DoTheBay
+GEO:37.7911829;-122.412938
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35541603/a17aa37d-d44f-440b-ad53-fca4c8aafdfd.png
+LAST-MODIFIED:20261215T120353Z
+LOCATION:The Masonic\, 1111 California St.\, San Francisco\, CA\, 94108
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/2/13/sweet-relief-benefit-a-night-to-
+ honor-elvis-costello-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Michael Shannon & Jason Narducy and Friends play R.E.M.'s Document
+DTSTART;TZID=America/Los_Angeles:20270213T200000
+DTEND;TZID=America/Los_Angeles:20270213T220000
+DTSTAMP:20261215T120353Z
+UID:dothebay-17906606@sf-cal
+SEQUENCE:0
+CATEGORIES:Music
+DESCRIPTION:OPEN DANCE FLOOR / STANDING ROOM ONLY Doors 7:00pm / Show 8:00
+ pm\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?SharedId
+ =DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fmichael-shannon-jason-nard
+ ucy-and-friends-san-francisco-california-02-13-2027%2Fevent%2F1C006538DE33
+ C5BF\nDetails: https://dothebay.com/events/2027/2/13/michael-shannon-jason
+ -narducy-and-friends-play-r-e-m-s-document-tickets\nSource: DoTheBay
+GEO:37.7840042;-122.4331332
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/34726863/d4988353-3884-42d4-97df-3b32776f95fa.png
+LAST-MODIFIED:20261215T120353Z
+LOCATION:The Fillmore\, 1805 Geary Boulevard\, San Francisco\, CA\, 94115
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/2/13/michael-shannon-jason-narducy-an
+ d-friends-play-r-e-m-s-document-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Interplanetary Criminal
+DTSTART;TZID=America/Los_Angeles:20270213T200000
+DTEND;TZID=America/Los_Angeles:20270213T220000
+DTSTAMP:20261215T120353Z
+UID:dothebay-17966639@sf-cal
+SEQUENCE:0
+CATEGORIES:Music
+DESCRIPTION:If tickets in the accessible section are unavailable\, please 
+ reach out to the venue for accommodations. Please note\, orders in violati
+ on of the published ticket limit are subject to cancellation without notic
+ e. Ticket prices may fluctuate\, at any time\, based on demand.\n\nGoldenv
+ oice Presents\n\nTickets: https://shop.axs.com/?c=axs&e=30567424546942691&
+ cid=usaffdostuff\nDetails: https://dothebay.com/events/2027/2/13/interplan
+ etary-criminal-tickets\nSource: DoTheBay
+GEO:37.7879104;-122.4215079
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35008631/5032e06c-26ef-4946-841c-2ca148818884.png
+LAST-MODIFIED:20261215T120353Z
+LOCATION:The Regency Ballroom\, 1290 Sutter Street\, San Francisco\, CA\, 
+ 94109
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/2/13/interplanetary-criminal-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:JONATHAN RICHMAN featuring TOMMY LARKINS
+DTSTART;TZID=America/Los_Angeles:20270213T200000
+DTEND;TZID=America/Los_Angeles:20270213T220000
+DTSTAMP:20261215T120353Z
+UID:dothebay-18076083@sf-cal
+SEQUENCE:0
+CATEGORIES:Music
+DESCRIPTION:$30-$55\nLIVE! ON STAGE\n\nTickets: https://wl.seetickets.us/e
+ vent/jonathan-richman-featuring-tommy-larkins-on-the-drums/710424?afflky=G
+ reatAmericanMusicHall\nDetails: https://dothebay.com/events/2027/2/13/jona
+ than-richman-featuring-tommy-larkins-on-the-drums-tickets\nSource: DoTheBa
+ y
+GEO:37.7848325;-122.418809
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35487748/e0a0d4a7-2d4f-4917-85d6-664610539011.jpg
+LAST-MODIFIED:20261215T120353Z
+LOCATION:Great American Music Hall\, 859 O'farrell Street\, San Francisco\
+ , CA\, 94109
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/2/13/jonathan-richman-featuring-tommy
+ -larkins-on-the-drums-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:2027 Stern Grove Festival Season Opening: E-40
+DTSTART;TZID=America/Los_Angeles:20270620T140000
+DTEND;TZID=America/Los_Angeles:20270620T170000
+DTSTAMP:20261215T120353Z
+UID:funcheap-1651371@sf-cal
+SEQUENCE:0
+CATEGORIES:Live Music Event
+DESCRIPTION:2027 Stern Grove Festival (June 20 – August 21)\nCourtesy of
+  Stern Grove Festival\nhe Stern Grove Festival returns for its 90th season
+  in 2027\, continuing its tradition of presenting free summer concerts in 
+ the park since 1938. This year’s milestone season kicks off with Bay Are
+ a rap royalty E-40\, with more performers expected to be announced in the 
+ spring.\n2027 Stern Grove Festival\nJune 20 – August 22\, 2027\nSundays 
+ at 2 pm\, plus Saturday\, August 21\, 2027\nSigmund Stern Grove\, 19th Ave
+ nue and Sloat Blvd.\, SF\nFREE\n\nStern Grove Festival’s 90th season of 
+ admission-free concerts kicks off on Sunday\, June 20\, 2027\, with Vallej
+ o rap legend E-40. Known for hits like “Tell Me When To Go\,” E-40 hel
+ ped define the Bay Area’s hyphy movement and is a fitting choice to laun
+ ch this milestone season.\nConcerts are scheduled for Sundays throughout t
+ he summer\, with an additional Saturday performance on August 21. The seas
+ on runs through August 22\, 2027\, with 11 concert dates in total.\n\nTick
+ et Lottery\nStern Grove uses a lottery-based ticket system for free genera
+ l admission. Each concert has its own separate online ticket lottery\, whi
+ ch is expected to open six weeks before the show.\nThe 2027 lottery openin
+ g dates have not yet been announced. We’ll update this section once the 
+ festival releases the schedule.\nIn previous seasons\, fans could request 
+ up to four tickets per lottery\, which remained open for one week. Winners
+  were notified by email and had 72 hours to claim their tickets. Check Ste
+ rn Grov...\n\nFree\n\nTickets: http://www.sterngrove.org/\nDetails: https:
+ //sf.funcheap.com/2027-stern-grove-festival-season-opening-e-40/\nSource: 
+ Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2020/05/sterng
+ roveOFFICIAL.png
+LAST-MODIFIED:20261215T120353Z
+LOCATION:Stern Grove\, 19th Avenue and Sloat Blvd.\, San Francisco\, CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/2027-stern-grove-festival-season-opening-e-40/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Win Tix: Slipknot (sic)est Tour at Golden Gate Park
