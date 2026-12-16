@@ -40,87 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Johnny Taylor
-DTSTART;TZID=America/Los_Angeles:20261208T193000
-DTEND;TZID=America/Los_Angeles:20261208T213000
-DTSTAMP:20261209T211541Z
-UID:dothebay-17808953@sf-cal
-SEQUENCE:5
-CATEGORIES:Comedy
-DESCRIPTION:Johnny Taylor\nTuesday\, December 8 | ​Punch Line San Franci
- sco\n\n18+\n\nDetails: https://dothebay.com/events/2026/12/8/johnny-taylor
- -tickets\nSource: DoTheBay\n\nAlso listed on:\n- https://sf.funcheap.com/s
- fs-iconic-punchline-comedy-club-secret-guest-list-johnny-taylor/
-GEO:37.795486;-122.4001359
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/34266572/27727e58-a42e-4252-9a4d-b68a726f65ad.png
-LAST-MODIFIED:20261209T211541Z
-LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\, 
- 94111
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/8/johnny-taylor-tickets
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Jamie Wolf
-DTSTART;TZID=America/Los_Angeles:20261208T193000
-DTEND;TZID=America/Los_Angeles:20261208T213000
-DTSTAMP:20261209T211541Z
-UID:dothebay-17934355@sf-cal
-SEQUENCE:5
-CATEGORIES:Comedy
-DESCRIPTION:Jamie Wolf\nTuesday\, December 8 | ​Cobb's Comedy Club\n\n18
- +\n\nDetails: https://dothebay.com/events/2026/12/8/jamie-wolf-tickets\nSo
- urce: DoTheBay\n\nAlso listed on:\n- https://sf.funcheap.com/sfs-iconic-pu
- nchline-comedy-club-secret-guest-list-johnny-taylor/
-GEO:37.802989;-122.4143902
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/34856785/31e6dfde-f7b5-48fd-bbc3-54c40f70e876.png
-LAST-MODIFIED:20261209T211541Z
-LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
- 3
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/8/jamie-wolf-tickets
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Stand-Up Comedy Show: “Secret Sauce Comedy”
-DTSTART;TZID=America/Los_Angeles:20261208T193000
-DTEND;TZID=America/Los_Angeles:20261208T210000
-DTSTAMP:20261209T055323Z
-UID:funcheap-1650337@sf-cal
-SEQUENCE:0
-CATEGORIES:Comedy Event Types Event
-DESCRIPTION:Submitted by the Event OrganizerGet ready to laugh your socks 
- off with some killer stand-up comedy in a chill spot! What’s better than
-  comedy\, drinks\, and sandwiches!\nThe equation is simple: You + drinks +
-  Bay Area’s top comedians = One hell of a time at The Sandwich Spot.\n\n
- Ease into through your week right at The Sandwich Spot and watch the Bay A
- rea’s best comics work!\n\nWe’re talking comics who have performed all
-  over the Bay Area at places like:\nSan Francisco Punchline\nCobb’s Come
- dy Club\nSan Jose Improv\n\nAnd more!\nWhether you’re a comedy nerd who 
- knows every Bill Burr special by heart or just someone who needs a laugh a
- fter a long week\, this show delivers.\nGrab your friends\, order a drink\
- , and let us do the heavy lifting (of making you laugh).\nDoors open at 7:
- 00PM. Show starts at 7:30PM.\nDon’t be late – we start on time and the
-  first comic always roasts late comers.\nAbout Peninsula Comedy:\nPeninsul
- a Comedy is a collective of comedians bringing stand-up to the often-overl
- ooked spots between SF and San Jose. We run shows all throughout the Penin
- sula at venues like:\n\nMarvin Gardens in Belmont\nBlue Oak Brewing in San
-  Carlos\nAlpha Acid in Belmont\n\nAnd more spots we’re adding every mont
- h!\nOur mission is simple: make the Peninsula a comedy destination.\nWant 
- to catch our next show?\nFollow us @PeninsulaComedy and @emondismore on In
- stagram for updates\, lineups\, and more!\nhttps://www.instagram.com/emond
- ismore/\nhttps://www.instagram.com/peninsulacomedy/\n\nFree\n\nTickets: ht
- tps://www.eventbrite.com/e/2006049243288?aff=oddtdtcreator\nDetails: https
- ://sf.funcheap.com/standup-comedy-show-secret-sauce-comedy-4/\nSource: Fun
- cheap SF
-IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/Secret
- .Sauce_.12.08.jpg
-LAST-MODIFIED:20261209T055323Z
-LOCATION:The Sandwich Spot\, 2420 Broadway\, Redwood City
-TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/standup-comedy-show-secret-sauce-comedy-4/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:The Laugh Boat: Local Brews & Free Comedy | SF
 DTSTART;TZID=America/Los_Angeles:20261209T190000
 DTEND;TZID=America/Los_Angeles:20261209T203000
@@ -5057,9 +4976,9 @@ BEGIN:VEVENT
 SUMMARY:Cobb's Comedy Allstars
 DTSTART;TZID=America/Los_Angeles:20270113T193000
 DTEND;TZID=America/Los_Angeles:20270113T213000
-DTSTAMP:20261211T055657Z
+DTSTAMP:20261216T055916Z
 UID:dothebay-18161350@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy
 DESCRIPTION:Doors open one hour before show time. This show is 18 & over w
  ith valid\, government-issued photo ID. There is a two beverage minimum pe
@@ -5074,11 +4993,13 @@ DESCRIPTION:Doors open one hour before show time. This show is 18 & over w
  r.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticke
  tmaster.com%2Fcobbs-comedy-allstars-san-francisco-california-01-13-2027%2F
  event%2F1C00658210EFC77F\nDetails: https://dothebay.com/events/2027/1/13/c
- obb-s-comedy-allstars-tickets\nSource: DoTheBay
+ obb-s-comedy-allstars-tickets\nSource: DoTheBay\n\nAlso listed on:\n- http
+ s://sf.funcheap.com/secret-guest-list-cobbs-free-comedy-nights-cobbs-comed
+ y-allstars-4/
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35844972/a0b1d312-e80a-4a80-b368-90ab701b172f.png
-LAST-MODIFIED:20261211T055657Z
+LAST-MODIFIED:20261216T055916Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -5118,9 +5039,9 @@ BEGIN:VEVENT
 SUMMARY:Roast Battle Bay Area
 DTSTART;TZID=America/Los_Angeles:20270114T193000
 DTEND;TZID=America/Los_Angeles:20270114T213000
-DTSTAMP:20261211T055657Z
+DTSTAMP:20261216T055916Z
 UID:dothebay-18161343@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy
 DESCRIPTION:Doors open one hour before show time. This show is 18 & over w
  ith valid\, government-issued photo ID. There is a two beverage minimum pe
@@ -5135,11 +5056,13 @@ DESCRIPTION:Doors open one hour before show time. This show is 18 & over w
  r.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticke
  tmaster.com%2Froast-battle-bay-area-san-francisco-california-01-14-2027%2F
  event%2F1C00658210F4C78F\nDetails: https://dothebay.com/events/2027/1/14/r
- oast-battle-bay-area-tickets\nSource: DoTheBay
+ oast-battle-bay-area-tickets\nSource: DoTheBay\n\nAlso listed on:\n- https
+ ://sf.funcheap.com/secret-guest-list-cobbs-free-comedy-nights-roast-battle
+ -bay-area-3/
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35844925/794de7ab-1b39-4ad5-8d55-d93b2232d2cf.png
-LAST-MODIFIED:20261211T055657Z
+LAST-MODIFIED:20261216T055916Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -6250,20 +6173,21 @@ BEGIN:VEVENT
 SUMMARY:Cobb's Comedy Showcase
 DTSTART;TZID=America/Los_Angeles:20270120T193000
 DTEND;TZID=America/Los_Angeles:20270120T213000
-DTSTAMP:20261205T075841Z
+DTSTAMP:20261216T055916Z
 UID:dothebay-18149435@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy
 DESCRIPTION:Cobb's Comedy Showcase\nThursday\, February 18 | Cobb's Comedy
   Club\n\n18+\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/427
  2?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fcobbs-comedy-sho
  wcase-san-francisco-california-01-20-2027%2Fevent%2F1C006581DD3EE995\nDeta
  ils: https://dothebay.com/events/2027/1/20/cobb-s-comedy-showcase-tickets\
- nSource: DoTheBay
+ nSource: DoTheBay\n\nAlso listed on:\n- https://sf.funcheap.com/secret-gue
+ st-list-cobbs-free-comedy-nights-cobbs-comedy-showcase-6/
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35792505/1d5f52af-c771-419e-8579-b40b7bd5ebb3.png
-LAST-MODIFIED:20261205T075841Z
+LAST-MODIFIED:20261216T055916Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT

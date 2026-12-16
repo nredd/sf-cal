@@ -40,60 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Grupo de Asistencia Legal del Programa Latino
-DTSTART;TZID=America/Los_Angeles:20261208T150000
-DTEND;TZID=America/Los_Angeles:20261208T170000
-DTSTAMP:20261209T211541Z
-UID:dothebay-17764653@sf-cal
-SEQUENCE:1
-CATEGORIES:LGBTQ
-DESCRIPTION:¿Busca ayuda para resolver cuestiones legales\, como asuntos 
- de inmigración y problemas relacionados con la vivienda y el alquiler?\n\
- nNos hemos asociado con el Panel de Referencia Legal en Materia de SIDA [A
- IDS Legal Referral Panel] y PODER para ofrecer asesoramiento sin cita prev
- ia y apoyo gratuitos a nuestros clientes y a la comunidad.\n\nPara obtener
-  más información o unirse al grupo\, póngase en contacto con Eduardo en
-  el 415-350-3315 o envíe un correo electrónico a esiqueiros@sfaf.org.\n\
- n__________________________________________________\n\nPrograma Latino Leg
- al Assistance Group\n\nLooking for assistance navigating legal issues incl
- uding immigration concerns and housing and rental issues?\n\nWe are partne
- ring with AIDS Legal Referral Panel and PODER to offer drop-in advice and 
- support for free to our clients and community.\n\nFor more information or 
- to join the group\, contact Eduardo at 415-350-3315 or esiqueiros@sfaf.org
- .\n\nDetails: https://dothebay.com/events/2026/12/8/grupo-de-asistencia-le
- gal-del-programa-latino-tickets\nSource: DoTheBay
-LAST-MODIFIED:20261209T211541Z
-LOCATION:San Francisco AIDS Foundation\, San Francisco\, CA\, 94102
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/8/grupo-de-asistencia-legal-del-pr
- ograma-latino-tickets
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Grupos de Educación sobre Salud del Programa Latino
-DTSTART;TZID=America/Los_Angeles:20261208T150000
-DTEND;TZID=America/Los_Angeles:20261208T170000
-DTSTAMP:20261209T211541Z
-UID:dothebay-17764654@sf-cal
-SEQUENCE:1
-CATEGORIES:LGBTQ
-DESCRIPTION:Únase a nosotros para aprender sobre el VIH\, la prevención\
- , los servicios sociales y mucho más. Este grupo está abierto a todas la
- s personas y se impartirá en español.\n\nPara obtener más información 
- o unirse al grupo\, comuníquese con Eduardo al 415-350-3315 o envíe un c
- orreo electrónico a esiqueiros@sfaf.org.\n\nPrograma Latino Health Educat
- ion Groups\n\nJoin us to learn about HIV\, prevention\, social services\, 
- and more. This group is open to all people and will be facilitated in Span
- ish.\n\nFor more information or to join the group\, contact Eduardo at 415
- -350-3315 or esiqueiros@sfaf.org.\n\nDetails: https://dothebay.com/events/
- 2026/12/8/grupos-de-educacion-sobre-salud-del-programa-latino-tickets\nSou
- rce: DoTheBay
-LAST-MODIFIED:20261209T211541Z
-LOCATION:San Francisco AIDS Foundation\, San Francisco\, CA\, 94102
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/8/grupos-de-educacion-sobre-salud-
- del-programa-latino-tickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:$1 Margaritas & “Disco Taco Tuesday” at Underdogs (SoMa)
 DTSTART;TZID=America/Los_Angeles:20261208T193000
 DTEND;TZID=America/Los_Angeles:20261208T220000
@@ -1208,24 +1154,25 @@ BEGIN:VEVENT
 SUMMARY:Work Hard\, Sleigh Hard
 DTSTART;TZID=America/Los_Angeles:20261216T190000
 DTEND;TZID=America/Los_Angeles:20261216T210000
-DTSTAMP:20261215T120353Z
+DTSTAMP:20261216T055916Z
 UID:dothebay-18158966@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:DJ/Parties
 DESCRIPTION:Company forget to throw you a holiday party? No company to for
  get to throw you one in the first place? We've got you. The party's just g
  etting started. Hey Beautiful Pals presents Work Hard\, Sleigh Hard at May
  es Oyster House — a holiday party for everyone. Dancing\, drinks\, and d
- isco-ball energy at San Francisco's oldest oyster house. Tickets on Eventb
- rite.\n\nTickets on Eventbrite\nHey Beautiful Pals\n\nTickets: https://www
- .mayessf.com/upcoming-events/work-hard-sleigh-hard\nDetails: https://dothe
- bay.com/events/2026/12/16/work-hard-sleigh-hard-tickets\nSource: DoTheBay\
- n\nAlso listed on:\n- https://sf.funcheap.com/work-hard-sleigh-hard-holida
- y-party/
+ isco-ball energy at San Francisco's oldest oyster house. Tickets: from $5 
+ (sliding scale) on Eventbrite · 21+\n\nfrom $5 (sliding scale)\, 21+\nHey
+  Beautiful Pals\n\nTickets: https://consumer.pxf.io/APvP5J?u=https%3A%2F%2
+ Fwww.eventbrite.com%2Fe%2Fwork-hard-sleigh-hard-a-non-work-holiday-party-t
+ ickets-2006112473411\nDetails: https://dothebay.com/events/2026/12/16/work
+ -hard-sleigh-hard-tickets\nSource: DoTheBay\n\nAlso listed on:\n- https://
+ sf.funcheap.com/work-hard-sleigh-hard-holiday-party/
 GEO:37.788296;-122.4205566
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35833242/bd625b52-56b9-440f-90c4-7995f38cc76c.jpg
-LAST-MODIFIED:20261215T120353Z
+LAST-MODIFIED:20261216T055916Z
 LOCATION:Mayes Oyster House\, 1233 Polk St.\, San Francisco\, CA\, 94109
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/16/work-hard-sleigh-hard-tickets
@@ -1950,6 +1897,36 @@ URL:https://dothebay.com/events/2026/12/19/revolutions-staxx-of-wax-ticket
  s
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:No Basic & Friends
+DTSTART;TZID=America/Los_Angeles:20261219T220000
+DTEND;TZID=America/Los_Angeles:20261220T000000
+DTSTAMP:20261216T055916Z
+UID:dothebay-18199424@sf-cal
+SEQUENCE:0
+CATEGORIES:DJ/Parties
+DESCRIPTION:Presented by No Basic SF\nNo Basic & Friends\nSaturday\, Decem
+ ber 19 | Privé San Francisco\nA Thank Me Later set within the party. No B
+ asic SF takes over the main room at Privé for a night built around Drake'
+ s debut\, arranged their way.\nDoors at 10 PM. Free on the guest list befo
+ re 11:30 PM\, $30 after. Upscale attire\, no sweat suits. 21 and over with
+  valid government photo ID. No smoking inside the venue. Early arrival is 
+ strongly suggested.\nPrivé is a nightclub at 1535 Folsom Street in SoMa\,
+  open since November 2026: two bars\, a DJ booth set into the floor\, curv
+ ed banquettes along every wall and an open-air patio out back. Table reser
+ vations at privesflounge.com.\n\nFree on the guest list before 11:30 PM\, 
+ $30 after. 21 and over with valid government photo ID.\nNo Basic SF\n\nTic
+ kets: https://privesflounge.com/#events\nDetails: https://dothebay.com/eve
+ nts/2026/12/19/no-basic-friends-tickets\nSource: DoTheBay\n\nAlso listed o
+ n:\n- https://sf.funcheap.com/basic-friends-priv-san-francisco-soma/
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/36018101/97f0f80f-f15c-42ca-a65f-f1804fa30bda.jpg
+LAST-MODIFIED:20261216T055916Z
+LOCATION:Privé San Francisco\, 1535 Folsom Street\, San Francisco\, CA\, 
+ 94103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2026/12/19/no-basic-friends-tickets
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Holiday Party with Monkey Safari at Via Hotel Rooftop.
 DTSTART;TZID=America/Los_Angeles:20261220T130000
 DTEND;TZID=America/Los_Angeles:20261220T150000
@@ -2632,6 +2609,27 @@ LOCATION:Cigar Bar & Grill\, 850 Montgomery St.\, San Francisco\, CA\, 941
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/26/salsa-night-with-live-band-orqu
  esta-la-clave-del-blanco-saturday-december-26-2026-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BOLLYWOOD CHRISTMAS NIGHT: SAN FRANCISCO @Temple\, SF | DEC 26 |
+DTSTART;TZID=America/Los_Angeles:20261226T220000
+DTEND;TZID=America/Los_Angeles:20261227T000000
+DTSTAMP:20261216T055916Z
+UID:dothebay-18197064@sf-cal
+SEQUENCE:0
+CATEGORIES:DJ/Parties
+DESCRIPTION:$17.85 - $100.00\nBOLLYWOOD CHRISTMAS NIGHT: SAN FRANCISCO @Te
+ mple\, SF | DEC 26 |\n\nTickets: https://go.airhorn.events/r/D5jR0e\nDetai
+ ls: https://dothebay.com/events/2026/12/26/bollywood-christmas-night-san-f
+ rancisco-temple-sf-dec-26-tickets\nSource: DoTheBay
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/36006732/8e8dc2ad-1be9-4ee0-9db1-d78ddbdb5dab.jpg
+LAST-MODIFIED:20261216T055916Z
+LOCATION:Temple Nightclub SF\, 540 Howard Street\, San Francisco\, CA\, 94
+ 105
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2026/12/26/bollywood-christmas-night-san-f
+ rancisco-temple-sf-dec-26-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Programa de gestión de contingencias en español

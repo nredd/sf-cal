@@ -40,62 +40,40 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:AHITH FEST 2026: The Shining Forwards and Backwards + 2 Short Film
- s
-DTSTART;TZID=America/Los_Angeles:20261208T190000
-DTEND;TZID=America/Los_Angeles:20261208T210000
-DTSTAMP:20261209T211541Z
-UID:dothebay-18071091@sf-cal
-SEQUENCE:2
-CATEGORIES:Theatre & Performing Arts
-DESCRIPTION:You've seen The Shining. You've never seen it like this.\n\nWh
- at happens when Stanley Kubrick's legendary horror masterpiece plays forwa
- rds and backwards simultaneously\, with both versions superimposed over on
- e another?\n\nThe result is a mesmerizing and sometimes deeply unsettling 
- collision of images\, strange coincidences\, and astonishing visual symmet
- ries.\n\nFaces merge. Hallways intersect. Characters appear to encounter t
- heir own past and future. The Overlook Hotel becomes an entirely new labyr
- inth of visual mysteries.\n\nAre these bizarre connections simply coincide
- nce? Or is there something deeper buried within Kubrick's meticulously con
- structed masterpiece?\n\nThere's only one way to find out.\n\n+ 2 Short Fi
- lms\n\nPokey (18 Minutes)\n\nWhen a clueless teenager posing as a hitman t
- akes money from a child who wants someone dead\, what seems like an easy s
- cam pulls him into something far more dangerous than he bargained for.\n\n
- They Lurk Beneath Eyelids (4 Minutes)\n\nA couple faces various horrific a
- nd psychological ordeals while being trapped in a labyrinth of nightmares.
- \n\nPlaying as part of Another Hole in the Head 2026\n\nDetails: https://d
- othebay.com/events/2026/12/8/ahith-fest-2026-the-shining-forwards-and-back
- wards-2-short-films-tickets\nSource: DoTheBay\n\nAlso listed on:\n- https:
- //sf.funcheap.com/conundrum-chronicles-storyslam-10/
-GEO:37.7760419;-122.498063
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/35458193/a72fada6-5390-4af0-8530-9c37fe581f5e.jpg
-LAST-MODIFIED:20261209T211541Z
-LOCATION:Balboa Theater\, 3630 Balboa St\, San Francisco\, CA\, 94121
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/8/ahith-fest-2026-the-shining-forw
- ards-and-backwards-2-short-films-tickets
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Carington Swing Quintet @ Woodchopper's Ball
+SUMMARY:The Carington Swing Quintet at Woodchopper’s Ball
 DTSTART;TZID=America/Los_Angeles:20261208T210000
-DTEND;TZID=America/Los_Angeles:20261208T230000
-DTSTAMP:20261209T211541Z
-UID:dothebay-18155164@sf-cal
-SEQUENCE:2
-CATEGORIES:Dance
-DESCRIPTION:$20\nKevin Munroe\n\nDetails: https://dothebay.com/events/2026
- /12/8/the-carington-swing-quintet-woodchopper-s-ball-tickets\nSource: DoTh
- eBay\n\nAlso listed on:\n- https://sf.funcheap.com/carington-swing-quintet
- -woodchoppers-ball/
-GEO:37.7634058;-122.4079386
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/35815212/cf817bd8-5e67-4d8f-b722-f82bb82fee9a.jpg
-LAST-MODIFIED:20261209T211541Z
-LOCATION:Verdi Club\, 2424 Mariposa Street\, San Francisco\, CA\, 94110
+DTEND;TZID=America/Los_Angeles:20261209T000000
+DTSTAMP:20261216T055916Z
+UID:funcheap-1649911@sf-cal
+SEQUENCE:0
+CATEGORIES:Theater Performance
+DESCRIPTION:Submitted by the Event OrganizerCARINGTON SWING QUINTET: Exper
+ iencing Carington Swing live is to be transported back to a 1930’s Paris
+ ian café. Their fiery\, yet romantic style pays homage to the music of Dj
+ ango Reinhardt and Stéphane Grappelli. Carington Swing remains faithful t
+ o the original instrumentation by featuring violin\, bass\, and guitars\, 
+ but pushes the sonic boundaries of Gypsy Jazz by mixing in the sounds of L
+ atin\, Eastern European folk\, and Classical music in their original compo
+ sitions and soloing. Comprised of accomplished musicians from the Bay Area
+ \, the band is led by lead guitarist Christophe Carington. Christophe has 
+ lived in Paris\, played Gypsy Jazz around the world\, and has toured the U
+ .S. with the famous Hot Club of San Francisco. Website: https://www.caring
+ tonswing.com YouTube: https://www.youtube.com/watch?v=kgI94SPxvws WOODCHOP
+ PER’S BALL: The Woodchopper’s Ball\, San Francisco’s swing hot spot\
+ , is a weekly Tuesday night swing dance event held at the historic Verdi C
+ lub in San Francisco’s Mission district. Named after the classic 1939 sw
+ ing tune by the Woody Herman Orchestra (and their biggest hit!)\, it featu
+ res monthly classes\, a full bar (21+ only)\, and a dance party with a dro
+ p-in lesson and the largest variety of live swing dance music in town! htt
+ p://www.woodchoppersball.com/ * LIVE MUSIC DANCE PARTY\, 9:00-11:30pm\, wi
+ th a different band each week! $20 admission (cash only\, please) includes
+  a drop-in Basic Swing dance lesson (9:00-9:15pm)\, perfect fo...\n\n$20.0
+ 0\n\nTickets: https://go.airhorn.events/r/OmPPZw\nDetails: https://sf.func
+ heap.com/carington-swing-quintet-woodchoppers-ball/\nSource: Funcheap SF
+LAST-MODIFIED:20261216T055916Z
+LOCATION:Verdi Club\, 2424 Mariposa Street\, San Francisco\, CA
 TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/8/the-carington-swing-quintet-wood
- chopper-s-ball-tickets
+URL:https://sf.funcheap.com/carington-swing-quintet-woodchoppers-ball/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:FOGCUTTER FILM SERIES: VOLUME 27 - The Thin Man ~ Doors & DJ Set
@@ -3743,6 +3721,27 @@ TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/27/street-magic-live-2026-tickets
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Latin Sundays at Providence SF | Post-Christmas Edition | Free Bef
+ ore 11PM
+DTSTART;TZID=America/Los_Angeles:20261227T220000
+DTEND;TZID=America/Los_Angeles:20261228T000000
+DTSTAMP:20261216T055916Z
+UID:dothebay-18197039@sf-cal
+SEQUENCE:0
+CATEGORIES:Dance
+DESCRIPTION:$0.00\nLatin Sundays at Providence SF | Post-Christmas Edition
+  | Free Before 11PM\n\nTickets: https://go.airhorn.events/r/eJ3pgw\nDetail
+ s: https://dothebay.com/events/2026/12/27/latin-sundays-at-providence-sf-p
+ ost-christmas-edition-free-before-11pm-tickets\nSource: DoTheBay
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/36006653/c001cabe-dfad-42ac-989a-41423b0cea0a.jpg
+LAST-MODIFIED:20261216T055916Z
+LOCATION:Providence SF\, 1351 Polk Street\, San Francisco\, CA\, 94019
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2026/12/27/latin-sundays-at-providence-sf-
+ post-christmas-edition-free-before-11pm-tickets
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:SF’s 20th Annual City-Wide Kwanzaa Celebration (2026-2027)
 DTSTART;TZID=America/Los_Angeles:20261228T130000
 DTEND;TZID=America/Los_Angeles:20261228T220000
@@ -4225,12 +4224,13 @@ TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/31/when-harry-met-sally-tickets
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:SF’s 20th Annual City-Wide Kwanzaa Celebration (2026-2027)
+SUMMARY:SF’s 20th Annual Kwanzaa Celebration + NYE Bash w/ Mary Jane Gir
+ ls (2026-2027)
 DTSTART;TZID=America/Los_Angeles:20261231T180000
 DTEND;TZID=America/Los_Angeles:20261231T233000
-DTSTAMP:20261212T145329Z
+DTSTAMP:20261216T055916Z
 UID:funcheap-1651028@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Theater Performance
 DESCRIPTION:SF’s 20th Annual City-Wide Kwanzaa Celebration (2026-2027)\n
  The Village Project\nThe Village Project\, in collaboration with eleven co
@@ -4239,27 +4239,27 @@ DESCRIPTION:SF’s 20th Annual City-Wide Kwanzaa Celebration (2026-2027)\n
   days of free events throughout the city to celebrate the seven principles
   (Nguzo Saba) of Kwanzaa. There will be plenty of food & live entertainmen
  t\, featuring the infamous Mary Jane Girls\, along with plenty of local en
- tertainer\, i.e.\, Tia Carroll\, Niecey and Black Cat Zydeco\, just to nam
- e a few.\nCreated by Dr. Maulana Karenga in 1966\, Kwanzaa is celebrated a
- nnually by more than 30 million people worldwide\, over seven days from De
- cember 26 to January 1. The values of Kwanzaa\, Nguzo Saba\, are critical 
- tools for addressing the issues facing the African American community. Sin
- ce 2006\, Adrian Williams has revived the celebration of Kwanzaa throughou
- t San Francisco\, by connecting traditionally African American communities
-  for this celebration. She is the founder of The Village Project\, a commu
- nity service organization focusing on education and cultural enrichment fo
- r youth\, their families and seniors in underserved neighborhoods.\nThe Se
- ven Principles of Kwanzaa will be hosted at eleven different venues throug
- hout the city. Participating neighborhoods will present exciting and enric
- hing cultural programs\, intended to both engage and entertain the entire 
- family.\n20th Annual Citywide Kwanzaa Celebration\nDecemb...\n\nFree\n\nTi
- ckets: https://www.eventbrite.com/e/20th-annual-citywide-kwanzaa-celebrati
- on-12-12-26-to-01-01-2027-tickets-2005409745533?aff=oddtdtcreator\nDetails
- : https://sf.funcheap.com/sfs-20th-annual-city-wide-kwanzaa-celebration-20
- 26-2027-5/\nSource: Funcheap SF
+ tertainer\, i.e.\, Tia Carroll\, Niecey and Briana J\, just to name a few.
+ \nCreated by Dr. Maulana Karenga in 1966\, Kwanzaa is celebrated annually 
+ by more than 30 million people worldwide\, over seven days from December 2
+ 6 to January 1. The values of Kwanzaa\, Nguzo Saba\, are critical tools fo
+ r addressing the issues facing the African American community. Since 2006\
+ , Adrian Williams has revived the celebration of Kwanzaa throughout San Fr
+ ancisco\, by connecting traditionally African American communities for thi
+ s celebration. She is the founder of The Village Project\, a community ser
+ vice organization focusing on education and cultural enrichment for youth\
+ , their families and seniors in underserved neighborhoods.\nThe Seven Prin
+ ciples of Kwanzaa will be hosted at eleven different venues throughout the
+  city. Participating neighborhoods will present exciting and enriching cul
+ tural programs\, intended to both engage and entertain the entire family.\
+ n20th Annual Citywide Kwanzaa Celebration\nDecember 26\, 2...\n\n$35.00\n\
+ nTickets: https://www.eventbrite.com/e/20th-annual-citywide-kwanzaa-celebr
+ ation-12-12-26-to-01-01-2027-tickets-2005409745533?aff=oddtdtcreator\nDeta
+ ils: https://sf.funcheap.com/sfs-20th-annual-city-wide-kwanzaa-celebration
+ -2026-2027-5/\nSource: Funcheap SF
 IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/11/kwanza
  -table.jpg
-LAST-MODIFIED:20261212T145329Z
+LAST-MODIFIED:20261216T055916Z
 LOCATION:All Over San Francisco\, San Francisco\, CA
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/sfs-20th-annual-city-wide-kwanzaa-celebration-
