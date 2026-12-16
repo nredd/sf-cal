@@ -40,43 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:$1 Margaritas & “Disco Taco Tuesday” at Underdogs (SoMa)
-DTSTART;TZID=America/Los_Angeles:20261208T193000
-DTEND;TZID=America/Los_Angeles:20261208T220000
-DTSTAMP:20261112T004845Z
-UID:funcheap-1646995@sf-cal
-SEQUENCE:0
-CATEGORIES:Club Dj
-DESCRIPTION:$1 Margaritas & “Disco Taco Tuesday” at Underdogs (SoMa)\n
- Underdogs Cantina\nJoin us for a Disco Taco Tuesday at Underdogs Cantina w
- ith $1 MARGARITAS from 7:30pm – 8pm!\n$1 Margs & Disco Taco Tuesday\nEve
- ry Tuesday at 7:30pm\nUnderdogs Cantina\, 128 King St. (Across from ballpa
- rk)\, SF\nFREE (No Cover)\n$1 MARGARITAS from 7:30pm – 8:00pm\n\nMarch 1
- 7th\nMarch 24th\nMarch 31st\n\n25+ TVs // 300+ Capacity // Arcade Games\nH
- APPY HOUR ALL NIGHT LONG!\n\nUnderdogs Cantina\n\nUpcoming $1 Margaritas &
-  “Disco Taco Tuesday” at Underdogs (SoMa) Events\nTue 11/17 $1 Margari
- tas & “Disco Taco Tuesday” at Underdogs (SoMa)Tue 11/24 $1 Margaritas 
- & “Disco Taco Tuesday” at Underdogs (SoMa)Tue 12/1 $1 Margaritas & “
- Disco Taco Tuesday” at Underdogs (SoMa)Tue 12/8 $1 Margaritas & “Disco
-  Taco Tuesday” at Underdogs (SoMa)Tue 12/15 $1 Margaritas & “Disco Tac
- o Tuesday” at Underdogs (SoMa)Tue 12/22 $1 Margaritas & “Disco Taco Tu
- esday” at Underdogs (SoMa)Tue 12/29 $1 Margaritas & “Disco Taco Tuesda
- y” at Underdogs (SoMa)Tue 1/5 $1 Margaritas & “Disco Taco Tuesday” a
- t Underdogs (SoMa)Disclaimer: Please double check event information with t
- he event organizer as events can be canceled\, details can change after th
- ey are added to our calendar\, and errors do occur.\n\nFree\n\nTickets: ht
- tps://www.eventbrite.com/cc/1-margs-disco-taco-tuesday-2704929\nDetails: h
- ttps://sf.funcheap.com/1-margaritas-disco-taco-tuesday-at-underdogs-soma-1
- 26/\nSource: Funcheap SF
-IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2024/04/1-Marg
- s-Eventbrite-Cover.png
-LAST-MODIFIED:20261112T004845Z
-LOCATION:Underdogs Cantina\, 128 King St.\, San Francisco\, CA
-TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/1-margaritas-disco-taco-tuesday-at-underdogs-s
- oma-126/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:TransLife Drop-In
 DTSTART;TZID=America/Los_Angeles:20261209T130000
 DTEND;TZID=America/Los_Angeles:20261209T150000
@@ -970,9 +933,9 @@ SUMMARY:Capacitación sobre cómo revertir una sobredosis y cómo responde
  r ante ella
 DTSTART;TZID=America/Los_Angeles:20261215T100000
 DTEND;TZID=America/Los_Angeles:20261215T120000
-DTSTAMP:20261016T211839Z
+DTSTAMP:20261216T172203Z
 UID:dothebay-17785583@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:LGBTQ
 DESCRIPTION:Si usted o alguien que conoce consume drogas\, es recomendable
   saber qué hacer en caso de una sobredosis. Proporcionamos el medicamento
@@ -986,11 +949,10 @@ DESCRIPTION:Si usted o alguien que conoce consume drogas\, es recomendable
  which reverses opioid overdose\, and train people on what to do in case of
   an overdose.\n\nThis event is facilitated in Spanish.\n\nPlease contact J
  orge 415-734-8011 or jzepeda@sfaf.org with any questions or to join the gr
- oup.\n\nTickets: https://resources.sfaf.org/event/capacitacion-sobre-como-
- revertir-una-sobredosis-y-como-responder-ante-ella/2026-12-15/\nDetails: h
- ttps://dothebay.com/events/2026/12/15/capacitacion-sobre-como-revertir-una
- -sobredosis-y-como-responder-ante-ella-tickets\nSource: DoTheBay
-LAST-MODIFIED:20261016T211839Z
+ oup.\n\nDetails: https://dothebay.com/events/2026/12/15/capacitacion-sobre
+ -como-revertir-una-sobredosis-y-como-responder-ante-ella-tickets\nSource: 
+ DoTheBay
+LAST-MODIFIED:20261216T172203Z
 LOCATION:San Francisco AIDS Foundation\, San Francisco\, CA\, 94102
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/15/capacitacion-sobre-como-reverti
@@ -3103,25 +3065,48 @@ URL:https://dothebay.com/events/2026/12/31/new-year-s-eve-2027-gala-with-p
  epe-y-su-orquesta-thursday-december-31-2026-tickets
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Free New Year’s Eve 2026 Party w/ DJs + Champagne (Wild Side Wes
- t)
-DTSTART;TZID=America/Los_Angeles:20261231T200000
-DTEND;TZID=America/Los_Angeles:20270101T010000
-DTSTAMP:20261215T120353Z
-UID:funcheap-1650978@sf-cal
+SUMMARY:Dancing Queen ABBA Glitter Disco NYE Extravaganza
+DTSTART;TZID=America/Los_Angeles:20261231T210000
+DTEND;TZID=America/Los_Angeles:20261231T230000
+DTSTAMP:20261216T172203Z
+UID:dothebay-17823533@sf-cal
 SEQUENCE:0
-CATEGORIES:Club Dj
-DESCRIPTION:Let’s ring in 2027 on New Year’s Eve at Wild Side West\, a
- n LGBTQIA+ bar in Bernal Heights\, San Francisco. DJ Zanne spins from 8 p.
- m. Free champagne toast at midnight. Free/no cover. Learn about this lesbi
- an-owned establishment at wildsidewest.com\n\nFree\n\nTickets: https://fb.
- me/e/aYRwDW0ln\nDetails: https://sf.funcheap.com/free-years-eve-2026-party
- -djs-champagne-wild-side-west/\nSource: Funcheap SF
-LAST-MODIFIED:20261215T120353Z
-LOCATION:Wild Side West\, 424 Cortland Ave  San Francisco\, CA 94110
+CATEGORIES:DJ/Parties
+DESCRIPTION:Harder Better Faster presents\nDancing Queen ABBA Glitter Disc
+ o NYE Extravaganza\nThursday\, December 31 | The Great Northern\n\nDancing
+  Queen — The Ultimate ABBA Glitter Disco Party is ringing in 2027 with o
+ ur biggest\, sparkliest NYE Extravaganza yet!\n\nFor one fabulous night\, 
+ grab your favorite disco crew\, throw on your most outrageous NYE look\, a
+ nd step straight into a Studio 54 meets Mamma Mia disco dream.\n\nWe’re 
+ dancing our way into the new year with ABBA\, Bee Gees\, Village People\, 
+ Queen\, the Grease soundtrack and wall-to-wall ‘70s & ‘80s anthems mad
+ e for singing\, strutting\, spinning and throwing your hands in the air.\n
+ Expect glitter. Expect disco. Expect to scream Gimme Gimme at midnight.\n\
+ nExperience:\n\nGIMME GIMME MIDNIGHT BALLOON DROP\nMassive “It’s Raini
+ ng Men” confetti\nABBA music video projections\nGlitter decorations\nGli
+ tter makeup and body paint onsite by Jeskhya Body Art\nGlitter Gold Photo 
+ Wall\nDrag performances by Queen Curve Ball and Alice Baby Blue\nAerial pe
+ rformers\n2nd room added with disco house\, indie house and club bangers w
+ ith DJ Bit\nMore NYE surprises!\n\nAttire: Full-on 70s Glitter\, NYE & Dis
+ co Fever encouraged! (Silky\, stretchy\, polyester\, jumpsuits\, platform 
+ boots\, bell bottoms\, fabulous)\nCome dressed to sparkle. See you under t
+ he disco ball at midnight.\n\nHarder\, Better\, Faster\, Stronger presents
+  as featured in The New York Times\, Pitchfork\, The Washington Post\, Tim
+ eOut\, SF Weekly\, 48 Hills\, SFist and Do The Bay.\n\nThe Great Northern 
+ is located at 119 Utah Street...\n\n$48.85-$229.25\, 21+\nHarder Better Fa
+ ster Presents\n\nTickets: https://consumer.pxf.io/APvP5J?u=https%3A%2F%2Fw
+ ww.eventbrite.com%2Fe%2Fdancing-queen-abba-glitter-disco-nye-extravaganza-
+ tickets-2000197643997%3Faff%3Ddostuff\nDetails: https://dothebay.com/event
+ s/2026/12/31/dancing-queen-abba-glitter-disco-nye-extravaganza-tickets\nSo
+ urce: DoTheBay
+GEO:37.7674263;-122.4062869
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/34333801/3a33bc72-463f-4fc6-bae0-84f1e1c4eff5.png
+LAST-MODIFIED:20261216T172203Z
+LOCATION:The Great Northern\, 119 Utah Street\, San Francisco\, CA\, 94103
 TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/free-years-eve-2026-party-djs-champagne-wild-s
- ide-west/
+URL:https://dothebay.com/events/2026/12/31/dancing-queen-abba-glitter-disc
+ o-nye-extravaganza-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Daft Disko: NEW YEARS EVE
@@ -3241,6 +3226,38 @@ LOCATION:KAIYŌ\, 1838 Union Street\, San Francisco\, CA\, 94123
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/31/new-years-eve-on-kaiyo-rooftop-
  tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:New Year's Eve at Privé San Francisco
+DTSTART;TZID=America/Los_Angeles:20261231T210000
+DTEND;TZID=America/Los_Angeles:20261231T230000
+DTSTAMP:20261216T172203Z
+UID:dothebay-18199425@sf-cal
+SEQUENCE:0
+CATEGORIES:DJ/Parties
+DESCRIPTION:Presented by Privé San Francisco\nNew Year's Eve at Privé\nT
+ hursday\, December 31 | Privé San Francisco\nPrivé brings in 2027 from S
+ oMa. Doors at 9 PM\, DJ Amen on the decks\, confetti and a countdown at mi
+ dnight.\nAdvance tickets start at $25 for early bird and step up as the ni
+ ght gets closer: general admission $40\, two-pack $65\, four-pack $120\, l
+ ast call $70\, VIP $150. Entry at the door is $80. Tickets are on Eventbri
+ te.\nUpscale attire. 21 and over with valid government photo ID. Table res
+ ervations at privesflounge.com.\nPrivé opened at 1535 Folsom Street in No
+ vember 2026: two bars\, a DJ booth set into the floor\, curved banquettes 
+ along every wall and an open-air patio out back.\n\nFrom $25 plus fees in 
+ advance\, $80 at the door. 21 and over with valid government photo ID.\n\n
+ Tickets: https://consumer.pxf.io/APvP5J?u=https%3A%2F%2Fwww.eventbrite.com
+ %2Fe%2Fnew-years-eve-at-prive-san-francisco-tickets-2006673427239\nDetails
+ : https://dothebay.com/events/2026/12/31/new-year-s-eve-at-prive-san-franc
+ isco-tickets\nSource: DoTheBay
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/36018108/000216c4-e1fe-4770-b4cb-2a3f7821b5d7.jpg
+LAST-MODIFIED:20261216T172203Z
+LOCATION:Privé San Francisco\, 1535 Folsom Street\, San Francisco\, CA\, 
+ 94103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2026/12/31/new-year-s-eve-at-prive-san-fra
+ ncisco-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Crazy Karaoke: SF’s Wild New Thursday Night Party + $3 Shots
@@ -3529,6 +3546,36 @@ LAST-MODIFIED:20261203T023344Z
 LOCATION:Cat Club\, 1190 Folsom Street\, San Francisco\, CA\, 94103
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/2/bootie-mashup-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:THE KICKBACK: HIP-HOP AND R&B\, UNAPOLOGETICALLY (JAN 2)
+DTSTART;TZID=America/Los_Angeles:20270102T210000
+DTEND;TZID=America/Los_Angeles:20270102T230000
+DTSTAMP:20261216T172203Z
+UID:dothebay-18197741@sf-cal
+SEQUENCE:0
+CATEGORIES:LGBTQ
+DESCRIPTION:Every First Saturday. Hip-Hop and R&B — Unapologetically.\nL
+ et's start off the New Year STRONG! The Kickback is the Castro's *only* mo
+ nthly Hip-Hop and R&B party\, and we're back on January 2nd with more musi
+ c\, more culture\, more joy.\n\nThis month's lineup:\nDJ BlackWoman\, our 
+ resident DJ\, returns with music\, energy\, and excellence.\nWe've got dan
+ cers with Deon returning\, and Zahra of Queer Fem parties making her first
+  appearance at The Kickback!\nThis month's sing along — The Battle — s
+ tarts at 11:15pm and this is a good one:\nThe 2000s R&B Battle: Women vs M
+ en\n\nThere is nothing else like it in the Castro. Come thru\, to the corn
+ er of 18th and Collingwood\, from 9pm til late.\n\nSee you at the Grown-Up
+  Get-Downs\, family!\n\nFree\nBOSS IDEA HOUSE\n\nDetails: https://dothebay
+ .com/events/2027/1/2/the-kickback-hip-hop-and-r-b-unapologetically-jan-2-t
+ ickets\nSource: DoTheBay
+GEO:37.7607475;-122.4359219
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/36010260/72d8e96b-2fea-407d-8991-051e7360e978.jpg
+LAST-MODIFIED:20261216T172203Z
+LOCATION:The Edge\, 4149 18th St \, San Francisco\, CA\, 94114
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/2/the-kickback-hip-hop-and-r-b-unap
+ ologetically-jan-2-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SF’s Prince vs. Michael Jackson DJ Party (NoPa)

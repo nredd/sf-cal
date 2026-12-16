@@ -40,26 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Frost Children (DJ)
-DTSTART;TZID=America/Los_Angeles:20261208T220000
-DTEND;TZID=America/Los_Angeles:20261209T000000
-DTSTAMP:20261209T211541Z
-UID:dothebay-17987923@sf-cal
-SEQUENCE:1
-CATEGORIES:Music
-DESCRIPTION:DJ Dials & 1015 Folsom Present\nFrost Children (DJ)\nTuesday\,
-  December 8 | 1015 Folsom\n\n21+\nDJ Dials & 1015 Folsom Present\n\nDetail
- s: https://dothebay.com/events/2026/12/8/frost-children-dj-tickets\nSource
- : DoTheBay
-GEO:37.7781117;-122.4058001
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/35103250/1d9bb48b-95d1-4b8a-8c90-27abd8404d84.jpg
-LAST-MODIFIED:20261209T211541Z
-LOCATION:1015 Folsom St\, San Francisco\, CA\, 94103
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/8/frost-children-dj-tickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Union Square’s “Winter Walk” 2026: European-Style Holiday Ma
  rket (Grand Opening Night)
 DTSTART;TZID=America/Los_Angeles:20261209T110000
@@ -1734,17 +1714,16 @@ BEGIN:VEVENT
 SUMMARY:JAZZ at the MAKE OUT ROOM!
 DTSTART;TZID=America/Los_Angeles:20261215T183000
 DTEND;TZID=America/Los_Angeles:20261215T203000
-DTSTAMP:20261016T211839Z
+DTSTAMP:20261216T172203Z
 UID:dothebay-17686343@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Music
-DESCRIPTION:Free\n\nTickets: http://makeoutroom.com\nDetails: https://doth
- ebay.com/events/2026/12/15/jazz-at-the-make-out-room-tickets\nSource: DoTh
- eBay
+DESCRIPTION:Free\n\nDetails: https://dothebay.com/events/2026/12/15/jazz-a
+ t-the-make-out-room-tickets\nSource: DoTheBay
 GEO:37.7552647;-122.4193588
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/33706384/90bdf5cd-ffac-4196-ae23-5d2c289ec177.jpg
-LAST-MODIFIED:20261016T211839Z
+LAST-MODIFIED:20261216T172203Z
 LOCATION:Make-Out Room\, 3225 22nd St.\, San Francisco\, CA\, 94110
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/15/jazz-at-the-make-out-room-ticke
@@ -1754,19 +1733,18 @@ BEGIN:VEVENT
 SUMMARY:Syd
 DTSTART;TZID=America/Los_Angeles:20261215T190000
 DTEND;TZID=America/Los_Angeles:20261215T210000
-DTSTAMP:20261016T211839Z
+DTSTAMP:20261216T172203Z
 UID:dothebay-17847194@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Music
 DESCRIPTION:Another Planet Entertainment presents\nBeard Tour\nSyd\nTuesda
  y\, December 15 | The Castro\n\nall ages\nAnother Planet Entertainment pre
- sents: Beard Tour\nListed time is doors\n\nTickets: https://thecastro.com/
- events/syd-261215\nDetails: https://dothebay.com/events/2026/12/15/syd-tic
- kets\nSource: DoTheBay
+ sents: Beard Tour\nListed time is doors\n\nDetails: https://dothebay.com/e
+ vents/2026/12/15/syd-tickets\nSource: DoTheBay
 GEO:37.7619917;-122.4347365
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34441962/a2dc9166-4898-4f3f-9bd6-eafc1d28b140.jpg
-LAST-MODIFIED:20261016T211839Z
+LAST-MODIFIED:20261216T172203Z
 LOCATION:The Castro\, 429 Castro St\, San Francisco\, CA\, 94114
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/15/syd-tickets
@@ -1775,18 +1753,17 @@ BEGIN:VEVENT
 SUMMARY:The Velvet Teen
 DTSTART;TZID=America/Los_Angeles:20261215T190000
 DTEND;TZID=America/Los_Angeles:20261215T210000
-DTSTAMP:20261216T055916Z
+DTSTAMP:20261216T172203Z
 UID:dothebay-17966168@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Music
 DESCRIPTION:The Velvet Teen\nTuesday\, December 15 | Bottom of the Hill\n\
- nTickets: http://www.bottomofthehill.com/dice/event20261215.html\nDetails:
-  https://dothebay.com/events/2026/12/15/the-velvet-teen-shutups-pocket-ful
- l-of-crumbs-tickets\nSource: DoTheBay
+ nDetails: https://dothebay.com/events/2026/12/15/the-velvet-teen-shutups-p
+ ocket-full-of-crumbs-tickets\nSource: DoTheBay
 GEO:37.7649597;-122.3964408
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35006881/db73049e-6f78-44c0-8e6e-e18336479f45.jpg
-LAST-MODIFIED:20261216T055916Z
+LAST-MODIFIED:20261216T172203Z
 LOCATION:Bottom Of The Hill\, 1233 17th Street\, San Francisco\, CA\, 9410
  7
 TRANSP:TRANSPARENT
@@ -1826,9 +1803,9 @@ BEGIN:VEVENT
 SUMMARY:Xlov
 DTSTART;TZID=America/Los_Angeles:20261215T193000
 DTEND;TZID=America/Los_Angeles:20261215T213000
-DTSTAMP:20261127T014655Z
+DTSTAMP:20261216T172203Z
 UID:dothebay-17966689@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Music
 DESCRIPTION:Goldenvoice and STARRY LIVE ENTERTAINMENT present\nXlov\n\nTue
  sday\, December 15 | The Warfield\n\nSAN FRANCISCO\, IT’S YOUR TURN!\n\n
@@ -1837,14 +1814,12 @@ DESCRIPTION:Goldenvoice and STARRY LIVE ENTERTAINMENT present\nXlov\n\nTue
  nce XLOV live as the stage\, the crowd\, and the city come together as one
  .\n\nDon’t miss it — 15 December 2026\n\nFeel the energy. Join the cro
  wd.\nLet’s make this night unforgettable.\n\nAll Ages\nGoldenvoice and S
- TARRY LIVE ENTERTAINMENT present\n\nTickets: https://www.axs.com/events/16
- 51188/xlov-tickets?skin=warfield&src=AEGLIVE_WWRFLSFO022715VEN001?cid=usaf
- fdostuff\nDetails: https://dothebay.com/events/2026/12/15/xlov-tickets\nSo
- urce: DoTheBay
+ TARRY LIVE ENTERTAINMENT present\n\nDetails: https://dothebay.com/events/2
+ 026/12/15/xlov-tickets\nSource: DoTheBay
 GEO:37.7827039;-122.4103578
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35008851/59642aff-8d85-4e17-99fd-952f6e7a1241.jpg
-LAST-MODIFIED:20261127T014655Z
+LAST-MODIFIED:20261216T172203Z
 LOCATION:The Warfield\, 982 Market St\, San Francisco\, CA\, 94102
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/15/xlov-tickets
@@ -1853,23 +1828,19 @@ BEGIN:VEVENT
 SUMMARY:Labiahead
 DTSTART;TZID=America/Los_Angeles:20261215T200000
 DTEND;TZID=America/Los_Angeles:20261215T220000
-DTSTAMP:20261216T055916Z
+DTSTAMP:20261216T172203Z
 UID:dothebay-17855360@sf-cal
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:Music
 DESCRIPTION:TWO NIGHTS!\n\nLPR x Another Planet Entertainment Present\nCal
  ifornia Tour 2026\nLabiahead\nTuesday. December 15 | The Independent\n\n$3
  6.59\, 21+\nSold out\nLPR x Another Planet Entertainment Present: Californ
- ia Tour 2026 - 2 Nights!\n\nTickets: https://ticketmaster.evyy.net/c/25318
- 5/264167/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2
- Flabiahead-california-tour-the-independent-tickets%2F14320784%3FREFERRAL_I
- D%3Dtmfeedbuyat234705%26wt.mc_id%3Daff_BUYAT_234705%26camefrom%3DCFC_BUYAT
- _234705\nDetails: https://dothebay.com/events/2026/12/15/labiahead-califor
- nia-tour-2026-tickets\nSource: DoTheBay
+ ia Tour 2026 - 2 Nights!\n\nDetails: https://dothebay.com/events/2026/12/1
+ 5/labiahead-california-tour-2026-tickets\nSource: DoTheBay
 GEO:37.7755362;-122.4376556
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34482263/62f0d026-81d8-4c4a-9b0e-68106c2986a1.jpg
-LAST-MODIFIED:20261216T055916Z
+LAST-MODIFIED:20261216T172203Z
 LOCATION:The Independent\, 628 Divisadero Street\, San Francisco\, CA\, 94
  117
 TRANSP:TRANSPARENT
@@ -1880,16 +1851,16 @@ BEGIN:VEVENT
 SUMMARY:House Society
 DTSTART;TZID=America/Los_Angeles:20261215T213000
 DTEND;TZID=America/Los_Angeles:20261215T233000
-DTSTAMP:20261127T014655Z
+DTSTAMP:20261216T172203Z
 UID:dothebay-17686344@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Music
-DESCRIPTION:Free\n\nTickets: http://makeoutroom.com\nDetails: https://doth
- ebay.com/events/2026/12/15/techno-tuesday-tickets\nSource: DoTheBay
+DESCRIPTION:Free\n\nDetails: https://dothebay.com/events/2026/12/15/techno
+ -tuesday-tickets\nSource: DoTheBay
 GEO:37.7552647;-122.4193588
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/33692661/5ad2c273-76eb-4ef9-8238-a37c23b2145b.jpg
-LAST-MODIFIED:20261127T014655Z
+LAST-MODIFIED:20261216T172203Z
 LOCATION:Make-Out Room\, 3225 22nd St.\, San Francisco\, CA\, 94110
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/15/techno-tuesday-tickets
@@ -4082,23 +4053,68 @@ URL:https://dothebay.com/events/2026/12/31/dante-s-inferno-new-year-s-eve-
  gala-a-night-for-saints-sinners-tickets
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Deltron 3030 performing "Deltron 3030"
+SUMMARY:Cimafunk
+DTSTART;TZID=America/Los_Angeles:20261231T200000
+DTEND;TZID=America/Los_Angeles:20261231T220000
+DTSTAMP:20261216T172203Z
+UID:dothebay-18198371@sf-cal
+SEQUENCE:0
+CATEGORIES:Music
+DESCRIPTION:SFJAZZ Presents\nNew Year's Eve Celebration - 2 Shows!\nCimafu
+ nk\nThursday\, December 31 | 8PM & 10:30PM | SFJAZZ Center\n\nThese New Ye
+ ar’s Eve concerts feature complimentary sparkling wine\, party favors\, 
+ an open dance floor\, countdowns in NYC and SF\, a massive balloon drop at
+  the 10:30pm show only\, and much more!\n\nWhat better way to welcome the 
+ new year than with a blast of Cuban funk\, courtesy of the man who invente
+ d the genre? Over the past decade\, Cimafunk has forged a deeply soulful s
+ ound combining funk and hip-hop with rhythms from his native Cuba and othe
+ r Afro-Caribbean traditions. Living in New Orleans since 2022\, the dynami
+ c vocalist dubbed his style “Afro-Cuban funk\,” but that convenient la
+ bel only hints at his breadth. Born in the eastern provincial capital of P
+ inar del Río\, Erik Alejandro Iglesias Rodríguez took the first half of 
+ his stage moniker from the cimarróns\, escaped slaves who lived in self-s
+ ustaining communities in colonial Cuba.\n\nHe often says that his music is
+  about freedom\, and he’s fully embraced an unfettered ethos collaborati
+ ng with musicians from far and wide. Whether he’s working with Cuban leg
+ ends Chucho Valdés\, Gonzalo Rubalcaba\, and Omaru Portuando\, British-Ja
+ maican dancehall star Stylo G or the Mothership captain George Clinton him
+ self\, Cimafunk has found the universal key to unleashing bodies on the da
+ nce floor.\n\nJoined by his hard working band La Tribu\, he’s recorded a
+  series of celebrated albums\, including his latest\, the 2025 GRAMMY-nomi
+ nated...\n\n$50-$140\nSFJAZZ Presents: New Year's Eve Celebration - 2 Show
+ s!\n\nTickets: https://www.sfjazz.org/tickets/productions/26-27/cimafunk-n
+ ew-years-celebration/\nDetails: https://dothebay.com/events/2026/12/31/cim
+ afunk-nye-2027-sfjazz-tickets\nSource: DoTheBay
+GEO:37.7764466;-122.4215079
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/36013230/7fd75f90-d634-43d6-a252-d05e93a6b70c.jpg
+LAST-MODIFIED:20261216T172203Z
+LOCATION:Miner Auditorium\, SFJAZZ Center\, 201 Franklin St\, San Francisc
+ o\, CA\, 94102
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2026/12/31/cimafunk-nye-2027-sfjazz-ticket
+ s
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Deltron 3030 w/ Souls of Mischief & DJ Prince Paul
 DTSTART;TZID=America/Los_Angeles:20261231T203000
 DTEND;TZID=America/Los_Angeles:20261231T223000
-DTSTAMP:20261127T014655Z
+DTSTAMP:20261216T172203Z
 UID:dothebay-17850600@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Music
-DESCRIPTION:Goldenvoice & KEXP Present\nNYE 2027\nDeltron 3030 performing 
- "Deltron 3030"\nwith DJ Prince Paul\, Souls of Mischief\nThursday\, Decemb
- er 31 | ​The Warfield\n\nAll Ages\nGoldenvoice & KEXP Present: NYE 2027\
- n\nTickets: https://www.thewarfieldtheatre.com/events/detail/1608390\nDeta
- ils: https://dothebay.com/events/2026/12/31/deltron-3030-performing-deltro
- n-3030-with-dj-prince-paul-souls-of-mischief-tickets\nSource: DoTheBay
+DESCRIPTION:Goldenvoice & KEXP Present\nNYE 2027\nPerforming "Deltron 3030
+ "\nDeltron 3030\nwith Souls of Mischief & DJ Prince Paul\n\nThursday\, Dec
+ ember 31 | ​The Warfield\n\nAll Ages\nGoldenvoice & KEXP Present: NYE 20
+ 27 - Performing "Deltron 3030"\n\nTickets: https://www.axs.com/events/1608
+ 390/deltron-3030-performing-deltron-3030-tickets?skin=warfield&src=AEGLIVE
+ _WWRFLSFO022715VEN001?cid=usaffdostuff\nDetails: https://dothebay.com/even
+ ts/2026/12/31/deltron-3030-performing-deltron-3030-with-dj-prince-paul-sou
+ ls-of-mischief-tickets\nSource: DoTheBay
 GEO:37.7827039;-122.4103578
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34458651/81d95626-d46b-4a31-96f1-905b1898dab8.jpg
-LAST-MODIFIED:20261127T014655Z
+LAST-MODIFIED:20261216T172203Z
 LOCATION:The Warfield\, 982 Market St\, San Francisco\, CA\, 94102
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/31/deltron-3030-performing-deltron
@@ -4237,25 +4253,25 @@ BEGIN:VEVENT
 SUMMARY:The Return of Jackie and Judy (Sleater-Kinney & Fred Armisen)
 DTSTART;TZID=America/Los_Angeles:20261231T210000
 DTEND;TZID=America/Los_Angeles:20261231T230000
-DTSTAMP:20261127T014655Z
+DTSTAMP:20261216T172203Z
 UID:dothebay-18041103@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Music
 DESCRIPTION:New Year's Eve San Francisco\nThe Return of Jackie and Judy (S
- leater-Kinney & Fred Armisen)\nwith Street Eaters\n\nThursday\, December 3
- 1 | The Fillmore\n\nThe Return of Jackie and Judy - New Year's Eve San Fra
- ncisco with Street Eaters\n\nFred Armisen on drums\, Carrie Brownstein and
-  Corin Tucker of Sleater-Kinney on guitars/vocals\, and Toko Yasuda on bas
- s.\n\nDoors 8:00pm / Show 9:00pm\n\nNew Year's Eve San Francisco\n\nTicket
- s: https://ticketmaster.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u=h
- ttps%3A%2F%2Fwww.ticketmaster.com%2Fthe-return-of-jackie-and-judy-san-fran
- cisco-california-12-31-2026%2Fevent%2F1C00655EA0BBBC8B\nDetails: https://d
- othebay.com/events/2026/12/31/the-return-of-jackie-and-judy-new-year-s-eve
- -san-francisco-tickets\nSource: DoTheBay
+ leater-Kinney & Fred Armisen)\nwith Street Eaters and Nicole Aimee Schreib
+ er\n\nThursday\, December 31 | The Fillmore\n\nThe Return of Jackie and Ju
+ dy - New Year's Eve San Francisco with Street Eaters\n\nFred Armisen on dr
+ ums\, Carrie Brownstein and Corin Tucker of Sleater-Kinney on guitars/voca
+ ls\, and Toko Yasuda on bass.\n\nDoors 8:00pm / Show 9:00pm\n\nNew Year's 
+ Eve San Francisco\n\nTickets: https://ticketmaster.evyy.net/c/253185/26416
+ 7/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fthe-return-
+ of-jackie-and-judy-san-francisco-california-12-31-2026%2Fevent%2F1C00655EA
+ 0BBBC8B\nDetails: https://dothebay.com/events/2026/12/31/the-return-of-jac
+ kie-and-judy-new-year-s-eve-san-francisco-tickets\nSource: DoTheBay
 GEO:37.7840042;-122.4331332
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35325763/c5331b52-2ae7-4e5e-ac5f-74368841afd1.png
-LAST-MODIFIED:20261127T014655Z
+LAST-MODIFIED:20261216T172203Z
 LOCATION:The Fillmore\, 1805 Geary Boulevard\, San Francisco\, CA\, 94115
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/31/the-return-of-jackie-and-judy-n
@@ -4266,20 +4282,29 @@ SUMMARY:Mostly Cloudy New Year's Eve with Madam X\, x3butterfly\, flotussi
  n + more
 DTSTART;TZID=America/Los_Angeles:20261231T210000
 DTEND;TZID=America/Los_Angeles:20261231T230000
-DTSTAMP:20261127T014655Z
+DTSTAMP:20261216T172203Z
 UID:dothebay-18092140@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Music
-DESCRIPTION:iykyk. Mostly Cloudy New Year's Eve.\n\n$25.55-$71.40\n\nTicke
- ts: https://consumer.pxf.io/APvP5J?u=https%3A%2F%2Fwww.eventbrite.com%2Fe%
- 2Fmostly-cloudy-new-years-eve-with-madam-x-x3butterfly-flotussin-more-tick
- ets-2004963638214\nDetails: https://dothebay.com/events/2026/12/31/mostly-
- cloudy-new-year-s-eve-with-madam-x-x3butterfly-flotussin-more-tickets\nSou
- rce: DoTheBay
+DESCRIPTION:Mostly Cloudy New Year's Eve with Madam X\, x3butterfly\, flot
+ ussin + more\nThursday\, December 31 | Monarch\n\niykyk. Mostly Cloudy New
+  Year's Eve.\n\nRing in 2027 with Mostly Cloudy at Monarch SF! Returning t
+ o its roots with an all-femme lineup\, expect an eclectic journey through 
+ global club sounds across three spaces: the Basement\, Ambient Grotto\, an
+ d 200 Channels. Featuring Madam X\, Julia Rose\, x3butterfly\, Flotussin\,
+  and more\, hosted by Puta de Inglewood.\n\nOne night\, three spaces\, and
+  a whole lot of energy to welcome the new year.\n\nAll femme lineup baby\n
+ You know what it is\nYou know what it isn't\n\nPlease note that @monarchsf
+  is strictly a 21+ venue. All shows and events are 21+ only\, with absolut
+ ely no exceptions. Valid government-issued ID is required for entry.\n\n$2
+ 5.55-$71.40\, 21+\n\nTickets: https://consumer.pxf.io/APvP5J?u=https%3A%2F
+ %2Fwww.eventbrite.com%2Fe%2F2004963638214%3Faff%3Ddostuff\nDetails: https:
+ //dothebay.com/events/2026/12/31/mostly-cloudy-new-year-s-eve-with-madam-x
+ -x3butterfly-flotussin-more-tickets\nSource: DoTheBay
 GEO:37.7695333;-122.4094121
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/35542362/64ab28e3-7ecf-48c2-8952-1501af9d424f.png
-LAST-MODIFIED:20261127T014655Z
+ et/35542362/3326afbb-1a76-4f6e-8d91-508e996db337.jpg
+LAST-MODIFIED:20261216T172203Z
 LOCATION:Monarch\, 101 Sixth St.\, San Francisco\, CA\, 94103
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/31/mostly-cloudy-new-year-s-eve-wi
@@ -4333,6 +4358,41 @@ LOCATION:The Regency Ballroom\, 1290 Sutter Street\, San Francisco\, CA\,
  94109
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/31/moany-new-years-eve-2027-ticket
+ s
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Gasolina Reggaetón Party
+DTSTART;TZID=America/Los_Angeles:20261231T210000
+DTEND;TZID=America/Los_Angeles:20261231T230000
+DTSTAMP:20261216T172203Z
+UID:dothebay-18159621@sf-cal
+SEQUENCE:0
+CATEGORIES:Music
+DESCRIPTION:New Year's Eve 2027\nGasolina Reggaetón Party\nThursday\, Dec
+ ember 31 | Great American Music Hall\n\nOn sale NOW !\n$18 Early Bird | $2
+ 0 ADV 1 | $25 ADV 2 | $27 Day of Show\nDoors 9 pm | Show 9 pm\n18+\n\nGaso
+ lina is dedicated to creating a community within the reggaetón and latin-
+ music scene across the United States through exciting and innovative event
+ s. From throwing shows at small clubs in Los Angeles to large-scale events
+  in New York & beyond\, Gasolina is bringing together the reggaetón commu
+ nity from coast-to-coast. Serving as both a legendary perreo and a platfor
+ m to showcase up-and-coming talent in the reggaetón and Latinx scenes\, t
+ he collective is determined to break the boundaries of latin music and pus
+ h the culture forward.\n\nGasolina has held events with artists such as Ni
+ na Sky\, DannyLux\, Tornillo\, Vice Menta\, Izzy La Reina\, BRRAY\, Tomasa
+  Del Real\, Ir-Sais\, ECKO\, Jen Morell\, Fuego and beyond in venues such 
+ as Avalon Hollywood\, House of Blues\, and more.\n\n$18-$27\, 18+\nNew Yea
+ r's Eve 2027\n\nTickets: https://wl.seetickets.us/event/gasolina-reggaeton
+ -party/713412?afflky=GreatAmericanMusicHall\nDetails: https://dothebay.com
+ /events/2026/12/31/gasolina-reggaeton-party-tickets\nSource: DoTheBay
+GEO:37.7848325;-122.418809
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35876257/c793e7a6-9bd0-404c-99f8-7c3e18430a16.png
+LAST-MODIFIED:20261216T172203Z
+LOCATION:Great American Music Hall\, 859 O'farrell Street\, San Francisco\
+ , CA\, 94109
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2026/12/31/gasolina-reggaeton-party-ticket
  s
 END:VEVENT
 BEGIN:VEVENT
@@ -4430,25 +4490,50 @@ URL:https://dothebay.com/events/2027/1/1/illenium-bill-graham-civic-audito
  rium-tickets
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Beltran (Open to Close)
+SUMMARY:Beltran (6 Hour Set)
 DTSTART;TZID=America/Los_Angeles:20270101T200000
 DTEND;TZID=America/Los_Angeles:20270101T220000
-DTSTAMP:20261102T193355Z
+DTSTAMP:20261216T172203Z
 UID:dothebay-17941270@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Music
-DESCRIPTION:Goldenvoice Presents\nClub Darc Season 2: NYE Week\nBeltran (O
- pen to Close)\nFriday\, January 1 | Shed A at Pier 48\n\n21+\nGoldenvoice 
- Presents: Club Darc Season 2 - NYE Week\n\nTickets: https://www.axs.com/ev
- ents/1629416/beltran-open-to-close-tickets?skin=goldenvoice?cid=usaffdostu
- ff\nDetails: https://dothebay.com/events/2027/1/1/beltran-open-to-close-ti
- ckets\nSource: DoTheBay
+DESCRIPTION:Goldenvoice Presents\nClub Darc Season 2: NYE Week\nBeltran (6
+  Hour Set)\nFriday\, January 1 | Shed A at Pier 48\n\n21+\nGoldenvoice Pre
+ sents: Club Darc Season 2 - NYE Week\n\nTickets: https://www.axs.com/event
+ s/1629416/beltran-open-to-close-tickets?skin=goldenvoice?cid=usaffdostuff\
+ nDetails: https://dothebay.com/events/2027/1/1/beltran-open-to-close-ticke
+ ts\nSource: DoTheBay
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34889007/2a8cdd35-9c0c-437c-87c5-94b776dd5f1e.jpg
-LAST-MODIFIED:20261102T193355Z
+LAST-MODIFIED:20261216T172203Z
 LOCATION:Shed A at Pier 48\, San Francisco\, CA\, 94158
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/1/beltran-open-to-close-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:RE:FRESH with Madeon (DJ Set)
+DTSTART;TZID=America/Los_Angeles:20270101T200000
+DTEND;TZID=America/Los_Angeles:20270101T220000
+DTSTAMP:20261216T172203Z
+UID:dothebay-18185215@sf-cal
+SEQUENCE:0
+CATEGORIES:Music
+DESCRIPTION:REGISTER FOR PRESALE ACCESS: https://themidwaysf.com/REFRESH27
+ \n\nPresale: Monday\, December 14 @ 10 AM\n\nOn Sale: Monday\, December 14
+  @ 12 PM\n\n—\n\nFriday\, January 1st\n\nThe Midway SF Presents:\n\nMade
+ on (DJ Set)\n\nDJ_Dave\n\n21+ Event\n\nThe Midway\n\n900 Marin Street SF\n
+ \n—\n\nAll tickets are final sale and cannot be exchanged or refunded.\n
+ \n$32.35-$1000\, 21+\n\nTickets: https://tixr.com/af/dostuff/218079\nDetai
+ ls: https://dothebay.com/events/2027/1/1/re-fresh-with-madeon-dj-set-ticke
+ ts\nSource: DoTheBay
+GEO:37.7494472;-122.3860183
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/36012659/02eac756-ac2d-4e7d-9198-cc42b39573b1.jpg
+LAST-MODIFIED:20261216T172203Z
+LOCATION:The Midway\, 900 Marin St.\, San Francisco\, CA\, 94124
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/1/re-fresh-with-madeon-dj-set-ticke
+ ts
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ayybo
@@ -5333,6 +5418,26 @@ LAST-MODIFIED:20261127T014655Z
 LOCATION:Make-Out Room\, 3225 22nd St.\, San Francisco\, CA\, 94110
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/13/la-danse-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Blü Egyptian\, Pabsy\, Airplug
+DTSTART;TZID=America/Los_Angeles:20270114T193000
+DTEND;TZID=America/Los_Angeles:20270114T213000
+DTSTAMP:20261216T172203Z
+UID:dothebay-18199659@sf-cal
+SEQUENCE:0
+CATEGORIES:Music
+DESCRIPTION:Blü Egyptian\, Pabsy\, Airplug at Kilowatt 1/14/27\n\nFree\nK
+ ilowatt Presents\n\nDetails: https://dothebay.com/events/2027/1/14/blu-egy
+ ptian-pabsy-airplug-tickets\nSource: DoTheBay
+GEO:37.7650767;-122.423278
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/36019213/6e4785ed-4bb7-4d58-be65-f375b3e93eda.jpg
+LAST-MODIFIED:20261216T172203Z
+LOCATION:Kilowatt\, 3160 16th St\, San Francisco\, CA\, 94103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/14/blu-egyptian-pabsy-airplug-ticke
+ ts
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Mayday Mae!
@@ -8169,6 +8274,94 @@ LOCATION:Great American Music Hall\, 859 O'farrell Street\, San Francisco\
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/2/13/jonathan-richman-featuring-tommy
  -larkins-on-the-drums-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Polyphia
+DTSTART;TZID=America/Los_Angeles:20270214T193000
+DTEND;TZID=America/Los_Angeles:20270214T213000
+DTSTAMP:20261216T172203Z
+UID:dothebay-17775488@sf-cal
+SEQUENCE:0
+CATEGORIES:Music
+DESCRIPTION:BE NOT AFRAID World Tour\nPolyphia\nSunday\, February 14 | The
+  Masonic\n\nBE NOT AFRAID World Tour\n\nTickets: https://ticketmaster.evyy
+ .net/c/253185/264167/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketmaste
+ r.com%2Fpolyphia-be-not-afraid-world-tour-san-francisco-california-02-14-2
+ 027%2Fevent%2F1C0064CBC54B572F\nDetails: https://dothebay.com/events/2027/
+ 2/14/polyphia-be-not-afraid-world-tour-tickets\nSource: DoTheBay
+GEO:37.7911829;-122.412938
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/34106777/f0c7b0cc-2555-4211-9f0a-72e6cadd5a31.png
+LAST-MODIFIED:20261216T172203Z
+LOCATION:The Masonic\, 1111 California St.\, San Francisco\, CA\, 94108
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/2/14/polyphia-be-not-afraid-world-tou
+ r-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ikkimel
+DTSTART;TZID=America/Los_Angeles:20270214T200000
+DTEND;TZID=America/Los_Angeles:20270214T220000
+DTSTAMP:20261216T172203Z
+UID:dothebay-17865944@sf-cal
+SEQUENCE:0
+CATEGORIES:Music
+DESCRIPTION:Please note - there is a delivery delay set for 2 weeks prior 
+ to show.\n\n$35.04\nAnother Planet Entertainment Presents\n\nTickets: http
+ s://ticketmaster.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u=https%3A
+ %2F%2Fwww.ticketweb.com%2Fevent%2Fikkimel-the-independent-tickets%2F143238
+ 44%3FREFERRAL_ID%3Dtmfeedbuyat234705%26wt.mc_id%3Daff_BUYAT_234705%26camef
+ rom%3DCFC_BUYAT_234705\nDetails: https://dothebay.com/events/2027/2/14/ikk
+ imel-tickets\nSource: DoTheBay
+GEO:37.7755362;-122.4376556
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/34536341/67771f10-134a-4722-b7e0-eb336a1a6616.jpg
+LAST-MODIFIED:20261216T172203Z
+LOCATION:The Independent\, 628 Divisadero Street\, San Francisco\, CA\, 94
+ 117
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/2/14/ikkimel-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:JONATHAN RICHMAN featuring TOMMY LARKINS
+DTSTART;TZID=America/Los_Angeles:20270214T200000
+DTEND;TZID=America/Los_Angeles:20270214T220000
+DTSTAMP:20261216T172203Z
+UID:dothebay-18076085@sf-cal
+SEQUENCE:0
+CATEGORIES:Music
+DESCRIPTION:$30-$55\nLIVE! ON STAGE\n\nTickets: https://wl.seetickets.us/e
+ vent/JONATHAN-RICHMAN-featuring-TOMMY-LARKINS-on-the-drums/710425?afflky=G
+ reatAmericanMusicHall\nDetails: https://dothebay.com/events/2027/2/14/jona
+ than-richman-featuring-tommy-larkins-on-the-drums-tickets\nSource: DoTheBa
+ y
+GEO:37.7848325;-122.418809
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35487754/6cd60038-3316-4e52-9927-8449108fe1bd.jpg
+LAST-MODIFIED:20261216T172203Z
+LOCATION:Great American Music Hall\, 859 O'farrell Street\, San Francisco\
+ , CA\, 94109
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/2/14/jonathan-richman-featuring-tommy
+ -larkins-on-the-drums-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dimensions
+DTSTART;TZID=America/Los_Angeles:20270214T220000
+DTEND;TZID=America/Los_Angeles:20270215T000000
+DTSTAMP:20261216T172203Z
+UID:dothebay-17914779@sf-cal
+SEQUENCE:0
+CATEGORIES:Music
+DESCRIPTION:Free\n\nTickets: http://makeoutroom.com\nDetails: https://doth
+ ebay.com/events/2027/2/14/dimensions-tickets\nSource: DoTheBay
+GEO:37.7552647;-122.4193588
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/34764119/be7f5d4e-7034-4610-aa28-4155c64e68e2.jpg
+LAST-MODIFIED:20261216T172203Z
+LOCATION:Make-Out Room\, 3225 22nd St.\, San Francisco\, CA\, 94110
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/2/14/dimensions-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:2027 Stern Grove Festival Season Opening: E-40

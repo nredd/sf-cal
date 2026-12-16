@@ -3740,6 +3740,23 @@ TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/free-beginner-parkour-urban-ninja-class-133/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:2nd Sunday Serenades
+DTSTART;TZID=America/Los_Angeles:20270214T120000
+DTEND;TZID=America/Los_Angeles:20270214T140000
+DTSTAMP:20261216T172203Z
+UID:sfrecpark-main-a86be77e3310eb21@sf-cal
+SEQUENCE:0
+DESCRIPTION:Come out to Sunset Dunes for 2nd Sunday Serenades on every 2nd
+  Sunday of the month from noon to 2 pm https://recpark.sf.gov/calendar.asp
+ x?EID=10473\n\nDetails: /common/modules/iCalendar/iCalendar.aspx?feed=cale
+ ndar&catID=14\nSource: SF Rec & Park
+LAST-MODIFIED:20261216T172203Z
+LOCATION:Sunset Dunes - Great Highway\, between Lincoln and Sloat San Fran
+ cisco CA 94122
+TRANSP:TRANSPARENT
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:San Francisco Midnight Mystery Ride (Every Third Saturday)
 DTSTART;TZID=America/Los_Angeles:20270220T235900
 DTEND;TZID=America/Los_Angeles:20270221T025900

@@ -40,37 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:High Ground (Documentary) + Q&A with Rick Schloss and Tom DeVries
-DTSTART;TZID=America/Los_Angeles:20261208T200000
-DTEND;TZID=America/Los_Angeles:20261208T220000
-DTSTAMP:20261209T055323Z
-UID:funcheap-1647326@sf-cal
-SEQUENCE:0
-CATEGORIES:Movies
-DESCRIPTION:Submitted by the Event OrganizerDash PicturesHigh Ground (docu
- mentary) + Q&A at Lee Theatres Marina\, San Francisco. Tuesday 8 December 
- 2026\, 8pm. Followed by a Q&A with Rick Schloss and Tom DeVries.\nWinter 1
- 976. A plane carrying a smuggler’s cargo goes missing over Yosemite. Mon
- ths later\, a group of broke young climbers from Camp 4 find the wreck in 
- a frozen lake\, get to the cargo first\, and start a legend involving smug
- glers\, federal agents\, a mysterious black book and a death nobody can qu
- ite explain. High Ground took eight years to make\, and many of the climbe
- rs\, rangers and families involved tell the story on camera for the first 
- time.\n\nTickets: https://www.highgroundfilm.com/t/lee-theatres-marina-202
- 6-12-08?s=funcheap\n\n$21.05\n\nTickets: https://www.highgroundfilm.com/t/
- lee-theatres-marina-2026-12-08?s=funcheap\nDetails: https://sf.funcheap.co
- m/high-ground-documentary-qa-rick-schloss-tom-devries/\nSource: Funcheap S
- F
-IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/11/High-G
- round-Key-Art-Image-1-Main-1.jpg
-LAST-MODIFIED:20261209T055323Z
-LOCATION:Lee Theatres Marina (Marina Theatre)\, 2149 Chestnut St\, San Fra
- ncisco\, CA 94123
-TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/high-ground-documentary-qa-rick-schloss-tom-de
- vries/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:West Indies: The Fugitive Slaves of Liberty
 DTSTART;TZID=America/Los_Angeles:20261209T140000
 DTEND;TZID=America/Los_Angeles:20261209T160000
@@ -928,9 +897,9 @@ BEGIN:VEVENT
 SUMMARY:Dune: Part Three
 DTSTART;TZID=America/Los_Angeles:20261215T180000
 DTEND;TZID=America/Los_Angeles:20261215T200000
-DTSTAMP:20261016T211839Z
+DTSTAMP:20261216T172203Z
 UID:dothebay-17749481@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Film
 DESCRIPTION:When Denis Villeneuve hit the US scene with PRISONERS\, who co
  uld have known he’d eventually be whispering to sand worms and communing
@@ -938,13 +907,12 @@ DESCRIPTION:When Denis Villeneuve hit the US scene with PRISONERS\, who co
  reides is an emperor\, Chani is back\, rebellion is brewing\, and the bill
   for all that power has finally come due. Zendaya caps a truly impressive 
  2026 in the hugely anticipated finale that demands the biggest screen you 
- can find.\n\nTickets: https://drafthouse.com/sf/show/dune-part-three?cinem
- aId=0802&sessionId=20521\nDetails: https://dothebay.com/events/2026/12/15/
- dune-part-three-tickets\nSource: DoTheBay
+ can find.\n\nDetails: https://dothebay.com/events/2026/12/15/dune-part-thr
+ ee-tickets\nSource: DoTheBay
 GEO:37.7562198;-122.419185
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/33985760/0ebb1778-dd11-4a2f-bd79-4b73319b8753.jpg
-LAST-MODIFIED:20261016T211839Z
+LAST-MODIFIED:20261216T172203Z
 LOCATION:Alamo Drafthouse Cinema\, 2550 Mission St\, San Francisco\, CA\, 
  94110
 TRANSP:TRANSPARENT
@@ -954,9 +922,9 @@ BEGIN:VEVENT
 SUMMARY:Nuisance Bear
 DTSTART;TZID=America/Los_Angeles:20261215T180000
 DTEND;TZID=America/Los_Angeles:20261215T200000
-DTSTAMP:20261208T042734Z
+DTSTAMP:20261216T172203Z
 UID:dothebay-18164188@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Film
 DESCRIPTION:“Truly groundbreaking” – Werner Herzog\n\n“A David Att
  enborough doc shot by someone on shrooms.” – i-D Magazine\n\nFor thous
@@ -979,14 +947,12 @@ DESCRIPTION:“Truly groundbreaking” – Werner Herzog\n\n“A David Att
  rand Jury Prize for Documentary (U.S.) – 2026 Sundance Film Festival\n\n
  Best Cinematography – 2026 Woodstock Film Festival\n\nRuntime\n\n1h 28m\
  n\nYear\n\n2026\n\nDirector\n\nGabriela Osio Vanden & Jack Weisman\n\nForm
- at\n\nDCP\n\nCountry\n\nUnited St...\n\nTickets: https://ticketing.uswest.
- veezi.com/purchase/22769?siteToken=4m48btf3yavn7xjk5yxk6nc40c\nDetails: ht
- tps://dothebay.com/events/2026/12/15/nuisance-bear-tickets\nSource: DoTheB
- ay
+ at\n\nDCP\n\nCountry\n\nUnited St...\n\nDetails: https://dothebay.com/even
+ ts/2026/12/15/nuisance-bear-tickets\nSource: DoTheBay
 GEO:37.7647103;-122.4224081
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35856292/4b7a86e2-c0f4-4202-96f4-879f58766f0d.jpg
-LAST-MODIFIED:20261208T042734Z
+LAST-MODIFIED:20261216T172203Z
 LOCATION:Roxie Theater\, 3117 16th Street\, San Francisco\, CA\, 94103
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/15/nuisance-bear-tickets
@@ -1030,9 +996,9 @@ BEGIN:VEVENT
 SUMMARY:Naza
 DTSTART;TZID=America/Los_Angeles:20261215T180500
 DTEND;TZID=America/Los_Angeles:20261215T200500
-DTSTAMP:20261208T042734Z
+DTSTAMP:20261216T172203Z
 UID:dothebay-18164195@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Film
 DESCRIPTION:NAZA is also playing at NEW PEOPLE\n\nIn secret conversations 
  on the rooftops of Tel Aviv at night\, the systems behind Israel’s calcu
@@ -1055,13 +1021,12 @@ DESCRIPTION:NAZA is also playing at NEW PEOPLE\n\nIn secret conversations
  lence.\n\n– Yuval Abraham and Rachel Szor\n\n“An essential\, devastati
  ng documentary…there’s no turning away from what’s said\, you simply
   can’t unknow what you have heard” – Nicolas Rapold\, Sight and Soun
- d...\n\nTickets: https://ticketing.uswest.veezi.com/purchase/22773?siteTok
- en=4m48btf3yavn7xjk5yxk6nc40c\nDetails: https://dothebay.com/events/2026/1
- 2/15/naza-tickets\nSource: DoTheBay
+ d...\n\nDetails: https://dothebay.com/events/2026/12/15/naza-tickets\nSour
+ ce: DoTheBay
 GEO:37.7647103;-122.4224081
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35856331/a832be53-7eff-472a-a03d-567942418de2.jpg
-LAST-MODIFIED:20261208T042734Z
+LAST-MODIFIED:20261216T172203Z
 LOCATION:Roxie Theater\, 3117 16th Street\, San Francisco\, CA\, 94103
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/15/naza-tickets
@@ -1070,23 +1035,22 @@ BEGIN:VEVENT
 SUMMARY:Springsteen: Deliver Me from Nowhere
 DTSTART;TZID=America/Los_Angeles:20261215T190000
 DTEND;TZID=America/Los_Angeles:20261215T210000
-DTSTAMP:20261201T055148Z
+DTSTAMP:20261216T172203Z
 UID:dothebay-18134738@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Film
 DESCRIPTION:From 20th Century Studios\, “Springsteen: Deliver Me from No
  where” chronicles the making of Bruce Springsteen’s 1982 “Nebraska
  ” album. Recorded on a 4-track recorder in Springsteen’s New Jersey be
  droom\, the album marked a pivotal time in his life and is considered one 
  of his most enduring works—a raw\, haunted acoustic record populated by 
- lost souls searching for a reason to believe.\n\nTickets: https://ticketin
- g.uswest.veezi.com/purchase/20494?siteToken=d2atbcege5knqsavntt91g1250\nDe
- tails: https://dothebay.com/events/2026/12/15/springsteen-deliver-me-from-
- nowhere-tickets\nSource: DoTheBay
+ lost souls searching for a reason to believe.\n\nDetails: https://dothebay
+ .com/events/2026/12/15/springsteen-deliver-me-from-nowhere-tickets\nSource
+ : DoTheBay
 GEO:37.782364;-122.482951
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35727092/e3d31624-79e4-4c75-8411-719b50c41d04.jpg
-LAST-MODIFIED:20261201T055148Z
+LAST-MODIFIED:20261216T172203Z
 LOCATION:Cinema SF\, 2200 Clement Street\, San Francisco\, CA 94121 \, San
   Francisco\, CA\, 94117
 TRANSP:TRANSPARENT
@@ -1097,9 +1061,9 @@ BEGIN:VEVENT
 SUMMARY:Zhang Yimou’s Raise the Red Lantern (4K Restoration)
 DTSTART;TZID=America/Los_Angeles:20261215T200000
 DTEND;TZID=America/Los_Angeles:20261215T220000
-DTSTAMP:20261208T042734Z
+DTSTAMP:20261216T172203Z
 UID:dothebay-18164190@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Film
 DESCRIPTION:Co-presented by Bay Area Chinese Culture Salon and Amoment Boo
  ks.\n\nNineteen-year-old Songlian\, a promising student whose family has b
@@ -1122,14 +1086,12 @@ DESCRIPTION:Co-presented by Bay Area Chinese Culture Salon and Amoment Boo
  international film of the 1990s.\n\n“As visually striking as it is drama
  tically effective…subtly exploring the politics of power and control” 
  – Janet Maslin\, The New York Times\n\nThe 4K restoration of Raise the..
- .\n\nTickets: https://ticketing.uswest.veezi.com/purchase/22774?siteToken=
- 4m48btf3yavn7xjk5yxk6nc40c\nDetails: https://dothebay.com/events/2026/12/1
- 5/zhang-yimou-s-raise-the-red-lantern-4k-restoration-tickets\nSource: DoTh
- eBay
+ .\n\nDetails: https://dothebay.com/events/2026/12/15/zhang-yimou-s-raise-t
+ he-red-lantern-4k-restoration-tickets\nSource: DoTheBay
 GEO:37.7647103;-122.4224081
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35856310/4d7f7389-cdc1-4714-8be0-200d3a8b4e99.jpg
-LAST-MODIFIED:20261208T042734Z
+LAST-MODIFIED:20261216T172203Z
 LOCATION:Roxie Theater\, 3117 16th Street\, San Francisco\, CA\, 94103
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/15/zhang-yimou-s-raise-the-red-lan
@@ -1139,9 +1101,9 @@ BEGIN:VEVENT
 SUMMARY:Bitter Christmas
 DTSTART;TZID=America/Los_Angeles:20261215T200000
 DTEND;TZID=America/Los_Angeles:20261215T220000
-DTSTAMP:20261208T042734Z
+DTSTAMP:20261216T172203Z
 UID:dothebay-18164197@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Film
 DESCRIPTION:Check out IN THE MOOD FOR ALMODÓVAR\, our limited series cele
  brating three earlier works by Pedro Almodóvar.\n\nThe incomparable Almod
@@ -1164,13 +1126,12 @@ DESCRIPTION:Check out IN THE MOOD FOR ALMODÓVAR\, our limited series cele
  \, comic patter and outrageously chic production design\, Bitter Christmas
   is another dazzling\, late-period jewel” — Little White Lies\n\nMore 
  showtimes coming soon\n\nRuntime\n\n1h 52m\n\nYear\n\n2026\n\nDirector\n\n
- Pedro Almo...\n\nTickets: https://ticketing.uswest.veezi.com/purchase/2277
- 0?siteToken=4m48btf3yavn7xjk5yxk6nc40c\nDetails: https://dothebay.com/even
- ts/2026/12/15/bitter-christmas-tickets\nSource: DoTheBay
+ Pedro Almo...\n\nDetails: https://dothebay.com/events/2026/12/15/bitter-ch
+ ristmas-tickets\nSource: DoTheBay
 GEO:37.7647103;-122.4224081
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35856343/0d890cfa-d88f-43eb-8241-e5634557acb3.jpg
-LAST-MODIFIED:20261208T042734Z
+LAST-MODIFIED:20261216T172203Z
 LOCATION:Roxie Theater\, 3117 16th Street\, San Francisco\, CA\, 94103
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/15/bitter-christmas-tickets
@@ -3416,6 +3377,47 @@ TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/30/fargo-tickets
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:All of a Sudden – Oscar® Shortlisted!
+DTSTART;TZID=America/Los_Angeles:20261230T181500
+DTEND;TZID=America/Los_Angeles:20261230T201500
+DTSTAMP:20261216T172203Z
+UID:dothebay-18198612@sf-cal
+SEQUENCE:0
+CATEGORIES:Film
+DESCRIPTION:Co-presented by the Japan Society of Northern California\n\nSh
+ ortlisted for Best International Feature Film at the 99th Academy Awards (
+ 2027) – Japan\n\nWINNER\, BEST ACTRESS (VIRGINIE EFIRA & TAO OKAMOTO)\, 
+ 2026 CANNES FILM FESTIVAL\n\nFrom Academy Award–winning director Ryûsuk
+ e Hamaguchi (DRIVE MY CAR) comes a moving exploration of time\, memory\, a
+ nd human connection.\n\nVirginie Efira (BENEDETTA) stars as Marie-Lou\, th
+ e progressive director of a nursing home in the Parisian suburbs\, whose l
+ ife takes an unexpected turn when she meets Mari (Tao Okamoto)\, a Japanes
+ e playwright. As the two women reflect on the lives they’ve lived\, they
+  discover new ways to understand the time that remains. Attentive to the t
+ ensions between idealism and pragmatism\, Hamaguchi crafts a deeply humane
+  film about the delicate unfolding of thought\, feeling\, and connection.\
+ n\n“GORGEOUS… the rarest type of film\, not merely good enough to remi
+ nd you what cinema can be\, but great enough to remind you what life can b
+ e.” — Jessica Kiang\, Variety\n\nMORE HAMAGUCHI AT NEW PEOPLE\n\nRevis
+ it Ryûsuke Hamaguchi’s acclaimed ASAKO I & II on Sunday\, November 22 a
+ t 3:15 PM.\n\nCatch a special sneak preview of ALL OF A SUDDEN at New Peop
+ le on Saturday\, December 5.\n\nRuntime\n\n3h 16m\n\nYear\n\n2026\n\nDirec
+ tor\n\nRyūsuke Hamaguchi\n\nFormat\n\nDCP\n\nCountry\n\nFrance\, Japan\, 
+ Germany & Belgium\n\nLanguage\n\nFrench\, Japanese & English\n\nFirst Show
+ ing\n\nDecember 18\, 2026\n\nCategories\n\nAll of a Sudden\n\n\,\n\nFeatur
+ ed\n\nTickets: https://ticketing.uswest.veezi.com/purchase/22828?siteToken
+ =4m48btf3yavn7xjk5yxk6nc40c\nDetails: https://dothebay.com/events/2026/12/
+ 30/all-of-a-sudden-oscar-shortlisted-tickets\nSource: DoTheBay
+GEO:37.7647103;-122.4224081
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/36014365/cf562678-0ce1-4039-bd58-fefaf44c7a83.jpg
+LAST-MODIFIED:20261216T172203Z
+LOCATION:Roxie Theater\, 3117 16th Street\, San Francisco\, CA\, 94103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2026/12/30/all-of-a-sudden-oscar-shortlist
+ ed-tickets
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:When Harry Met Sally...
 DTSTART;TZID=America/Los_Angeles:20261230T190000
 DTEND;TZID=America/Los_Angeles:20261230T210000
@@ -3649,6 +3651,41 @@ URL:https://dothebay.com/events/2027/1/2/live-music-her-devotion-mox-cross
  words-tickets
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:La Bola Negra – Oscar® Shortlisted!
+DTSTART;TZID=America/Los_Angeles:20270103T152000
+DTEND;TZID=America/Los_Angeles:20270103T172000
+DTSTAMP:20261216T172203Z
+UID:dothebay-18198605@sf-cal
+SEQUENCE:0
+CATEGORIES:Film
+DESCRIPTION:Special 35mm Screening – Sunday\, January 3\n\nTo celebrate 
+ LA BOLA NEGRA making the Oscar shortlist for Best International Feature Fi
+ lm\, join us on January 3 for a special Para Su Consideración (For Your C
+ onsideration) screening presented on 35mm film.\n\nFrom Cannes-winning dir
+ ectors Javier Calvo and Javier Ambrossi—popularly known as Los Javis—L
+ a Bola Negra follows three generations of men across pivotal moments in Sp
+ anish history\, bound by pain\, desire\, and love. Carlos (Milo Quifes) lo
+ ngs to belong in a fractured Spain. Sebastián (Guitarricadelafuente) find
+ s connection across enemy lines. And Alberto (Carlos González) uncovers a
+  long-buried family secret—one that finally gives voice to truths the pa
+ st tried to erase.\n\nShortlisted for Best International Feature Film at t
+ he 99th Academy Awards (2027) – Spain\n\nRuntime\n\n2h 35m\n\nYear\n\n20
+ 26\n\nDirector\n\nJavier Calvo and Javier Ambrossi\n\nFormat\n\nDCP\n\nCou
+ ntry\n\nSpain/France\n\nLanguage\n\nSpanish with English Subtitles\n\nFirs
+ t Showing\n\nNovember 13\, 2026\n\nCategories\n\nRoxCine\n\nOUTlook\n\n\,\
+ n\nFeatured\n\nTickets: https://ticketing.uswest.veezi.com/purchase/22864?
+ siteToken=4m48btf3yavn7xjk5yxk6nc40c\nDetails: https://dothebay.com/events
+ /2027/1/3/la-bola-negra-oscar-shortlisted-tickets\nSource: DoTheBay
+GEO:37.7647103;-122.4224081
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/36014327/5c9771af-d276-40a8-85c8-e71bf4702aaa.jpg
+LAST-MODIFIED:20261216T172203Z
+LOCATION:Roxie Theater\, 3117 16th Street\, San Francisco\, CA\, 94103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/3/la-bola-negra-oscar-shortlisted-t
+ ickets
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Man’s Castle (1933)
 DTSTART;TZID=America/Los_Angeles:20270105T180000
 DTEND;TZID=America/Los_Angeles:20270105T200000
@@ -3822,31 +3859,32 @@ BEGIN:VEVENT
 SUMMARY:Avatar Live in Concert
 DTSTART;TZID=America/Los_Angeles:20270108T193000
 DTEND;TZID=America/Los_Angeles:20270108T213000
-DTSTAMP:20261109T222818Z
+DTSTAMP:20261216T172203Z
 UID:dothebay-17183907@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Film
-DESCRIPTION:Film with Live Orchestra\nAvatar Live in Concert\nJanuary 8 & 
- 9\, 2027 | Davies Symphony Hall\n\nLights\, Camera\, Music! Watch James Ca
- meron’s Avatar on the big screen at Davies Symphony Hall as James Horner
- ’s score is performed live by the SF Symphony.\n\nPG-13\n\nArtists\n\nSa
- rah Hicks\, Conductor\nEleanor Grant\, Vocalist\nEric Rigler\, Ethnic Flut
- e and Whistles\nSan Francisco Symphony Chorus\nJenny Wong\, Chorus Directo
- r\nSan Francisco Symphony\n\nProgram\n\nJames Horner\, Composer\nJames Cam
- eron\, Director\n\nThe Film Series is presented in honor of Misty Tyree\, 
- whose remarkable legacy gift ensures her lasting commitment to the San Fra
- ncisco Symphony and its artistic mission.\n\nThese concerts are presented 
- in partnership with SF Arts Commission.\n\nPresentation licensed by Lights
- torm Entertainment\, 20th Century Studios and Disney Concerts\, a division
-  of ABC\, Inc. © All rights reserved.\nMusic licensed courtesy of T C F M
- usic Publishing\, Inc.\nAvatar\, Live In Concert is a production of Avex C
- lassics International.\n\nFilm with Live Orchestra\n\nTickets: https://sfs
- ymphony.org/Buy-Tickets/2026-27/Avatar\nDetails: https://dothebay.com/even
- ts/2027/1/8/avatar-live-in-concert-tickets\nSource: DoTheBay
+DESCRIPTION:Film with Live Orchestra\nAvatar Live in Concert\nFriday\, Jan
+ uary 8 | Davies Symphony Hall\n\nLights\, Camera\, Music! Watch James Came
+ ron’s Avatar on the big screen at Davies Symphony Hall as James Horner
+ ’s score is performed live by the SF Symphony. PG-13\n\nArtists\n\nSarah
+  Hicks\, Conductor\nEleanor Grant\, Vocalist\nEric Rigler\, Ethnic Flute a
+ nd Whistles\nSan Francisco Symphony Chorus\nJenny Wong\, Chorus Director\n
+ San Francisco Symphony\n\nProgram\n\nJames Horner\, Composer\nJames Camero
+ n\, Director\n\nThe Film Series is presented in honor of Misty Tyree\, who
+ se remarkable legacy gift ensures her lasting commitment to the San Franci
+ sco Symphony and its artistic mission.\n\nThe January 8 concert is present
+ ed in partnership with SF Arts Commission.\n\nPresentation licensed by Lig
+ htstorm Entertainment\, 20th Century Studios and Disney Concerts\, a divis
+ ion of ABC\, Inc. © All rights reserved.\nMusic licensed courtesy of T C 
+ F Music Publishing\, Inc.\nAvatar\, Live In Concert is a production of Ave
+ x Classics International.\n\nFilm with Live Orchestra\n\nTickets: https://
+ www.sfsymphony.org/Buy-Tickets/2026-27/Avatar?utm_source=dothebay&utm_medi
+ um=email&utm_campaign=avatar\nDetails: https://dothebay.com/events/2027/1/
+ 8/avatar-live-in-concert-tickets\nSource: DoTheBay
 GEO:37.7782755;-122.4198453
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/31307913/ca265c2a-4808-400f-9d72-db520827dd22.jpg
-LAST-MODIFIED:20261109T222818Z
+ et/31307913/1fdf6155-8d6f-40fa-a155-437f5d94ff27.png
+LAST-MODIFIED:20261216T172203Z
 LOCATION:Davies Symphony Hall\, Grove Street & Van Ness Avenue\, San Franc
  isco\, CA\, 94102
 TRANSP:TRANSPARENT
@@ -3885,31 +3923,32 @@ BEGIN:VEVENT
 SUMMARY:Avatar Live in Concert
 DTSTART;TZID=America/Los_Angeles:20270109T140000
 DTEND;TZID=America/Los_Angeles:20270109T160000
-DTSTAMP:20261127T014655Z
+DTSTAMP:20261216T172203Z
 UID:dothebay-17183908@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Film
-DESCRIPTION:Film with Live Orchestra\nAvatar Live in Concert\nJanuary 8 & 
- 9\, 2027 | Davies Symphony Hall\n\nLights\, Camera\, Music! Watch James Ca
+DESCRIPTION:Film with Live Orchestra\nAvatar Live in Concert\nSaturday\, J
+ anuary 9 | Davies Symphony Hall\n\nLights\, Camera\, Music! Watch James Ca
  meron’s Avatar on the big screen at Davies Symphony Hall as James Horner
- ’s score is performed live by the SF Symphony.\n\nPG-13\n\nArtists\n\nSa
- rah Hicks\, Conductor\nEleanor Grant\, Vocalist\nEric Rigler\, Ethnic Flut
- e and Whistles\nSan Francisco Symphony Chorus\nJenny Wong\, Chorus Directo
- r\nSan Francisco Symphony\n\nProgram\n\nJames Horner\, Composer\nJames Cam
- eron\, Director\n\nThe Film Series is presented in honor of Misty Tyree\, 
- whose remarkable legacy gift ensures her lasting commitment to the San Fra
- ncisco Symphony and its artistic mission.\n\nThese concerts are presented 
- in partnership with SF Arts Commission.\n\nPresentation licensed by Lights
- torm Entertainment\, 20th Century Studios and Disney Concerts\, a division
-  of ABC\, Inc. © All rights reserved.\nMusic licensed courtesy of T C F M
- usic Publishing\, Inc.\nAvatar\, Live In Concert is a production of Avex C
- lassics International.\n\nFilm with Live Orchestra\n\nTickets: https://sfs
- ymphony.org/Buy-Tickets/2026-27/Avatar\nDetails: https://dothebay.com/even
- ts/2027/1/9/avatar-live-in-concert-tickets\nSource: DoTheBay
+ ’s score is performed live by the SF Symphony. PG-13\n\nArtists\n\nSarah
+  Hicks\, Conductor\nEleanor Grant\, Vocalist\nEric Rigler\, Ethnic Flute a
+ nd Whistles\nSan Francisco Symphony Chorus\nJenny Wong\, Chorus Director\n
+ San Francisco Symphony\n\nProgram\n\nJames Horner\, Composer\nJames Camero
+ n\, Director\n\nThe Film Series is presented in honor of Misty Tyree\, who
+ se remarkable legacy gift ensures her lasting commitment to the San Franci
+ sco Symphony and its artistic mission.\n\nThe January 8 concert is present
+ ed in partnership with SF Arts Commission.\n\nPresentation licensed by Lig
+ htstorm Entertainment\, 20th Century Studios and Disney Concerts\, a divis
+ ion of ABC\, Inc. © All rights reserved.\nMusic licensed courtesy of T C 
+ F Music Publishing\, Inc.\nAvatar\, Live In Concert is a production of Ave
+ x Classics International.\n\nFilm with Live Orchestra\n\nTickets: https://
+ www.sfsymphony.org/Buy-Tickets/2026-27/Avatar?utm_source=dothebay&utm_medi
+ um=email&utm_campaign=avatar\nDetails: https://dothebay.com/events/2027/1/
+ 9/avatar-live-in-concert-tickets\nSource: DoTheBay
 GEO:37.7782755;-122.4198453
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/31307921/0b70a1b8-789d-4580-a167-7e0c6306dc32.jpg
-LAST-MODIFIED:20261127T014655Z
+ et/31307921/b08cf46d-2b31-4096-8050-4a859c842c1c.png
+LAST-MODIFIED:20261216T172203Z
 LOCATION:Davies Symphony Hall\, Grove Street & Van Ness Avenue\, San Franc
  isco\, CA\, 94102
 TRANSP:TRANSPARENT
@@ -4870,5 +4909,42 @@ LOCATION:Yerba Buena Center for the Arts\, 701 Mission St\, San Francisco\
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/2/13/so-i-married-an-axe-murderer-tic
  kets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cinema Masala: Hum Aapke Hain Koun..!
+DTSTART;TZID=America/Los_Angeles:20270214T130000
+DTEND;TZID=America/Los_Angeles:20270214T150000
+DTSTAMP:20261216T172203Z
+UID:dothebay-18070514@sf-cal
+SEQUENCE:0
+CATEGORIES:Film
+DESCRIPTION:A tale of matrimony\, loss\, and undying love\, centering on o
+ rphaned brothers Rajesh (Monish Bahl) and Prem (Salman Kahn)\, who become 
+ enamored with family friend Pooja (Renuka Shahane) and her spunky sister N
+ isha (Madhuri Dixit). What starts with an arranged marriage between famili
+ es\, and changes to a charming double romance\, takes a turn for the tragi
+ c when Pooja dies unexpectedly\, leaving behind an infant and questions ab
+ out Nisha’s duty to her family.\n\nThis blockbuster of blockbusters took
+  the Indian movie-going public by storm\, breaking box-office records and 
+ bursting at the seams with drama\, romance\, and 14 different musical numb
+ ers. Today\, it’s credited with pushing Bollywood toward more romantic s
+ tories after the action-heavy 80s\, and its iconic songs are still wedding
+  staples.\n\nPart of Cinema Masala\n\nCinema Masala is an initiative of th
+ e Coolidge Corner Theatre\, in partnership with the Film Heritage Foundati
+ on. Founded and made possible by Sapna Saxena.\n\nRuntime\n\n3h 36m\n\nYea
+ r\n\n1994\n\nDirector\n\nSooraj R. Barjatya\n\nFormat\n\nDCP\n\nCountry\n\
+ nIndia\n\nLanguage\n\nHindi with English subtitles\n\nFirst Showing\n\nFeb
+ ruary 14\, 2027\n\nCategories\n\nCinema Masala\n\n\,\n\nFeatured\n\nTicket
+ s: https://ticketing.uswest.veezi.com/purchase/22555?siteToken=4m48btf3yav
+ n7xjk5yxk6nc40c\nDetails: https://dothebay.com/events/2027/2/14/cinema-mas
+ ala-hum-aapke-hain-koun-tickets\nSource: DoTheBay
+GEO:37.7647103;-122.4224081
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35449748/588fbd4f-6438-4b46-8f74-859b3de5bb84.jpg
+LAST-MODIFIED:20261216T172203Z
+LOCATION:Roxie Theater\, 3117 16th Street\, San Francisco\, CA\, 94103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/2/14/cinema-masala-hum-aapke-hain-kou
+ n-tickets
 END:VEVENT
 END:VCALENDAR
