@@ -2976,9 +2976,9 @@ BEGIN:VEVENT
 SUMMARY:Dancing Queen ABBA Glitter Disco NYE Extravaganza
 DTSTART;TZID=America/Los_Angeles:20261231T210000
 DTEND;TZID=America/Los_Angeles:20261231T230000
-DTSTAMP:20261216T172203Z
+DTSTAMP:20261217T132122Z
 UID:dothebay-17823533@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:DJ/Parties
 DESCRIPTION:Harder Better Faster presents\nDancing Queen ABBA Glitter Disc
  o NYE Extravaganza\nThursday\, December 31 | The Great Northern\n\nDancing
@@ -3009,8 +3009,8 @@ DESCRIPTION:Harder Better Faster presents\nDancing Queen ABBA Glitter Disc
  urce: DoTheBay
 GEO:37.7674263;-122.4062869
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/34333801/3a33bc72-463f-4fc6-bae0-84f1e1c4eff5.png
-LAST-MODIFIED:20261216T172203Z
+ et/34333801/7e0d0d52-da93-43aa-8da2-26a3883261f6.png
+LAST-MODIFIED:20261217T132122Z
 LOCATION:The Great Northern\, 119 Utah Street\, San Francisco\, CA\, 94103
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/31/dancing-queen-abba-glitter-disc
@@ -3166,6 +3166,35 @@ LOCATION:Privé San Francisco\, 1535 Folsom Street\, San Francisco\, CA\,
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/31/new-year-s-eve-at-prive-san-fra
  ncisco-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Y2K New Year's Eve Party feat. DJ SpydaT.E.K.
+DTSTART;TZID=America/Los_Angeles:20261231T210000
+DTEND;TZID=America/Los_Angeles:20261231T230000
+DTSTAMP:20261217T132122Z
+UID:dothebay-18204079@sf-cal
+SEQUENCE:0
+CATEGORIES:DJ/Parties
+DESCRIPTION:The final countdown… to the end of the world! Come and party
+  like it’s 1999 at Emporium’s New Year’s Eve Party featuring DJ Spyd
+ aT.E.K. ! Emporium’s always legendary NYE party offers: 10 free tokens a
+ t entry\, New Year’s Y2K themed goodies to ease the pain of the impeding
+  computer grid meltdown\, rad drink specials\, the most righteous tunes to
+  get your night flyin’ into the new millenium\, and plenty of games to b
+ attle test y’all’s survival skills. ONLY A $12 PRESALE\, so we’re ke
+ eping it at a price that 1999 can respect. 21+ with valid ID for entry.\n\
+ n$12\, 21+\nEmporium SF Presents:\n\nTickets: https://www.emporiumarcadeba
+ r.com/event/y2k-new-years-eve-party-featuring-dj-spydat-e-k-123126/\nDetai
+ ls: https://dothebay.com/events/2026/12/31/y2k-new-year-s-eve-party-feat-d
+ j-spydat-e-k-tickets\nSource: DoTheBay
+GEO:37.7753674;-122.4374787
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/36040330/26fe6005-29f6-4b22-be66-28fe6dcfd3fa.jpg
+LAST-MODIFIED:20261217T132122Z
+LOCATION:Emporium SF\, 616 Divisadero St\, San Francisco\, CA\, 94117
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2026/12/31/y2k-new-year-s-eve-party-feat-d
+ j-spydat-e-k-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Crazy Karaoke: SF’s Wild New Thursday Night Party + $3 Shots

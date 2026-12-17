@@ -364,4 +364,23 @@ LOCATION:Maiden Ln between Stockton St and Grant Ave\, San Francisco
 TRANSP:TRANSPARENT
 URL:https://data.sf.gov/d/8x25-yybr
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Community Iftar on 20th Street
+DTSTART;TZID=America/Los_Angeles:20270215T120000
+DTEND;TZID=America/Los_Angeles:20270215T220000
+DTSTAMP:20261217T132122Z
+UID:sf-street-events-pending-1665795-2027-02-15T12:00:00-08:00@sf-cal
+SEQUENCE:0
+CATEGORIES:Special Event
+DESCRIPTION:Closed: 20th St from Harrison St to Treat Ave\; 20th St from T
+ reat Ave to Folsom St\n\nPermit status: Submitted\nTimes are SFMTA street-
+ closure permit times and include setup and teardown\nSource: DataSF Tempor
+ ary Street Closures\n\nDetails: https://data.sf.gov/d/8x25-yybr\nSource: D
+ ataSF street closures (pending permit)
+GEO:37.758995;-122.41305
+LAST-MODIFIED:20261217T132122Z
+LOCATION:20th St between Folsom St and Harrison St\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://data.sf.gov/d/8x25-yybr
+END:VEVENT
 END:VCALENDAR

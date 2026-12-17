@@ -903,27 +903,6 @@ URL:https://sf.funcheap.com/free-standup-night-scott-capurro-kaseem-bentle
  y-north-beach/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Improv Night
-DTSTART;TZID=America/Los_Angeles:20261216T193000
-DTEND;TZID=America/Los_Angeles:20261216T213000
-DTSTAMP:20261209T211541Z
-UID:caldiscovery-comedy-cd2d8ea43700af73@sf-cal
-SEQUENCE:1
-CATEGORIES:comedy
-DESCRIPTION:Published by ADOBE BOOKS\nContains information from CalDiscove
- ry (caldiscovery.com)\, ODbL 1.0\n\nDetails: https://calendar.google.com/c
- alendar/event?eid=Y2xpNjZvOWw2Y3NtNGI5bmNrbzY2YjlrNnNwbThiYjJjaGlqOGI5aTcw
- cjNhcDlqYzhyM2FlMWg2cyBhZG9iZXNmQGdtYWlsLmNvbQ&ctz=America/Los_Angeles&utm
- _source=caldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca\nSource:
-  CalDiscovery
-LAST-MODIFIED:20261209T211541Z
-TRANSP:TRANSPARENT
-URL:https://calendar.google.com/calendar/event?eid=Y2xpNjZvOWw2Y3NtNGI5bmN
- rbzY2YjlrNnNwbThiYjJjaGlqOGI5aTcwcjNhcDlqYzhyM2FlMWg2cyBhZG9iZXNmQGdtYWlsL
- mNvbQ&ctz=America/Los_Angeles&utm_source=caldiscovery&utm_medium=ics&utm_c
- ampaign=san-francisco-ca
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Emily Catalano
 DTSTART;TZID=America/Los_Angeles:20261216T193000
 DTEND;TZID=America/Los_Angeles:20261216T213000
@@ -9267,6 +9246,34 @@ LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\,
  94111
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/2/14/s-f-comedy-showcase-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Monday Night Hubba
+DTSTART;TZID=America/Los_Angeles:20270215T200000
+DTEND;TZID=America/Los_Angeles:20270215T220000
+DTSTAMP:20261217T132122Z
+UID:caldiscovery-comedy-5199d4211816d992@sf-cal
+SEQUENCE:0
+CATEGORIES:comedy,dance
+DESCRIPTION:Hubba Hubba Revue presents\nMONDAY NIGHT HUBBA\n\nPerformers T
+ BA...\n\nMonday Night Hubba is the perfect way to start your week sexy: wi
+ th cocktails\, tease\, comedy and a more intimate experience than Hubba's 
+ big monthly extravaganzas! Each Monday night is a fun-filled\, shimmering 
+ showcase of local\, national and international burlesque and variety talen
+ t -- and a chance to see the most dazzling debuts before they hit it big!\
+ n\nBuy tickets: https://www.dnalounge.com/calendar/2027/02-15d.html\n\nWat
+ ch and listen:\nHubba Hubba Revue: Promo Reel: https://youtu.be/kCiLZYFLf7
+ 8\n\nburlesque.\ndoors @ 8pm\;\nshow @ 9pm - 10:30pm.\n18+ with ID.\n\nGen
+ . Adm.: $12 advance\;\n$17 door\;\nReserved Seating: $17 advance\;\n$22 do
+ or.\n\nPublished by DNA Lounge\nContains information from CalDiscovery (ca
+ ldiscovery.com)\, ODbL 1.0\n\nDetails: https://www.dnalounge.com/calendar/
+ 2027/02-15d.html?utm_source=caldiscovery&utm_medium=ics&utm_campaign=san-f
+ rancisco-ca\nSource: CalDiscovery
+LAST-MODIFIED:20261217T132122Z
+LOCATION:DNA Lounge\, 375 Eleventh Street\, San Francisco\, CA 94103
+TRANSP:TRANSPARENT
+URL:https://www.dnalounge.com/calendar/2027/02-15d.html?utm_source=caldisc
+ overy&utm_medium=ics&utm_campaign=san-francisco-ca
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Coit Comedy: Stand Up Comedy & Free Golden Boy Pizza | SF

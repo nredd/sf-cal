@@ -4,33 +4,6 @@
  "events": [
   {
    "source": "caldiscovery-comedy",
-   "source_id": "cd2d8ea43700af73",
-   "title": "Improv Night",
-   "start": "2026-12-16T19:30:00-08:00",
-   "end": "2026-12-16T21:30:00-08:00",
-   "all_day": false,
-   "bucket": "comedy",
-   "venue": null,
-   "address": null,
-   "locality": null,
-   "geo": null,
-   "url": "https://calendar.google.com/calendar/event?eid=Y2xpNjZvOWw2Y3NtNGI5bmNrbzY2YjlrNnNwbThiYjJjaGlqOGI5aTcwcjNhcDlqYzhyM2FlMWg2cyBhZG9iZXNmQGdtYWlsLmNvbQ&ctz=America/Los_Angeles&utm_source=caldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca",
-   "ticket_url": null,
-   "price_text": null,
-   "is_free": false,
-   "sold_out": false,
-   "description": null,
-   "image_url": null,
-   "categories": [
-    "comedy"
-   ],
-   "notes": [
-    "Published by ADOBE BOOKS",
-    "Contains information from CalDiscovery (caldiscovery.com), ODbL 1.0"
-   ]
-  },
-  {
-   "source": "caldiscovery-comedy",
    "source_id": "5f7236dba290c096",
    "title": "Open Mic Comedy @ 620 Jones",
    "start": "2026-12-17T19:00:00-08:00",
@@ -1035,7 +1008,7 @@
    "price_text": null,
    "is_free": false,
    "sold_out": false,
-   "description": null,
+   "description": "Welcome to the mountain town of Jenkins. During the winter months, Jenkins is the premiere destination for extreme athletes, Hollywood vacationers, and tax-dodging billionaires. The Read More",
    "image_url": null,
    "categories": [
     "comedy"
@@ -1062,7 +1035,7 @@
    "price_text": null,
    "is_free": false,
    "sold_out": false,
-   "description": null,
+   "description": "A show for Star Wars fans and non-fans alike returns to SF SKETCHFEST for the fourth time alongside some amazing guests! Comedian Connor Ratliff (“Dead Read More",
    "image_url": null,
    "categories": [
     "comedy"
@@ -1116,7 +1089,7 @@
    "price_text": null,
    "is_free": false,
    "sold_out": false,
-   "description": null,
+   "description": "Rachel Bloom knows everything about musicals. Her husband Dan Gregor does not. Come see them butcher some of musical theater’s greatest duets in this improvised Read More",
    "image_url": null,
    "categories": [
     "comedy",
@@ -1144,7 +1117,7 @@
    "price_text": null,
    "is_free": false,
    "sold_out": false,
-   "description": null,
+   "description": "Join three of the Emmy Award-winning writers of the 2026 Emmys sweeping, record-breaking television series “Widow’s Bay” for a special night of improv! They’ll be Read More",
    "image_url": null,
    "categories": [
     "comedy"
@@ -1171,7 +1144,7 @@
    "price_text": null,
    "is_free": false,
    "sold_out": false,
-   "description": null,
+   "description": "The Trav-enture Zone: An Afternoon of Dungeons & Dragons & Also Comedians, hosted by DM Travis McElroy Join Dungeon Master Travis McElroy as he returns Read More",
    "image_url": null,
    "categories": [
     "comedy"
@@ -1321,6 +1294,34 @@
    ]
   },
   {
+   "source": "caldiscovery-comedy",
+   "source_id": "5199d4211816d992",
+   "title": "Monday Night Hubba",
+   "start": "2027-02-15T20:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "bucket": "comedy",
+   "venue": "DNA Lounge",
+   "address": "375 Eleventh Street, San Francisco, CA 94103",
+   "locality": "San Francisco",
+   "geo": null,
+   "url": "https://www.dnalounge.com/calendar/2027/02-15d.html?utm_source=caldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca",
+   "ticket_url": null,
+   "price_text": null,
+   "is_free": false,
+   "sold_out": false,
+   "description": "Hubba Hubba Revue presents\nMONDAY NIGHT HUBBA\n\nPerformers TBA...\n\nMonday Night Hubba is the perfect way to start your week sexy: with cocktails, tease, comedy and a more intimate experience than Hubba's big monthly extravaganzas! Each Monday night is a fun-filled, shimmering showcase of local, national and international burlesque and variety talent -- and a chance to see the most dazzling debuts before they hit it big!\n\nBuy tickets: https://www.dnalounge.com/calendar/2027/02-15d.html\n\nWatch and listen:\nHubba Hubba Revue: Promo Reel: https://youtu.be/kCiLZYFLf78\n\nburlesque.\ndoors @ 8pm;\nshow @ 9pm - 10:30pm.\n18+ with ID.\n\nGen. Adm.: $12 advance;\n$17 door;\nReserved Seating: $17 advance;\n$22 door.",
+   "image_url": null,
+   "categories": [
+    "comedy",
+    "dance"
+   ],
+   "notes": [
+    "Published by DNA Lounge",
+    "Contains information from CalDiscovery (caldiscovery.com), ODbL 1.0"
+   ]
+  },
+  {
    "source": "caldiscovery-festival",
    "source_id": "d6adb5c4c3bc381c",
    "title": "Get into the Holiday Spirit at Merry Meritage | Napa Valley, CA",
@@ -1346,35 +1347,6 @@
    ],
    "notes": [
     "Published by San Francisco Bay Area Moms",
-    "Contains information from CalDiscovery (caldiscovery.com), ODbL 1.0"
-   ]
-  },
-  {
-   "source": "caldiscovery-festival",
-   "source_id": "9967d4ac3bfe7f87",
-   "title": "Winter Walk",
-   "start": "2026-12-16T00:00:00-08:00",
-   "end": "2026-12-17T00:00:00-08:00",
-   "all_day": true,
-   "bucket": "arts-community",
-   "venue": null,
-   "address": null,
-   "locality": null,
-   "geo": null,
-   "url": "https://www.hotelcaza.com/explore/event-calendar/winter-walk?utm_source=caldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca",
-   "ticket_url": null,
-   "price_text": null,
-   "is_free": false,
-   "sold_out": false,
-   "description": "For 10 days, downtown Stockton Street transforms into a vibrant pedestrian plaza featuring lush turf, gourmet food trucks beer gardens.",
-   "image_url": null,
-   "categories": [
-    "drink",
-    "festival",
-    "food"
-   ],
-   "notes": [
-    "Published by Calendar Of Events",
     "Contains information from CalDiscovery (caldiscovery.com), ODbL 1.0"
    ]
   },
@@ -1599,7 +1571,7 @@
    "price_text": null,
    "is_free": false,
    "sold_out": false,
-   "description": "Events\n\nLearn about all the great events happening around the Archdiocese. We welcome parishes and ministries in the Archdiocese to submit events that are relevant to the people of the whole Archdiocese. We’ll gladly review all submissions.\n\nSubmit Your Event\n\n12 events found.\n\nEvents\n\nEvents Search and Views Navigation\n\nSearch\n\nEnter Keyword. Search for Events by Keyword.\n\nFind Events\n\nEvent Views Navigation\n\nPhoto\n\nPhoto\n\nToday\n\nNow\n\nNow\n\n-\n\n1/16/2027\n\nJanuary 16, 2027\n\nSelect date.\n\nList of events in Photo View\n\nWomen’s Catholic Scripture Study\n\nDec\n\n16\n\nWomen’s Catholic Scripture Study\n\nSeptember 17, 2026 @ 9:00 am - July 2, 2027 @ 12:00 pm\n\n$65.00\n\nThe Gabriel Project Advent Giving Tree\n\nDec\n\n16\n\nThe Gabriel Project Advent Giving Tree\n\nNovember 30, 2026 @ 8:00 am - January 5, 2027 @ 5:00 pm\n\nSimbang Gabi 2026: A Filipino Advent Tradition\n\nDec\n\n16\n\nSimbang Gabi 2026: A Filipino Advent Tradition\n\nDecember 15 - December 26\n\nSimbang Gabi 2026 at Mater Dolorosa Parish\n\nDec\n\n16\n\nSimbang Gabi 2026 at Mater Dolorosa Parish\n\nDecember 15 @ 7:00 pm - December 23 @ 8:00 pm\n\nDeliver Christmas Cards & Treats at San Francisco County Jails\n\nDec\n\n17\n\nDeliver Christmas Cards & Treats at San Francisco County Jails\n\n10:30 am\n\nDeliver Christmas Cards & Treats at San Francisco County Jails\n\nDec\n\n17\n\nDeliver Christmas Cards & Treats at San Francisco County Jails\n\n1:00 pm\n\nChristmas Angels Volunteers\n\nDec\n\n18\n\nChristmas Angels Volunteers\n\n9:30 am\n\nSF TURKEY DRIVE – 15th ANNUAL\n\nDec\n\n19\n\nSF TURK...",
+   "description": "Events\n\nLearn about all the great events happening around the Archdiocese. We welcome parishes and ministries in the Archdiocese to submit events that are relevant to the people of the whole Archdiocese. We’ll gladly review all submissions.\n\nSubmit Your Event\n\n12 events found.\n\nEvents\n\nEvents Search and Views Navigation\n\nSearch\n\nEnter Keyword. Search for Events by Keyword.\n\nFind Events\n\nEvent Views Navigation\n\nPhoto\n\nPhoto\n\nToday\n\nNow\n\nNow\n\n-\n\n1/16/2027\n\nJanuary 16, 2027\n\nSelect date.\n\nList of events in Photo View\n\nWomen’s Catholic Scripture Study\n\nDec\n\n17\n\nWomen’s Catholic Scripture Study\n\nSeptember 17, 2026 @ 9:00 am - July 2, 2027 @ 12:00 pm\n\n$65.00\n\nThe Gabriel Project Advent Giving Tree\n\nDec\n\n17\n\nThe Gabriel Project Advent Giving Tree\n\nNovember 30, 2026 @ 8:00 am - January 5, 2027 @ 5:00 pm\n\nSimbang Gabi 2026: A Filipino Advent Tradition\n\nDec\n\n17\n\nSimbang Gabi 2026: A Filipino Advent Tradition\n\nDecember 15 - December 26\n\nSimbang Gabi 2026 at Mater Dolorosa Parish\n\nDec\n\n17\n\nSimbang Gabi 2026 at Mater Dolorosa Parish\n\nDecember 15 @ 7:00 pm - December 23 @ 8:00 pm\n\nDeliver Christmas Cards & Treats at San Francisco County Jails\n\nDec\n\n17\n\nDeliver Christmas Cards & Treats at San Francisco County Jails\n\n10:30 am\n\nDeliver Christmas Cards & Treats at San Francisco County Jails\n\nDec\n\n17\n\nDeliver Christmas Cards & Treats at San Francisco County Jails\n\n1:00 pm\n\nChristmas Angels Volunteers\n\nDec\n\n18\n\nChristmas Angels Volunteers\n\n9:30 am\n\nSF TURKEY DRIVE – 15th ANNUAL\n\nDec\n\n19\n\nSF TURK...",
    "image_url": null,
    "categories": [
     "festival"
@@ -1887,7 +1859,7 @@
    "price_text": null,
    "is_free": false,
    "sold_out": false,
-   "description": null,
+   "description": "Rachel Bloom knows everything about musicals. Her husband Dan Gregor does not. Come see them butcher some of musical theater’s greatest duets in this improvised Read More",
    "image_url": null,
    "categories": [
     "comedy",
@@ -18483,6 +18455,35 @@
   },
   {
    "source": "dothebay",
+   "source_id": "18204360",
+   "title": "Scopo Divino's Holiday Party",
+   "start": "2026-12-23T16:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "bucket": "food-drink",
+   "venue": "Scopo Divino",
+   "address": "2800 California Street, San Francisco, CA, 94115",
+   "locality": "San Francisco",
+   "geo": [
+    37.788182,
+    -122.440667
+   ],
+   "url": "https://dothebay.com/events/2026/12/23/scopo-divino-s-holiday-party-tickets",
+   "ticket_url": "https://go.airhorn.events/r/OYE0rO",
+   "price_text": "$60.54 - $87.21",
+   "is_free": false,
+   "sold_out": false,
+   "description": null,
+   "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/36041878/70f65dc1-c43d-4117-ac47-e8b9e857be5b.jpg",
+   "categories": [
+    "Food & Drink"
+   ],
+   "notes": [
+    "Scopo Divino's Holiday Party"
+   ]
+  },
+  {
+   "source": "dothebay",
    "source_id": "18154067",
    "title": "Die Hard",
    "start": "2026-12-23T17:00:00-08:00",
@@ -23440,6 +23441,30 @@
   },
   {
    "source": "dothebay",
+   "source_id": "18203971",
+   "title": "New Year’s Eve at Roka Akor San Francisco",
+   "start": "2026-12-31T17:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "bucket": "food-drink",
+   "venue": "Roka Akor San Francisco",
+   "address": "801 Montgomery St San Francisco, CA 94133, San Francisco, CA, 94133",
+   "locality": "San Francisco",
+   "geo": null,
+   "url": "https://dothebay.com/events/2026/12/31/new-year-s-eve-at-roka-akor-san-francisco-tickets",
+   "ticket_url": "https://www.opentable.com/r/roka-akor-san-francisco",
+   "price_text": "180",
+   "is_free": false,
+   "sold_out": false,
+   "description": null,
+   "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/36040045/c45f1ea1-8088-475a-996b-2b236d45e8de.jpg",
+   "categories": [
+    "Food & Drink"
+   ],
+   "notes": []
+  },
+  {
+   "source": "dothebay",
    "source_id": "18141066",
    "title": "When Harry Met Sally",
    "start": "2026-12-31T17:30:00-08:00",
@@ -23711,6 +23736,33 @@
     "DJ/Parties"
    ],
    "notes": []
+  },
+  {
+   "source": "dothebay",
+   "source_id": "18201908",
+   "title": "Boots & Bubbles New Year's Eve Bash",
+   "start": "2026-12-31T19:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "bucket": "arts-community",
+   "venue": "Coyote Sonoma",
+   "address": "44F Mill Street, Healdsburg, CA, 95448",
+   "locality": "Healdsburg",
+   "geo": null,
+   "url": "https://dothebay.com/events/2026/12/31/boots-bubbles-new-year-s-eve-bash-tickets",
+   "ticket_url": "https://shop.coyotesonoma.com/2026-boots--bubbles-new-years-eve-bash-p273.aspx",
+   "price_text": "$75, 21+",
+   "is_free": false,
+   "sold_out": false,
+   "description": null,
+   "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/36030652/293e8151-6322-4395-ae3e-21cb4fc9d8bb.jpg",
+   "categories": [
+    "Holiday Event"
+   ],
+   "notes": [
+    "Coyote Sonoma",
+    "Listed time is doors"
+   ]
   },
   {
    "source": "dothebay",
@@ -24284,7 +24336,7 @@
    "is_free": false,
    "sold_out": false,
    "description": "Harder Better Faster presents\nDancing Queen ABBA Glitter Disco NYE Extravaganza\nThursday, December 31 | The Great Northern\n\nDancing Queen — The Ultimate ABBA Glitter Disco Party is ringing in 2027 with our biggest, sparkliest NYE Extravaganza yet!\n\nFor one fabulous night, grab your favorite disco crew, throw on your most outrageous NYE look, and step straight into a Studio 54 meets Mamma Mia disco dream.\n\nWe’re dancing our way into the new year with ABBA, Bee Gees, Village People, Queen, the Grease soundtrack and wall-to-wall ‘70s & ‘80s anthems made for singing, strutting, spinning and throwing your hands in the air.\nExpect glitter. Expect disco. Expect to scream Gimme Gimme at midnight.\n\nExperience:\n\nGIMME GIMME MIDNIGHT BALLOON DROP\nMassive “It’s Raining Men” confetti\nABBA music video projections\nGlitter decorations\nGlitter makeup and body paint onsite by Jeskhya Body Art\nGlitter Gold Photo Wall\nDrag performances by Queen Curve Ball and Alice Baby Blue\nAerial performers\n2nd room added with disco house, indie house and club bangers with DJ Bit\nMore NYE surprises!\n\nAttire: Full-on 70s Glitter, NYE & Disco Fever encouraged! (Silky, stretchy, polyester, jumpsuits, platform boots, bell bottoms, fabulous)\nCome dressed to sparkle. See you under the disco ball at midnight.\n\nHarder, Better, Faster, Stronger presents as featured in The New York Times, Pitchfork, The Washington Post, TimeOut, SF Weekly, 48 Hills, SFist and Do The Bay.\n\nThe Great Northern is located at 119 Utah Street...",
-   "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34333801/3a33bc72-463f-4fc6-bae0-84f1e1c4eff5.png",
+   "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/34333801/7e0d0d52-da93-43aa-8da2-26a3883261f6.png",
    "categories": [
     "DJ/Parties"
    ],
@@ -24875,6 +24927,35 @@
     "DJ/Parties"
    ],
    "notes": []
+  },
+  {
+   "source": "dothebay",
+   "source_id": "18204079",
+   "title": "Y2K New Year's Eve Party feat. DJ SpydaT.E.K.",
+   "start": "2026-12-31T21:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "bucket": "nightlife",
+   "venue": "Emporium SF",
+   "address": "616 Divisadero St, San Francisco, CA, 94117",
+   "locality": "San Francisco",
+   "geo": [
+    37.7753674,
+    -122.4374787
+   ],
+   "url": "https://dothebay.com/events/2026/12/31/y2k-new-year-s-eve-party-feat-dj-spydat-e-k-tickets",
+   "ticket_url": "https://www.emporiumarcadebar.com/event/y2k-new-years-eve-party-featuring-dj-spydat-e-k-123126/",
+   "price_text": "$12, 21+",
+   "is_free": false,
+   "sold_out": false,
+   "description": "The final countdown… to the end of the world! Come and party like it’s 1999 at Emporium’s New Year’s Eve Party featuring DJ SpydaT.E.K. ! Emporium’s always legendary NYE party offers: 10 free tokens at entry, New Year’s Y2K themed goodies to ease the pain of the impeding computer grid meltdown, rad drink specials, the most righteous tunes to get your night flyin’ into the new millenium, and plenty of games to battle test y’all’s survival skills. ONLY A $12 PRESALE, so we’re keeping it at a price that 1999 can respect. 21+ with valid ID for entry.",
+   "image_url": "https://assets0.dostuffmedia.com/uploads/aws_asset/aws_asset/36040330/26fe6005-29f6-4b22-be66-28fe6dcfd3fa.jpg",
+   "categories": [
+    "DJ/Parties"
+   ],
+   "notes": [
+    "Emporium SF Presents:"
+   ]
   },
   {
    "source": "dothebay",
@@ -46060,30 +46141,6 @@
   },
   {
    "source": "funcheap",
-   "source_id": "1644951",
-   "title": "“Wiener Wednesday” Free Hot Dog Night at Rye",
-   "start": "2026-12-09T18:00:00-08:00",
-   "end": "2026-12-10T00:00:00-08:00",
-   "all_day": false,
-   "bucket": "food-drink",
-   "venue": "Rye Bar",
-   "address": "688 Geary St. San Francisco, CA 94102",
-   "locality": null,
-   "geo": null,
-   "url": "https://sf.funcheap.com/wiener-wednesday-free-hot-dog-night-at-rye-sf-239/",
-   "ticket_url": "https://www.instagram.com/p/CZLoFlPrx8T/",
-   "price_text": null,
-   "is_free": true,
-   "sold_out": false,
-   "description": "Submitted by the Event Organizer“Wiener Wednesday” Free Hot Dog Night at Rye (SF)\n@ryebarsf\nWith a name like “Rye,” this bar is obviously whiskey-centric… but on Wednesday nights the bar leans towards tequila is also awesomely hot dog centric!\nCome to Rye Bar every Wednesday for free hot dogs with every Hornitos cocktail purchase. Mo and Kat are you bartenders and hot dog slingers for the night (combining their love of hot dogs and tequila), and will pair the perfect cocktail for you for hot doggin’ all night. And your pet dogs are welcome, too!\n\nWiener Wednesday\nEvery Wednesday, 6pm to close\nRye Bar, 688 Geary St. at Leavenworth, SF\nFree hot dog with every Hornitos cocktail or shot purchase\n\nPlus load up on all the fixin’s like onions, tomato, mustard, mayo, ketchup, relish, jalapenos… you name it, they probably have it!\nGluten free? Just ask! They usually have non-bread buns!\n\nFree hot dog with any Hornitos cocktail like margaritas, palomas, tequila shots or order the delish “Dying Word” cocktail with coconut fat washed Hornitos, coconut liquor, pineapple gomme syrup, lime, angostura and cardamom bitters.\nRye has been in operation since 2006. A pioneer in the cocktail movement, tried to avoid speakeasy style stuff and be an everyman bar. We want the neighborhood people and tourists alike to feel at home. Want a craft cocktail? Sure, shot and beer? Sure! Learn more at @ryebarsf\n\nView this post on Instagram\n\nA post shared by Rye Bar San Francisco (@ryebarsf)\n\nUpcoming “Wiener...",
-   "image_url": "https://cdn.funcheap.com/wp-content/uploads/2022/04/wienerwednesday.jpeg",
-   "categories": [
-    "Eating Drinking"
-   ],
-   "notes": []
-  },
-  {
-   "source": "funcheap",
    "source_id": "1643937",
    "title": "Cole Valley Nights: Holiday Nights Street Fair",
    "start": "2026-12-10T16:00:00-08:00",
@@ -58564,6 +58621,30 @@
   },
   {
    "source": "funcheap",
+   "source_id": "1651621",
+   "title": "Free Admission Day at Yerba Buena Center for the Arts (YBCA)",
+   "start": "2027-01-13T11:00:00-08:00",
+   "end": "2027-01-13T17:00:00-08:00",
+   "all_day": false,
+   "bucket": "arts-community",
+   "venue": "Yerba Buena Center for the Arts",
+   "address": "701 Mission Street San Francisco, CA 94103",
+   "locality": null,
+   "geo": null,
+   "url": "https://sf.funcheap.com/free-admission-day-at-yerba-buena-center-for-the-arts-ybca-170/",
+   "ticket_url": "https://www.ybca.org/visit-us",
+   "price_text": null,
+   "is_free": true,
+   "sold_out": false,
+   "description": "Submitted by the Event OrganizerFree Admission Day at Yerba Buena Center for the Arts (YBCA)\nYerba Buena Center for the Arts\nOpened to the public in 1993, YBCA was founded as the cultural anchor of San Francisco’s Yerba Buena Gardens neighborhood. Our work spans the realms of contemporary art, performance, film, civic engagement, and public life. Centering artists as essential to social and cultural movement, YBCA is reimagining the role an arts institution can play in the community it serves.\nYBCA is located in the heart of San Francisco’s SOMA neighborhood, across the street from SFMOMA and the Moscone Convention Center. The main entrance to our galleries and forum event space is at 701 Mission Street. The main entrance to our theater is 700 Howard Street.\n\nYBCA is open Wednesday–Sunday, 11–5pm.\nEntry to YBCA Galleries is free every Wednesday\nTicketing\nGalleries\nMembers: Free\nAdult (18+): $10\nStudents & Seniors: $5\nYouth (17 and under), Military Personnel, & Museums for All: Free\nWednesdays: Free\nEmployees of other museums with current valid staff ID receive free general admission for themselves and one guest.\nMuseums for All\nYBCA offers free admission for Medi-Cal and EBT card holders as part of the Museums for All program. Benefits card required upon entry. Tickets must be purchased at the ticketing desk at YBCA.\nHours\nGalleries\nWed–Sun: 11 AM–5 PM\nMon–Tues: Closed\n\nUpcoming Free Admission Day at Yerba Buena Center for the Arts (YBCA) Events\nWed 12/23 Free Admission Day a...",
+   "image_url": "https://cdn.funcheap.com/wp-content/uploads/2026/01/ybca-building.png",
+   "categories": [
+    "Art Museums"
+   ],
+   "notes": []
+  },
+  {
+   "source": "funcheap",
    "source_id": "1649832",
    "title": "“Wiener Wednesday” Free Hot Dog Night at Rye",
    "start": "2027-01-13T18:00:00-08:00",
@@ -59666,6 +59747,30 @@
   },
   {
    "source": "funcheap",
+   "source_id": "1651623",
+   "title": "Free Admission Day at Yerba Buena Center for the Arts (YBCA)",
+   "start": "2027-01-20T11:00:00-08:00",
+   "end": "2027-01-20T17:00:00-08:00",
+   "all_day": false,
+   "bucket": "arts-community",
+   "venue": "Yerba Buena Center for the Arts",
+   "address": "701 Mission Street San Francisco, CA 94103",
+   "locality": null,
+   "geo": null,
+   "url": "https://sf.funcheap.com/free-admission-day-at-yerba-buena-center-for-the-arts-ybca-171/",
+   "ticket_url": "https://www.ybca.org/visit-us",
+   "price_text": null,
+   "is_free": true,
+   "sold_out": false,
+   "description": "Submitted by the Event OrganizerFree Admission Day at Yerba Buena Center for the Arts (YBCA)\nYerba Buena Center for the Arts\nOpened to the public in 1993, YBCA was founded as the cultural anchor of San Francisco’s Yerba Buena Gardens neighborhood. Our work spans the realms of contemporary art, performance, film, civic engagement, and public life. Centering artists as essential to social and cultural movement, YBCA is reimagining the role an arts institution can play in the community it serves.\nYBCA is located in the heart of San Francisco’s SOMA neighborhood, across the street from SFMOMA and the Moscone Convention Center. The main entrance to our galleries and forum event space is at 701 Mission Street. The main entrance to our theater is 700 Howard Street.\n\nYBCA is open Wednesday–Sunday, 11–5pm.\nEntry to YBCA Galleries is free every Wednesday\nTicketing\nGalleries\nMembers: Free\nAdult (18+): $10\nStudents & Seniors: $5\nYouth (17 and under), Military Personnel, & Museums for All: Free\nWednesdays: Free\nEmployees of other museums with current valid staff ID receive free general admission for themselves and one guest.\nMuseums for All\nYBCA offers free admission for Medi-Cal and EBT card holders as part of the Museums for All program. Benefits card required upon entry. Tickets must be purchased at the ticketing desk at YBCA.\nHours\nGalleries\nWed–Sun: 11 AM–5 PM\nMon–Tues: Closed\n\nUpcoming Free Admission Day at Yerba Buena Center for the Arts (YBCA) Events\nWed 12/23 Free Admission Day a...",
+   "image_url": "https://cdn.funcheap.com/wp-content/uploads/2026/01/ybca-building.png",
+   "categories": [
+    "Art Museums"
+   ],
+   "notes": []
+  },
+  {
+   "source": "funcheap",
    "source_id": "1650388",
    "title": "Free Art Workshop: Reimagined Landscape Collage",
    "start": "2027-01-20T14:00:00-08:00",
@@ -60482,6 +60587,30 @@
   },
   {
    "source": "funcheap",
+   "source_id": "1651625",
+   "title": "Free Admission Day at Yerba Buena Center for the Arts (YBCA)",
+   "start": "2027-01-27T11:00:00-08:00",
+   "end": "2027-01-27T17:00:00-08:00",
+   "all_day": false,
+   "bucket": "arts-community",
+   "venue": "Yerba Buena Center for the Arts",
+   "address": "701 Mission Street San Francisco, CA 94103",
+   "locality": null,
+   "geo": null,
+   "url": "https://sf.funcheap.com/free-admission-day-at-yerba-buena-center-for-the-arts-ybca-172/",
+   "ticket_url": "https://www.ybca.org/visit-us",
+   "price_text": null,
+   "is_free": true,
+   "sold_out": false,
+   "description": "Submitted by the Event OrganizerFree Admission Day at Yerba Buena Center for the Arts (YBCA)\nYerba Buena Center for the Arts\nOpened to the public in 1993, YBCA was founded as the cultural anchor of San Francisco’s Yerba Buena Gardens neighborhood. Our work spans the realms of contemporary art, performance, film, civic engagement, and public life. Centering artists as essential to social and cultural movement, YBCA is reimagining the role an arts institution can play in the community it serves.\nYBCA is located in the heart of San Francisco’s SOMA neighborhood, across the street from SFMOMA and the Moscone Convention Center. The main entrance to our galleries and forum event space is at 701 Mission Street. The main entrance to our theater is 700 Howard Street.\n\nYBCA is open Wednesday–Sunday, 11–5pm.\nEntry to YBCA Galleries is free every Wednesday\nTicketing\nGalleries\nMembers: Free\nAdult (18+): $10\nStudents & Seniors: $5\nYouth (17 and under), Military Personnel, & Museums for All: Free\nWednesdays: Free\nEmployees of other museums with current valid staff ID receive free general admission for themselves and one guest.\nMuseums for All\nYBCA offers free admission for Medi-Cal and EBT card holders as part of the Museums for All program. Benefits card required upon entry. Tickets must be purchased at the ticketing desk at YBCA.\nHours\nGalleries\nWed–Sun: 11 AM–5 PM\nMon–Tues: Closed\n\nUpcoming Free Admission Day at Yerba Buena Center for the Arts (YBCA) Events\nWed 12/23 Free Admission Day a...",
+   "image_url": "https://cdn.funcheap.com/wp-content/uploads/2026/01/ybca-building.png",
+   "categories": [
+    "Art Museums"
+   ],
+   "notes": []
+  },
+  {
+   "source": "funcheap",
    "source_id": "1650391",
    "title": "Free Art Workshop: Shadow Puppets",
    "start": "2027-01-27T14:00:00-08:00",
@@ -61250,6 +61379,30 @@
   },
   {
    "source": "funcheap",
+   "source_id": "1651627",
+   "title": "Free Admission Day at Yerba Buena Center for the Arts (YBCA)",
+   "start": "2027-02-03T11:00:00-08:00",
+   "end": "2027-02-03T17:00:00-08:00",
+   "all_day": false,
+   "bucket": "arts-community",
+   "venue": "Yerba Buena Center for the Arts",
+   "address": "701 Mission Street San Francisco, CA 94103",
+   "locality": null,
+   "geo": null,
+   "url": "https://sf.funcheap.com/free-admission-day-at-yerba-buena-center-for-the-arts-ybca-173/",
+   "ticket_url": "https://www.ybca.org/visit-us",
+   "price_text": null,
+   "is_free": true,
+   "sold_out": false,
+   "description": "Submitted by the Event OrganizerFree Admission Day at Yerba Buena Center for the Arts (YBCA)\nYerba Buena Center for the Arts\nOpened to the public in 1993, YBCA was founded as the cultural anchor of San Francisco’s Yerba Buena Gardens neighborhood. Our work spans the realms of contemporary art, performance, film, civic engagement, and public life. Centering artists as essential to social and cultural movement, YBCA is reimagining the role an arts institution can play in the community it serves.\nYBCA is located in the heart of San Francisco’s SOMA neighborhood, across the street from SFMOMA and the Moscone Convention Center. The main entrance to our galleries and forum event space is at 701 Mission Street. The main entrance to our theater is 700 Howard Street.\n\nYBCA is open Wednesday–Sunday, 11–5pm.\nEntry to YBCA Galleries is free every Wednesday\nTicketing\nGalleries\nMembers: Free\nAdult (18+): $10\nStudents & Seniors: $5\nYouth (17 and under), Military Personnel, & Museums for All: Free\nWednesdays: Free\nEmployees of other museums with current valid staff ID receive free general admission for themselves and one guest.\nMuseums for All\nYBCA offers free admission for Medi-Cal and EBT card holders as part of the Museums for All program. Benefits card required upon entry. Tickets must be purchased at the ticketing desk at YBCA.\nHours\nGalleries\nWed–Sun: 11 AM–5 PM\nMon–Tues: Closed\n\nUpcoming Free Admission Day at Yerba Buena Center for the Arts (YBCA) Events\nWed 12/23 Free Admission Day a...",
+   "image_url": "https://cdn.funcheap.com/wp-content/uploads/2026/01/ybca-building.png",
+   "categories": [
+    "Art Museums"
+   ],
+   "notes": []
+  },
+  {
+   "source": "funcheap",
    "source_id": "1646086",
    "title": "Ranch First Wednesday Open Community Day | Napa",
    "start": "2027-02-03T15:00:00-08:00",
@@ -61915,6 +62068,30 @@
    "sold_out": false,
    "description": "Submitted by the Event Organizer“Cartoonist Conspiracy of San Francisco” Collaborative Drawing Jam\nHuman-Made art by Chuck Whelon, Mike Hales, Doc Pop, and Jeff Plotkin\nThe San Francisco Cartoonist Conspiracy meets from 7-9pm on the second Tuesday of every month at Finjan Qahwa.\nGenerally, we draw collaborative jam comics, socialize and drink beverages.\n\nUpcoming “Cartoonist Conspiracy of San Francisco” Collaborative Drawing Jam Events\nTue 1/12 “Cartoonist Conspiracy of San Francisco” Collaborative Drawing JamTue 2/9 “Cartoonist Conspiracy of San Francisco” Collaborative Drawing JamTue 3/9 “Cartoonist Conspiracy of San Francisco” Collaborative Drawing JamDisclaimer: Please double check event information with the event organizer as events can be canceled, details can change after they are added to our calendar, and errors do occur.",
    "image_url": "https://cdn.funcheap.com/wp-content/uploads/2025/11/cartoonist-conspiracy-HML.png",
+   "categories": [
+    "Art Museums"
+   ],
+   "notes": []
+  },
+  {
+   "source": "funcheap",
+   "source_id": "1651629",
+   "title": "Free Admission Day at Yerba Buena Center for the Arts (YBCA)",
+   "start": "2027-02-10T11:00:00-08:00",
+   "end": "2027-02-10T17:00:00-08:00",
+   "all_day": false,
+   "bucket": "arts-community",
+   "venue": "Yerba Buena Center for the Arts",
+   "address": "701 Mission Street San Francisco, CA 94103",
+   "locality": null,
+   "geo": null,
+   "url": "https://sf.funcheap.com/free-admission-day-at-yerba-buena-center-for-the-arts-ybca-174/",
+   "ticket_url": "https://www.ybca.org/visit-us",
+   "price_text": null,
+   "is_free": true,
+   "sold_out": false,
+   "description": "Submitted by the Event OrganizerFree Admission Day at Yerba Buena Center for the Arts (YBCA)\nYerba Buena Center for the Arts\nOpened to the public in 1993, YBCA was founded as the cultural anchor of San Francisco’s Yerba Buena Gardens neighborhood. Our work spans the realms of contemporary art, performance, film, civic engagement, and public life. Centering artists as essential to social and cultural movement, YBCA is reimagining the role an arts institution can play in the community it serves.\nYBCA is located in the heart of San Francisco’s SOMA neighborhood, across the street from SFMOMA and the Moscone Convention Center. The main entrance to our galleries and forum event space is at 701 Mission Street. The main entrance to our theater is 700 Howard Street.\n\nYBCA is open Wednesday–Sunday, 11–5pm.\nEntry to YBCA Galleries is free every Wednesday\nTicketing\nGalleries\nMembers: Free\nAdult (18+): $10\nStudents & Seniors: $5\nYouth (17 and under), Military Personnel, & Museums for All: Free\nWednesdays: Free\nEmployees of other museums with current valid staff ID receive free general admission for themselves and one guest.\nMuseums for All\nYBCA offers free admission for Medi-Cal and EBT card holders as part of the Museums for All program. Benefits card required upon entry. Tickets must be purchased at the ticketing desk at YBCA.\nHours\nGalleries\nWed–Sun: 11 AM–5 PM\nMon–Tues: Closed\n\nUpcoming Free Admission Day at Yerba Buena Center for the Arts (YBCA) Events\nWed 12/23 Free Admission Day a...",
+   "image_url": "https://cdn.funcheap.com/wp-content/uploads/2026/01/ybca-building.png",
    "categories": [
     "Art Museums"
    ],
@@ -65902,6 +66079,37 @@
    ]
   },
   {
+   "source": "sf-street-events-pending",
+   "source_id": "1665795-2027-02-15T12:00:00-08:00",
+   "title": "Community Iftar on 20th Street",
+   "start": "2027-02-15T12:00:00-08:00",
+   "end": "2027-02-15T22:00:00-08:00",
+   "all_day": false,
+   "bucket": "street-events-pending",
+   "venue": "20th St between Folsom St and Harrison St",
+   "address": null,
+   "locality": "San Francisco",
+   "geo": [
+    37.758995,
+    -122.41305
+   ],
+   "url": "https://data.sf.gov/d/8x25-yybr",
+   "ticket_url": null,
+   "price_text": null,
+   "is_free": false,
+   "sold_out": false,
+   "description": "Closed: 20th St from Harrison St to Treat Ave; 20th St from Treat Ave to Folsom St",
+   "image_url": null,
+   "categories": [
+    "Special Event"
+   ],
+   "notes": [
+    "Permit status: Submitted",
+    "Times are SFMTA street-closure permit times and include setup and teardown",
+    "Source: DataSF Temporary Street Closures"
+   ]
+  },
+  {
    "source": "sfciviccenter",
    "source_id": "0176c2bf2ecc91bd",
    "title": "Annual Japanese New Year Bell-Ringing Ceremony",
@@ -66403,11 +66611,6 @@
     "1645526": "2026-11-18T01:24:52",
     "1645549": "2026-11-11T01:52:46",
     "1645552": "2026-11-05T04:31:27",
-    "1645559": "2026-11-02T18:15:33",
-    "1645561": "2026-11-02T18:15:36",
-    "1645563": "2026-11-02T18:15:38",
-    "1645565": "2026-11-02T18:15:40",
-    "1645567": "2026-11-02T18:15:42",
     "1645579": "2026-11-03T17:03:30",
     "1645582": "2026-11-11T01:28:24",
     "1645591": "2026-11-05T00:51:54",
@@ -67476,6 +67679,11 @@
     "1651536": "2026-12-16T11:14:19",
     "1651551": "2026-12-16T19:26:38",
     "1651552": "2026-12-16T19:41:12",
+    "1651621": "2026-12-17T08:13:45",
+    "1651623": "2026-12-17T08:13:47",
+    "1651625": "2026-12-17T08:13:49",
+    "1651627": "2026-12-17T08:13:50",
+    "1651629": "2026-12-17T08:13:52",
     "2530": "2026-11-07T00:47:01",
     "412837": "2026-11-25T09:14:35",
     "412839": "2026-11-25T09:15:01",
@@ -67557,6 +67765,11 @@
    "sequence": 1,
    "last_modified": "2026-12-09T21:15:41.683258Z"
   },
+  "caldiscovery-comedy-5199d4211816d992@sf-cal": {
+   "content_hash": "80e39adacf793092e5938eadf854d6f053305f1648479851bf9afc2ef69ce08d",
+   "sequence": 0,
+   "last_modified": "2026-12-17T13:21:22.730734Z"
+  },
   "caldiscovery-comedy-5d5367cab9624031@sf-cal": {
    "content_hash": "977e0426c68d695b11a918e82e389d9524a11323a3e893756684aed8bbfac0ab",
    "sequence": 0,
@@ -67622,11 +67835,6 @@
    "sequence": 0,
    "last_modified": "2026-12-10T09:47:31.335140Z"
   },
-  "caldiscovery-comedy-cd2d8ea43700af73@sf-cal": {
-   "content_hash": "27a6dcd9348d14c30d24cf923c02b8830ed4b37a88109d4b1b64bb5c2e8e1d79",
-   "sequence": 1,
-   "last_modified": "2026-12-09T21:15:41.683258Z"
-  },
   "caldiscovery-comedy-d4228cb80a728140@sf-cal": {
    "content_hash": "666ee0124c2559cc0d9b83aae343be26d5ba4635cd4a21d80f82a8a55230fb9b",
    "sequence": 0,
@@ -67663,9 +67871,9 @@
    "last_modified": "2026-12-07T00:20:11.978807Z"
   },
   "caldiscovery-festival-27b77fafc69df7a0@sf-cal": {
-   "content_hash": "11ea09c7175b2082835efff5fe2c47633c4b4a12e6a823a9f9a17a9eb775d30a",
-   "sequence": 6,
-   "last_modified": "2026-12-17T00:16:32.074601Z"
+   "content_hash": "20d30baef8d5521a527ae0902a8f521cc09dc1da7895a3b9a925e4f26adc0eff",
+   "sequence": 7,
+   "last_modified": "2026-12-17T13:21:22.730734Z"
   },
   "caldiscovery-festival-2e699d4b51505074@sf-cal": {
    "content_hash": "5259de1e762f3801f22042976f84003fbd3368bf6539a1ab4656ca2341111b94",
@@ -67709,11 +67917,6 @@
   },
   "caldiscovery-festival-980c5b4bf0cddf33@sf-cal": {
    "content_hash": "e6f27399006080d1989b4b8c85960fc50b47eb6d7a01d2849eaa75e9ed944e6a",
-   "sequence": 1,
-   "last_modified": "2026-11-29T07:38:28.900204Z"
-  },
-  "caldiscovery-festival-9967d4ac3bfe7f87@sf-cal": {
-   "content_hash": "90cbccc5c81ad34bfdea07be1a80d60a453fb8a5ae764517b55858ceb7af0149",
    "sequence": 1,
    "last_modified": "2026-11-29T07:38:28.900204Z"
   },
@@ -68833,9 +69036,9 @@
    "last_modified": "2026-12-17T06:11:32.207971Z"
   },
   "dothebay-17823533@sf-cal": {
-   "content_hash": "b7d52ddc2e2d12f1a6c44d5ad27f25a8438b20c0202414463431a2f3d89e0d2a",
-   "sequence": 0,
-   "last_modified": "2026-12-16T17:22:03.133011Z"
+   "content_hash": "b44bc81c2636f1736c1d5c02b9900ff595d2654248ad073ce9e9c6251f7eae47",
+   "sequence": 1,
+   "last_modified": "2026-12-17T13:21:22.730734Z"
   },
   "dothebay-17830480@sf-cal": {
    "content_hash": "c6a58f2ea63ff43bbd2e443187318dedafed547c415df77b08ccf171a9e6c30d",
@@ -73072,6 +73275,21 @@
    "sequence": 0,
    "last_modified": "2026-12-17T00:16:32.074601Z"
   },
+  "dothebay-18203971@sf-cal": {
+   "content_hash": "01e9cfe07226f7f9285007ae48971afb8403b62b41b6d93c987f9c7bdb1a01bc",
+   "sequence": 0,
+   "last_modified": "2026-12-17T13:21:22.730734Z"
+  },
+  "dothebay-18204079@sf-cal": {
+   "content_hash": "65cf3f78e53c7df2a0d09a2a12a3f5554bbfdf145d8b5568014f8dc2a2fba8e7",
+   "sequence": 0,
+   "last_modified": "2026-12-17T13:21:22.730734Z"
+  },
+  "dothebay-18204360@sf-cal": {
+   "content_hash": "e2299a526dceb9a2d26d48ebc81f727bd36bbd81787a96566cb8451afab66da5",
+   "sequence": 0,
+   "last_modified": "2026-12-17T13:21:22.730734Z"
+  },
   "dothebay-4650696@sf-cal": {
    "content_hash": "bbd3cb58408112712acaf61ae1b67157ef02ff0018ce829d3dc384ca1351ce99",
    "sequence": 0,
@@ -73441,11 +73659,6 @@
    "content_hash": "b89f87719ef84ae05657cc57a619ad8cc53b0b306e7a9e3253984a2ced58bf14",
    "sequence": 0,
    "last_modified": "2026-12-01T05:51:48.230226Z"
-  },
-  "funcheap-1644951@sf-cal": {
-   "content_hash": "c017e9e94f0f9e27c1cbb9818f57643eab2af960791d92a1779a1efdd9102c5d",
-   "sequence": 0,
-   "last_modified": "2026-10-30T01:15:25.948988Z"
   },
   "funcheap-1644953@sf-cal": {
    "content_hash": "f800c3f35f3baac5fe2036304d2e6029dbf5286672ed82b91dd64a5571ad56d9",
@@ -75562,6 +75775,31 @@
    "sequence": 0,
    "last_modified": "2026-12-17T00:16:32.074601Z"
   },
+  "funcheap-1651621@sf-cal": {
+   "content_hash": "475e7899e868c85d43c1f70e006a810019550979c27706fc33bb8cac7ad6067a",
+   "sequence": 0,
+   "last_modified": "2026-12-17T13:21:22.730734Z"
+  },
+  "funcheap-1651623@sf-cal": {
+   "content_hash": "7bc11f81ab5f7d44040b635ec8ed96fd03392c914ac434ae29d00f4f8ac793c2",
+   "sequence": 0,
+   "last_modified": "2026-12-17T13:21:22.730734Z"
+  },
+  "funcheap-1651625@sf-cal": {
+   "content_hash": "f8ba734a2641fa02f5d757dfced039a43a4d2d2500184b026543a6ceb7989d17",
+   "sequence": 0,
+   "last_modified": "2026-12-17T13:21:22.730734Z"
+  },
+  "funcheap-1651627@sf-cal": {
+   "content_hash": "f6686a85848d96a3989b705626de31ea64904881b45921580ad6f8c430f00901",
+   "sequence": 0,
+   "last_modified": "2026-12-17T13:21:22.730734Z"
+  },
+  "funcheap-1651629@sf-cal": {
+   "content_hash": "c7d7c6f34c72fc1c6a9876c1a8c981c2044b7290c4edec0512d6682b2ba91fcb",
+   "sequence": 0,
+   "last_modified": "2026-12-17T13:21:22.730734Z"
+  },
   "funcheap-412839@sf-cal": {
    "content_hash": "81aaa53c8a76201583f3349bdf7cced865dea666d4e259cca4ca008fcb64856d",
    "sequence": 0,
@@ -76006,6 +76244,11 @@
    "content_hash": "463c32cd273d501abe07b9d7d15229fbf19c540c14af034027a42f094e117801",
    "sequence": 0,
    "last_modified": "2026-12-17T00:16:32.074601Z"
+  },
+  "sf-street-events-pending-1665795-2027-02-15T12:00:00-08:00@sf-cal": {
+   "content_hash": "3d1a06eccc27e357159f4c833d2252dbb310defd54470733bce931b04ebc5062",
+   "sequence": 0,
+   "last_modified": "2026-12-17T13:21:22.730734Z"
   },
   "sf-street-events-pending-1668552-2027-01-30T09:00:00-08:00@sf-cal": {
    "content_hash": "c6c0d9b364ad217a2451f89e6abf3d5db7cc7cbf8b731e632ff2387618ad3144",

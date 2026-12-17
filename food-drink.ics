@@ -40,46 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:“Wiener Wednesday” Free Hot Dog Night at Rye
-DTSTART;TZID=America/Los_Angeles:20261209T180000
-DTEND;TZID=America/Los_Angeles:20261210T000000
-DTSTAMP:20261030T011525Z
-UID:funcheap-1644951@sf-cal
-SEQUENCE:0
-CATEGORIES:Eating Drinking
-DESCRIPTION:Submitted by the Event Organizer“Wiener Wednesday” Free Ho
- t Dog Night at Rye (SF)\n@ryebarsf\nWith a name like “Rye\,” this bar 
- is obviously whiskey-centric… but on Wednesday nights the bar leans towa
- rds tequila is also awesomely hot dog centric!\nCome to Rye Bar every Wedn
- esday for free hot dogs with every Hornitos cocktail purchase. Mo and Kat 
- are you bartenders and hot dog slingers for the night (combining their lov
- e of hot dogs and tequila)\, and will pair the perfect cocktail for you fo
- r hot doggin’ all night. And your pet dogs are welcome\, too!\n\nWiener 
- Wednesday\nEvery Wednesday\, 6pm to close\nRye Bar\, 688 Geary St. at Leav
- enworth\, SF\nFree hot dog with every Hornitos cocktail or shot purchase\n
- \nPlus load up on all the fixin’s like onions\, tomato\, mustard\, mayo\
- , ketchup\, relish\, jalapenos… you name it\, they probably have it!\nGl
- uten free? Just ask! They usually have non-bread buns!\n\nFree hot dog wit
- h any Hornitos cocktail like margaritas\, palomas\, tequila shots or order
-  the delish “Dying Word” cocktail with coconut fat washed Hornitos\, c
- oconut liquor\, pineapple gomme syrup\, lime\, angostura and cardamom bitt
- ers.\nRye has been in operation since 2006. A pioneer in the cocktail move
- ment\, tried to avoid speakeasy style stuff and be an everyman bar. We wan
- t the neighborhood people and tourists alike to feel at home. Want a craft
-  cocktail? Sure\, shot and beer? Sure! Learn more at @ryebarsf\n\nView thi
- s post on Instagram\n\nA post shared by Rye Bar San Francisco (@ryebarsf)\
- n\nUpcoming “Wiener...\n\nFree\n\nTickets: https://www.instagram.com/p/C
- ZLoFlPrx8T/\nDetails: https://sf.funcheap.com/wiener-wednesday-free-hot-do
- g-night-at-rye-sf-239/\nSource: Funcheap SF
-IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2022/04/wiener
- wednesday.jpeg
-LAST-MODIFIED:20261030T011525Z
-LOCATION:Rye Bar\, 688 Geary St. San Francisco\, CA 94102
-TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/wiener-wednesday-free-hot-dog-night-at-rye-sf-
- 239/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:“Pay-What-You-Can” Taco Day at SF’s Tato (Every Friday)
 DTSTART;TZID=America/Los_Angeles:20261211T110000
 DTEND;TZID=America/Los_Angeles:20261211T170000
@@ -700,6 +660,27 @@ URL:https://sf.funcheap.com/mannys-neighborhood-trash-cleanup-w-1-beer-fre
  e-yoga-classes-free-fries-sf-163/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Scopo Divino's Holiday Party
+DTSTART;TZID=America/Los_Angeles:20261223T160000
+DTEND;TZID=America/Los_Angeles:20261223T180000
+DTSTAMP:20261217T132122Z
+UID:dothebay-18204360@sf-cal
+SEQUENCE:0
+CATEGORIES:Food & Drink
+DESCRIPTION:$60.54 - $87.21\nScopo Divino's Holiday Party\n\nTickets: http
+ s://go.airhorn.events/r/OYE0rO\nDetails: https://dothebay.com/events/2026/
+ 12/23/scopo-divino-s-holiday-party-tickets\nSource: DoTheBay
+GEO:37.788182;-122.440667
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/36041878/70f65dc1-c43d-4117-ac47-e8b9e857be5b.jpg
+LAST-MODIFIED:20261217T132122Z
+LOCATION:Scopo Divino\, 2800 California Street\, San Francisco\, CA\, 9411
+ 5
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2026/12/23/scopo-divino-s-holiday-party-ti
+ ckets
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:“Wiener Wednesday” Free Hot Dog Night at Rye
 DTSTART;TZID=America/Los_Angeles:20261223T180000
 DTEND;TZID=America/Los_Angeles:20261224T000000
@@ -925,6 +906,26 @@ LOCATION:Rye Bar\, 688 Geary St. San Francisco\, CA 94102
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/wiener-wednesday-free-hot-dog-night-at-rye-sf-
  242/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:New Year’s Eve at Roka Akor San Francisco
+DTSTART;TZID=America/Los_Angeles:20261231T170000
+DTEND;TZID=America/Los_Angeles:20261231T190000
+DTSTAMP:20261217T132122Z
+UID:dothebay-18203971@sf-cal
+SEQUENCE:0
+CATEGORIES:Food & Drink
+DESCRIPTION:180\n\nTickets: https://www.opentable.com/r/roka-akor-san-fran
+ cisco\nDetails: https://dothebay.com/events/2026/12/31/new-year-s-eve-at-r
+ oka-akor-san-francisco-tickets\nSource: DoTheBay
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/36040045/c45f1ea1-8088-475a-996b-2b236d45e8de.jpg
+LAST-MODIFIED:20261217T132122Z
+LOCATION:Roka Akor San Francisco\, 801 Montgomery St San Francisco\, CA 94
+ 133\, San Francisco\, CA\, 94133
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2026/12/31/new-year-s-eve-at-roka-akor-san
+ -francisco-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Sober New Year’s Eve Party 2027
