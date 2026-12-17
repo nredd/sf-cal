@@ -40,26 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:TransLife Drop-In
-DTSTART;TZID=America/Los_Angeles:20261209T130000
-DTEND;TZID=America/Los_Angeles:20261209T150000
-DTSTAMP:20261210T094731Z
-UID:dothebay-17774628@sf-cal
-SEQUENCE:1
-CATEGORIES:LGBTQ
-DESCRIPTION:TransLife empowers and supports group members with whatever th
- ey are going through. We understand that life as a trans woman\, trans man
- \, or gender-fluid individual can be tough. Our group brings a blend of sp
- irituality\, friendship and community to give the support you need and the
-  family you long for. Come join us.\n\nQuestions? Email Translife@sfaf.org
-  or call 415-487-8090.\n\nGroup held at 940 Howard St.\n\nDetails: https:/
- /dothebay.com/events/2026/12/9/translife-drop-in-tickets\nSource: DoTheBay
-LAST-MODIFIED:20261210T094731Z
-LOCATION:San Francisco AIDS Foundation\, San Francisco\, CA\, 94102
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/9/translife-drop-in-tickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:$1 Wing Wednesdays at Underdogs Cantina (SoMa)
 DTSTART;TZID=America/Los_Angeles:20261209T163000
 DTEND;TZID=America/Los_Angeles:20261209T220000
