@@ -3673,6 +3673,29 @@ TRANSP:TRANSPARENT
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Golden State Warriors vs. Indiana Pacers
+DTSTART;TZID=America/Los_Angeles:20270215T163000
+DTEND;TZID=America/Los_Angeles:20270215T183000
+DTSTAMP:20261217T194647Z
+UID:dothebay-17728028@sf-cal
+SEQUENCE:0
+CATEGORIES:Sports
+DESCRIPTION:Golden State Warriors vs. Indiana Pacers\n\nTickets: https://t
+ icketmaster.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u=https%3A%2F%2
+ Fwww.ticketmaster.com%2Fgolden-state-warriors-vs-indiana-pacers-san-franci
+ sco-california-02-15-2027%2Fevent%2F1C00650AB322D6EA\nDetails: https://dot
+ hebay.com/events/2027/2/15/golden-state-warriors-vs-indiana-pacers-tickets
+ \nSource: DoTheBay
+GEO:37.7688295;-122.3894164
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/33883653/0fa83560-1a65-4eea-a742-557f4a71974c.png
+LAST-MODIFIED:20261217T194647Z
+LOCATION:Chase Center\, 300 South Street\, San Francisco\, CA\, 94158
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/2/15/golden-state-warriors-vs-indiana
+ -pacers-tickets
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:San Francisco Midnight Mystery Ride (Every Third Saturday)
 DTSTART;TZID=America/Los_Angeles:20270220T235900
 DTEND;TZID=America/Los_Angeles:20270221T025900

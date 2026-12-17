@@ -2108,9 +2108,9 @@ BEGIN:VEVENT
 SUMMARY:Gremlins
 DTSTART;TZID=America/Los_Angeles:20261218T193000
 DTEND;TZID=America/Los_Angeles:20261218T213000
-DTSTAMP:20261202T025538Z
+DTSTAMP:20261217T194647Z
 UID:dothebay-18141086@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Theatre & Performing Arts
 DESCRIPTION:With its Christmas lights and dusting of snow\, Kingston Falls
   is an idyllic small town--until the gremlins take over. A father returns 
@@ -2121,11 +2121,12 @@ DESCRIPTION:With its Christmas lights and dusting of snow\, Kingston Falls
  nThis film can be used with loyalty cards or our 2026 annual CinemaSFBay p
  asses\n\nTickets: https://ticketing.uswest.veezi.com/purchase/20471?siteTo
  ken=52wkfzmjpwjjfpz3ye7tz8wscg\nDetails: https://dothebay.com/events/2026/
- 12/18/gremlins-tickets\nSource: DoTheBay
+ 12/18/gremlins-tickets\nSource: DoTheBay\n\nAlso listed on:\n- https://sf.
+ funcheap.com/sf-phil-performs-beethoven-symphony-7/
 GEO:37.7760419;-122.498063
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35754802/a3c21de7-1130-4a79-aa12-24faa4357ae5.jpg
-LAST-MODIFIED:20261202T025538Z
+LAST-MODIFIED:20261217T194647Z
 LOCATION:Balboa Theater\, 3630 Balboa St\, San Francisco\, CA\, 94121
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/18/gremlins-tickets
@@ -2159,6 +2160,34 @@ LAST-MODIFIED:20261217T001632Z
 LOCATION:Orpheum Theatre\, 1192 Market Street\, San Francisco\, CA\, 94102
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/18/the-outsiders-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:California Symphony: Holiday Traditions
+DTSTART;TZID=America/Los_Angeles:20261218T193000
+DTEND;TZID=America/Los_Angeles:20261218T223000
+DTSTAMP:20261217T194647Z
+UID:funcheap-1632592@sf-cal
+SEQUENCE:0
+CATEGORIES:Theater Performance
+DESCRIPTION:Submitted by the Event Organizercourtesy of California Symphon
+ yCalifornia Symphony’s holiday concerts are back by popular demand! Bras
+ s\, percussion\, and organ bring the season’s music into sharp focus\, m
+ oving from quiet reflection to rhythmic celebration. Familiar carols such 
+ as Hark! The Herald Angels Sing and Carol of the Bells sit alongside selec
+ tions from Bach’s Christmas Oratorio\, creating a program that spans cen
+ turies of holiday tradition. Sacred and folk influences come together in c
+ lear\, resonant arrangements that highlight both the power and the intimac
+ y of these seasonal works\, offering a direct and uplifting way to experie
+ nce the music of the season.\n\n$50.00\n\nTickets: https://www.californias
+ ymphony.org/shows/holiday-traditions/\nDetails: https://sf.funcheap.com/ca
+ lifornia-symphony-holiday-traditions/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/08/HOLIDA
+ Y-TRADITIONS.png
+LAST-MODIFIED:20261217T194647Z
+LOCATION:Walnut Creek Presbyterian Church\, 1801 Lacassie Ave\, Walnut Cre
+ ek
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/california-symphony-holiday-traditions/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Dance Fridays Holiday Party: Live Salsa Dancing\, Bachata\, Cumbia
@@ -2465,6 +2494,40 @@ LOCATION:JFK Drive Lindy Hop Spot\, JFK Dr. & Music Concourse Dr\, San Fra
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/lindy-in-the-park-swing-dance-party-golden-gat
  e-park-284/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sing It Yourself Messiah 2026: Get Ready to Sing
+DTSTART;TZID=America/Los_Angeles:20261220T140000
+DTEND;TZID=America/Los_Angeles:20261220T163000
+DTSTAMP:20261217T194647Z
+UID:funcheap-1643187@sf-cal
+SEQUENCE:0
+CATEGORIES:Theater Performance
+DESCRIPTION:Submitted by the Event OrganizerGolden Gate SymphonyRaise your
+  voice in the Bay Area’s beloved holiday tradition – Handel’s Sing I
+ t Yourself Messiah — sung by the audience and all! Whether you’re a se
+ asoned singer or just love a good singalong\, this is choral magic the who
+ le community creates together.\n\nFeaturing Soloists: Ann Richnavsky\, Alo
+ diah Lunar\, Alexander Frank & more!\n\nJoin the chorus\, no audition need
+ ed! New singers are welcome at our Messiah rehearsals:Monday nights at SFS
+ U with Urs Leonhardt Steiner\, or Tuesday nights in Benicia with Bruce Roc
+ kwell\, Nov 9 to Dec 8.Join us for as many rehearsals as you like (just $3
+ 0 each payable at the door).Then come sing it yourself:public rehearsal wi
+ th full orchestra & chorus at-Southern Pacific Brewery (Thurs\, Dec 10)-pi
+ ano singalong at Homestead Bar (Mon\, Dec 14)\n\nRegister For the Full Set
+ : https://www.goldengatesymphony.org/join-the-ggsoc\n\n$20.00\n\nTickets: 
+ https://sfsu.universitytickets.com/w/event.aspx?id=1734&amp\;fbclid=IwY2xj
+ awVCIvFleHRuA2FlbQIxMABwZG9mBXNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR7x13
+ lOT_6vqAG3vDN1p2oLH38zbA-LNeC1YWY_H3paROKs7xIsRbePBBzTMg_aem_B7s7vEPg7jWpo
+ sLA6wkAaQ\nDetails: https://sf.funcheap.com/sing-messiah-2026-ready-sing/\
+ nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/10/1920-x
+ -1080_SIYM-FB-Event-size.png
+LAST-MODIFIED:20261217T194647Z
+LOCATION:McKenna Theater (SF State)\, 1600 Holloway Ave\, San Francisco\, 
+ CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/sing-messiah-2026-ready-sing/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:McCabe and Mrs. Miller
@@ -4984,6 +5047,48 @@ TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/13/possible-love-tickets
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:CLOWN CHARACTER DEVELOPMENT
+DTSTART;TZID=America/Los_Angeles:20270113T190000
+DTEND;TZID=America/Los_Angeles:20270113T210000
+DTSTAMP:20261217T194647Z
+UID:dothebay-18202581@sf-cal
+SEQUENCE:0
+CATEGORIES:Theatre & Performing Arts
+DESCRIPTION:CLOWN CHARACTER DEVELOPMENT - INSIDE OF EACH OF US IS A RIDICU
+ LOUS CHARACTER JUST WAITING TO COME OUT\nThis course is for beginning and 
+ experienced Clowns.\nWho is my Clown? What is the path to its discovery?\n
+ \nUnlike acting\, where we put on a character that is different from us\, 
+ The Clown is a character that originates from within. It is a character th
+ at is crafted from our own unique body\, emotions and history. Once we dis
+ cover our own unique Clown\, we always know what to do in every situation 
+ because we are connected to our source.\n\nIn this 10 week course\, we wil
+ l discover our personal Clown\, and the attitudes\, desires and gestures t
+ hat drive us in our play. We will begin to discover our material- what mat
+ ters to us and how we can use the Clown as a vehicle to share our deepest 
+ hopes\, dreams and desires with others.\n\nInstructor Bio:\nChristina Lewi
+ s is the Founder and principle teacher at the Clown School of San Francisc
+ o\, where she has helped guide people to discover their personal Clown and
+  create meaningful Clown theatre pieces for over 25 years. She has a maste
+ rs in Drama Therapy and she brings to her work a deep sensitivity and comp
+ assion to the delicate process of self-discovery through Clown. Christina 
+ started her studies in Mime with Keith Berger\, and has studied with Arina
+  Isaacson\, Sigfrido Aguilar\, Stibor Turba and Jacques Le Coq. She perfor
+ ms regularly with Clowns On A Stick\, and teaches and performs all over th
+ e Bay Area with children. Christina has brought her un...\n\nEarly Bird: $
+ 675\, Regular: $750. Please email Sophia at Sophia@churchofclown.org for q
+ uestions about volunteering or scholarships.\n\nTickets: https://www.zeffy
+ .com/en-US/ticketing/clown-character-development-wednesdays-winter--27\nDe
+ tails: https://dothebay.com/events/weekly/wed/clown-character-development-
+ tickets\nSource: DoTheBay
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/36033732/77549ec8-accc-4e7c-a380-7c71fb52410a.jpg
+LAST-MODIFIED:20261217T194647Z
+LOCATION:Church of Clown\, 2400 Bayshore Blvd\, San Francisco\, CA\, 94134
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/weekly/wed/clown-character-development-tic
+ kets
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Artificial
 DTSTART;TZID=America/Los_Angeles:20270113T193000
 DTEND;TZID=America/Los_Angeles:20270113T213000
@@ -5276,9 +5381,9 @@ BEGIN:VEVENT
 SUMMARY:Clown Burlesque: Devil's Night Out
 DTSTART;TZID=America/Los_Angeles:20270116T200000
 DTEND;TZID=America/Los_Angeles:20270116T220000
-DTSTAMP:20261216T172203Z
+DTSTAMP:20261217T194647Z
 UID:dothebay-18198990@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Theatre & Performing Arts
 DESCRIPTION:Welcome to Clown Burlesque! Shimmy\, bump\, and step those hee
  ls into the depths of hell with Peggifer and Lucy as their clowns strip aw
@@ -5303,10 +5408,11 @@ DESCRIPTION:Welcome to Clown Burlesque! Shimmy\, bump\, and step those hee
  ety of teachers: Ron Campbell\, Deanna Fleysher\, Dana Merwin\, an...\n\n$
  20-40\, NOTAFLOF\n\nTickets: https://www.zeffy.com/en-US/ticketing/clown-b
  urlesque-cabaret\nDetails: https://dothebay.com/events/2027/1/16/clown-bur
- lesque-devil-s-night-out-tickets\nSource: DoTheBay
+ lesque-devil-s-night-out-tickets\nSource: DoTheBay\n\nAlso listed on:\n- h
+ ttps://sf.funcheap.com/clown-burlesque-devils-night/
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/36016144/e188c61c-1171-4b69-979f-d9913db68eb3.jpg
-LAST-MODIFIED:20261216T172203Z
+LAST-MODIFIED:20261217T194647Z
 LOCATION:Church of Clown\, 2400 Bayshore Blvd\, San Francisco\, CA\, 94134
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/16/clown-burlesque-devil-s-night-ou
@@ -6546,6 +6652,44 @@ TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/2/5/buena-vista-social-club-tickets
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Broken Planet Show
+DTSTART;TZID=America/Los_Angeles:20270206T200000
+DTEND;TZID=America/Los_Angeles:20270206T220000
+DTSTAMP:20261217T194647Z
+UID:dothebay-18202425@sf-cal
+SEQUENCE:0
+CATEGORIES:Theatre & Performing Arts
+DESCRIPTION:Clown\, comedy\, cabaret and indie cosmic lunacy collide as Go
+ d returns from holiday to find aworld on the brink. The solution? A Broken
+  Planet Show. Scottish performer and Blue Man Group veteran Callum Grant c
+ onjures a universe of bizarre characters\, live-looped indie music and che
+ eky audience interaction in an entirely disproportionate attempt to heal o
+ ur planetary divide. Part absurd solo cabaret\, part apocalypseparty\, thi
+ s production invites you to misbehave\, laugh at our flaws and rediscover 
+ our collectivehumanity... whilst shooting a deity in the face with Nerf Gu
+ ns.A shot of optimism disguised as a variety show. Come Save World!\n\nCal
+ lum Grant is a Scottish performer\, clown and musician based in Brooklyn. 
+ He trained at theRoyal Scottish Conservatoire\, recently École Philippe G
+ aulier\, and spent 20 years with BlueMan Group as a performer\, trainer an
+ d creative. After developing Broken Planet Show in hisChicago living room 
+ in 2023\, it has since grown into an ever evolving ensemble show and a sol
+ ocabaret\, performed in New York\, Las Vegas\, Chicago\, Edinburgh and Phi
+ ladelphia.When he isn’t having a go at saving the world\, Callum directs
+  and performs with the Fireline\, thedrumline for the Firefighters in the 
+ Savannah Bananas’ world of Banana Ball.\n\nBroken Planet Show\nSaturday\
+ , February 6th\nDoors @ 7:30pm / Show @ 8pm\nRun Time: 60 mins\n\n$20-40\,
+  NOTAFLOF\n\nTickets: https://www.zeffy.com/en-US/ticketing/broken-planet-
+ show\nDetails: https://dothebay.com/events/2027/2/6/broken-planet-show-tic
+ kets\nSource: DoTheBay\n\nAlso listed on:\n- https://sf.funcheap.com/broke
+ n-planet-show/
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/36033090/9ce912ff-d9b7-43ce-9065-cc1a4ef9e299.jpg
+LAST-MODIFIED:20261217T194647Z
+LOCATION:Church of Clown\, 2400 Bayshore Blvd\, San Francisco\, CA\, 94134
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/2/6/broken-planet-show-tickets
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:$5 Off Tix: San Francisco Playhouse’s “Rent” (Dec. 11-Feb. 6
  )
 DTSTART;TZID=America/Los_Angeles:20270206T200000
@@ -6787,5 +6931,47 @@ LAST-MODIFIED:20261216T172203Z
 LOCATION:Golden Gate Theatre\, 1 Taylor St\, San Francisco\, CA\, 94102
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/2/14/the-bodyguard-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Free Theater: “Black Heaven” w/ Black Icons Across Time (SF Ma
+ in Library)
+DTSTART;TZID=America/Los_Angeles:20270228T130000
+DTEND;TZID=America/Los_Angeles:20270228T143500
+DTSTAMP:20261217T194647Z
+UID:funcheap-1651345@sf-cal
+SEQUENCE:0
+CATEGORIES:Theater Performance
+DESCRIPTION:K. McMillonBlack Heaven is a visionary theatrical experiment s
+ et in a celestial salon where Black artists\, thinkers\, ancestors and une
+ xpected historical figures gather across time. In this luminous space — 
+ part comedy\, part ritual\, part intellectual sparring match — people wh
+ o never met in life finally sit together to debate\, heal\, laugh and come
+  to terms with their lives on Earth. W.E.B. Du Bois\, Lorraine Hansberry\,
+  Vicente Guerrero\, Maya Angelou and others appear not as distant icons\, 
+ but as vivid\, human presences who challenge and uplift one another while 
+ confronting the unfinished business of history with wit\, tenderness and f
+ ire. Earthly critics attempt to intrude\, only to be swiftly escorted out 
+ by celestial forces determined to protect the sanctity of the gathering.\n
+ At its core\, Black Heaven is a visionary experience about understanding o
+ ur own humanity — recognizing that each of us is shaped by the circumsta
+ nces we’ve lived through\, yet still capable of compassion\, imagination
+ \, and connection. The play affirms that we are part of a larger human fam
+ ily\, and that healing begins when we see one another not as threats or st
+ rangers\, but as fellow travelers on a shared journey toward truth and who
+ leness.\n“Merced playwright Dr. Kim McMillon presents Black Heaven\, a m
+ agnificent\, poetic\, and spiritually charged theatrical work—an ensembl
+ e of intellect\, artistry\, and ancestral voices that transcends time. Thi
+ s powerful piece creates a spiritual–theatrical summit between the liv..
+ .\n\nFree\n\nTickets: https://sfpl.org/events/2027/02/28/performance-black
+ -heaven\nDetails: https://sf.funcheap.com/free-theater-black-heaven-black-
+ icons-time-sf-main-library/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/Black-
+ Heaven-banner.png
+LAST-MODIFIED:20261217T194647Z
+LOCATION:San Francisco Public Library\, Main Library\, Koret Auditorium (l
+ ower level)\, 100 Larkin Street\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/free-theater-black-heaven-black-icons-time-sf-
+ main-library/
 END:VEVENT
 END:VCALENDAR
