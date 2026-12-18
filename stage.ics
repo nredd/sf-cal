@@ -40,33 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:The Outsiders
-DTSTART;TZID=America/Los_Angeles:20261210T130000
-DTEND;TZID=America/Los_Angeles:20261210T150000
-DTSTAMP:20261211T234151Z
-UID:dothebay-17665319@sf-cal
-SEQUENCE:1
-CATEGORIES:Theatre & Performing Arts
-DESCRIPTION:US Tour - 2 venues\n\nThe winner of four 2024 Tony Awards®\, 
- including Best Musical.\n\nAdapted from S.E. Hinton’s seminal novel and 
- Francis Ford Coppola’s iconic film\, this thrilling new musical features
-  a book by Adam Rapp with Justin Levine\, music and lyrics by Jamestown Re
- vival (Jonathan Clay & Zach Chance) and Justin Levine\, music supervision\
- , orchestration\, and arrangements by Justin Levine\, choreography by Rick
-  Kuperman & Jeff Kuperman\, and direction by Tony Award® winner Danya Tay
- mor. Entertainment Weekly says\, "It has the power to inspire an entire ge
- neration."\n\nOrpheum Theatre\n\nWed\, Dec 9 - Sun\, Dec 27\, 2026\n\nSaen
- ger Theatre\n\nTue\, Mar 30 - Sun\, Apr 4\, 2027\n\nDetails: https://dothe
- bay.com/events/2026/12/10/the-outsiders-tickets\nSource: DoTheBay
-GEO:37.779246;-122.4145712
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/33588014/769883ae-4fb5-498d-b9d4-e312cdfc1b7b.jpg
-LAST-MODIFIED:20261211T234151Z
-LOCATION:Orpheum Theatre\, 1192 Market Street\, San Francisco\, CA\, 94102
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/10/the-outsiders-tickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Performance: Kim Shuck’s Poem Celebrates November Dance Shirt
 DTSTART;TZID=America/Los_Angeles:20261210T180000
 DTEND;TZID=America/Los_Angeles:20261210T191500
