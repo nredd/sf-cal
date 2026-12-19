@@ -41,42 +41,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Fillmore After Dark Night Market
-DTSTART;TZID=America/Los_Angeles:20261211T120000
-DTEND;TZID=America/Los_Angeles:20261211T230000
-DTSTAMP:20261012T110211Z
-UID:sf-street-events-1554558-2026-12-11T12:00:00-08:00@sf-cal
-SEQUENCE:0
-CATEGORIES:Special Event
-DESCRIPTION:Closed: Ofarrell St from Fillmore St to Steiner St\n\nPermit s
- tatus: Permitted\nTimes are SFMTA street-closure permit times and include 
- setup and teardown\nSource: DataSF Temporary Street Closures\n\nDetails: h
- ttps://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures
-GEO:37.783188;-122.433528
-LAST-MODIFIED:20261012T110211Z
-LOCATION:Ofarrell St between Steiner St and Fillmore St\, San Francisco
-TRANSP:TRANSPARENT
-URL:https://data.sf.gov/d/8x25-yybr
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FTE 2026
-DTSTART;TZID=America/Los_Angeles:20261211T120000
-DTEND;TZID=America/Los_Angeles:20261211T235900
-DTSTAMP:20261027T222129Z
-UID:sf-street-events-1581729-2026-12-11T12:00:00-08:00@sf-cal
-SEQUENCE:0
-CATEGORIES:Special Event
-DESCRIPTION:Closed: Ocean Ave from Mission St to Persia Ave\n\nPermit stat
- us: Permitted\nTimes are SFMTA street-closure permit times and include set
- up and teardown\nSource: DataSF Temporary Street Closures\n\nDetails: http
- s://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures
-GEO:37.723849;-122.435917
-LAST-MODIFIED:20261027T222129Z
-LOCATION:Ocean Ave between Mission St and Persia Ave\, San Francisco
-TRANSP:TRANSPARENT
-URL:https://data.sf.gov/d/8x25-yybr
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:North Beach Farmers Market 2026
 DTSTART;TZID=America/Los_Angeles:20261212T060000
 DTEND;TZID=America/Los_Angeles:20261212T150000

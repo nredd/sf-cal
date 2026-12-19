@@ -41,25 +41,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:NPU - Replit Holiday Party
-DTSTART;TZID=America/Los_Angeles:20261211T060000
-DTEND;TZID=America/Los_Angeles:20261211T235900
-DTSTAMP:20261202T025538Z
-UID:sf-street-events-pending-1652902-2026-12-11T06:00:00-08:00@sf-cal
-SEQUENCE:0
-CATEGORIES:Special Event
-DESCRIPTION:Closed: 12th St from Market St to Stevenson St\; 12th St from 
- Stevenson St to Otis St\n\nPermit status: Application In Review\nTimes are
-  SFMTA street-closure permit times and include setup and teardown\nSource:
-  DataSF Temporary Street Closures\n\nDetails: https://data.sf.gov/d/8x25-y
- ybr\nSource: DataSF street closures (pending permit)
-GEO:37.774126;-122.419959
-LAST-MODIFIED:20261202T025538Z
-LOCATION:12th St between Market St and South Van Ness Ave\, San Francisco
-TRANSP:TRANSPARENT
-URL:https://data.sf.gov/d/8x25-yybr
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:MNHC Children's Christmas Toy Party
 DTSTART;TZID=America/Los_Angeles:20261212T030000
 DTEND;TZID=America/Los_Angeles:20261212T170000

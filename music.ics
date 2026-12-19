@@ -40,27 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Viperactive — Snakepit Live
-DTSTART;TZID=America/Los_Angeles:20261211T220000
-DTEND;TZID=America/Los_Angeles:20261212T000000
-DTSTAMP:20261212T145329Z
-UID:dothebay-18018320@sf-cal
-SEQUENCE:1
-CATEGORIES:Music
-DESCRIPTION:MACH8 x DJ Dials Present\nViperactive — Snakepit Live\nFrida
- y\, December 1 | 1015 Folsom\n\n$20-$30\, 21+\nMACH8 x DJ Dials Present\n\
- nDetails: https://dothebay.com/events/2026/12/11/viperactive-snakepit-live
- -tickets\nSource: DoTheBay
-GEO:37.7781117;-122.4058001
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/35343196/560eae16-7519-4aac-af42-6fc32fc5a791.png
-LAST-MODIFIED:20261212T145329Z
-LOCATION:1015 Folsom St\, San Francisco\, CA\, 94103
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/11/viperactive-snakepit-live-ticke
- ts
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Authentic Open-Air German Holiday Market 2026 (Mountain View)
 DTSTART;TZID=America/Los_Angeles:20261212T110000
 DTEND;TZID=America/Los_Angeles:20261212T210000
@@ -1536,9 +1515,9 @@ BEGIN:VEVENT
 SUMMARY:Venna
 DTSTART;TZID=America/Los_Angeles:20261218T190000
 DTEND;TZID=America/Los_Angeles:20261218T210000
-DTSTAMP:20261019T210249Z
+DTSTAMP:20261219T122637Z
 UID:dothebay-17714156@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Music
 DESCRIPTION:Another Planet Entertainment presents\nVenna\n\nFriday\, Decem
  ber 8 | The Castro\n\nAfter two EPs and an illuminating start to his caree
@@ -1562,13 +1541,12 @@ DESCRIPTION:Another Planet Entertainment presents\nVenna\n\nFriday\, Decem
  gtime collaborator\, Yussef Dayes.\n\nMALIK embodies the melting pot of so
  unds that reflects Venna’s environment. Venna doesn’t want to be roote
  d in jazz alone\; his...\n\nall ages\nAnother Planet Entertainment present
- s\nListed time is doors\n\nTickets: https://thecastro.com/events/venna-261
- 218\nDetails: https://dothebay.com/events/2026/12/18/venna-tickets\nSource
- : DoTheBay
+ s\nListed time is doors\n\nDetails: https://dothebay.com/events/2026/12/18
+ /venna-tickets\nSource: DoTheBay
 GEO:37.7619917;-122.4347365
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/33811451/900f22aa-fc40-4850-b1de-e92144fb9b35.jpg
-LAST-MODIFIED:20261019T210249Z
+LAST-MODIFIED:20261219T122637Z
 LOCATION:The Castro\, 429 Castro St\, San Francisco\, CA\, 94114
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/18/venna-tickets
@@ -1616,21 +1594,18 @@ BEGIN:VEVENT
 SUMMARY:Death Angel
 DTSTART;TZID=America/Los_Angeles:20261218T200000
 DTEND;TZID=America/Los_Angeles:20261218T220000
-DTSTAMP:20261019T210249Z
+DTSTAMP:20261219T122637Z
 UID:dothebay-17796488@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Music
 DESCRIPTION:"Another 11th Annual Death Angel XMAS Show" with HAUNT & THE H
- UNT.\n\nAnother 11th Annual Death Angel Xmas Show\n\nTickets: https://tick
- etmaster.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u=https%3A%2F%2Fww
- w.ticketmaster.com%2Fdeath-angel-another-11th-annual-death-san-francisco-c
- alifornia-12-18-2026%2Fevent%2F1C00651CBAE1F3E6\nDetails: https://dothebay
- .com/events/2026/12/18/death-angel-another-11th-annual-death-angel-xmas-sh
- ow-tickets\nSource: DoTheBay
+ UNT.\n\nAnother 11th Annual Death Angel Xmas Show\n\nDetails: https://doth
+ ebay.com/events/2026/12/18/death-angel-another-11th-annual-death-angel-xma
+ s-show-tickets\nSource: DoTheBay
 GEO:37.7840042;-122.4331332
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34206197/6af83344-f1d1-41ce-8a48-8470a2572b47.png
-LAST-MODIFIED:20261019T210249Z
+LAST-MODIFIED:20261219T122637Z
 LOCATION:The Fillmore\, 1805 Geary Boulevard\, San Francisco\, CA\, 94115
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/18/death-angel-another-11th-annual
@@ -1689,21 +1664,18 @@ BEGIN:VEVENT
 SUMMARY:Petey Usa
 DTSTART;TZID=America/Los_Angeles:20261218T210000
 DTEND;TZID=America/Los_Angeles:20261218T230000
-DTSTAMP:20261019T210249Z
+DTSTAMP:20261219T122637Z
 UID:dothebay-17865941@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Music
 DESCRIPTION:Please note - there is a delivery delay set for 2 weeks prior 
- to show.\n\n$42.77\, 21+\nAnother Planet Entertainment Presents\n\nTickets
- : https://ticketmaster.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u=ht
- tps%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fpetey-usa-the-independent-tickets%
- 2F14323854%3FREFERRAL_ID%3Dtmfeedbuyat234705%26wt.mc_id%3Daff_BUYAT_234705
- %26camefrom%3DCFC_BUYAT_234705\nDetails: https://dothebay.com/events/2026/
- 12/18/petey-usa-tickets\nSource: DoTheBay
+ to show.\n\n$42.77\, 21+\nAnother Planet Entertainment Presents\n\nDetails
+ : https://dothebay.com/events/2026/12/18/petey-usa-tickets\nSource: DoTheB
+ ay
 GEO:37.7755362;-122.4376556
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34536320/c3790209-a140-480e-9f4f-5eac90c2a6bf.jpg
-LAST-MODIFIED:20261019T210249Z
+LAST-MODIFIED:20261219T122637Z
 LOCATION:The Independent\, 628 Divisadero Street\, San Francisco\, CA\, 94
  117
 TRANSP:TRANSPARENT
@@ -1713,21 +1685,18 @@ BEGIN:VEVENT
 SUMMARY:SABO x 20 Yrs of Sol Selectas
 DTSTART;TZID=America/Los_Angeles:20261218T210000
 DTEND;TZID=America/Los_Angeles:20261218T230000
-DTSTAMP:20261208T042734Z
+DTSTAMP:20261219T122637Z
 UID:dothebay-18071930@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Music
 DESCRIPTION:SABO x 20 Yrs of Sol Selectas\n360 Experience x Open 2 Close B
- y SET & Safra\n\nFriday\, December 18 | Public Works\n\n$30-$50\, 21+\n\nT
- ickets: https://www.tixr.com/groups/publicsf/events/sabo-x-20-yrs-of-sol-s
- electas-360-experience-x-open-2-close-by-set-safra-214563?utm_source=publi
- csf&utm_medium=venuewebsite\nDetails: https://dothebay.com/events/2026/12/
- 18/sabo-x-20-yrs-of-sol-selectas-360-experience-x-open-2-close-by-set-safr
- a-tickets\nSource: DoTheBay
+ y SET & Safra\n\nFriday\, December 18 | Public Works\n\n$30-$50\, 21+\n\nD
+ etails: https://dothebay.com/events/2026/12/18/sabo-x-20-yrs-of-sol-select
+ as-360-experience-x-open-2-close-by-set-safra-tickets\nSource: DoTheBay
 GEO:37.7688759;-122.4194268
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35455987/7679969b-731a-465d-9d77-36d0f713daa6.jpg
-LAST-MODIFIED:20261208T042734Z
+LAST-MODIFIED:20261219T122637Z
 LOCATION:Public Works\, 161 Erie Street\, San Francisco\, CA\, 94103
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/18/sabo-x-20-yrs-of-sol-selectas-3
@@ -1783,18 +1752,18 @@ BEGIN:VEVENT
 SUMMARY:CASA TULUM - A Tulum Inspired House Music Party
 DTSTART;TZID=America/Los_Angeles:20261218T213000
 DTEND;TZID=America/Los_Angeles:20261218T233000
-DTSTAMP:20261208T042734Z
+DTSTAMP:20261219T122637Z
 UID:dothebay-18071931@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Music
 DESCRIPTION:CASA TULUM - A Tulum Inspired House Music Party\nFriday\, Dece
- mber 18 | Public Works\n\n$15-$30\, 21+\n\nTickets: https://tixr.com/af/do
- stuff/214616\nDetails: https://dothebay.com/events/2026/12/18/casa-tulum-a
- -tulum-inspired-house-music-party-tickets\nSource: DoTheBay
+ mber 18 | Public Works\n\n$15-$30\, 21+\n\nDetails: https://dothebay.com/e
+ vents/2026/12/18/casa-tulum-a-tulum-inspired-house-music-party-tickets\nSo
+ urce: DoTheBay
 GEO:37.7688759;-122.4194268
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35455996/03902621-68cf-4387-a36f-d8c43b2dafad.jpg
-LAST-MODIFIED:20261208T042734Z
+LAST-MODIFIED:20261219T122637Z
 LOCATION:Public Works\, 161 Erie Street\, San Francisco\, CA\, 94103
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/18/casa-tulum-a-tulum-inspired-hou
@@ -1804,20 +1773,19 @@ BEGIN:VEVENT
 SUMMARY:GENESI
 DTSTART;TZID=America/Los_Angeles:20261218T220000
 DTEND;TZID=America/Los_Angeles:20261219T000000
-DTSTAMP:20261211T055657Z
+DTSTAMP:20261219T122637Z
 UID:dothebay-18181402@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Music
 DESCRIPTION:DJ Dials & 1015 Folsom Present\nGENESI\nFriday\, December 18 |
   1015 Folsom\n\nFriday December 18th\, 2026\nDJ Dials & 1015 Folsom Presen
  t:\n\nGENESI\nMORE TBA\n\n10pm • 21+ Only\nTable Reservations: BottleSer
- vice@1015.com\n\n21+\nDJ Dials & 1015 Folsom Present\n\nTickets: https://w
- ww.tixr.com/groups/1015/events/genesi-213379\nDetails: https://dothebay.co
- m/events/2026/12/18/genesi-tickets\nSource: DoTheBay
+ vice@1015.com\n\n21+\nDJ Dials & 1015 Folsom Present\n\nDetails: https://d
+ othebay.com/events/2026/12/18/genesi-tickets\nSource: DoTheBay
 GEO:37.7781117;-122.4058001
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35935204/846cc6f7-f69d-4812-994b-c8707080f110.png
-LAST-MODIFIED:20261211T055657Z
+LAST-MODIFIED:20261219T122637Z
 LOCATION:1015 Folsom St\, San Francisco\, CA\, 94103
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/18/genesi-tickets
