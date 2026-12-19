@@ -40,26 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Community Coffee Social (Elizabeth Taylor 50-Plus Network)
-DTSTART;TZID=America/Los_Angeles:20261212T100000
-DTEND;TZID=America/Los_Angeles:20261212T120000
-DTSTAMP:20261213T215219Z
-UID:dothebay-17785584@sf-cal
-SEQUENCE:1
-CATEGORIES:LGBTQ
-DESCRIPTION:Held every Saturday\, at 10 am\, members and prospective membe
- rs of the Elizabeth Taylor 50-Plus network gather for coffee and community
-  at a local coffee shop.\n\nTo join us\, contact us at 50plusnetwork@sfaf.
- org for more information or call 415-728-3116.\n\nDetails: https://dotheba
- y.com/events/2026/12/12/community-coffee-social-elizabeth-taylor-50-plus-n
- etwork-tickets\nSource: DoTheBay
-LAST-MODIFIED:20261213T215219Z
-LOCATION:San Francisco AIDS Foundation\, San Francisco\, CA\, 94102
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/12/community-coffee-social-elizabe
- th-taylor-50-plus-network-tickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:SantaCon Block Party on Claude Lane
 DTSTART;TZID=America/Los_Angeles:20261212T120000
 DTEND;TZID=America/Los_Angeles:20261212T235900
@@ -4832,6 +4812,43 @@ LAST-MODIFIED:20261215T120353Z
 LOCATION:Cat Club\, 1190 Folsom Street\, San Francisco\, CA\, 94103
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/2/13/club-gossip-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Play X Land
+DTSTART;TZID=America/Los_Angeles:20270217T210000
+DTEND;TZID=America/Los_Angeles:20270217T230000
+DTSTAMP:20261219T190851Z
+UID:dothebay-18144169@sf-cal
+SEQUENCE:0
+CATEGORIES:DJ/Parties
+DESCRIPTION:Hello Pervy Players!\n\nPlay + Mingle + Dance\n\nClassic to Cu
+ rrent Goth + Industrial + EBM + More!\n\nDon't forget to tip your Gogos\, 
+ Djs & Bartenders as we are a Co-Op Event! A cover of $10 [in all black or 
+ F3tish Attire] - $20 [Street Clothes] helps keep this event in production!
+ \n\nPlayland is an INCLUSIVE space! All bodies\, genders\, abilities\, ide
+ ntities & cultures welcomed and celebrated\, please respect each others pr
+ onouns - we have a zero tolerance for any form of ~phobias/~isms! Nips & B
+ its of ALL genders must be covered at all times.\n\nPhotos: Photos with yo
+ urself and your friends ok with CONSENT in the FRONT ROOM ONLY. No Candid 
+ photos past the ramp.\n\n——\n\n9pm-2am\n\n$10 in Fetishwear / $20 in S
+ treet Clothes\n\n——\n\nTHE CAT CLUB\n\n1190 Folsom\, SF 21+\n\n(wednes
+ days)\n\n(more info)\n\nNO PHOTOS - No photos are allowed to be taken insi
+ de the club during this event. No photos may be taken of patrons at any ti
+ me without consent.\n\nNO TOUCHING WITHOUT CONSENT - This is a general rul
+ e for all events at Cat Club and this event is no exception. DO NOT TOUCH 
+ ANY INDIVIDUAL WITHOUT OBTAINING CONSENT. Consent means an ENTHUSIASTIC YE
+ S.Whatever it is\, the way you tell your story online can make all the dif
+ ference.\n\n$10\n\nTickets: https://www.sfcatclub.com/calendar/sgzbsw3ltzj
+ ngjx-8yj6x-hzsr2-8tx5a-bh2wx-jppm3-d23d2-rg96m-n5tyf-zelb6-hjkwx-2hefm-wkk
+ as-rg8gz-trg74-glxmf-lgkr4-gta4z-gbmnb\nDetails: https://dothebay.com/even
+ ts/2027/2/17/play-x-land-tickets\nSource: DoTheBay
+GEO:37.77541739999999;-122.409985
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35785032/98c3af39-30e4-4842-ab7b-a7f9f22de51b.jpg
+LAST-MODIFIED:20261219T190851Z
+LOCATION:Cat Club\, 1190 Folsom Street\, San Francisco\, CA\, 94103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/2/17/play-x-land-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Sadderday: An Emo/Pop-Punk/Screamo Dance Party | SF
