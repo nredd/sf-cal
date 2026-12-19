@@ -40,26 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:The Naughty List (Matinee show!)
-DTSTART;TZID=America/Los_Angeles:20261212T150000
-DTEND;TZID=America/Los_Angeles:20261212T170000
-DTSTAMP:20261213T215219Z
-UID:dothebay-18177679@sf-cal
-SEQUENCE:1
-CATEGORIES:Comedy
-DESCRIPTION:VIP and Pay What You Can tickets Available\nSafe Words Queer  
- Comedy Show\n\nDetails: https://dothebay.com/events/2026/12/12/the-naughty
- -list-matinee-show-tickets\nSource: DoTheBay
-GEO:37.769982;-122.41342
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/35918853/b0a96e23-08c0-4b42-a79a-c9272cbd1044.jpg
-LAST-MODIFIED:20261213T215219Z
-LOCATION:SF Eagle\, 398 12th St.\,  San Francisco\, CA\, 94103
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/12/the-naughty-list-matinee-show-t
- ickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Mike E. Winfield
 DTSTART;TZID=America/Los_Angeles:20261212T190000
 DTEND;TZID=America/Los_Angeles:20261212T210000
