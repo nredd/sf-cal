@@ -41,83 +41,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:MNHC Children's Christmas Toy Party
-DTSTART;TZID=America/Los_Angeles:20261212T030000
-DTEND;TZID=America/Los_Angeles:20261212T170000
-DTSTAMP:20261202T025538Z
-UID:sf-street-events-pending-1655096-2026-12-12T03:00:00-08:00@sf-cal
-SEQUENCE:0
-CATEGORIES:Special Event
-DESCRIPTION:Closed: Shotwell St from 16th St to 17th St\n\nPermit status: 
- Application In Review\nTimes are SFMTA street-closure permit times and inc
- lude setup and teardown\nSource: DataSF Temporary Street Closures\n\nDetai
- ls: https://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures (pendi
- ng permit)
-GEO:37.764442;-122.416307
-LAST-MODIFIED:20261202T025538Z
-LOCATION:Shotwell St between 16th St and 17th St\, San Francisco
-TRANSP:TRANSPARENT
-URL:https://data.sf.gov/d/8x25-yybr
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:46th Avenue Winter Holiday Block Party
-DTSTART;TZID=America/Los_Angeles:20261212T100000
-DTEND;TZID=America/Los_Angeles:20261212T160000
-DTSTAMP:20261202T025538Z
-UID:sf-street-events-pending-1642686-2026-12-12T10:00:00-08:00@sf-cal
-SEQUENCE:0
-CATEGORIES:Special Event
-DESCRIPTION:Closed: 46th Ave from Lincoln Way to Irving St\n\nPermit statu
- s: Pending Payment\nTimes are SFMTA street-closure permit times and includ
- e setup and teardown\nSource: DataSF Temporary Street Closures\n\nDetails:
-  https://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures (pending 
- permit)
-GEO:37.763226;-122.506125
-LAST-MODIFIED:20261202T025538Z
-LOCATION:46th Ave between Lincoln Way and Irving St\, San Francisco
-TRANSP:TRANSPARENT
-URL:https://data.sf.gov/d/8x25-yybr
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Red's Place Farewell Party
-DTSTART;TZID=America/Los_Angeles:20261212T110000
-DTEND;TZID=America/Los_Angeles:20261212T190000
-DTSTAMP:20261202T025538Z
-UID:sf-street-events-pending-1650482-2026-12-12T11:00:00-08:00@sf-cal
-SEQUENCE:0
-CATEGORIES:Special Event
-DESCRIPTION:Closed: Jackson St from Beckett St to Grant Ave\n\nPermit stat
- us: Pending Payment\nTimes are SFMTA street-closure permit times and inclu
- de setup and teardown\nSource: DataSF Temporary Street Closures\n\nDetails
- : https://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures (pending
-  permit)
-GEO:37.796043;-122.406502
-LAST-MODIFIED:20261202T025538Z
-LOCATION:Jackson St between Grant Ave and Beckett St\, San Francisco
-TRANSP:TRANSPARENT
-URL:https://data.sf.gov/d/8x25-yybr
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Bayview Neighborhood Winter Ball
-DTSTART;TZID=America/Los_Angeles:20261212T110000
-DTEND;TZID=America/Los_Angeles:20261212T190000
-DTSTAMP:20261202T025538Z
-UID:sf-street-events-pending-1655249-2026-12-12T11:00:00-08:00@sf-cal
-SEQUENCE:0
-CATEGORIES:Special Event
-DESCRIPTION:Closed: Mendell St from Mckinnon Ave to Newcomb Ave\; Mendell 
- St from Kirkwood Ave to La Salle Ave\; Mendell St from La Salle Ave to Mck
- innon Ave\n\nPermit status: Application In Review\nTimes are SFMTA street-
- closure permit times and include setup and teardown\nSource: DataSF Tempor
- ary Street Closures\n\nDetails: https://data.sf.gov/d/8x25-yybr\nSource: D
- ataSF street closures (pending permit)
-GEO:37.735541;-122.389495
-LAST-MODIFIED:20261202T025538Z
-LOCATION:Mendell St between Newcomb Ave and Mckinnon Ave\, San Francisco
-TRANSP:TRANSPARENT
-URL:https://data.sf.gov/d/8x25-yybr
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Posada de la Calle 23 ( Mercadito de la Misión)
 DTSTART;TZID=America/Los_Angeles:20261213T070000
 DTEND;TZID=America/Los_Angeles:20261213T180000
@@ -152,25 +75,6 @@ DESCRIPTION:Closed: Keith St from Bancroft Ave to Carroll Ave\; Keith St f
 GEO:37.725289;-122.393075
 LAST-MODIFIED:20261202T025538Z
 LOCATION:Keith St between Carroll Ave and Armstrong Ave\, San Francisco
-TRANSP:TRANSPARENT
-URL:https://data.sf.gov/d/8x25-yybr
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Fire Station No. 18 Christmas Lighting Contest
-DTSTART;TZID=America/Los_Angeles:20261220T160000
-DTEND;TZID=America/Los_Angeles:20261220T220000
-DTSTAMP:20261218T004343Z
-UID:sf-street-events-pending-1680345-2026-12-20T16:00:00-08:00@sf-cal
-SEQUENCE:0
-CATEGORIES:Special Event
-DESCRIPTION:Closed: 32nd Ave from Ortega St to Pacheco St\n\nPermit status
- : Application In Review\nTimes are SFMTA street-closure permit times and i
- nclude setup and teardown\nSource: DataSF Temporary Street Closures\n\nDet
- ails: https://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures (pen
- ding permit)
-GEO:37.750827;-122.490205
-LAST-MODIFIED:20261218T004343Z
-LOCATION:32nd Ave between Ortega St and Pacheco St\, San Francisco
 TRANSP:TRANSPARENT
 URL:https://data.sf.gov/d/8x25-yybr
 END:VEVENT

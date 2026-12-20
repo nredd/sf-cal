@@ -41,24 +41,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Dogpatch Winter Market 2026
-DTSTART;TZID=America/Los_Angeles:20261212T080000
-DTEND;TZID=America/Los_Angeles:20261212T200000
-DTSTAMP:20261027T222129Z
-UID:sf-street-events-1618061-2026-12-12T08:00:00-08:00@sf-cal
-SEQUENCE:0
-CATEGORIES:Special Event
-DESCRIPTION:Closed: 22nd St from Illinois St to 03rd St\n\nPermit status: 
- Permitted\nTimes are SFMTA street-closure permit times and include setup a
- nd teardown\nSource: DataSF Temporary Street Closures\n\nDetails: https://
- data.sf.gov/d/8x25-yybr\nSource: DataSF street closures
-GEO:37.75797;-122.387814
-LAST-MODIFIED:20261027T222129Z
-LOCATION:22nd St between 03rd St and Illinois St\, San Francisco
-TRANSP:TRANSPARENT
-URL:https://data.sf.gov/d/8x25-yybr
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Outer Sunset Farmers' Market 2026
 DTSTART;TZID=America/Los_Angeles:20261213T060000
 DTEND;TZID=America/Los_Angeles:20261213T160000
@@ -312,6 +294,24 @@ DESCRIPTION:Closed: Clement St from Arguello Blvd to 02nd Ave\; Clement St
 GEO:37.783163;-122.459568
 LAST-MODIFIED:20261021T115902Z
 LOCATION:Clement St between Arguello Blvd and 2nd Ave\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://data.sf.gov/d/8x25-yybr
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fire Station No. 18 Christmas Lighting Contest
+DTSTART;TZID=America/Los_Angeles:20261220T160000
+DTEND;TZID=America/Los_Angeles:20261220T220000
+DTSTAMP:20261220T051425Z
+UID:sf-street-events-1680345-2026-12-20T16:00:00-08:00@sf-cal
+SEQUENCE:0
+CATEGORIES:Special Event
+DESCRIPTION:Closed: 32nd Ave from Ortega St to Pacheco St\n\nPermit status
+ : Permitted\nTimes are SFMTA street-closure permit times and include setup
+  and teardown\nSource: DataSF Temporary Street Closures\n\nDetails: https:
+ //data.sf.gov/d/8x25-yybr\nSource: DataSF street closures
+GEO:37.750827;-122.490205
+LAST-MODIFIED:20261220T051425Z
+LOCATION:32nd Ave between Ortega St and Pacheco St\, San Francisco
 TRANSP:TRANSPARENT
 URL:https://data.sf.gov/d/8x25-yybr
 END:VEVENT

@@ -40,83 +40,45 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Mike E. Winfield
+SUMMARY:“Crazy Funny Asians” Free Comedy Showcase
 DTSTART;TZID=America/Los_Angeles:20261212T190000
-DTEND;TZID=America/Los_Angeles:20261212T210000
-DTSTAMP:20261213T215219Z
-UID:dothebay-17672096@sf-cal
-SEQUENCE:3
-CATEGORIES:Comedy
-DESCRIPTION:Mike E. Winfield\nSaturday\, December 12 | ​Cobb's Comedy Cl
- ub\n\n18+\n\nDetails: https://dothebay.com/events/2026/12/12/maz-jobrani-t
- ickets\nSource: DoTheBay
-GEO:37.802989;-122.4143902
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/35932019/93ac8c24-6a4d-4fae-9f57-09e3b85d014b.jpg
-LAST-MODIFIED:20261213T215219Z
-LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
- 3
+DTEND;TZID=America/Los_Angeles:20261212T223000
+DTSTAMP:20261220T051425Z
+UID:funcheap-1643024@sf-cal
+SEQUENCE:0
+CATEGORIES:Comedy Event Types Event
+DESCRIPTION:“Crazy Funny Asians” Free Comedy Showcase (SF)\nHellaFunny
+ \nInspired by the blockbuster movie\, see some of the Bay Area’s top com
+ edians at San Francisco’s Crazy Funny Asians comedy showcase\, presented
+  by Funcheap and HellaFunny. Let’s celebrate the Bay’s Asian-American 
+ culture and heritage with laughs at SF’s brand new comedy club on Market
+  St – The Function.\nFree tickets for the first 100 people to RSVP\n“C
+ razy Funny Asians” Comedy Showcase\nEvery Friday & Saturday at 7pm + 9pm
+ \nThe Function Comedy Club\, 1414 Market St.\, SF\nFREE with RSVP (Donatio
+ ns appreciated – bring cash) – limited to first 50\nDidn’t Get Ticke
+ ts? We’ll have 20 door tickets ($25) available for each show – Show up
+  early to snag them!\nTickets\n– FREE with Eventbrite RSVP – Donations
+  appreciated – bring cash\n– Maximum Two Comp Tickets Per Person – I
+ f you have additional guests you’d like to bring\, they must RSVP separa
+ tely\n– $25 door (without RSVP)\n– Lineup subject to change\n– Admis
+ sion is first come first served\n– Like most comedy clubs\, there is a t
+ wo-drink minimum to help support our local bar scene.\nHosted by K. Cheng 
+ (NBC’s Stand Up for Diversity\, Khmers of Comedy\, Host SF Chinese New Y
+ ear Parade Pre-Show)\nCrazy Funny Asians Comedy Lineup\nEvery week is a ne
+ w lineup. Here are some of our favorites you might see…\n\nJeen Yee-Tomm
+ y Ts\nChris Posadas-Tommy Ts\nShawn Felipe-WorldAsia TV\, Sprint Comedy\nN
+ icole Tran- Tommy T’s\nRyan Chan- Opened for Earthquake\nMoon Choe- SF S
+ ketchfest\nAndrew Orofolo-SF Punchline\nPlus many...\n\nFree\n\nTickets: h
+ ttps://www.eventbrite.com/e/crazy-funny-asians-live-comedy-show-tickets-16
+ 2483976949?aff=FCWebsite\nDetails: https://sf.funcheap.com/crazy-funny-asi
+ ans-free-comedy-showcase-sf-108/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2018/08/CrazyF
+ unnyAsians-e1535334557269.jpg
+LAST-MODIFIED:20261220T051425Z
+LOCATION:The Function\, 1414 Market Street\, San Francisco\, CA
 TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/12/maz-jobrani-tickets
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dana Gould
-DTSTART;TZID=America/Los_Angeles:20261212T190000
-DTEND;TZID=America/Los_Angeles:20261212T210000
-DTSTAMP:20261213T215219Z
-UID:dothebay-17752428@sf-cal
-SEQUENCE:1
-CATEGORIES:Comedy
-DESCRIPTION:Dana Gould\nSaturday\, December 12 | ​Punch Line San Francis
- co\n\n18+\n\nDetails: https://dothebay.com/events/2026/12/12/dana-gould-ti
- ckets-rm81wlk\nSource: DoTheBay
-GEO:37.795486;-122.4001359
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/34000151/b7bd36d5-e7f7-4847-8166-a8538f5f963a.png
-LAST-MODIFIED:20261213T215219Z
-LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\, 
- 94111
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/12/dana-gould-tickets-rm81wlk
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:SF's SantaCon Comedy Crawl: Elves Gone Wild! (2026)
-DTSTART;TZID=America/Los_Angeles:20261212T190000
-DTEND;TZID=America/Los_Angeles:20261212T210000
-DTSTAMP:20261213T215219Z
-UID:dothebay-18140086@sf-cal
-SEQUENCE:1
-CATEGORIES:Comedy
-DESCRIPTION:Free - $35.00\nSF's SantaCon Comedy Crawl: Elves Gone Wild! (2
- 026)\n\nDetails: https://dothebay.com/events/2026/12/12/sf-s-santacon-come
- dy-crawl-elves-gone-wild-2026-tickets\nSource: DoTheBay\n\nAlso listed on:
- \n- https://sf.funcheap.com/crazy-funny-asians-free-comedy-showcase-sf-108
+URL:https://sf.funcheap.com/crazy-funny-asians-free-comedy-showcase-sf-108
  /
-LAST-MODIFIED:20261213T215219Z
-LOCATION:The Function SF: Comedy Club & Cocktail Lounge\, 1414 Market Stre
- et\, San Francisco\, CA\, 94102
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/12/sf-s-santacon-comedy-crawl-elve
- s-gone-wild-2026-tickets
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Matteo Lane: We Gotta Catch Up!
-DTSTART;TZID=America/Los_Angeles:20261212T200000
-DTEND;TZID=America/Los_Angeles:20261212T220000
-DTSTAMP:20261213T215219Z
-UID:dothebay-17831179@sf-cal
-SEQUENCE:3
-CATEGORIES:Comedy
-DESCRIPTION:Doors open at 7pm\n\nDetails: https://dothebay.com/events/2026
- /12/12/matteo-lane-we-gotta-catch-up-tickets\nSource: DoTheBay
-GEO:37.7911829;-122.412938
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/34369253/c0392768-a4e3-4ab2-bbc9-7307d5165057.png
-LAST-MODIFIED:20261213T215219Z
-LOCATION:The Masonic\, 1111 California St.\, San Francisco\, CA\, 94108
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/12/matteo-lane-we-gotta-catch-up-t
- ickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:“Puff Puff Laugh” SF’s Cannabis Lounge Comedy Show (Moe Gree
