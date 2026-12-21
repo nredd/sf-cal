@@ -40,46 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Golden Gate Park Sunday Roller Disco Party
-DTSTART;TZID=America/Los_Angeles:20261213T130000
-DTEND;TZID=America/Los_Angeles:20261213T170000
-DTSTAMP:20261102T193355Z
-UID:funcheap-1645534@sf-cal
-SEQUENCE:0
-CATEGORIES:Outdoors
-DESCRIPTION:Golden Gate Park Sunday Roller Disco Party (SF)\nElliot Dumond
- e via D. Miles\nThere is a place in San Francisco’s Golden Gate Park tha
- t is heaven for Bay Area inline skaters and roller skaters who like to boo
- gie to the funky beat on wheels.\nThe Godfather of Skate brings his mobile
-  DJ unit and plays groovy tunes for you to skate to. On most Sundays\, the
- re’s usually someone willing to teach you a few choreographed roller dis
- co dance moves.\nGolden Gate Park Sunday Roller Disco Party\nMost Sundays 
- | Noon to 5 pm\n6th Ave & Kennedy Drive\, Golden Gate Park\nFREE\nThe area
-  is is called\, “Skatin’ Place.” It is located at 6th Avenue and Ken
- nedy Drive in the park. It has been officially dedicated and recognized as
-  the home for outdoor roller skating in the San Francisco.\nSkatin’ Plac
- e is available for skating every day. The group skates there every Sunday 
- from noon to 5 pm. Skaters gather on Wednesdays from about 3 to 5 pm and o
- n Saturdays from 1 to 5 pm. During Daylight Saving Time\, they extend the 
- time to 6 pm.\nUpdated 5/24/21 – Event confirmed via website.\n\nUpcomin
- g Golden Gate Park Sunday Roller Disco Party (SF) Events\nSun 11/8 Golden 
- Gate Park Sunday Roller Disco Party (SF)Sun 11/15 Golden Gate Park Sunday 
- Roller Disco Party (SF)Sun 11/22 Golden Gate Park Sunday Roller Disco Part
- y (SF)Sun 11/29 Golden Gate Park Sunday Roller Disco Party (SF)Sun 12/6 Go
- lden Gate Park Sunday Roller Disco Party (SF)Sun 12/13 Golden Gate Park Su
- nday Roller Disco Party (SF)Sun 12/20 Golden Gate Park Sunday R...\n\nFree
- \n\nTickets: https://goldengatepark.com/6th-avenue-skate-park.html\nDetail
- s: https://sf.funcheap.com/golden-gate-park-sunday-roller-disco-party-sf-3
- 08/\nSource: Funcheap SF
-IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2013/07/137318
- 11_736276556514976_6246483368894903244_o1.jpg
-LAST-MODIFIED:20261102T193355Z
-LOCATION:Skatin’ Place\, 6th Ave. and Kennedy Drive\, San Francisco\, CA
-TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/golden-gate-park-sunday-roller-disco-party-sf-
- 308/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Geminids Meteor Shower Watch Party at Chabot (Oakland)
 DTSTART;TZID=America/Los_Angeles:20261213T230000
 DTEND;TZID=America/Los_Angeles:20261214T030000
@@ -473,9 +433,9 @@ SUMMARY:Invisalign Bay Area Women's Classic: Cal vs. Nebraska & Stanford v
  s. Ohio State
 DTSTART;TZID=America/Los_Angeles:20261220T140000
 DTEND;TZID=America/Los_Angeles:20261220T160000
-DTSTAMP:20261205T075841Z
+DTSTAMP:20261221T104759Z
 UID:dothebay-17617000@sf-cal
-SEQUENCE:3
+SEQUENCE:4
 CATEGORIES:Sports
 DESCRIPTION:Invisalign Bay Area Women's Classic\nCal vs. Nebraska\nStanfor
  d vs. Ohio State\n\nSunday\, December 20 | Chase Center\n\nReady for a dou
@@ -498,15 +458,13 @@ DESCRIPTION:Invisalign Bay Area Women's Classic\nCal vs. Nebraska\nStanfor
  ’s Basketball Invitation Tournament (WBIT). The Bears are making their s
  econd consecutive appearance in the Invisalign® Bay Area Women’s Classi
  c.\n\nThe Nebraska Cornhuskers earned their third consecutive NCAA Tournam
- ent...\n\nAll Ages\nListed time is doors\n\nTickets: https://ticketmaster.
- evyy.net/c/253185/264167/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketm
- aster.com%2Fevent%2F1C0064EDDB7A18DA\nDetails: https://dothebay.com/events
- /2026/12/20/invisalign-bay-area-womens-classic-cal-vs-nebraska-stanford-vs
- -ohio-state-tickets\nSource: DoTheBay
+ ent...\n\nAll Ages\nListed time is doors\n\nDetails: https://dothebay.com/
+ events/2026/12/20/invisalign-bay-area-womens-classic-cal-vs-nebraska-stanf
+ ord-vs-ohio-state-tickets\nSource: DoTheBay
 GEO:37.7688295;-122.3894164
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/33359116/c2f2ace4-0052-49a8-8113-e44f33a9822f.png
-LAST-MODIFIED:20261205T075841Z
+LAST-MODIFIED:20261221T104759Z
 LOCATION:Chase Center\, 300 South Street\, San Francisco\, CA\, 94158
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/20/invisalign-bay-area-womens-clas
@@ -1001,6 +959,30 @@ LOCATION:Skatin’ Place\, 6th Ave. and Kennedy Drive\, San Francisco\, CA
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/golden-gate-park-sunday-roller-disco-party-sf-
  310/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:49ers vs Chiefs Watch Party
+DTSTART;TZID=America/Los_Angeles:20261227T132500
+DTEND;TZID=America/Los_Angeles:20261227T152500
+DTSTAMP:20261221T104759Z
+UID:dothebay-18218374@sf-cal
+SEQUENCE:0
+CATEGORIES:Sports
+DESCRIPTION:The 13–1 Niners head to Arrowhead for a Super Bowl rematch w
+ ith Mahomes and the Chiefs — biggest game of the year\, on the big scree
+ ns at Mayes. Kickoff 1:25 PM PT on CBS. Wear your red and gold and get lou
+ d. Free entry with RSVP. Mayes Oyster House\, 1233 Polk St\, San Francisco
+ .\n\nFree\n\nTickets: https://www.mayessf.com/49ers-watch-party\nDetails: 
+ https://dothebay.com/events/2026/12/27/49ers-vs-chiefs-watch-party-tickets
+ \nSource: DoTheBay
+GEO:37.788296;-122.4205566
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/36103294/edcfebe1-8665-4c5c-9ed1-c31c172ff7f8.jpg
+LAST-MODIFIED:20261221T104759Z
+LOCATION:Mayes Oyster House\, 1233 Polk St.\, San Francisco\, CA\, 94109
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2026/12/27/49ers-vs-chiefs-watch-party-tic
+ kets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Golden State Warriors vs. Minnesota Timberwolves

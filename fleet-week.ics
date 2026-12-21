@@ -40,4 +40,218 @@ TZOFFSETFROM:-0700
 TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+SUMMARY:Honor Our Fallen Concert
+DTSTART;TZID=America/Los_Angeles:20271007T180000
+DTEND;TZID=America/Los_Angeles:20271007T200000
+DTSTAMP:20261221T104759Z
+UID:fleetweeksf-53571-20271007@sf-cal
+SEQUENCE:0
+CATEGORIES:Music
+DESCRIPTION:Thursday\, October 7\, 2027\n6:00 PM to 8:00 PM\n\nJoin San Fr
+ ancisco Fleet Week for a memorial concert honoring fallen service members.
+  Visit the event page for current details.\n\nDetails: https://fleetweeksf
+ .org/honor-our-fallen-concert/\nSource: SF Fleet Week (fleetweeksf.org)
+GEO:37.7795347;-122.4210335
+LAST-MODIFIED:20261221T104759Z
+LOCATION:Herbst Theatre\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://fleetweeksf.org/honor-our-fallen-concert/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Parade of Ships
+DTSTART;TZID=America/Los_Angeles:20271008T110000
+DTEND;TZID=America/Los_Angeles:20271008T120000
+DTSTAMP:20261221T104759Z
+UID:fleetweeksf-54224-20271008@sf-cal
+SEQUENCE:0
+CATEGORIES:Parade Of Ships
+DESCRIPTION:Friday\, October 8\, 2027\n11:00 AM to 12:00 PM\n\nWatch the f
+ ree Parade of Ships along the San Francisco waterfront\, from the Golden G
+ ate Bridge toward the Bay Bridge. The map pin represents a public viewing 
+ area at Marina Green.\n\nDetails: https://fleetweeksf.org/events/parade-of
+ -ships/\nSource: SF Fleet Week (fleetweeksf.org)
+GEO:37.806806834918;-122.43850164123
+LAST-MODIFIED:20261221T104759Z
+LOCATION:San Francisco Waterfront\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://fleetweeksf.org/events/parade-of-ships/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Air Show
+DTSTART;TZID=America/Los_Angeles:20271008T120000
+DTEND;TZID=America/Los_Angeles:20271008T160000
+DTSTAMP:20261221T104759Z
+UID:fleetweeksf-52853-20271008@sf-cal
+SEQUENCE:0
+CATEGORIES:Air Show
+DESCRIPTION:Friday\, October 8 through Sunday\, October 10\, 2027\n12:00 P
+ M to 4:00 PM daily\n\nThe San Francisco Fleet Week Air Show brings world-c
+ lass aviation to San Francisco Bay. Marina Green is the center of the Air 
+ Show experience. Visit the event page for current show and ticket informat
+ ion.\n\nDetails: https://fleetweeksf.org/air-show/\nSource: SF Fleet Week 
+ (fleetweeksf.org)
+GEO:37.806806834918;-122.43850164123
+LAST-MODIFIED:20261221T104759Z
+LOCATION:Marina Green\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://fleetweeksf.org/air-show/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:K9 Heroes
+DTSTART;TZID=America/Los_Angeles:20271009T100000
+DTEND;TZID=America/Los_Angeles:20271009T130000
+DTSTAMP:20261221T104759Z
+UID:fleetweeksf-53452-20271009@sf-cal
+SEQUENCE:0
+CATEGORIES:Attraction
+DESCRIPTION:Saturday\, October 9\, 2027\n10:00 AM to 1:00 PM\n\nBring your
+  family and furry friends and see how these four-legged friends have becom
+ e heroes to so many.\n\nWhether in the field or in the home\, military and
+  civilian working dogs save and change lives.\n\nFleet Week celebrates the
+ se K9 Heroes.\n\nDetails: https://fleetweeksf.org/k9-heroes/\nSource: SF F
+ leet Week (fleetweeksf.org)
+GEO:37.7698405;-122.4324851
+LAST-MODIFIED:20261221T104759Z
+LOCATION:Duboce Park\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://fleetweeksf.org/k9-heroes/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fleet Fest at Fisherman’s Wharf
+DTSTART;TZID=America/Los_Angeles:20271009T100000
+DTEND;TZID=America/Los_Angeles:20271009T190000
+DTSTAMP:20261221T104759Z
+UID:fleetweeksf-53946-20271009@sf-cal
+SEQUENCE:0
+CATEGORIES:Fleet Fest
+DESCRIPTION:Saturday\, October 9\, 2027: 10:00 AM to 7:00 PM\nSunday\, Oct
+ ober 10\, 2027: 10:00 AM to 5:00 PM\n\nEnjoy live music on the waterfront\
+ , a beer garden\, local food and family activities. Admission is free.\n\n
+ Details: https://fleetweeksf.org/fleet-fest/\nSource: SF Fleet Week (fleet
+ weeksf.org)
+GEO:37.8087722;-122.4133547
+LAST-MODIFIED:20261221T104759Z
+LOCATION:SkyStar Wheel\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://fleetweeksf.org/fleet-fest/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Service & Safety Expo presented by PG&E
+DTSTART;TZID=America/Los_Angeles:20271009T100000
+DTEND;TZID=America/Los_Angeles:20271009T190000
+DTSTAMP:20261221T104759Z
+UID:fleetweeksf-53949-20271009@sf-cal
+SEQUENCE:0
+CATEGORIES:Fleet Fest
+DESCRIPTION:Saturday\, October 9\, 2027: 10:00 AM to 7:00 PM\nSunday\, Oct
+ ober 10\, 2027: 10:00 AM to 5:00 PM\n\nMeet military\, first responder and
+  emergency-management teams\, explore emergency-response equipment and lea
+ rn about preparedness and public-safety careers. Admission is free.\n\nDet
+ ails: https://fleetweeksf.org/events/service-safety-expo/\nSource: SF Flee
+ t Week (fleetweeksf.org)
+GEO:37.805554;-122.401883
+LAST-MODIFIED:20261221T104759Z
+LOCATION:Pier 27\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://fleetweeksf.org/events/service-safety-expo/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Air Show
+DTSTART;TZID=America/Los_Angeles:20271009T120000
+DTEND;TZID=America/Los_Angeles:20271009T160000
+DTSTAMP:20261221T104759Z
+UID:fleetweeksf-52853-20271009@sf-cal
+SEQUENCE:0
+CATEGORIES:Air Show
+DESCRIPTION:Friday\, October 8 through Sunday\, October 10\, 2027\n12:00 P
+ M to 4:00 PM daily\n\nThe San Francisco Fleet Week Air Show brings world-c
+ lass aviation to San Francisco Bay. Marina Green is the center of the Air 
+ Show experience. Visit the event page for current show and ticket informat
+ ion.\n\nDetails: https://fleetweeksf.org/air-show/\nSource: SF Fleet Week 
+ (fleetweeksf.org)
+GEO:37.806806834918;-122.43850164123
+LAST-MODIFIED:20261221T104759Z
+LOCATION:Marina Green\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://fleetweeksf.org/air-show/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fleet Fest at Fisherman’s Wharf
+DTSTART;TZID=America/Los_Angeles:20271010T100000
+DTEND;TZID=America/Los_Angeles:20271010T170000
+DTSTAMP:20261221T104759Z
+UID:fleetweeksf-52738-20271010@sf-cal
+SEQUENCE:0
+CATEGORIES:Fleet Fest
+DESCRIPTION:Saturday\, October 9\, 2027: 10:00 AM to 7:00 PM\nSunday\, Oct
+ ober 10\, 2027: 10:00 AM to 5:00 PM\n\nEnjoy live music on the waterfront\
+ , a beer garden\, local food and family activities. Admission is free.\n\n
+ Details: https://fleetweeksf.org/fleet-fest/\nSource: SF Fleet Week (fleet
+ weeksf.org)
+GEO:37.808942611785;-122.41425574255
+LAST-MODIFIED:20261221T104759Z
+LOCATION:SkyStar Wheel\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://fleetweeksf.org/fleet-fest/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Service & Safety Expo presented by PG&E
+DTSTART;TZID=America/Los_Angeles:20271010T100000
+DTEND;TZID=America/Los_Angeles:20271010T170000
+DTSTAMP:20261221T104759Z
+UID:fleetweeksf-54222-20271010@sf-cal
+SEQUENCE:0
+CATEGORIES:Fleet Fest
+DESCRIPTION:Saturday\, October 9\, 2027: 10:00 AM to 7:00 PM\nSunday\, Oct
+ ober 10\, 2027: 10:00 AM to 5:00 PM\n\nMeet military\, first responder and
+  emergency-management teams\, explore emergency-response equipment and lea
+ rn about preparedness and public-safety careers. Admission is free.\n\nDet
+ ails: https://fleetweeksf.org/events/service-safety-expo/\nSource: SF Flee
+ t Week (fleetweeksf.org)
+GEO:37.805554;-122.401883
+LAST-MODIFIED:20261221T104759Z
+LOCATION:Pier 27\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://fleetweeksf.org/events/service-safety-expo/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Air Show
+DTSTART;TZID=America/Los_Angeles:20271010T120000
+DTEND;TZID=America/Los_Angeles:20271010T160000
+DTSTAMP:20261221T104759Z
+UID:fleetweeksf-52853-20271010@sf-cal
+SEQUENCE:0
+CATEGORIES:Air Show
+DESCRIPTION:Friday\, October 8 through Sunday\, October 10\, 2027\n12:00 P
+ M to 4:00 PM daily\n\nThe San Francisco Fleet Week Air Show brings world-c
+ lass aviation to San Francisco Bay. Marina Green is the center of the Air 
+ Show experience. Visit the event page for current show and ticket informat
+ ion.\n\nDetails: https://fleetweeksf.org/air-show/\nSource: SF Fleet Week 
+ (fleetweeksf.org)
+GEO:37.806806834918;-122.43850164123
+LAST-MODIFIED:20261221T104759Z
+LOCATION:Marina Green\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://fleetweeksf.org/air-show/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:High School Band Challenge
+DTSTART;TZID=America/Los_Angeles:20271011T090000
+DTEND;TZID=America/Los_Angeles:20271011T120000
+DTSTAMP:20261221T104759Z
+UID:fleetweeksf-52754-20271011@sf-cal
+SEQUENCE:0
+CATEGORIES:Attraction
+DESCRIPTION:Monday\, October 11\, 2027\n9:00 AM to 12:00 PM\n\nBay Area hi
+ gh school bands take the stage at the Golden Gate Park Bandshell and compe
+ te for prize money to support their school music programs.\n\nDetails: htt
+ ps://fleetweeksf.org/high-school-band-challenge/\nSource: SF Fleet Week (f
+ leetweeksf.org)
+GEO:37.769893;-122.468517
+LAST-MODIFIED:20261221T104759Z
+LOCATION:Golden Gate Park Bandshell\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://fleetweeksf.org/high-school-band-challenge/
+END:VEVENT
 END:VCALENDAR

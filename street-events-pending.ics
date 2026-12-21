@@ -41,25 +41,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Posada de la Calle 23 ( Mercadito de la Misión)
-DTSTART;TZID=America/Los_Angeles:20261213T070000
-DTEND;TZID=America/Los_Angeles:20261213T180000
-DTSTAMP:20261202T025538Z
-UID:sf-street-events-pending-1655966-2026-12-13T07:00:00-08:00@sf-cal
-SEQUENCE:0
-CATEGORIES:Special Event
-DESCRIPTION:Closed: 23rd St from Capp St to Mission St\n\nPermit status: A
- pplication In Review\nTimes are SFMTA street-closure permit times and incl
- ude setup and teardown\nSource: DataSF Temporary Street Closures\n\nDetail
- s: https://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures (pendin
- g permit)
-GEO:37.753869;-122.41805
-LAST-MODIFIED:20261202T025538Z
-LOCATION:23rd St between Mission St and Capp St\, San Francisco
-TRANSP:TRANSPARENT
-URL:https://data.sf.gov/d/8x25-yybr
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Happy Blockmas
 DTSTART;TZID=America/Los_Angeles:20261220T120000
 DTEND;TZID=America/Los_Angeles:20261220T220000

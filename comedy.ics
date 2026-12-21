@@ -40,49 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Cobb's Comedy Allstars
-DTSTART;TZID=America/Los_Angeles:20261213T190000
-DTEND;TZID=America/Los_Angeles:20261213T210000
-DTSTAMP:20261214T142416Z
-UID:dothebay-17672098@sf-cal
-SEQUENCE:4
-CATEGORIES:Comedy
-DESCRIPTION:Cobb's Comedy Allstars\nSunday\, December 13 | ​Cobb's Comed
- y Club\n\n18+\n\nDetails: https://dothebay.com/events/2026/12/13/maz-jobra
- ni-16-with-parental-supervision-tickets\nSource: DoTheBay\n\nAlso listed o
- n:\n- https://sf.funcheap.com/secret-guest-list-cobbs-free-comedy-nights-c
- obbs-comedy-allstars-3/
-GEO:37.802989;-122.4143902
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/35932386/ffbfcdaa-bb69-4f9e-a708-f8ca601724d9.jpg
-LAST-MODIFIED:20261214T142416Z
-LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
- 3
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/13/maz-jobrani-16-with-parental-su
- pervision-tickets
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:S. F. Comedy Showcase
-DTSTART;TZID=America/Los_Angeles:20261213T190000
-DTEND;TZID=America/Los_Angeles:20261213T210000
-DTSTAMP:20261214T142416Z
-UID:dothebay-17752418@sf-cal
-SEQUENCE:1
-CATEGORIES:Comedy
-DESCRIPTION:​Punch Line San Francisco\nSunday\, December 13 | ​Punch L
- ine San Francisco\n\n18+\n\nDetails: https://dothebay.com/events/2026/12/1
- 3/s-f-comedy-showcase-tickets\nSource: DoTheBay
-GEO:37.795486;-122.4001359
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/34000091/af59c300-cc9f-4817-89c6-a3e733e5b325.png
-LAST-MODIFIED:20261214T142416Z
-LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\, 
- 94111
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/13/s-f-comedy-showcase-tickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Mirthquake: Monday Live Comedy in the Richmond w/ $5 Drinks
 DTSTART;TZID=America/Los_Angeles:20261214T200000
 DTEND;TZID=America/Los_Angeles:20261214T230000
@@ -1089,19 +1046,17 @@ BEGIN:VEVENT
 SUMMARY:Emily Catalano
 DTSTART;TZID=America/Los_Angeles:20261220T180000
 DTEND;TZID=America/Los_Angeles:20261220T200000
-DTSTAMP:20261203T023344Z
+DTSTAMP:20261221T104759Z
 UID:dothebay-18066903@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Comedy
 DESCRIPTION:Emily Catalano\nSunday\, December 20 | ​Cobb's Comedy Club\n
- \n18+\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?Share
- dId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Femily-catalano-san-fran
- cisco-california-12-20-2026%2Fevent%2F1C006569DD8D3959\nDetails: https://d
- othebay.com/events/2026/12/20/emily-catalano-tickets\nSource: DoTheBay
+ \n18+\n\nDetails: https://dothebay.com/events/2026/12/20/emily-catalano-ti
+ ckets\nSource: DoTheBay
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35435302/d3994782-9d9a-46fd-a9b6-80c0a7751436.png
-LAST-MODIFIED:20261203T023344Z
+LAST-MODIFIED:20261221T104759Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -1111,21 +1066,17 @@ BEGIN:VEVENT
 SUMMARY:Ali Wong Live
 DTSTART;TZID=America/Los_Angeles:20261220T190000
 DTEND;TZID=America/Los_Angeles:20261220T210000
-DTSTAMP:20261203T023344Z
+DTSTAMP:20261221T104759Z
 UID:dothebay-17006317@sf-cal
-SEQUENCE:3
+SEQUENCE:4
 CATEGORIES:Comedy
 DESCRIPTION:Ali Wong Live\nSunday\, December 20 | The Masonic\n\nDoors ope
- n at 6pm\n\nSold out\n\nTickets: https://ticketmaster.evyy.net/c/253185/26
- 4167/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fali-wong
- -live-san-francisco-california-12-20-2026%2Fevent%2F1C006452C0E89CA7%3Fref
- Artist%3DK8vZ917uNOf%26f_simplified_filter%3Dtrue%26f_enable_merch_slot%3D
- true\nDetails: https://dothebay.com/events/2026/12/20/ali-wong-live-ticket
- s\nSource: DoTheBay
+ n at 6pm\n\nSold out\n\nDetails: https://dothebay.com/events/2026/12/20/al
+ i-wong-live-tickets\nSource: DoTheBay
 GEO:37.7911829;-122.412938
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/30459014/03e74fd6-5b38-44a9-b9d3-1f5959c805ce.jpg
-LAST-MODIFIED:20261203T023344Z
+LAST-MODIFIED:20261221T104759Z
 LOCATION:The Masonic\, 1111 California St.\, San Francisco\, CA\, 94108
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/20/ali-wong-live-tickets
@@ -1134,46 +1085,21 @@ BEGIN:VEVENT
 SUMMARY:S. F. Comedy Showcase
 DTSTART;TZID=America/Los_Angeles:20261220T190000
 DTEND;TZID=America/Los_Angeles:20261220T210000
-DTSTAMP:20261021T171908Z
+DTSTAMP:20261221T104759Z
 UID:dothebay-17778695@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy
 DESCRIPTION:S. F. Comedy Showcase\nSunday\, December 20 | ​Punch Line Sa
- n Francisco\n\n18+\n\nTickets: https://ticketmaster.evyy.net/c/253185/2641
- 67/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fs-f-comedy
- -showcase-san-francisco-california-12-20-2026%2Fevent%2F1C006519928DA780\n
- Details: https://dothebay.com/events/2026/12/20/s-f-comedy-showcase-ticket
- s\nSource: DoTheBay
+ n Francisco\n\n18+\n\nDetails: https://dothebay.com/events/2026/12/20/s-f-
+ comedy-showcase-tickets\nSource: DoTheBay
 GEO:37.795486;-122.4001359
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34121913/aebb395f-21c6-40fa-b4c0-87c194432504.png
-LAST-MODIFIED:20261021T171908Z
+LAST-MODIFIED:20261221T104759Z
 LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\, 
  94111
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/20/s-f-comedy-showcase-tickets
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Cheaper than Therapy (San Francisco)
-DTSTART;TZID=America/Los_Angeles:20261220T194500
-DTEND;TZID=America/Los_Angeles:20261220T211500
-DTSTAMP:20261207T134358Z
-UID:caldiscovery-comedy-6269b44ae765280c@sf-cal
-SEQUENCE:1
-CATEGORIES:comedy
-DESCRIPTION:Long-running San Francisco standup comedy showcase featuring t
- op local and touring comics! Cool downstairs theater\, full bar! Tickets H
- ERE\n\nPublished by dougcordell.com\nContains information from CalDiscover
- y (caldiscovery.com)\, ODbL 1.0\n\nDetails: http://www.dougcordell.com/eve
- nts/2025/7/30/cheaper-than-therapy-san-francisco-p3rle-gcae8-cd3cr-5ckkk-m
- 7dz4-kkma5-zcmzx?utm_source=caldiscovery&utm_medium=ics&utm_campaign=san-f
- rancisco-ca\nSource: CalDiscovery
-LAST-MODIFIED:20261207T134358Z
-LOCATION:Shelton Theater\, 533 Sutter St. \, San Francisco\, CA 94102
-TRANSP:TRANSPARENT
-URL:http://www.dougcordell.com/events/2025/7/30/cheaper-than-therapy-san-f
- rancisco-p3rle-gcae8-cd3cr-5ckkk-m7dz4-kkma5-zcmzx?utm_source=caldiscovery
- &utm_medium=ics&utm_campaign=san-francisco-ca
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Monday Night Hubba: Rosa Robada's AntiChrist-mas Show
