@@ -40,28 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Gettin Knit
-DTSTART;TZID=America/Los_Angeles:20261214T170000
-DTEND;TZID=America/Los_Angeles:20261214T190000
-DTSTAMP:20261215T120353Z
-UID:dothebay-18065159@sf-cal
-SEQUENCE:1
-CATEGORIES:DJ/Parties
-DESCRIPTION:Get together on Monday nights with some very talented and crea
- tive knitters. If you can knit (or crochet hooker) or if you want to learn
-  come on by and enjoy the company of like minded folk.\n\n5p - whenever.\n
- \nDJ Bartender\n\nDetails: https://dothebay.com/events/2026/12/14/gettin-k
- nit-tickets\nSource: DoTheBay
-GEO:37.77216749999999;-122.4108778
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/35445941/52fdd59c-34b1-4ad5-8f39-c8427cc3536d.jpg
-LAST-MODIFIED:20261215T120353Z
-LOCATION:The Lone Star Saloon\, 1354 Harrison St\, San Francisco\, CA\, 94
- 103
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/14/gettin-knit-tickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:“Motown On Mondays” DJ Night (Madrone Art Bar)
 DTSTART;TZID=America/Los_Angeles:20261214T190000
 DTEND;TZID=America/Los_Angeles:20261215T020000
