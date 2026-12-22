@@ -5101,4 +5101,30 @@ TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/2/14/cinema-masala-hum-aapke-hain-kou
  n-tickets
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Wild Parrots of Telegraph Hill
+DTSTART;TZID=America/Los_Angeles:20270220T140000
+DTEND;TZID=America/Los_Angeles:20270220T160000
+DTSTAMP:20261222T192559Z
+UID:dothebay-18194439@sf-cal
+SEQUENCE:0
+CATEGORIES:Film
+DESCRIPTION:Discover the heartwarming true story of a San Francisco street
+  musician whose unlikely friendship with a flock of wild parrots changes h
+ is life.\n\nEnjoy the film and free snacks. Come early or stay late to vis
+ it our galleries—free admission is included with your ticket!\n\nStill f
+ rom “The Wild Parrots of Telegraph Hill” (2003).\n\n15\nYerba Buena Ce
+ nter for the Arts\n\nTickets: https://bit.ly/3XVDf6X \nDetails: https://do
+ thebay.com/events/2027/2/20/the-wild-parrots-of-telegraph-hill-tickets\nSo
+ urce: DoTheBay
+GEO:37.7856437;-122.4021904
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35994700/585bf48a-ebf4-4754-be9f-752d4e16a88d.jpg
+LAST-MODIFIED:20261222T192559Z
+LOCATION:Yerba Buena Center for the Arts\, 701 Mission St\, San Francisco\
+ , CA\, 94103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/2/20/the-wild-parrots-of-telegraph-hi
+ ll-tickets
+END:VEVENT
 END:VCALENDAR
