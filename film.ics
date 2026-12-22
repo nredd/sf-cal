@@ -40,60 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Cyberpunk Cinema Night | Mission Dist.
-DTSTART;TZID=America/Los_Angeles:20261214T183000
-DTEND;TZID=America/Los_Angeles:20261214T210000
-DTSTAMP:20261006T001646Z
-UID:funcheap-1637090@sf-cal
-SEQUENCE:0
-CATEGORIES:Movies
-DESCRIPTION:Submitted by the Event OrganizerCyberpunk Cinema Night | Missi
- on Dist.\nCyberpunk Cinema\nCyberpunk Cinema\, by Thrillhouse Records\, pr
- esents cyberpunk movie classics at The Knockout in the Mission every secon
- d Monday of the month from 6:30-9 pm.\nThey’ll show one episode of Cowbo
- y Bebop at 6:30 pm\, followed by the feature film. Use #cyberpunkcinema du
- ring the event to share trivia\, thoughts or squishy human feelings on the
-  HD projection screen.\n\nCyberpunk Cinema\nEvery second Monday at 6:30 pm
- \nThe Knockout\, 3223 Mission St.\, SF\nFREE\n– Updated 6/4/19 – Event
-  info last checked via website\n\nUpcoming Cyberpunk Cinema Night | Missio
- n Dist. Events\nMon 10/12 Cyberpunk Cinema Night | Mission Dist.Mon 11/9 C
- yberpunk Cinema Night | Mission Dist.Mon 12/14 Cyberpunk Cinema Night | Mi
- ssion Dist.Disclaimer: Please double check event information with the even
- t organizer as events can be canceled\, details can change after they are 
- added to our calendar\, and errors do occur.\n\nFree\n\nTickets: https://c
- yberpunkcinema.tumblr.com/\nDetails: https://sf.funcheap.com/cyberpunk-cin
- ema-night-mission-dist-149/\nSource: Funcheap SF
-IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2014/06/Screen
- shot-8.png
-LAST-MODIFIED:20261006T001646Z
-LOCATION:The Knockout\, 3223 Mission St\, San Francisco\, CA
-TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/cyberpunk-cinema-night-mission-dist-149/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Crunchyroll Anime Nights Sneak Peek (12/14/2026)
-DTSTART;TZID=America/Los_Angeles:20261214T190000
-DTEND;TZID=America/Los_Angeles:20261214T210000
-DTSTAMP:20261215T120353Z
-UID:dothebay-18071999@sf-cal
-SEQUENCE:1
-CATEGORIES:Film
-DESCRIPTION:Presented in Japanese with English subtitles\n\nJoin Crunchyro
- ll Anime Nights for an exclusive Sneak Peek at full\, never-before-seen ep
- isodes on the big screen – before they debut in January!\n\nDetails: htt
- ps://dothebay.com/events/2026/12/14/crunchyroll-anime-nights-sneak-peek-12
- -14-2026-tickets\nSource: DoTheBay
-GEO:37.7562198;-122.419185
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/35456228/1314b72f-8329-48dd-8a26-72964c9ee0ce.jpg
-LAST-MODIFIED:20261215T120353Z
-LOCATION:Alamo Drafthouse Cinema\, 2550 Mission St\, San Francisco\, CA\, 
- 94110
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/14/crunchyroll-anime-nights-sneak-
- peek-12-14-2026-tickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Dune: Part Three
 DTSTART;TZID=America/Los_Angeles:20261215T180000
 DTEND;TZID=America/Los_Angeles:20261215T200000
@@ -1349,21 +1295,20 @@ BEGIN:VEVENT
 SUMMARY:The Muppet Christmas Carol
 DTSTART;TZID=America/Los_Angeles:20261221T171500
 DTEND;TZID=America/Los_Angeles:20261221T191500
-DTSTAMP:20261204T042910Z
+DTSTAMP:20261222T102505Z
 UID:dothebay-18154082@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Film
 DESCRIPTION:The Muppet Christmas Carol\, 1992 Directed by Brian Henson\n\n
  A retelling of the classic Dickens tale of Ebenezer Scrooge\, miser extrao
  rdinaire. He is held accountable for his dastardly ways during night-time 
- visitations by the Ghosts of Christmas Past\, Present\, and future.\n\nTic
- kets: https://ticketing.uswest.veezi.com/purchase/20511?siteToken=d2atbceg
- e5knqsavntt91g1250\nDetails: https://dothebay.com/events/2026/12/21/the-mu
- ppet-christmas-carol-tickets\nSource: DoTheBay
+ visitations by the Ghosts of Christmas Past\, Present\, and future.\n\nDet
+ ails: https://dothebay.com/events/2026/12/21/the-muppet-christmas-carol-ti
+ ckets\nSource: DoTheBay
 GEO:37.782364;-122.482951
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35809576/9cacd223-9032-40be-8d63-faed57cbc9eb.jpg
-LAST-MODIFIED:20261204T042910Z
+LAST-MODIFIED:20261222T102505Z
 LOCATION:Cinema SF\, 2200 Clement Street\, San Francisco\, CA 94121 \, San
   Francisco\, CA\, 94117
 TRANSP:TRANSPARENT
@@ -1374,9 +1319,9 @@ BEGIN:VEVENT
 SUMMARY:Carol
 DTSTART;TZID=America/Los_Angeles:20261221T180000
 DTEND;TZID=America/Los_Angeles:20261221T200000
-DTSTAMP:20261102T193355Z
+DTSTAMP:20261222T102505Z
 UID:dothebay-18016745@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Film
 DESCRIPTION:Presented by OUTlook and Frameline\n\nDubbed “SF’s hottest
   new holiday tradition” by the San Francisco Chronicle\, Frameline’s f
@@ -1394,13 +1339,12 @@ DESCRIPTION:Presented by OUTlook and Frameline\n\nDubbed “SF’s hottest
   costuming\, Carol remains one of queer cinema’s most exquisite films.\n
  \nRuntime\n\n1h 58m\n\nYear\n\n2015\n\nDirector\n\nTodd Haynes\n\nFormat\n
  \nDCP\n\nFirst Showing\n\nDecember 21\, 2026\n\nCategories\n\nOUTlook\n\n\
- ,\n\nFeatured\n\nTickets: https://ticketing.uswest.veezi.com/purchase/2245
- 2?siteToken=4m48btf3yavn7xjk5yxk6nc40c\nDetails: https://dothebay.com/even
- ts/2026/12/21/carol-tickets\nSource: DoTheBay
+ ,\n\nFeatured\n\nDetails: https://dothebay.com/events/2026/12/21/carol-tic
+ kets\nSource: DoTheBay
 GEO:37.7647103;-122.4224081
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35226407/bd640154-a746-457c-b427-3051960aaf3c.jpg
-LAST-MODIFIED:20261102T193355Z
+LAST-MODIFIED:20261222T102505Z
 LOCATION:Roxie Theater\, 3117 16th Street\, San Francisco\, CA\, 94103
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/21/carol-tickets
@@ -1409,9 +1353,9 @@ BEGIN:VEVENT
 SUMMARY:Bitter Christmas
 DTSTART;TZID=America/Los_Angeles:20261221T183000
 DTEND;TZID=America/Los_Angeles:20261221T203000
-DTSTAMP:20261127T014655Z
+DTSTAMP:20261222T102505Z
 UID:dothebay-18071898@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Film
 DESCRIPTION:Another Planet Entertainment presents\nA film by Pedro Almodó
  var\nBitter Christmas\nMonday\, December 21 | The Castro\n\nIn Spanish wit
@@ -1429,14 +1373,13 @@ DESCRIPTION:Another Planet Entertainment presents\nA film by Pedro Almodó
  erse: his partner and his assistant.\n\nExperience Almodovar’s trademark
   storytelling where it is meant to be seen – San Francisco’s premiere 
  movie palace\, The Castro Theatre!\n\nRate R\nAnother Planet Entertainment
-  presents: A film by Pedro Almodóvar\nListed time is doors\n\nTickets: ht
- tps://thecastro.com/events/bitter-christmas-261221\nDetails: https://dothe
- bay.com/events/2026/12/21/bitter-christmas-in-spanish-with-english-subtitl
- es-tickets\nSource: DoTheBay
+  presents: A film by Pedro Almodóvar\nListed time is doors\n\nDetails: ht
+ tps://dothebay.com/events/2026/12/21/bitter-christmas-in-spanish-with-engl
+ ish-subtitles-tickets\nSource: DoTheBay
 GEO:37.7619917;-122.4347365
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35460058/7324bdf0-5265-4b7c-887b-284c75bb0fd6.jpg
-LAST-MODIFIED:20261127T014655Z
+LAST-MODIFIED:20261222T102505Z
 LOCATION:The Castro\, 429 Castro St\, San Francisco\, CA\, 94114
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/21/bitter-christmas-in-spanish-wit
@@ -1446,9 +1389,9 @@ BEGIN:VEVENT
 SUMMARY:Red Rocket
 DTSTART;TZID=America/Los_Angeles:20261221T190000
 DTEND;TZID=America/Los_Angeles:20261221T210000
-DTSTAMP:20261109T222818Z
+DTSTAMP:20261222T102505Z
 UID:dothebay-18054648@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Film
 DESCRIPTION:Burnt out by the LA adult film scene\, washed-up porn star Mik
  ey Saber (Simon Rex) heads back to his old stomping grounds in small-town 
@@ -1459,14 +1402,13 @@ DESCRIPTION:Burnt out by the LA adult film scene\, washed-up porn star Mik
   again?\n\nThe audacious new film from writer-director Sean Baker (THE FLO
  RIDA PROJECT\, TANGERINE)\, starring Simon Rex in a magnetic\, live-wire p
  erformance\, RED ROCKET is a darkly funny and humane portrait of a uniquel
- y American hustler and the hometown that barely tolerates him.\n\nTickets:
-  https://drafthouse.com/sf/show/a24-x-alamo-cinema-club-mandatory-bundle-r
- ed-rocket?cinemaId=0802&sessionId=23533\nDetails: https://dothebay.com/eve
- nts/2026/12/21/red-rocket-tickets\nSource: DoTheBay
+ y American hustler and the hometown that barely tolerates him.\n\nDetails:
+  https://dothebay.com/events/2026/12/21/red-rocket-tickets\nSource: DoTheB
+ ay
 GEO:37.7562198;-122.419185
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35380542/dcef9ac3-8078-4d08-b2b6-43502c2dc9cc.jpg
-LAST-MODIFIED:20261109T222818Z
+LAST-MODIFIED:20261222T102505Z
 LOCATION:Alamo Drafthouse Cinema\, 2550 Mission St\, San Francisco\, CA\, 
  94110
 TRANSP:TRANSPARENT
@@ -1476,22 +1418,21 @@ BEGIN:VEVENT
 SUMMARY:Little Women (1994)
 DTSTART;TZID=America/Los_Angeles:20261221T193000
 DTEND;TZID=America/Los_Angeles:20261221T213000
-DTSTAMP:20261204T042910Z
+DTSTAMP:20261222T102505Z
 UID:dothebay-18154075@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Film
 DESCRIPTION:Little Women\, 1994 Directed by Gillian Armstrong\n\nWith thei
  r father away as a chaplain in the Civil War\, Jo\, Meg\, Beth and Amy gro
  w up with their mother in somewhat reduced circumstances. They are a close
   family who inevitably have their squabbles and tragedies. But the bond ho
  lds even when\, later\, male friends start to become a part of the househo
- ld.\n\nTickets: https://ticketing.uswest.veezi.com/purchase/20554?siteToke
- n=d2atbcege5knqsavntt91g1250\nDetails: https://dothebay.com/events/2026/12
- /21/little-women-1994-tickets\nSource: DoTheBay
+ ld.\n\nDetails: https://dothebay.com/events/2026/12/21/little-women-1994-t
+ ickets\nSource: DoTheBay
 GEO:37.782364;-122.482951
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35809541/ab3e6c33-b9b0-4b57-b1cc-29dbe1922cfd.jpg
-LAST-MODIFIED:20261204T042910Z
+LAST-MODIFIED:20261222T102505Z
 LOCATION:Cinema SF\, 2200 Clement Street\, San Francisco\, CA 94121 \, San
   Francisco\, CA\, 94117
 TRANSP:TRANSPARENT

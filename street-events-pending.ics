@@ -155,4 +155,23 @@ LOCATION:20th St between Folsom St and Harrison St\, San Francisco
 TRANSP:TRANSPARENT
 URL:https://data.sf.gov/d/8x25-yybr
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Block Party - 35th Ave (1300 Block) Party
+DTSTART;TZID=America/Los_Angeles:20270220T130000
+DTEND;TZID=America/Los_Angeles:20270220T210000
+DTSTAMP:20261222T102505Z
+UID:sf-street-events-pending-1676368-2027-02-20T13:00:00-08:00@sf-cal
+SEQUENCE:0
+CATEGORIES:Special Event
+DESCRIPTION:Closed: 35th Ave from Irving St to Judah St\n\nPermit status: 
+ Application In Review\nTimes are SFMTA street-closure permit times and inc
+ lude setup and teardown\nSource: DataSF Temporary Street Closures\n\nDetai
+ ls: https://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures (pendi
+ ng permit)
+GEO:37.761876;-122.494205
+LAST-MODIFIED:20261222T102505Z
+LOCATION:35th Ave between Irving St and Judah St\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://data.sf.gov/d/8x25-yybr
+END:VEVENT
 END:VCALENDAR
