@@ -444,40 +444,20 @@ URL:https://sf.funcheap.com/japanese-tea-gardens-free-admission-hour-golde
  n-gate-park-464/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Glen Park Tuesday Movie Night
-DTSTART;TZID=America/Los_Angeles:20261222T180000
-DTEND;TZID=America/Los_Angeles:20261222T210000
-DTSTAMP:20261204T042910Z
-UID:sfrecpark-main-cb15363de12e584c@sf-cal
-SEQUENCE:3
-DESCRIPTION:Come out to Glen Canyon Recreation Center for Tuesday Movie Ni
- ght on December\n22 at 6 pm https://recpark.sf.gov/calendar.aspx?EID=10864
- \n\nDetails: /common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=
- 14\nSource: SF Rec & Park
-LAST-MODIFIED:20261204T042910Z
-LOCATION:Glen Canyon Park Recreation Center - Bosworth & O'Shaughnessy 70 
- Elk Street San Francisco CA 94131
-TRANSP:TRANSPARENT
-URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Golden State Warriors vs. Dallas Mavericks
 DTSTART;TZID=America/Los_Angeles:20261222T193000
 DTEND;TZID=America/Los_Angeles:20261222T213000
-DTSTAMP:20261023T171442Z
+DTSTAMP:20261223T102007Z
 UID:dothebay-17728005@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Sports
-DESCRIPTION:Golden State Warriors vs. Dallas Mavericks\n\nTickets: https:/
- /ticketmaster.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u=https%3A%2F
- %2Fwww.ticketmaster.com%2Fgolden-state-warriors-vs-dallas-mavericks-san-fr
- ancisco-california-12-22-2026%2Fevent%2F1C00650AB3A6D83E\nDetails: https:/
+DESCRIPTION:Golden State Warriors vs. Dallas Mavericks\n\nDetails: https:/
  /dothebay.com/events/2026/12/22/golden-state-warriors-vs-dallas-mavericks-
  tickets\nSource: DoTheBay
 GEO:37.7688295;-122.3894164
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/33883536/d5614c3a-e82b-4d9b-9f33-06478124a098.png
-LAST-MODIFIED:20261023T171442Z
+LAST-MODIFIED:20261223T102007Z
 LOCATION:Chase Center\, 300 South Street\, San Francisco\, CA\, 94158
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/22/golden-state-warriors-vs-dallas

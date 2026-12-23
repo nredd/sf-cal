@@ -40,29 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Bar Jeopardy (UC Berkeley)
-DTSTART;TZID=America/Los_Angeles:20261215T190000
-DTEND;TZID=America/Los_Angeles:20261215T210000
-DTSTAMP:20261127T123954Z
-UID:funcheap-1648618@sf-cal
-SEQUENCE:0
-CATEGORIES:Eating Drinking
-DESCRIPTION:Submitted by the Event OrganizerHeadlands BrewingFREE to play.
-  All ages welcome! Prizes available for 1st place\, 2nd place\, and the th
- ree Daily Doubles.\nTuesday\, December 15th is Ugly Sweater Night! Wear an
-  ugly holiday sweater and enjoy $2 off beer\, wine\, cider\, NA\, and glut
- en-free beverages.\n\nCheers!\n\nFree\n\nTickets: https://www.headlandsbre
- wing.com/events/bar-jeopardy-dec15\nDetails: https://sf.funcheap.com/bar-j
- eopardy-uc-berkeley/\nSource: Funcheap SF
-IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/11/BAR-JE
- OPARDY-11_17-5.png
-LAST-MODIFIED:20261127T123954Z
-LOCATION:Headlands Brewing - On Campus (UC Berkeley)\, 2465 Bancroft Way\,
-  Berkeley
-TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/bar-jeopardy-uc-berkeley/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:“Biblio Bistro” Farmers’ Market Cooking School | UN Plaza
 DTSTART;TZID=America/Los_Angeles:20261216T110000
 DTEND;TZID=America/Los_Angeles:20261216T140000
@@ -809,6 +786,42 @@ LOCATION:MODI SF\, 88 Natoma St\, San Francisco\, CA 94105\, San FRancisco
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/31/new-year-s-eve-at-modi-sf-six-c
  ourse-dinner-live-djs-dancing-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ring in 2027 at CIAORIGATO
+DTSTART;TZID=America/Los_Angeles:20261231T190000
+DTEND;TZID=America/Los_Angeles:20261231T210000
+DTSTAMP:20261223T102007Z
+UID:dothebay-18226386@sf-cal
+SEQUENCE:0
+CATEGORIES:Food & Drink
+DESCRIPTION:Ring in 2027 at CIAORIGATO\nCelebrate New Year's Eve at CIAORI
+ GATO\, located inside San Francisco's Hotel Bijou\, with an evening of Ita
+ lian-Japanese cuisine\, live electronic music and late-night dancing.\nFor
+  the occasion\, CIAORIGATO will offer a special six-course tasting menu ($
+ 125 per person)\, showcasing the restaurant's distinctive marriage of Ital
+ ian and Japanese culinary traditions.\nSix-Course New Year's Eve Tasting M
+ enu | $125 per person\nScallop and Truffle Sashimi\n\nWood-Fired Maitake\n
+ \nDuck Yakitori\n\nBlood Orange Sorbetto\n\nHanger Steak and Head-On Shrim
+ p\n\nYuzu and Ricotta Crostata\n\nA vegetarian tasting menu is available u
+ pon request.\nBeginning at 7 p.m.\, DJ Unico will set the tone for the eve
+ ning with live electronic music\, transitioning from dinner into a lively 
+ late-night celebration. Guests can take to the dance floor\, count down to
+  midnight and keep the festivities going into the new year.\nWhen: Thursda
+ y\, December 31\, 2026Where: CIAORIGATO at Hotel Bijou\, San FranciscoEnte
+ rtainment: DJ Unico beginning at 7 p.m.\, midnight countdown and late-nigh
+ t dancingPrice: $125 per person\, excluding tax and gratuityReservations: 
+ https://www.opentable.com/r/ciaorigato-san-francisco\n\nDetails: https://d
+ othebay.com/events/2026/12/31/ring-in-2027-at-ciaorigato-tickets\nSource: 
+ DoTheBay
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/36138518/59db2e56-718f-4dca-807f-c55adba66915.jpg
+LAST-MODIFIED:20261223T102007Z
+LOCATION:CIAORIGATO at Hotel Bijou\, San Francisco\, 111 Mason St\, San Fr
+ ancisco\, CA 94102\, San Francisco\, CA\, 94102
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2026/12/31/ring-in-2027-at-ciaorigato-tick
+ ets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Sober New Year’s Eve Party 2027

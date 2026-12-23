@@ -41,70 +41,6 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 SUMMARY:Emily Catalano
-DTSTART;TZID=America/Los_Angeles:20261215T193000
-DTEND;TZID=America/Los_Angeles:20261215T213000
-DTSTAMP:20261216T172203Z
-UID:dothebay-17581249@sf-cal
-SEQUENCE:5
-CATEGORIES:Comedy
-DESCRIPTION:Emily Catalano\nTuesday\, December 15 | Punch Line San Francis
- co\n\n18+\n\nDetails: https://dothebay.com/events/2026/12/15/emily-catalan
- o-tickets\nSource: DoTheBay
-GEO:37.795486;-122.4001359
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/33196088/1978560c-aa75-4757-8035-e3527f9d49d3.jpg
-LAST-MODIFIED:20261216T172203Z
-LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\, 
- 94111
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/15/emily-catalano-tickets
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Free Stand-Up Night w/ Scott Capurro + Kaseem Bentley (North Beach
- )
-DTSTART;TZID=America/Los_Angeles:20261215T200000
-DTEND;TZID=America/Los_Angeles:20261215T220000
-DTSTAMP:20261215T120353Z
-UID:funcheap-1648586@sf-cal
-SEQUENCE:0
-CATEGORIES:Comedy Event Types Event
-DESCRIPTION:Submitted by the Event OrganizerBryce BensonShowcasing the bes
- t talent in the City at the legendary La Rocca’s with Scott Capurro\, Ka
- seem Bentley\, Andrew Holmgren\, and Alejandro Ochoa.\n\nA NIGHT OF STANDU
- P COMEDY AT LA ROCCA’S CORNER\nWe’re bringing together four sharp\, fe
- arless\, and wildly different comedic voices for one night of stand-up at 
- one of San Francisco’s most iconic neighborhood bars.\nMEET THE LINEUP:\
- nSCOTT CAPURRO\nAward-winning comedian\, actor\, writer\, and San Francisc
- o original. A veteran of stages around the world\, Scott is known for his 
- razor-sharp wit\, fearless observations\, and unapologetically provocative
-  humor. He’s appeared in Mrs. Doubtfire and Star Wars: The Phantom Menac
- e. Definitely not comedy for the easily offended.\nKASEEM BENTLEY\nOne of 
- the Bay Area’s most distinctive comedic voices. Kaseem brings biting soc
- ial commentary\, fearless observations\, and an irreverent style that chal
- lenges conventions while keeping audiences laughing. His comedy doesn’t 
- tiptoe around the uncomfortable. It runs straight through it.\nANDREW HOLM
- GREN\nSan Francisco comedy staple\, SF Weekly’s Best Comedian\, and a re
- gular at the SF Punch Line and Cobb’s. Andrew delivers quick-witted\, cl
- ever\, laid-back irreverence with just the right amount of smart-assery. H
- e’s performed at SF Sketchfest and appeared on VICELAND.\nALEJANDRO OCHO
- A\nHigh energy\, goofy punchlines\, and a delivery that keeps audiences on
-  their toes. Alejandro is a paid regular at the San Francisco and Sacramen
- to Punch...\n\nFree\n\nTickets: https://www.eventbrite.com/e/bryce-bensons
- -burning-bridges-a-night-of-standup-comedy-tickets-2005292355416?utm_campa
- ign=social&amp\;utm_content=attendeeshare&amp\;utm_medium=discovery&amp\;u
- tm_term=es1-listing-c&amp\;aff=ebdsshcopyurl\nDetails: https://sf.funcheap
- .com/free-standup-night-scott-capurro-kaseem-bentley-north-beach/\nSource:
-  Funcheap SF
-IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/11/La-Roc
- cas-Neon-Comedy-Night.png
-LAST-MODIFIED:20261215T120353Z
-LOCATION:La Rocca’s Corner\, 957 Columbus Ave.\, San Francisco\, CA
-TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/free-standup-night-scott-capurro-kaseem-bentle
- y-north-beach/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Emily Catalano
 DTSTART;TZID=America/Los_Angeles:20261216T193000
 DTEND;TZID=America/Los_Angeles:20261216T213000
 DTSTAMP:20261217T061132Z
@@ -1105,19 +1041,17 @@ BEGIN:VEVENT
 SUMMARY:Ali Wong Live
 DTSTART;TZID=America/Los_Angeles:20261222T190000
 DTEND;TZID=America/Los_Angeles:20261222T210000
-DTSTAMP:20261203T023344Z
+DTSTAMP:20261223T102007Z
 UID:dothebay-17099296@sf-cal
-SEQUENCE:3
+SEQUENCE:4
 CATEGORIES:Comedy
 DESCRIPTION:Ali Wong Live\nTuesday\, December 22 | The Masonic\n\nDoors op
- en at 6pm\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?S
- haredId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fali-wong-live-san-f
- rancisco-california-12-22-2026%2Fevent%2F1C006452C0F09CBF\nDetails: https:
- //dothebay.com/events/2026/12/22/ali-wong-live-tickets\nSource: DoTheBay
+ en at 6pm\n\nSold out\n\nDetails: https://dothebay.com/events/2026/12/22/a
+ li-wong-live-tickets\nSource: DoTheBay
 GEO:37.7911829;-122.412938
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/30907421/db9863e8-23fe-44db-aa45-a478bc4d557d.png
-LAST-MODIFIED:20261203T023344Z
+LAST-MODIFIED:20261223T102007Z
 LOCATION:The Masonic\, 1111 California St.\, San Francisco\, CA\, 94108
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/22/ali-wong-live-tickets
@@ -1126,19 +1060,17 @@ BEGIN:VEVENT
 SUMMARY:Sammy Obeid
 DTSTART;TZID=America/Los_Angeles:20261222T190000
 DTEND;TZID=America/Los_Angeles:20261222T210000
-DTSTAMP:20261203T023344Z
+DTSTAMP:20261223T102007Z
 UID:dothebay-18095549@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Comedy
 DESCRIPTION:Sammy Obeid\nTuesday\, December 22 | ​Cobb's Comedy Club\n\n
- 18+\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?SharedI
- d=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fsammy-obeid-san-francisco
- -california-12-22-2026%2Fevent%2F1C006571AA34E8FB\nDetails: https://dotheb
- ay.com/events/2026/12/22/sammy-obeid-tickets\nSource: DoTheBay
+ 18+\n\nDetails: https://dothebay.com/events/2026/12/22/sammy-obeid-tickets
+ \nSource: DoTheBay
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35557509/dc862a77-e35b-4441-92d0-a72b3d612b7a.png
-LAST-MODIFIED:20261203T023344Z
+LAST-MODIFIED:20261223T102007Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -1148,21 +1080,19 @@ BEGIN:VEVENT
 SUMMARY:Joe Klocek & Friends
 DTSTART;TZID=America/Los_Angeles:20261222T193000
 DTEND;TZID=America/Los_Angeles:20261222T213000
-DTSTAMP:20261203T023344Z
+DTSTAMP:20261223T102007Z
 UID:dothebay-17909118@sf-cal
-SEQUENCE:3
+SEQUENCE:4
 CATEGORIES:Comedy
 DESCRIPTION:Joe Klocek & Friends\nTuesday\, December 22 | ​Punch Line Sa
- n Francisco\n\n18+\n\nTickets: https://ticketmaster.evyy.net/c/253185/2641
- 67/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fjoe-klocek
- -friends-san-francisco-california-12-22-2026%2Fevent%2F1C00653D05C9B498\nD
- etails: https://dothebay.com/events/2026/12/22/joe-klocek-friends-tickets\
- nSource: DoTheBay\n\nAlso listed on:\n- https://sf.funcheap.com/sfs-iconic
- -punchline-comedy-club-secret-guest-list-joe-klocek-friends-3/
+ n Francisco\n\n18+\n\nDetails: https://dothebay.com/events/2026/12/22/joe-
+ klocek-friends-tickets\nSource: DoTheBay\n\nAlso listed on:\n- https://sf.
+ funcheap.com/sfs-iconic-punchline-comedy-club-secret-guest-list-joe-klocek
+ -friends-3/
 GEO:37.795486;-122.4001359
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34739199/a99feb64-b066-476c-ae5e-21a3a188dd11.png
-LAST-MODIFIED:20261203T023344Z
+LAST-MODIFIED:20261223T102007Z
 LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\, 
  94111
 TRANSP:TRANSPARENT
@@ -1172,19 +1102,20 @@ BEGIN:VEVENT
 SUMMARY:Ali Wong Live
 DTSTART;TZID=America/Los_Angeles:20261223T190000
 DTEND;TZID=America/Los_Angeles:20261223T210000
-DTSTAMP:20261203T023344Z
+DTSTAMP:20261223T102007Z
 UID:dothebay-17099297@sf-cal
-SEQUENCE:3
+SEQUENCE:4
 CATEGORIES:Comedy
 DESCRIPTION:Ali Wong Live\nWednesday\, December 23 | The Masonic\n\nDoors 
- open at 6pm\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272
- ?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fali-wong-live-san
- -francisco-california-12-23-2026%2Fevent%2F1C006452C0F59CCE\nDetails: http
- s://dothebay.com/events/2026/12/23/ali-wong-live-tickets\nSource: DoTheBay
+ open at 6pm\n\nSold out\n\nTickets: https://ticketmaster.evyy.net/c/253185
+ /264167/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fali-w
+ ong-live-san-francisco-california-12-23-2026%2Fevent%2F1C006452C0F59CCE\nD
+ etails: https://dothebay.com/events/2026/12/23/ali-wong-live-tickets\nSour
+ ce: DoTheBay
 GEO:37.7911829;-122.412938
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/30907422/b30c2d25-0254-49bd-bef1-406b1fce499b.png
-LAST-MODIFIED:20261203T023344Z
+LAST-MODIFIED:20261223T102007Z
 LOCATION:The Masonic\, 1111 California St.\, San Francisco\, CA\, 94108
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/23/ali-wong-live-tickets
@@ -1525,20 +1456,20 @@ BEGIN:VEVENT
 SUMMARY:Ali Wong Live
 DTSTART;TZID=America/Los_Angeles:20261226T190000
 DTEND;TZID=America/Los_Angeles:20261226T210000
-DTSTAMP:20261215T120353Z
+DTSTAMP:20261223T102007Z
 UID:dothebay-18007864@sf-cal
-SEQUENCE:3
+SEQUENCE:4
 CATEGORIES:Comedy
 DESCRIPTION:7th Show Added!\nAli Wong Live\nSaturday\, December 26 | The M
- asonic\n\nDoors open at 6pm\n\nTickets: https://ticketmaster.evyy.net/c/25
- 3185/264167/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fa
- li-wong-live-san-francisco-california-12-26-2026%2Fevent%2F1C006452C0FD9CE
- B\nDetails: https://dothebay.com/events/2026/12/26/ali-wong-live-tickets\n
- Source: DoTheBay
+ asonic\n\nDoors open at 6pm\n\nSold out\n\nTickets: https://ticketmaster.e
+ vyy.net/c/253185/264167/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketma
+ ster.com%2Fali-wong-live-san-francisco-california-12-26-2026%2Fevent%2F1C0
+ 06452C0FD9CEB\nDetails: https://dothebay.com/events/2026/12/26/ali-wong-li
+ ve-tickets\nSource: DoTheBay
 GEO:37.7911829;-122.412938
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35189130/99d5a0ea-a522-487a-b5c4-4b31f8f97abf.png
-LAST-MODIFIED:20261215T120353Z
+LAST-MODIFIED:20261223T102007Z
 LOCATION:The Masonic\, 1111 California St.\, San Francisco\, CA\, 94108
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/26/ali-wong-live-tickets
@@ -9390,6 +9321,41 @@ LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/2/20/matthew-broussard-tickets-pb5qy9
  m
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hubba Hubba Revue
+DTSTART;TZID=America/Los_Angeles:20270221T190000
+DTEND;TZID=America/Los_Angeles:20270221T210000
+DTSTAMP:20261223T102007Z
+UID:caldiscovery-comedy-ef1b4ba73b89c535@sf-cal
+SEQUENCE:0
+CATEGORIES:comedy,music
+DESCRIPTION:Performers TBA!\n\nTickets and Seating Information:\n\nGeneral
+  Admission tickets do not include guaranteed seating.\n\nReserved Seating:
+  Preferred seating is sold by the chair. Seating is at cocktail tables on 
+ the main floor\, and against the railing on the balcony. Reserved seating 
+ ticket-holders will be given wristbands and seated at the event by the Hub
+ ba Hubba Revue staff. Individuals and groups with odd numbers may be seate
+ d together and share tables. Large parties are encouraged to buy tickets a
+ s a single purchase.\n\nPizza Special: A table for five\, admission for fi
+ ve\, and a large two topping pizza!\n\nFront Row VIP: A table for five rig
+ ht in front of the stage\, including admission for five and bottle service
+ !\n\nVIP Booths: These are against the wall\, downstairs\, with a good vie
+ w of the stage and include admission for six and bottle service.\n\nBuy ti
+ ckets: https://www.dnalounge.com/calendar/2027/02-21a.html\n\nWatch and li
+ sten:\nHubba Hubba Revue: Promo Reel: https://youtu.be/kCiLZYFLf78\n\nburl
+ esque.\nDoors @ 7pm\;\nshow 7:30pm - 10pm.\n18+ with ID.\n\nGen. Adm.: $15
+  limited advance\;\n$25 after\;\n$35 day of show\;\nBalcony Seating: $30 l
+ imited advance\;\n$40 after\;\nMain Floor Seating: $30 limited advance\;\n
+ $40 after.\n\nPublished by DNA Lounge\nContains information from CalDiscov
+ ery (caldiscovery.com)\, ODbL 1.0\n\nDetails: https://www.dnalounge.com/ca
+ lendar/2027/02-21a.html?utm_source=caldiscovery&utm_medium=ics&utm_campaig
+ n=san-francisco-ca\nSource: CalDiscovery
+LAST-MODIFIED:20261223T102007Z
+LOCATION:DNA Lounge\, 375 Eleventh Street\, San Francisco\, CA 94103
+TRANSP:TRANSPARENT
+URL:https://www.dnalounge.com/calendar/2027/02-21a.html?utm_source=caldisc
+ overy&utm_medium=ics&utm_campaign=san-francisco-ca
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Coit Comedy: Stand Up Comedy & Free Golden Boy Pizza | SF
