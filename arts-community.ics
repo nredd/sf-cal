@@ -74,23 +74,6 @@ URL:https://sanfranciscomoms.com/event/get-into-the-holiday-spirit-at-merr
  mpaign=san-francisco-ca
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Hexa Demo Day
-DTSTART;TZID=America/Los_Angeles:20261215T130000
-DTEND;TZID=America/Los_Angeles:20261215T160000
-DTSTAMP:20261215T120353Z
-UID:funcheap-1650941@sf-cal
-SEQUENCE:0
-DESCRIPTION:Submitted by the Event OrganizerHexa’s San Francisco batch o
- f startups pitches live to investors. Doors and lunch at 1 PM\, pitches at
-  2\, coffee and 1:1s from 2:30 to 4 PM. Free\; attendance is for investors
- \, by approval.\n\nFree\n\nTickets: https://luma.com/0hb84y3a\nDetails: ht
- tps://sf.funcheap.com/hexa-demo-day/\nSource: Funcheap SF
-LAST-MODIFIED:20261215T120353Z
-LOCATION:Hexa House\, 325 Pacific Ave\, San Francisco\, CA 94111
-TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/hexa-demo-day/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Jesse Hernandez with DJ Amen - The Mondo Art of Godzilla
 DTSTART;TZID=America/Los_Angeles:20261215T173000
 DTEND;TZID=America/Los_Angeles:20261215T193000
@@ -5461,6 +5444,25 @@ URL:https://dothebay.com/events/2027/1/15/john-m-maureen-and-james-scott-c
  howning-an-evening-of-electronic-music-tickets
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:JoyCon: A Festival for Joy
+DTSTART;TZID=America/Los_Angeles:20270116T090000
+DTEND;TZID=America/Los_Angeles:20270117T180000
+DTSTAMP:20261223T012747Z
+UID:caldiscovery-festival-de6a63389b54d20f@sf-cal
+SEQUENCE:0
+CATEGORIES:festival
+DESCRIPTION:Get up-to-date information at: https://luma.com/joycon\n\nAddr
+ ess:\nCheck event page for more details.\n\nHosted by Mike Wang & Cyan Ban
+ ister\n\nPublished by Bay Area Founders Club\nContains information from Ca
+ lDiscovery (caldiscovery.com)\, ODbL 1.0\n\nDetails: https://luma.com/joyc
+ on?utm_source=caldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca\nS
+ ource: CalDiscovery
+LAST-MODIFIED:20261223T012747Z
+TRANSP:TRANSPARENT
+URL:https://luma.com/joycon?utm_source=caldiscovery&utm_medium=ics&utm_cam
+ paign=san-francisco-ca
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Free “Legion of Honor” Museum Day for Bay Area Residents (Ever
  y Saturday)
 DTSTART;TZID=America/Los_Angeles:20270116T093000
@@ -5542,25 +5544,6 @@ LOCATION:de Young Museum\, 50 Hagiwara Tea Garden Drive\, San Francisco\,
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/free-de-young-museum-day-for-bay-area-resident
  s-every-saturday-353/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:JoyCon: A Festival for Joy
-DTSTART;TZID=America/Los_Angeles:20270116T100000
-DTEND;TZID=America/Los_Angeles:20270117T150000
-DTSTAMP:20261222T102505Z
-UID:caldiscovery-festival-5b241e05f5d120ae@sf-cal
-SEQUENCE:2
-CATEGORIES:festival
-DESCRIPTION:Get up-to-date information at: https://luma.com/joycon\n\nAddr
- ess:\nCheck event page for more details.\n\nHosted by Mike Wang & Cyan Ban
- ister\n\nPublished by Bay Area Founders Club\nContains information from Ca
- lDiscovery (caldiscovery.com)\, ODbL 1.0\n\nDetails: https://luma.com/joyc
- on?utm_source=caldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca\nS
- ource: CalDiscovery
-LAST-MODIFIED:20261222T102505Z
-TRANSP:TRANSPARENT
-URL:https://luma.com/joycon?utm_source=caldiscovery&utm_medium=ics&utm_cam
- paign=san-francisco-ca
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Barbara Stauffacher Solomon: Why? Why Not?
