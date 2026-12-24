@@ -156,6 +156,25 @@ TRANSP:TRANSPARENT
 URL:https://data.sf.gov/d/8x25-yybr
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Private Event - UNPK
+DTSTART;TZID=America/Los_Angeles:20270217T000100
+DTEND;TZID=America/Los_Angeles:20270217T235900
+DTSTAMP:20261224T013150Z
+UID:sf-street-events-pending-1688250-2027-02-17T00:01:00-08:00@sf-cal
+SEQUENCE:0
+CATEGORIES:Special Event
+DESCRIPTION:Closed: Grove St from Larkin St to Dr Carlton B Goodlett Pl\n\
+ nPermit status: Submitted\nTimes are SFMTA street-closure permit times and
+  include setup and teardown\nSource: DataSF Temporary Street Closures\n\nD
+ etails: https://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures (p
+ ending permit)
+GEO:37.778573;-122.417403
+LAST-MODIFIED:20261224T013150Z
+LOCATION:Grove St between Larkin St and Polk St\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://data.sf.gov/d/8x25-yybr
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Block Party - 35th Ave (1300 Block) Party
 DTSTART;TZID=America/Los_Angeles:20270220T130000
 DTEND;TZID=America/Los_Angeles:20270220T210000
