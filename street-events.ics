@@ -41,24 +41,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Francis Scott Key Elementary Safety Block Party (December)
-DTSTART;TZID=America/Los_Angeles:20261218T060000
-DTEND;TZID=America/Los_Angeles:20261218T090000
-DTSTAMP:20261218T004343Z
-UID:sf-street-events-1662108-2026-12-18T06:00:00-08:00@sf-cal
-SEQUENCE:0
-CATEGORIES:Special Event
-DESCRIPTION:Closed: 42nd Ave from Kirkham St to Lawton St\n\nPermit status
- : Permitted\nTimes are SFMTA street-closure permit times and include setup
-  and teardown\nSource: DataSF Temporary Street Closures\n\nDetails: https:
- //data.sf.gov/d/8x25-yybr\nSource: DataSF street closures
-GEO:37.757815;-122.50144
-LAST-MODIFIED:20261218T004343Z
-LOCATION:42nd Ave between Kirkham St and Lawton St\, San Francisco
-TRANSP:TRANSPARENT
-URL:https://data.sf.gov/d/8x25-yybr
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:North Beach Farmers Market 2026
 DTSTART;TZID=America/Los_Angeles:20261219T060000
 DTEND;TZID=America/Los_Angeles:20261219T150000
