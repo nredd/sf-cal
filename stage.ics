@@ -40,24 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Elf The Musical
-DTSTART;TZID=America/Los_Angeles:20261217T130000
-DTEND;TZID=America/Los_Angeles:20261217T150000
-DTSTAMP:20261218T094759Z
-UID:dothebay-16354639@sf-cal
-SEQUENCE:1
-CATEGORIES:Theatre & Performing Arts
-DESCRIPTION:Details: https://dothebay.com/events/2026/12/17/elf-the-musica
- l-tickets\nSource: DoTheBay
-GEO:37.7825715;-122.4110742
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/27341350/554f89db-dcd3-4c84-8b5a-1f93cf217731.jpg
-LAST-MODIFIED:20261218T094759Z
-LOCATION:Golden Gate Theatre\, 1 Taylor St\, San Francisco\, CA\, 94102
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/17/elf-the-musical-tickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:AHITH FEST 2026: Sweetest Day + 1 Short Film
 DTSTART;TZID=America/Los_Angeles:20261217T182000
 DTEND;TZID=America/Los_Angeles:20261217T202000

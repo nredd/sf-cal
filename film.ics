@@ -40,31 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Avengers: Doomsday
-DTSTART;TZID=America/Los_Angeles:20261217T130000
-DTEND;TZID=America/Los_Angeles:20261217T150000
-DTSTAMP:20261218T094759Z
-UID:dothebay-17638312@sf-cal
-SEQUENCE:1
-CATEGORIES:Film
-DESCRIPTION:Universes collide and the Multiverse Saga begins its final cha
- pter in Marvel Studios' Avengers: Doomsday. Beloved heroes from three dist
- inct universes will be set on a deadly collision course and ultimately fac
- e an existential threat unlike anything they've ever encountered. This epi
- c film will lay the foundation for the future of the Marvel Cinematic Univ
- erse. See it in Infinity Vision\, the way it's meant to be seen\, on bigge
- r\, brighter\, and more immersive screens.\n\nDetails: https://dothebay.co
- m/events/2026/12/17/avengers-doomsday-tickets\nSource: DoTheBay
-GEO:37.7562198;-122.419185
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/33459495/dcaaa452-51d8-4067-99b4-1060ea9d50a9.jpg
-LAST-MODIFIED:20261218T094759Z
-LOCATION:Alamo Drafthouse Cinema\, 2550 Mission St\, San Francisco\, CA\, 
- 94110
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/17/avengers-doomsday-tickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Fatherland
 DTSTART;TZID=America/Los_Angeles:20261217T180000
 DTEND;TZID=America/Los_Angeles:20261217T200000

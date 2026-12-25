@@ -61,11 +61,11 @@ URL:https://data.sf.gov/d/8x25-yybr
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Saint Sebastian Day
-DTSTART;TZID=America/Los_Angeles:20270123T150000
+DTSTART;TZID=America/Los_Angeles:20270123T170000
 DTEND;TZID=America/Los_Angeles:20270123T235900
-DTSTAMP:20261218T004343Z
-UID:sf-street-events-pending-16648011-2027-01-23T15:00:00-08:00@sf-cal
-SEQUENCE:1
+DTSTAMP:20261225T012459Z
+UID:sf-street-events-pending-16648011-2027-01-23T17:00:00-08:00@sf-cal
+SEQUENCE:0
 CATEGORIES:Special Event
 DESCRIPTION:Closed: Langton St from Folsom St to Decker Aly\n\nPermit stat
  us: Pending Payment\nTimes are SFMTA street-closure permit times and inclu
@@ -73,8 +73,8 @@ DESCRIPTION:Closed: Langton St from Folsom St to Decker Aly\n\nPermit stat
  : https://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures (pending
   permit)
 GEO:37.776184;-122.408213
-LAST-MODIFIED:20261218T004343Z
-LOCATION:Langton St between Folsom St and Decker Aly\, San Francisco
+LAST-MODIFIED:20261225T012459Z
+LOCATION:Langton St between Decker Aly and Folsom St\, San Francisco
 TRANSP:TRANSPARENT
 URL:https://data.sf.gov/d/8x25-yybr
 END:VEVENT
@@ -156,20 +156,20 @@ TRANSP:TRANSPARENT
 URL:https://data.sf.gov/d/8x25-yybr
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Private Event - UNPK
+SUMMARY:BGCA - UNPK
 DTSTART;TZID=America/Los_Angeles:20270217T000100
 DTEND;TZID=America/Los_Angeles:20270217T235900
-DTSTAMP:20261224T013150Z
+DTSTAMP:20261225T012459Z
 UID:sf-street-events-pending-1688250-2027-02-17T00:01:00-08:00@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Special Event
 DESCRIPTION:Closed: Grove St from Larkin St to Dr Carlton B Goodlett Pl\n\
- nPermit status: Submitted\nTimes are SFMTA street-closure permit times and
-  include setup and teardown\nSource: DataSF Temporary Street Closures\n\nD
- etails: https://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures (p
- ending permit)
+ nPermit status: Pending Payment\nTimes are SFMTA street-closure permit tim
+ es and include setup and teardown\nSource: DataSF Temporary Street Closure
+ s\n\nDetails: https://data.sf.gov/d/8x25-yybr\nSource: DataSF street closu
+ res (pending permit)
 GEO:37.778573;-122.417403
-LAST-MODIFIED:20261224T013150Z
+LAST-MODIFIED:20261225T012459Z
 LOCATION:Grove St between Larkin St and Polk St\, San Francisco
 TRANSP:TRANSPARENT
 URL:https://data.sf.gov/d/8x25-yybr
