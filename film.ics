@@ -40,30 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:The Muppet Christmas Carol
-DTSTART;TZID=America/Los_Angeles:20261219T121500
-DTEND;TZID=America/Los_Angeles:20261219T141500
-DTSTAMP:20261220T123218Z
-UID:dothebay-18154080@sf-cal
-SEQUENCE:1
-CATEGORIES:Film
-DESCRIPTION:The Muppet Christmas Carol\, 1992 Directed by Brian Henson\n\n
- A retelling of the classic Dickens tale of Ebenezer Scrooge\, miser extrao
- rdinaire. He is held accountable for his dastardly ways during night-time 
- visitations by the Ghosts of Christmas Past\, Present\, and future.\n\nDet
- ails: https://dothebay.com/events/2026/12/19/the-muppet-christmas-carol-ti
- ckets\nSource: DoTheBay
-GEO:37.782364;-122.482951
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/35809559/834a65bc-e48a-4565-b884-ba42e83f76aa.jpg
-LAST-MODIFIED:20261220T123218Z
-LOCATION:Cinema SF\, 2200 Clement Street\, San Francisco\, CA 94121 \, San
-  Francisco\, CA\, 94117
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/19/the-muppet-christmas-carol-tick
- ets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Elf in Concert
 DTSTART;TZID=America/Los_Angeles:20261219T140000
 DTEND;TZID=America/Los_Angeles:20261219T160000
