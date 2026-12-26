@@ -3514,6 +3514,26 @@ URL:https://dothebay.com/events/2027/2/23/san-francisco-giants-vs-los-ange
  les-angels-tickets
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:San Francisco Giants vs. Athletics
+DTSTART;TZID=America/Los_Angeles:20270224T190000
+DTEND;TZID=America/Los_Angeles:20270224T210000
+DTSTAMP:20261226T174316Z
+UID:dothebay-17817147@sf-cal
+SEQUENCE:0
+CATEGORIES:Sports
+DESCRIPTION:Watch San Francisco Giants vs. Athletics\n\nAll Ages\n\nTicket
+ s: https://www.mlb.com/giants/schedule/\nDetails: https://dothebay.com/eve
+ nts/2027/2/24/san-francisco-giants-vs-athletics-tickets\nSource: DoTheBay
+GEO:37.778349;-122.3877
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/34320976/208dd096-0522-426f-95e9-9d3903e1977a.jpg
+LAST-MODIFIED:20261226T174316Z
+LOCATION:Oracle Park\, 24 Willie Mays Plaza\, San Francisco\, CA\, 94107
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/2/24/san-francisco-giants-vs-athletic
+ s-tickets
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:San Francisco Critical Mass (Last Friday of the Month)
 DTSTART;TZID=America/Los_Angeles:20270226T180000
 DTEND;TZID=America/Los_Angeles:20270226T210000
