@@ -1001,12 +1001,12 @@ URL:https://sf.funcheap.com/free-admission-years-day-san-francisco-botanic
  al-garden/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Japanese Tea Garden’s Free Admission Hour (Golden Gate Park)
+SUMMARY:Japanese Tea Garden’s Free Admission Hour (New Year’s Day)
 DTSTART;TZID=America/Los_Angeles:20270101T090000
 DTEND;TZID=America/Los_Angeles:20270101T100000
-DTSTAMP:20261205T180732Z
+DTSTAMP:20261227T195120Z
 UID:funcheap-1650162@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Outdoors
 DESCRIPTION:Japanese Tea Garden’s Free Admission Hour (Golden Gate Park)
  \nJapanese Tea Garden\nThe Japanese Tea Garden provides visitors from arou
@@ -1034,7 +1034,7 @@ DESCRIPTION:Japanese Tea Garden’s Free Admission Hour (Golden Gate Park)
  sion-hour-golden-gate-park-485/\nSource: Funcheap SF
 IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2020/07/japane
  seteagarden-scaled-e1595352236641.jpeg
-LAST-MODIFIED:20261205T180732Z
+LAST-MODIFIED:20261227T195120Z
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/japanese-tea-gardens-free-admission-hour-golde
  n-gate-park-485/
@@ -3446,6 +3446,29 @@ LOCATION:Oracle Park\, 24 Willie Mays Plaza\, San Francisco\, CA\, 94107
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/2/24/san-francisco-giants-vs-athletic
  s-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Golden State Warriors vs. Dallas Mavericks
+DTSTART;TZID=America/Los_Angeles:20270225T190000
+DTEND;TZID=America/Los_Angeles:20270225T210000
+DTSTAMP:20261227T195120Z
+UID:dothebay-17728009@sf-cal
+SEQUENCE:0
+CATEGORIES:Sports
+DESCRIPTION:Golden State Warriors vs. Dallas Mavericks\n\nTickets: https:/
+ /ticketmaster.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u=https%3A%2F
+ %2Fwww.ticketmaster.com%2Fgolden-state-warriors-vs-dallas-mavericks-san-fr
+ ancisco-california-02-25-2027%2Fevent%2F1C00650AB32CD6FA\nDetails: https:/
+ /dothebay.com/events/2027/2/25/golden-state-warriors-vs-dallas-mavericks-t
+ ickets\nSource: DoTheBay
+GEO:37.7688295;-122.3894164
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/33883560/da720f28-a7e5-48c8-84e2-b96247e6766f.png
+LAST-MODIFIED:20261227T195120Z
+LOCATION:Chase Center\, 300 South Street\, San Francisco\, CA\, 94158
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/2/25/golden-state-warriors-vs-dallas-
+ mavericks-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:San Francisco Critical Mass (Last Friday of the Month)
