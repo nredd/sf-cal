@@ -41,24 +41,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Block Party - De Haro Street Holiday
-DTSTART;TZID=America/Los_Angeles:20261219T140000
-DTEND;TZID=America/Los_Angeles:20261219T220000
-DTSTAMP:20261027T222129Z
-UID:sf-street-events-1613184-2026-12-19T14:00:00-08:00@sf-cal
-SEQUENCE:0
-CATEGORIES:Special Event
-DESCRIPTION:Closed: De Haro St from 23rd St to 24th St\n\nPermit status: P
- ermitted\nTimes are SFMTA street-closure permit times and include setup an
- d teardown\nSource: DataSF Temporary Street Closures\n\nDetails: https://d
- ata.sf.gov/d/8x25-yybr\nSource: DataSF street closures
-GEO:37.753986;-122.400611
-LAST-MODIFIED:20261027T222129Z
-LOCATION:De Haro St between 23rd St and 24th St\, San Francisco
-TRANSP:TRANSPARENT
-URL:https://data.sf.gov/d/8x25-yybr
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Outer Sunset Farmers' Market 2026
 DTSTART;TZID=America/Los_Angeles:20261220T060000
 DTEND;TZID=America/Los_Angeles:20261220T160000
