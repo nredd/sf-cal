@@ -40,47 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Japanese Tea Garden’s Free Admission Hour (Golden Gate Park)
-DTSTART;TZID=America/Los_Angeles:20261221T090000
-DTEND;TZID=America/Los_Angeles:20261221T100000
-DTSTAMP:20261027T152452Z
-UID:funcheap-1644522@sf-cal
-SEQUENCE:0
-CATEGORIES:Outdoors
-DESCRIPTION:Japanese Tea Garden’s Free Admission Hour (Golden Gate Park)
- \nJapanese Tea Garden\nThe Japanese Tea Garden provides visitors from arou
- nd the world with an opportunity to experience the natural beauty\, tranqu
- ility\, and harmony of a Japanese-style garden in the heart of San Francis
- co’s Golden Gate Park.\nOriginally created as a “Japanese Village” e
- xhibit for the 1894 California Midwinter International Exposition\, the Ja
- panese Tea Garden endures as one of the most popular attractions in San Fr
- ancisco\, featuring classic elements such as an arched drum bridge\, pagod
- as\, stone lanterns\, stepping stone paths\, native Japanese plants\, sere
- ne koi ponds\, and a zen garden. Cherry blossom trees bloom throughout the
-  garden in March and April.\nAdmission to the Japanese Tea Garden is free 
- for San Francisco residents with valid ID. Free hours for everyone (even n
- on-residents) are 9-10 am every Monday\, Wednesday and Friday.\n\nPlease n
- ote that hours and costs change frequently.\nJapanese Tea Garden\n75 Hagiw
- ara Tea Garden\, Golden Gate Park\, SF\nFREE for San Francisco Residents w
- / ID\nFREE for Everyone from 9-10 am on Mondays\, Wednesdays and Fridays\n
- Non Resident Fees\nAdults: $12-16 (depends on season)\n(February – Novem
- ber) $14\n(December – January) $12\n(Weekends year-round) $16\nSeniors (
- ages 65+ w/ID) $7\nYouth (ages 12-17) $7\nChildren (ages 5-11) $3\nChildre
- n (under 5) FREE\nHours Of Operation\nLast entry 30 minutes before closing
- \nSpring – Summer Hours\nMarch – October\n9am – 5:45pm\nFall – Win
- ter Hours\nNovembe...\n\nFree\n\nTickets: https://www.japaneseteagardensf.
- com/vist\nDetails: https://sf.funcheap.com/japanese-tea-gardens-free-admis
- sion-hour-golden-gate-park-464/\nSource: Funcheap SF
-IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2020/07/japane
- seteagarden-scaled-e1595352236641.jpeg
-LAST-MODIFIED:20261027T152452Z
-LOCATION:Japanese Tea Garden\, 75 Hagiwara Tea Garden Dr\, San Francisco\,
-  CA
-TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/japanese-tea-gardens-free-admission-hour-golde
- n-gate-park-464/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Golden State Warriors vs. Dallas Mavericks
 DTSTART;TZID=America/Los_Angeles:20261222T193000
 DTEND;TZID=America/Los_Angeles:20261222T213000
@@ -799,6 +758,49 @@ URL:https://sf.funcheap.com/sfs-holiday-ice-skating-session-at-union-squar
  e-new-years-eve-2/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:NYE at “Lightscape”: Immersive Holiday Light Trail (Golden Gat
+ e Park)
+DTSTART;TZID=America/Los_Angeles:20261231T170000
+DTEND;TZID=America/Los_Angeles:20261231T201500
+DTSTAMP:20261228T223737Z
+UID:funcheap-1652589@sf-cal
+SEQUENCE:0
+CATEGORIES:Outdoors
+DESCRIPTION:“Lightscape”: Immersive Holiday Light Trail at Golden Gate
+  Park\nRichard Haughton\nLightscape Magic Has Arrived\nNow – January 3\n
+ Lightscape is back and bigger than you remember. Experience the magical\, 
+ one-mile trail of 1 million lights with all-new art\, color\, and sound tr
+ ansforming San Francisco Botanical Garden into an after-dark wonderland li
+ ke you’ve never seen before.\nPopular dates and times are expected to go
+  quickly\, so get ready to reserve your favorite night.\n\nBecome a member
+  to enjoy 20% savings on Lightscape tickets.\n\nLightscape\nSan Francisco 
+ Botanical Garden\, Golden Gate Park\, 1199 9th AveNovember 21\, 2025 to Ja
+ nuary 4\, 2026\, 5:00 to 8:15 pm (timed entry every 15 minutes\; closed No
+ v 24\, 25\, 27\; Dec 1-3\, 8-10\, 15\, 16\, 24)\nLightscape Tickets:\n\nAd
+ ult – Starting at: $27 member | $32 general\nYouth (5 – 17 years) – 
+ Starting at: $17 member | $20 general\nChild (4 & under) – Free\nFlex Ti
+ cket – Starting at: $49 member | $60 general\nArrive any time on your ch
+ osen date\nSuper Flex Ticket – Starting at: $75\nAvailable to Leadership
+  Circle Members.\nArrive at any date and time during event hours\nEmail ph
+ ilanthropy@gggp.org to redeem\nMuseums For All Tickets available every nig
+ ht – A limited number of discounted Lightscape tickets are available eve
+ ry night for guests with state-issued Electronic Benefits Transfer card (S
+ NAP\, EBT\, Medi‑Cal)\n\nAdult tickets are:\n\n$42 – Peak\n$38 – Sta
+ ndard\n$32 – Off-Peak\n\nYouth (5-17) tickets are:\n\n$24 – Peak\n$22 
+ – Standard\n$20 – Off-Peak\n\nUpcoming “Light...\n\n$32.00\n\nTicket
+ s: https://gggp.org/lightscape/\nDetails: https://sf.funcheap.com/nye-at-l
+ ightscape-immersive-holiday-light-trail-golden-gate-park-2/\nSource: Funch
+ eap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2025/09/Sea-of
+ -light-2.jpg
+LAST-MODIFIED:20261228T223737Z
+LOCATION:San Francisco Botanical Garden\, 1199 9th Avenue\, San Francisco\
+ , CA 94122
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/nye-at-lightscape-immersive-holiday-light-trai
+ l-golden-gate-park-2/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Free Admission Day at SF Botanical Garden for New Year’s Day 202
  7
 DTSTART;TZID=America/Los_Angeles:20270101T073000
@@ -1002,6 +1004,49 @@ TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/years-day-artmaking-ocean-beach/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:2027 New Year’s Day Polar Plunge at Ocean Beach w/ The Riptide
+DTSTART;TZID=America/Los_Angeles:20270101T113000
+DTEND;TZID=America/Los_Angeles:20270101T143000
+DTSTAMP:20261228T223737Z
+UID:funcheap-1652271@sf-cal
+SEQUENCE:0
+CATEGORIES:Outdoors
+DESCRIPTION:The RiptideDive fearlessly into the future!\nForget spending t
+ he day in bed. For 15 years\, brave souls\, curious first-timers\, and ent
+ husiastic spectators have welcomed the New Year with a decidedly colder tr
+ adition: a group plunge into the Pacific Ocean at Ocean Beach\, hosted by 
+ The Riptide.\nEvent Details\n* What: The 15th Annual Riptide Plunge\n* Whe
+ n: Friday\, January 1\, 2027\n* Time: Gathering at 11:30 AM\, Plunge at 12
+ :00 PM\n* Where: Ocean Beach\, where Taraval Street meets the sea\, San Fr
+ ancisco\n* Admission: Free and open to everyone\n* Registration: No regist
+ ration required\n* After the plunge: Warm up and celebrate at The Riptide 
+ at 3639 Taraval St.\, one block from the beach\n\nWhether you’re ready t
+ o jump into the Pacific or prefer to cheer from the shoreline\, everyone i
+ s welcome!\nContinue the celebration at The Riptide\, where friends old an
+ d new can share in the community spirit over warm drinks\, live music\, an
+ d the welcoming glow of its iconic roaring fireplace.\nNow celebrating its
+  15th year\, the Riptide Plunge has grown into a beloved San Francisco tra
+ dition\, bringing people together to embrace the unexpected\, welcome new 
+ beginnings\, and quite literally take the plunge into a memorable start to
+  the New Year!\nAbout The Riptide\nLocated just steps from Ocean Beach\, T
+ he Riptide is a beloved Outer Sunset neighborhood bar and entertainment ve
+ nue with a rich history dating back to 1941\, when the building first open
+ ed its doors as a seaside tavern. Today\, The Riptide blends its histo...\
+ n\nFree\n\nTickets: https://www.eventbrite.com/e/the-riptide-new-years-day
+ -plunge-tickets-2007790173457?dsrp_item_id=2007790173457&amp\;dsrp_sid=c04
+ 9d382-7ffb-4e7b-a455-d19d726c7c7a&amp\;aff=ebdssbdestsearch\nDetails: http
+ s://sf.funcheap.com/2027-years-day-polar-plunge-ocean-beach-riptide-sf/\nS
+ ource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/Riptid
+ e-Plunge-2027-Graphic-Eventbrite.png
+LAST-MODIFIED:20261228T223737Z
+LOCATION:Ocean Beach\, where Taraval meets the sea\, 3639 Taraval Street\,
+  San Francisco
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/2027-years-day-polar-plunge-ocean-beach-riptid
+ e-sf/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Chair Yoga
 DTSTART;TZID=America/Los_Angeles:20270101T140000
 DTEND;TZID=America/Los_Angeles:20270101T150000
@@ -1017,6 +1062,48 @@ LOCATION:Sunset Dunes - Great Highway\, between Lincoln and Sloat San Fran
  cisco CA 94122
 TRANSP:TRANSPARENT
 URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:New Year’s Day at “Lightscape”: Immersive Holiday Light Trai
+ l
+DTSTART;TZID=America/Los_Angeles:20270101T170000
+DTEND;TZID=America/Los_Angeles:20270101T201500
+DTSTAMP:20261228T223737Z
+UID:funcheap-1652590@sf-cal
+SEQUENCE:0
+CATEGORIES:Outdoors
+DESCRIPTION:“Lightscape”: Immersive Holiday Light Trail at Golden Gate
+  Park\nRichard Haughton\nLightscape Magic Has Arrived\nNow – January 3\n
+ Lightscape is back and bigger than you remember. Experience the magical\, 
+ one-mile trail of 1 million lights with all-new art\, color\, and sound tr
+ ansforming San Francisco Botanical Garden into an after-dark wonderland li
+ ke you’ve never seen before.\nPopular dates and times are expected to go
+  quickly\, so get ready to reserve your favorite night.\n\nBecome a member
+  to enjoy 20% savings on Lightscape tickets.\n\nLightscape\nSan Francisco 
+ Botanical Garden\, Golden Gate Park\, 1199 9th AveNovember 21\, 2025 to Ja
+ nuary 4\, 2026\, 5:00 to 8:15 pm (timed entry every 15 minutes\; closed No
+ v 24\, 25\, 27\; Dec 1-3\, 8-10\, 15\, 16\, 24)\nLightscape Tickets:\n\nAd
+ ult – Starting at: $27 member | $32 general\nYouth (5 – 17 years) – 
+ Starting at: $17 member | $20 general\nChild (4 & under) – Free\nFlex Ti
+ cket – Starting at: $49 member | $60 general\nArrive any time on your ch
+ osen date\nSuper Flex Ticket – Starting at: $75\nAvailable to Leadership
+  Circle Members.\nArrive at any date and time during event hours\nEmail ph
+ ilanthropy@gggp.org to redeem\nMuseums For All Tickets available every nig
+ ht – A limited number of discounted Lightscape tickets are available eve
+ ry night for guests with state-issued Electronic Benefits Transfer card (S
+ NAP\, EBT\, Medi‑Cal)\n\nAdult tickets are:\n\n$42 – Peak\n$38 – Sta
+ ndard\n$32 – Off-Peak\n\nYouth (5-17) tickets are:\n\n$24 – Peak\n$22 
+ – Standard\n$20 – Off-Peak\n\nUpcoming “Light...\n\n$32.00\n\nTicket
+ s: https://gggp.org/lightscape/\nDetails: https://sf.funcheap.com/new-year
+ s-day-at-lightscape-immersive-holiday-light-trail-2/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2025/09/Sea-of
+ -light-2.jpg
+LAST-MODIFIED:20261228T223737Z
+LOCATION:San Francisco Botanical Garden\, 1199 9th Avenue\, San Francisco\
+ , CA 94122
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/new-years-day-at-lightscape-immersive-holiday-
+ light-trail-2/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:San Francisco Bike Party (First Fridays)
@@ -1878,6 +1965,42 @@ LOCATION:Chase Center\, 300 South Street\, San Francisco\, CA\, 94158
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/13/golden-state-warriors-vs-charlot
  te-hornets-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Haight-Ashbury Walking Tour With a Local Poet on the Human Be-In
+ ’s 60th Anniversary
+DTSTART;TZID=America/Los_Angeles:20270114T150000
+DTEND;TZID=America/Los_Angeles:20270114T170000
+DTSTAMP:20261228T223737Z
+UID:funcheap-1652339@sf-cal
+SEQUENCE:0
+CATEGORIES:Outdoors
+DESCRIPTION:Filip ToddOn January 14\, 1967\, the Human Be-In filled Golden
+  Gate Park and set the stage for the Summer of Love. Sixty years later to 
+ the day\, walk the neighborhood behind it with someone who is part of its 
+ creative community today.\nYour guide is a poet\, writer and musician from
+  the Haight who knows the shops\, the people who run them and the stories 
+ behind the street. The two-hour walk covers murals\, music history and ind
+ ependent shops\, and you will meet local artists and shop owners along the
+  way.\nStops include:\n\nLOVE on Haight and Piedmont Boutique\nThe Jimi He
+ ndrix Red House and Janis Joplin’s house\nThe Psychedelic Shop and vinta
+ ge fashion\nAmoeba Music\, where the tour ends near Golden Gate Park\n\nMe
+ et in front of 1377 Haight Street at 3 pm. The tour is pay-as-you-wish: th
+ ere is no upfront cost\, and you decide what to give at the end. Proceeds 
+ support the guide and the Haight-Ashbury community. The tour is in English
+  and lasts about two hours.\nThe tour also runs daily at 3 pm. We are subm
+ itting this date for the anniversary.\n\nFree\n\nTickets: https://freesfto
+ ur.com/haight-ashbury-tour/\nDetails: https://sf.funcheap.com/haightashbur
+ y-walking-tour-local-poet-human-beins-60th-anniversary/\nSource: Funcheap 
+ SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/IMG_12
+ 58.jpg
+LAST-MODIFIED:20261228T223737Z
+LOCATION:Meet in front of 1377 Haight Street\, 1377 Haight Street\, San Fr
+ ancisco
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/haightashbury-walking-tour-local-poet-human-be
+ ins-60th-anniversary/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:NightLife x Off the Grid
@@ -3383,6 +3506,27 @@ LOCATION:Embarcadero Plaza\, 1 Market Street\, San Francisco\, CA
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/san-francisco-critical-mass-last-friday-of-the
  -month-21/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:San Francisco Giants vs. Cleveland Guardians
+DTSTART;TZID=America/Los_Angeles:20270226T190000
+DTEND;TZID=America/Los_Angeles:20270226T210000
+DTSTAMP:20261228T223737Z
+UID:dothebay-17817148@sf-cal
+SEQUENCE:0
+CATEGORIES:Sports
+DESCRIPTION:Watch San Francisco Giants vs. Cleveland Guardians\n\nAll Ages
+ \n\nTickets: https://www.mlb.com/giants/schedule/\nDetails: https://dotheb
+ ay.com/events/2027/2/26/san-francisco-giants-vs-cleveland-guardians-ticket
+ s\nSource: DoTheBay
+GEO:37.778349;-122.3877
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/34320978/6c2134f8-6799-4d83-a22a-3f9ff89f0927.jpg
+LAST-MODIFIED:20261228T223737Z
+LOCATION:Oracle Park\, 24 Willie Mays Plaza\, San Francisco\, CA\, 94107
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/2/26/san-francisco-giants-vs-clevelan
+ d-guardians-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SF’s “Sundays at the Beach” Free Yoga Day (Great Highway)

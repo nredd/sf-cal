@@ -434,11 +434,11 @@ URL:https://dothebay.com/events/2026/12/31/new-year-s-eve-at-roka-akor-san
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ring in 2027 at MODÍ
-DTSTART;TZID=America/Los_Angeles:20261231T170000
-DTEND;TZID=America/Los_Angeles:20261231T190000
-DTSTAMP:20261223T012747Z
+DTSTART;TZID=America/Los_Angeles:20261231T190000
+DTEND;TZID=America/Los_Angeles:20261231T210000
+DTSTAMP:20261228T223737Z
 UID:dothebay-18220976@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Food & Drink
 DESCRIPTION:Ring in 2027 at MODÍ\nCelebrate New Year's Eve at MODÍ in Sa
  n Francisco with a festive evening of Italian-Mexican cuisine\, creative c
@@ -466,8 +466,8 @@ DESCRIPTION:Ring in 2027 at MODÍ\nCelebrate New Year's Eve at MODÍ in Sa
  ats=2\nDetails: https://dothebay.com/events/2026/12/31/new-year-s-eve-at-m
  odi-sf-six-course-dinner-live-djs-dancing-tickets\nSource: DoTheBay
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/36116225/1bf66806-7000-4ad2-b1d7-74347d8e7211.jpg
-LAST-MODIFIED:20261223T012747Z
+ et/36190477/f0f061bd-9bda-4144-a59f-8773c56f41ee.jpg
+LAST-MODIFIED:20261228T223737Z
 LOCATION:MODI SF\, 88 Natoma St\, San Francisco\, CA 94105\, San FRancisco
  \, CA\, 94105
 TRANSP:TRANSPARENT
@@ -475,12 +475,13 @@ URL:https://dothebay.com/events/2026/12/31/new-year-s-eve-at-modi-sf-six-c
  ourse-dinner-live-djs-dancing-tickets
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Ring in 2027 at CIAORIGATO
+SUMMARY:New Year's Eve at CIAORIGATO: Italian–Japanese Dining\, Live DJ 
+ & Midnight Celebration
 DTSTART;TZID=America/Los_Angeles:20261231T190000
 DTEND;TZID=America/Los_Angeles:20261231T210000
-DTSTAMP:20261223T102007Z
+DTSTAMP:20261228T223737Z
 UID:dothebay-18226386@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Food & Drink
 DESCRIPTION:Ring in 2027 at CIAORIGATO\nCelebrate New Year's Eve at CIAORI
  GATO\, located inside San Francisco's Hotel Bijou\, with an evening of Ita
@@ -498,12 +499,13 @@ DESCRIPTION:Ring in 2027 at CIAORIGATO\nCelebrate New Year's Eve at CIAORI
  y\, December 31\, 2026Where: CIAORIGATO at Hotel Bijou\, San FranciscoEnte
  rtainment: DJ Unico beginning at 7 p.m.\, midnight countdown and late-nigh
  t dancingPrice: $125 per person\, excluding tax and gratuityReservations: 
- https://www.opentable.com/r/ciaorigato-san-francisco\n\nDetails: https://d
- othebay.com/events/2026/12/31/ring-in-2027-at-ciaorigato-tickets\nSource: 
- DoTheBay
+ https://www.opentable.com/r/ciaorigato-san-francisco\n\n89\n\nTickets: htt
+ ps://www.opentable.com/r/ciaorigato-san-francisco\nDetails: https://dotheb
+ ay.com/events/2026/12/31/ring-in-2027-at-ciaorigato-tickets\nSource: DoThe
+ Bay
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/36138518/59db2e56-718f-4dca-807f-c55adba66915.jpg
-LAST-MODIFIED:20261223T102007Z
+ et/36190924/85d00d9b-1f68-45a2-9a1e-25ef525c7786.jpg
+LAST-MODIFIED:20261228T223737Z
 LOCATION:CIAORIGATO at Hotel Bijou\, San Francisco\, 111 Mason St\, San Fr
  ancisco\, CA 94102\, San Francisco\, CA\, 94102
 TRANSP:TRANSPARENT
@@ -1024,6 +1026,32 @@ LOCATION:Tato\, 4608 3rd St.\, San Francisco\, CA
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/pay-what-you-can-taco-day-at-sfs-tato-every-fr
  iday-314/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Spread the Love: Big Spoon Roasters Tasting
+DTSTART;TZID=America/Los_Angeles:20270116T100000
+DTEND;TZID=America/Los_Angeles:20270116T120000
+DTSTAMP:20261228T223737Z
+UID:funcheap-1652608@sf-cal
+SEQUENCE:0
+CATEGORIES:Eating Drinking
+DESCRIPTION:Submitted by the Event OrganizerSpread the Love: Big Spoon Roa
+ sters Tasting\nJoin us for an exciting in-person event at 1 Ferry Plaza on
+  January 16\, 2027 at 10:00 AM (Pacific Time) ! Experience the rich flavor
+ s and unique blends from Big Spoon Roasters in this special tasting sessio
+ n.\n\nStop by for a taste of Big Spoon Roasters! Discover delicious nut bu
+ tters\, enjoy flavorful samples\, and find a new favorite spread in-store.
+ \nIt’s the perfect opportunity to indulge your passion for exceptional c
+ offee and spread the love for great brews. Don’t miss out on this deligh
+ tful morning filled with warmth and wonderful aromas!\n\nFree\n\nTickets: 
+ https://www.facebook.com/events/1885628725801180\nDetails: https://sf.func
+ heap.com/spread-love-big-spoon-roasters-tasting/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/Big-Sp
+ oon-Roasters.jpg
+LAST-MODIFIED:20261228T223737Z
+LOCATION:San Francisco Ferry Building\, 1 Ferry Bldg.\, San Francisco\, CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/spread-love-big-spoon-roasters-tasting/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:International Bottled Water Tasting Class

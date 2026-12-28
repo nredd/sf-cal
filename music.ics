@@ -831,21 +831,18 @@ BEGIN:VEVENT
 SUMMARY:Man or Astro-man?\, The Subsonics
 DTSTART;TZID=America/Los_Angeles:20261228T200000
 DTEND;TZID=America/Los_Angeles:20261228T220000
-DTSTAMP:20261029T100747Z
+DTSTAMP:20261228T223737Z
 UID:dothebay-17981801@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Music
-DESCRIPTION:Mon\n\nday December 28\n2026\n\n8:00PM\n\ndoors\n\n-- music at
-  9\n\n:00PM\n\nALL AGES\n\n$40\n\n$49.96 in advance [40 face value +9.96 s
- ervice fee]\n\n-------on sale 10/23\n\nMan or Astro-man?\n\ninstrumental a
- lternative rock\n\nThe Subsonics\n\ngarage punk rock\n\n/ Sid Presley\n\ns
- pinning surf and 60s rock n roll\n\n$40\n\nTickets: http://www.bottomofthe
- hill.com/20261228.html\nDetails: https://dothebay.com/events/2026/12/28/ma
- n-or-astro-man-the-subsonics-tickets\nSource: DoTheBay
+DESCRIPTION:Man or Astro-man?\, The Subsonics\nMonday\, December 28 | Bott
+ om Of The Hill\n\n$40\, All Ages\n\nTickets: http://www.bottomofthehill.co
+ m/20261228.html\nDetails: https://dothebay.com/events/2026/12/28/man-or-as
+ tro-man-the-subsonics-tickets\nSource: DoTheBay
 GEO:37.7649597;-122.3964408
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35077184/be9d7c7c-faa5-4e59-a82d-67fc803bfaba.jpg
-LAST-MODIFIED:20261029T100747Z
+LAST-MODIFIED:20261228T223737Z
 LOCATION:Bottom Of The Hill\, 1233 17th Street\, San Francisco\, CA\, 9410
  7
 TRANSP:TRANSPARENT
@@ -906,21 +903,18 @@ BEGIN:VEVENT
 SUMMARY:Man or Astro-man?\, The Subsonics
 DTSTART;TZID=America/Los_Angeles:20261229T200000
 DTEND;TZID=America/Los_Angeles:20261229T220000
-DTSTAMP:20261030T101008Z
+DTSTAMP:20261228T223737Z
 UID:dothebay-17981802@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Music
-DESCRIPTION:Tues\n\nday December 29\n2026\n\n8:00PM\n\ndoors\n\n-- music a
- t 9\n\n:00PM\n\nALL AGES\n\n$40\n\n$49.96 in advance [40 face value +9.96 
- service fee]\n\n-------on sale 10/23\n\nMan or Astro-man?\n\ninstrumental 
- alternative rock\n\nThe Subsonics\n\ngarage punk rock\n\n/ Sid Presley\n\n
- spinning surf and 60s rock n roll\n\n$40\n\nTickets: http://www.bottomofth
- ehill.com/20261229.html\nDetails: https://dothebay.com/events/2026/12/29/m
- an-or-astro-man-the-subsonics-tickets\nSource: DoTheBay
+DESCRIPTION:Man or Astro-man?\, The Subsonics\nTuesday\, December 29 | Bot
+ tom Of The Hill\n\n$40\, All Ages\n\nTickets: http://www.bottomofthehill.c
+ om/20261229.html\nDetails: https://dothebay.com/events/2026/12/29/man-or-a
+ stro-man-the-subsonics-tickets\nSource: DoTheBay
 GEO:37.7649597;-122.3964408
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35077192/05c1ea76-5e74-4ea3-a2ae-d1e39facf3e7.jpg
-LAST-MODIFIED:20261030T101008Z
+LAST-MODIFIED:20261228T223737Z
 LOCATION:Bottom Of The Hill\, 1233 17th Street\, San Francisco\, CA\, 9410
  7
 TRANSP:TRANSPARENT
@@ -1067,6 +1061,27 @@ LAST-MODIFIED:20261031T124306Z
 LOCATION:Shed A at Pier 48\, San Francisco\, CA\, 94158
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/30/justice-dj-set
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Shannon Shaw\, Tino Drima
+DTSTART;TZID=America/Los_Angeles:20261230T200000
+DTEND;TZID=America/Los_Angeles:20261230T220000
+DTSTAMP:20261228T223737Z
+UID:dothebay-17981803@sf-cal
+SEQUENCE:0
+CATEGORIES:Music
+DESCRIPTION:Shannon Shaw\, Tino Drima\nWednesday\, December 30 | Bottom Of
+  The Hill\n\n$100\, All ages\n\nTickets: http://www.bottomofthehill.com/20
+ 261230.html\nDetails: https://dothebay.com/events/2026/12/30/shannon-shaw-
+ tino-drima-tickets\nSource: DoTheBay
+GEO:37.7649597;-122.3964408
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35077197/18df58f1-3064-4a65-a7e6-f08cec776a8f.jpg
+LAST-MODIFIED:20261228T223737Z
+LOCATION:Bottom Of The Hill\, 1233 17th Street\, San Francisco\, CA\, 9410
+ 7
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2026/12/30/shannon-shaw-tino-drima-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Thievery Corporation
@@ -1248,9 +1263,9 @@ SUMMARY:NYE 2027 Journey Tribute “Rockin’ Into The New Year” + Carni
  val (Alameda)
 DTSTART;TZID=America/Los_Angeles:20261231T190000
 DTEND;TZID=America/Los_Angeles:20270101T003000
-DTSTAMP:20261227T195120Z
+DTSTAMP:20261228T223737Z
 UID:funcheap-1652234@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Live Music Event
 DESCRIPTION:Alameda TheatresCome spend New Year’s Eve with Alameda Theat
  re!\nJourney Revisited takes the big stage in our Historic Theatre for Roc
@@ -1271,9 +1286,9 @@ DESCRIPTION:Alameda TheatresCome spend New Year’s Eve with Alameda Theat
  m=email&amp\;utm_campaign=rockin_into_nye_2026\nDetails: https://sf.funche
  ap.com/nye-2027-journey-tribute-rockin-year-carnival-alameda/\nSource: Fun
  cheap SF
-IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/Rockin
- .jpg
-LAST-MODIFIED:20261227T195120Z
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/NYE_Sq
+ uare_1080x1080.png
+LAST-MODIFIED:20261228T223737Z
 LOCATION:Alameda Theatres & Cineplex\, 2317 Central Ave\, Alameda CA 94501
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/nye-2027-journey-tribute-rockin-year-carnival-
@@ -1306,22 +1321,18 @@ BEGIN:VEVENT
 SUMMARY:Shannon Shaw\, Will Sprott
 DTSTART;TZID=America/Los_Angeles:20261231T200000
 DTEND;TZID=America/Los_Angeles:20261231T220000
-DTSTAMP:20261222T024307Z
+DTSTAMP:20261228T223737Z
 UID:dothebay-17981804@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Music
-DESCRIPTION:Thurs\n\nday December 31\n2026\n\n8:00PM\n\ndoors\n\n-- music 
- at 9\n\n:00PM\n\nALL AGES\n\n$100\n\n$118.26 in advance [100 face value +1
- 8.26 service fee]\n\n-------on sale 10/23\n\nShannon Shaw\n\ninstrumental 
- alternative rock\n\nWill Sprott\n\nfolk rock n roll soul space country\n\n
- / Sid Presley\n\nspinning 50s and 60s tunes to dance to\n\n/ Classic Bar M
- usic\n\nspinning all the classic bar hits!\n\n$100\n\nTickets: http://www.
- bottomofthehill.com/20261231.html\nDetails: https://dothebay.com/events/20
- 26/12/31/shannon-shaw-will-sprott-tickets\nSource: DoTheBay
+DESCRIPTION:New Year's Eve!\nShannon Shaw\, Will Sprott\nThursday\, Decemb
+ er 31 | Bottom Of The Hill\n\n$100\, All ages\nNew Year's Eve!\n\nTickets:
+  http://www.bottomofthehill.com/20261231.html\nDetails: https://dothebay.c
+ om/events/2026/12/31/shannon-shaw-will-sprott-tickets\nSource: DoTheBay
 GEO:37.7649597;-122.3964408
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35077198/812d4b1f-0d90-4e3d-9da6-231846932bac.jpg
-LAST-MODIFIED:20261222T024307Z
+LAST-MODIFIED:20261228T223737Z
 LOCATION:Bottom Of The Hill\, 1233 17th Street\, San Francisco\, CA\, 9410
  7
 TRANSP:TRANSPARENT
@@ -1560,25 +1571,25 @@ BEGIN:VEVENT
 SUMMARY:Thievery Corporation
 DTSTART;TZID=America/Los_Angeles:20261231T210000
 DTEND;TZID=America/Los_Angeles:20261231T230000
-DTSTAMP:20261223T012747Z
+DTSTAMP:20261228T223737Z
 UID:dothebay-18007909@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Music
 DESCRIPTION:Another Planet Entertainment Presents\nNew Year’s Eve! Open 
  Bar All Night!\n\nThievery Corporation\nThursday\, December 31 | The Indep
  endent\n\nNYE with Thievery Corporation - no other way to spend it! Open b
  ar is included all night with the price of admission.\n\nDoors open 8:30 P
- M\n\n$199.02\, 21+\nAnother Planet Entertainment Presents: New Year’s Ev
- e! Open Bar All Night\n\nTickets: https://ticketmaster.evyy.net/c/253185/2
- 64167/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fth
- ievery-corporation-the-independent-tickets%2F14403154%3FREFERRAL_ID%3Dtmfe
- edbuyat234705%26wt.mc_id%3Daff_BUYAT_234705%26camefrom%3DCFC_BUYAT_234705\
- nDetails: https://dothebay.com/events/2026/12/31/thievery-corporation-nye-
- tickets\nSource: DoTheBay
+ M\n\n$199.02\, 21+\nSold out\nAnother Planet Entertainment Presents: New Y
+ ear’s Eve! Open Bar All Night\n\nTickets: https://ticketmaster.evyy.net/
+ c/253185/264167/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketweb.com%2F
+ event%2Fthievery-corporation-the-independent-tickets%2F14403154%3FREFERRAL
+ _ID%3Dtmfeedbuyat234705%26wt.mc_id%3Daff_BUYAT_234705%26camefrom%3DCFC_BUY
+ AT_234705\nDetails: https://dothebay.com/events/2026/12/31/thievery-corpor
+ ation-nye-tickets\nSource: DoTheBay
 GEO:37.7755362;-122.4376556
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35189392/74d78978-90d8-479e-910c-9853914e75a6.jpg
-LAST-MODIFIED:20261223T012747Z
+LAST-MODIFIED:20261228T223737Z
 LOCATION:The Independent\, 628 Divisadero Street\, San Francisco\, CA\, 94
  117
 TRANSP:TRANSPARENT
@@ -1929,21 +1940,26 @@ URL:https://dothebay.com/events/2027/1/1/sweet-sensations-feat-djs-ochenta
  -maryzelle-juicy-stemz-more-tickets
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Ayybo
+SUMMARY:AYYBO
 DTSTART;TZID=America/Los_Angeles:20270101T220000
 DTEND;TZID=America/Los_Angeles:20270102T000000
-DTSTAMP:20261102T193355Z
+DTSTAMP:20261228T223737Z
 UID:dothebay-17973799@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Music
-DESCRIPTION:DJ Dials & 1015 Folsom Present\nAyybo\nFriday\, January 1 | 
- ​1015 Folsom\n\n$35-$45\, 21+\nDJ Dials & 1015 Folsom Present\n\nTickets
- : https://wl.seetickets.us/event/ayybo/708866?afflky=1015Folsom\nDetails: 
- https://dothebay.com/events/2027/1/1/ayybo-tickets\nSource: DoTheBay
+DESCRIPTION:DJ Dials & 1015 Folsom Present\nAYYBO\nFriday\, January 1 | 
+ ​1015 Folsom\n\nFriday January 1st\, 2027\nDJ Dials & 1015 Folsom Presen
+ t:\n\nCOME CELEBRATE NEW YEARS DAY AT YOUR FAVORITE NIGHTCLUB!\n\nAYYBO\nS
+ age\nNile\nKasey Koehler\n\nKlub Room\n\nBAUM\n81Drew\nBear Weigle\n\nLin 
+ Lounge\n\nSAÚL\nSweet Tea\nSnoflakez\nxilenyia\n\n10pm • 21+ Only\nTabl
+ e Reservations: BottleService@1015.com\n\n$35-$45\, 21+\nDJ Dials & 1015 F
+ olsom Present\n\nTickets: https://wl.seetickets.us/event/ayybo/708866?affl
+ ky=1015Folsom\nDetails: https://dothebay.com/events/2027/1/1/ayybo-tickets
+ \nSource: DoTheBay
 GEO:37.7781117;-122.4058001
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35103146/1f6a39e1-b24d-4304-95a2-0716743705d3.png
-LAST-MODIFIED:20261102T193355Z
+LAST-MODIFIED:20261228T223737Z
 LOCATION:1015 Folsom St\, San Francisco\, CA\, 94103
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/1/ayybo-tickets
@@ -2303,9 +2319,9 @@ BEGIN:VEVENT
 SUMMARY:MUTANTS Concert
 DTSTART;TZID=America/Los_Angeles:20270106T173000
 DTEND;TZID=America/Los_Angeles:20270106T193000
-DTSTAMP:20261219T190851Z
+DTSTAMP:20261228T223737Z
 UID:dothebay-18212256@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Music
 DESCRIPTION:Legendary San Francisco local band\, MUTANTS\, take the San Fr
  ancisco Public Library Koret Auditorium stage as part of the opening recep
@@ -2328,11 +2344,12 @@ DESCRIPTION:Legendary San Francisco local band\, MUTANTS\, take the San Fr
  he exhibition after!\n\nFree\n\nPresented by San Francisco Public Library\
  n\nFree\nSan Francisco Public Library\n\nTickets: https://on.sfpl.org/MUTA
  NTS\nDetails: https://dothebay.com/events/2027/1/6/mutants-concert-tickets
- \nSource: DoTheBay
+ \nSource: DoTheBay\n\nAlso listed on:\n- https://sf.funcheap.com/free-muta
+ nts-concert-1970s-bay-area-photo-exhibit-sf-main-library/
 GEO:37.77902;-122.415838
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/36077618/84ff6119-143a-49e2-8882-64c6c82af13f.jpg
-LAST-MODIFIED:20261219T190851Z
+LAST-MODIFIED:20261228T223737Z
 LOCATION:Koret Auditorium (SF Public Library)\, 100 Larkin St\, San Franci
  sco\, CA\, 94102
 TRANSP:TRANSPARENT
@@ -2532,6 +2549,42 @@ LOCATION:Kilowatt\, 3160 16th St\, San Francisco\, CA\, 94103
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/7/bad-decade-chess-and-kim-font-tic
  kets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:“In The Mix” Live Music + Dance Night w/ DJs (Lower Haight)
+DTSTART;TZID=America/Los_Angeles:20270108T170000
+DTEND;TZID=America/Los_Angeles:20270108T200000
+DTSTAMP:20261228T223737Z
+UID:funcheap-1651953@sf-cal
+SEQUENCE:0
+CATEGORIES:Live Music Event
+DESCRIPTION:Hammad Manjra​Anchor is back in SF\, and we’re taking over
+  The Faight for our biggest event yet.\n​On Friday\, January 8\, we’re
+  bringing people together in the Lower Haight for In the Mix\, a night of 
+ live music\, dance and new friends.\n​We’ve got bands\, singers\, danc
+ ers and a DJ taking over the downstairs stage. Between sets\, head upstair
+ s to the gallery\, meet a few people and head back down together for the n
+ ext set.\n\n​Come alone or bring a friend. Either way\, catch a set with
+  someone new.\n​The details\n​Friday\, January 8 · 5–8 pm PT\nThe F
+ aight · 475 Haight Street\, San Francisco\nArrive at 5 pm sharp. Doors cl
+ ose at 5:15 pm.\n​Admission is free for everyone. Space is limited\, so 
+ each guest needs to RSVP individually. Your spot is confirmed when you rec
+ eive an approval email from Luma. Already requested a spot? No need to RSV
+ P again.\n​If your plans change\, please cancel in Luma before the show 
+ so someone else can come. If you’re approved and miss the event without 
+ canceling first\, you won’t be eligible to attend future Anchor events.\
+ n​Please review the full event guide before you RSVP. Meet the artists\,
+  preview their music and get the check-in details.\n​About Anchor\n​An
+ chor hosts events that make it easier to find your people. We’re buildin
+ g the infrastructure for friendship\, one city at a time.\n\nFree\n\nTicke
+ ts: https://luma.com/INTHEMIX\nDetails: https://sf.funcheap.com/mix-live-m
+ usic-dance-night-djs-haight/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/Screen
+ shot-2026-12-21-at-2.14.38-PM.png
+LAST-MODIFIED:20261228T223737Z
+LOCATION:The Faight Collective\, 473A Haight St\, San Francisco\, CA 94117
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/mix-live-music-dance-night-djs-haight/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Civic Joy Fucks\, Warp\, Doom Skrol\, & More!
@@ -3503,19 +3556,21 @@ BEGIN:VEVENT
 SUMMARY:Harlem Globetrotters: Rivalry Tour
 DTSTART;TZID=America/Los_Angeles:20270117T150000
 DTEND;TZID=America/Los_Angeles:20270117T170000
-DTSTAMP:20261127T014655Z
+DTSTAMP:20261228T223737Z
 UID:dothebay-17898783@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Music
 DESCRIPTION:Harlem Globetrotters: Rivalry Tour\n\nTickets: https://ticketm
  aster.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.t
  icketmaster.com%2Fharlem-globetrotters-rivalry-tour-san-francisco-californ
  ia-01-17-2027%2Fevent%2F1C006515EB767A24\nDetails: https://dothebay.com/ev
  ents/2027/1/17/harlem-globetrotters-rivalry-tour-tickets\nSource: DoTheBay
+ \n\nAlso listed on:\n- https://sf.funcheap.com/harlem-globetrotters-rivalr
+ y-tour-chase-center-sf/
 GEO:37.7688295;-122.3894164
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34690926/7425b7bc-4c5a-4aed-b74a-bf941e52c83e.png
-LAST-MODIFIED:20261127T014655Z
+LAST-MODIFIED:20261228T223737Z
 LOCATION:Chase Center\, 300 South Street\, San Francisco\, CA\, 94158
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/17/harlem-globetrotters-rivalry-tou
@@ -3525,16 +3580,20 @@ BEGIN:VEVENT
 SUMMARY:Gian Achen and Larisa Roberts live at Bazaar Cafe SF
 DTSTART;TZID=America/Los_Angeles:20270117T150000
 DTEND;TZID=America/Los_Angeles:20270117T170000
-DTSTAMP:20261218T174435Z
+DTSTAMP:20261228T223737Z
 UID:dothebay-18206839@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Music
-DESCRIPTION:Free\n\nDetails: https://dothebay.com/events/2027/1/17/gian-ac
- hen-and-larisa-roberts-live-at-bazaar-cafe-sf-tickets\nSource: DoTheBay
+DESCRIPTION:Join Bay Area songwriters Gian Achen and Larisa Roberts for a 
+ cozy\, unplugged afternoon of original music. Bazaar Cafe\n\n5927 Californ
+ ia Street San Francisco\n\n$10 suggested donation art credit: Juan Gris. A
+ bstraction (Guitar and Glass)\, 1913. The Art Institute of Chicago\n\nFree
+ \n\nDetails: https://dothebay.com/events/2027/1/17/gian-achen-and-larisa-r
+ oberts-live-at-bazaar-cafe-sf-tickets\nSource: DoTheBay
 GEO:37.7838591;-122.4812532
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/36052347/a6989efd-2f29-4382-9551-b93965e0ceb2.jpg
-LAST-MODIFIED:20261218T174435Z
+LAST-MODIFIED:20261228T223737Z
 LOCATION:Bazaar Cafe\, 5927 California St\, San Francisco\, CA\, 94121
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/17/gian-achen-and-larisa-roberts-li
@@ -4909,6 +4968,29 @@ TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/29/tynan-tickets
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Live Classical Performance with Ensemble Humanité
+DTSTART;TZID=America/Los_Angeles:20270130T130000
+DTEND;TZID=America/Los_Angeles:20270130T140000
+DTSTAMP:20261228T223737Z
+UID:funcheap-1652001@sf-cal
+SEQUENCE:0
+CATEGORIES:Live Music Event
+DESCRIPTION:Submitted by the Event OrganizerEnsemble Humanité / SFPLEnjoy
+  an hour of music from classical duo Ensemble Humanité\, a collaboration 
+ between Ayaka Isono\, a blind pianist\, and Maki Ishii\, a sighted violini
+ st. Ayaka Isono will briefly discuss the use of Braille musical notation.\
+ nThis is connected to the Hooray For Braille event taking place simultaneo
+ usly in the Main Library’s atrium.\n\nFree\n\nTickets: https://sfpl.org/
+ events/2027/01/30/performance-ensemble-humanite\nDetails: https://sf.funch
+ eap.com/live-classical-performance-ensemble-humanit/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/31.png
+LAST-MODIFIED:20261228T223737Z
+LOCATION:San Francisco Main Public Library\, 100 Larkin St\, San Francisco
+ \, CA 94102
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/live-classical-performance-ensemble-humanit/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:The California Honeydrops
 DTSTART;TZID=America/Los_Angeles:20270130T200000
 DTEND;TZID=America/Los_Angeles:20270130T220000
@@ -6127,6 +6209,29 @@ TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/2/11/pillow-talk-tickets
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Sunset Night Market: Lunar New Year (February 2027)
+DTSTART;TZID=America/Los_Angeles:20270212T170000
+DTEND;TZID=America/Los_Angeles:20270212T220000
+DTSTAMP:20261228T223737Z
+UID:funcheap-1651984@sf-cal
+SEQUENCE:0
+CATEGORIES:Live Music Event
+DESCRIPTION:Josue ChangThe official Sunset Night Market returns on Februar
+ y 12th!\nStart the Year of the Goat at this award-winning night market\, f
+ eaturing food\, culture\, music\, and community spirit. Bring your family\
+ , invite your friends\, and welcome the new year. Come by Irving street be
+ tween 22nd and 25th ave starting at 5 pm to 10 pm to get into the fun!\n\n
+ Free\n\nTickets: https://www.sunsetmercantilesf.com/sunsetnightmarket/\nDe
+ tails: https://sf.funcheap.com/sunset-night-market-lunar-year-february-202
+ 7/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/SNM-20
+ 27-photo-flyer.jpg
+LAST-MODIFIED:20261228T223737Z
+LOCATION:Irving Street\, San Francisco\, CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/sunset-night-market-lunar-year-february-2027/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:The Hip Abduction
 DTSTART;TZID=America/Los_Angeles:20270212T190000
 DTEND;TZID=America/Los_Angeles:20270212T210000
@@ -7325,6 +7430,159 @@ LOCATION:The Fillmore\, 1805 Geary Boulevard\, San Francisco\, CA\, 94115
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/2/25/santana-planet-of-free-will-glob
  al-tour-2027-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ashe
+DTSTART;TZID=America/Los_Angeles:20270226T190000
+DTEND;TZID=America/Los_Angeles:20270226T210000
+DTSTAMP:20261228T223737Z
+UID:dothebay-17989060@sf-cal
+SEQUENCE:0
+CATEGORIES:Music
+DESCRIPTION:Another Planet Entertainment Presents\nThe Girl of Your Dreams
+  Tour\nAshe\nFriday\, February 26 | The Castro\n\nAll Ages\nSold out\nAnot
+ her Planet Entertainment Presents: The Girl of Your Dreams Tour\nListed ti
+ me is doors\n\nTickets: https://thecastro.com/events/ashe-270226\nDetails:
+  https://dothebay.com/events/2027/2/26/ashe-tickets\nSource: DoTheBay
+GEO:37.7619917;-122.4347365
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35108932/ba4bd956-02ff-457f-825e-85c7885be331.jpg
+LAST-MODIFIED:20261228T223737Z
+LOCATION:The Castro\, 429 Castro St\, San Francisco\, CA\, 94114
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/2/26/ashe-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Here We Go Magic - 15th Anniversary of A Different Ship
+DTSTART;TZID=America/Los_Angeles:20270226T200000
+DTEND;TZID=America/Los_Angeles:20270226T220000
+DTSTAMP:20261228T223737Z
+UID:dothebay-17982447@sf-cal
+SEQUENCE:0
+CATEGORIES:Music
+DESCRIPTION:$34.50-$37\n\nTickets: https://wl.seetickets.us/event/here-we-
+ go-magic-15th-anniversary-of-a-different-ship/708437?afflky=GreatAmericanM
+ usicHall\nDetails: https://dothebay.com/events/2027/2/26/here-we-go-magic-
+ 15th-anniversary-of-a-different-ship-tickets\nSource: DoTheBay
+GEO:37.7848325;-122.418809
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35109849/10ca72b5-f73e-40a8-91ea-13d02c5bb0a1.jpg
+LAST-MODIFIED:20261228T223737Z
+LOCATION:Great American Music Hall\, 859 O'farrell Street\, San Francisco\
+ , CA\, 94109
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/2/26/here-we-go-magic-15th-anniversar
+ y-of-a-different-ship-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jack Kays
+DTSTART;TZID=America/Los_Angeles:20270226T210000
+DTEND;TZID=America/Los_Angeles:20270226T230000
+DTSTAMP:20261228T223737Z
+UID:dothebay-17900484@sf-cal
+SEQUENCE:0
+CATEGORIES:Music
+DESCRIPTION:Please note - there is a delivery delay set for 2 weeks prior 
+ to show.\n\nAnother Planet Entertainment Presents\n\nTickets: https://tick
+ etmaster.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u=https%3A%2F%2Fww
+ w.ticketweb.com%2Fevent%2Fjack-kays-the-independent-tickets%2F14343254%3FR
+ EFERRAL_ID%3Dtmfeedbuyat234705%26wt.mc_id%3Daff_BUYAT_234705%26camefrom%3D
+ CFC_BUYAT_234705\nDetails: https://dothebay.com/events/2027/2/26/jack-kays
+ -tickets\nSource: DoTheBay
+GEO:37.7755362;-122.4376556
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/34697708/e909fc69-73f0-4caa-8a90-b830461efe65.jpg
+LAST-MODIFIED:20261228T223737Z
+LOCATION:The Independent\, 628 Divisadero Street\, San Francisco\, CA\, 94
+ 117
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/2/26/jack-kays-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jack Kays and His Band
+DTSTART;TZID=America/Los_Angeles:20270226T210000
+DTEND;TZID=America/Los_Angeles:20270226T230000
+DTSTAMP:20261228T223737Z
+UID:dothebay-17912584@sf-cal
+SEQUENCE:0
+CATEGORIES:Music
+DESCRIPTION:Please note - there is a delivery delay set for 2 weeks prior 
+ to show.\n\nAnother Planet Entertainment Presents\n\nTickets: https://tick
+ etmaster.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u=https%3A%2F%2Fww
+ w.ticketweb.com%2Fevent%2Fjack-kays-and-his-band-the-independent-tickets%2
+ F14343254%3FREFERRAL_ID%3Dtmfeedbuyat234705%26wt.mc_id%3Daff_BUYAT_234705%
+ 26camefrom%3DCFC_BUYAT_234705\nDetails: https://dothebay.com/events/2027/2
+ /26/jack-kays-and-his-band-tickets\nSource: DoTheBay
+GEO:37.7755362;-122.4376556
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/34754528/31e1f8cb-df4d-4e57-a4ec-7665a2c708f6.jpg
+LAST-MODIFIED:20261228T223737Z
+LOCATION:The Independent\, 628 Divisadero Street\, San Francisco\, CA\, 94
+ 117
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/2/26/jack-kays-and-his-band-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cloud Nothings
+DTSTART;TZID=America/Los_Angeles:20270226T210000
+DTEND;TZID=America/Los_Angeles:20270226T230000
+DTSTAMP:20261228T223737Z
+UID:dothebay-18034528@sf-cal
+SEQUENCE:0
+CATEGORIES:Music
+DESCRIPTION:$25-$28\, All Ages\n\nTickets: https://wl.seetickets.us/event/
+ cloud-nothings/709735?afflky=RickshawStop\nDetails: https://dothebay.com/e
+ vents/2027/2/26/cloud-nothings-tickets\nSource: DoTheBay
+GEO:37.7760033;-122.4204681
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35297008/7fa0fe80-7ea6-4968-97a9-425cd06fcd8e.png
+LAST-MODIFIED:20261228T223737Z
+LOCATION:Rickshaw Stop\, 155 Fell Street\, San Francisco\, CA\, 94102
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/2/26/cloud-nothings-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chaos In The CBD
+DTSTART;TZID=America/Los_Angeles:20270226T210000
+DTEND;TZID=America/Los_Angeles:20270226T230000
+DTSTAMP:20261228T223737Z
+UID:dothebay-18155972@sf-cal
+SEQUENCE:0
+CATEGORIES:Music
+DESCRIPTION:Public Works & Goldenvoice Present\nChaos In The CBD\nFriday\,
+  February 26 | Public Works\n\n$15-$40\, 21+\nPublic Works & Goldenvoice P
+ resent\n\nTickets: https://tixr.com/af/dostuff/214436\nDetails: https://do
+ thebay.com/events/2027/2/26/chaos-in-the-cbd-presented-by-public-works-gol
+ denvoice-tickets\nSource: DoTheBay
+GEO:37.7688759;-122.4194268
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35819226/af03d733-df62-48b2-824f-db217ea9e8ae.jpg
+LAST-MODIFIED:20261228T223737Z
+LOCATION:Public Works\, 161 Erie Street\, San Francisco\, CA\, 94103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/2/26/chaos-in-the-cbd-presented-by-pu
+ blic-works-goldenvoice-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ben Sterling
+DTSTART;TZID=America/Los_Angeles:20270226T220000
+DTEND;TZID=America/Los_Angeles:20270227T000000
+DTSTAMP:20261228T223737Z
+UID:dothebay-18196069@sf-cal
+SEQUENCE:0
+CATEGORIES:Music
+DESCRIPTION:DJ Dials & 1015 Folsom Present\nBen Sterling\nFriday\, Februar
+ y 26 | 1015 Folsom\n\n$20-$30\, 21+\nDJ Dials & 1015 Folsom Present\n\nTic
+ kets: https://www.tixr.com/groups/1015/events/ben-sterling-215285\nDetails
+ : https://dothebay.com/events/2027/2/26/ben-sterling-tickets\nSource: DoTh
+ eBay
+GEO:37.7781117;-122.4058001
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/36032301/b1e2c97f-4730-4d70-bec5-9664c5bd9dc2.jpg
+LAST-MODIFIED:20261228T223737Z
+LOCATION:1015 Folsom St\, San Francisco\, CA\, 94103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/2/26/ben-sterling-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:2027 Stern Grove Festival Season Opening: E-40
