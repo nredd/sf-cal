@@ -40,26 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Sucka Flea Lower Haight Holiday Market
-DTSTART;TZID=America/Los_Angeles:20261220T110000
-DTEND;TZID=America/Los_Angeles:20261220T170000
-DTSTAMP:20261219T052419Z
-UID:funcheap-1651708@sf-cal
-SEQUENCE:0
-CATEGORIES:Eating Drinking
-DESCRIPTION:christian ciscleSucka Flea Lower Haight Holiday Market\nThis S
- unday\, Dec 20th\, inside the Peacock Lounge\, 11am -5pm\nFeaturing Local 
- Artists\, Vendors\, Vintage\, Music and more\n\nEvent is Free\, All Ages\n
- \nFree\n\nTickets: https://www.suckaflea.com/\nDetails: https://sf.funchea
- p.com/sucka-flea-haight-holiday-market/\nSource: Funcheap SF
-IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/2026-1
- 1-30-18.17-TINY-SCANNER.jpg
-LAST-MODIFIED:20261219T052419Z
-LOCATION:Peacock Lounge\, 552 Haight St\, San Francisco\, CA 94117
-TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/sucka-flea-haight-holiday-market/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Shab-e Yalda Night at Movida: Persian Winter Solstice Dinner
 DTSTART;TZID=America/Los_Angeles:20261221T170000
 DTEND;TZID=America/Los_Angeles:20261221T200000
@@ -359,19 +339,60 @@ URL:https://dothebay.com/events/2026/12/31/radhaus-new-year-s-eve-day-part
  y-tickets
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Irish New Year’s Celebration at 4pm
+DTSTART;TZID=America/Los_Angeles:20261231T160000
+DTEND;TZID=America/Los_Angeles:20261231T190000
+DTSTAMP:20261228T011730Z
+UID:funcheap-1598344@sf-cal
+SEQUENCE:0
+CATEGORIES:Eating Drinking
+DESCRIPTION:irishtimesbarRing in the Irish New Year with us. We are celebr
+ ating New Year’s Eve the Irish way – at 4pm when its midnight in Irela
+ nd. Typically\, they host a free champagne toast at 4pm\, but details are 
+ sparse this year. Don’t expect it\, but maybe you’ll be happily surpri
+ sed. Great times\, and Irish cheer.\nWhy wait till midnight? Start the par
+ ty early and raise a glass to 2027\n\nView this post on Instagram\n\nA pos
+ t shared by The Irish Times Bar (@irishtimesbar)\n\nFree\n\nTickets: https
+ ://wcache.spotapps.co/events?domain=sfirishtimes.com\nDetails: https://sf.
+ funcheap.com/irish-year-bash-free-champagne-toast-4p-sf/\nSource: Funcheap
+  SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/imgi_9
+ _966321220_18092073614709813_8283019360332885663_n.jpg
+LAST-MODIFIED:20261228T011730Z
+LOCATION:The Irish Times\, 500 Sacramento Street\, San Francisco\, CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/irish-year-bash-free-champagne-toast-4p-sf/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:New Year’s Eve at Roka Akor San Francisco
 DTSTART;TZID=America/Los_Angeles:20261231T170000
 DTEND;TZID=America/Los_Angeles:20261231T190000
-DTSTAMP:20261217T132122Z
+DTSTAMP:20261228T011730Z
 UID:dothebay-18203971@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Food & Drink
-DESCRIPTION:180\n\nTickets: https://www.opentable.com/r/roka-akor-san-fran
- cisco\nDetails: https://dothebay.com/events/2026/12/31/new-year-s-eve-at-r
- oka-akor-san-francisco-tickets\nSource: DoTheBay
+DESCRIPTION:New Year’s Eve at Roka Akor San Francisco\nRing in 2027 with
+  an unforgettable New Year’s Eve celebration at Roka Akor San Francisco.
+  Join us on December 31 from 5–10 p.m. for an indulgent five-course dini
+ ng experience featuring premium seafood\, Japanese-inspired flavors and ex
+ ceptional cuts of beef.\nThe special New Year’s Eve menu is $180 per per
+ son\, with a two-person minimum. Guests can further elevate the experience
+  with an optional wine and sake pairing for $75.\nNew Year’s Eve Five-Co
+ urse Menu\nCourse One\nOssetra Caviar and Oyster\n\nScallops with Yuzu and
+  Wasabi Pea Seasoning\n\nCourse Two\nHon Maguro\, Salmon and Hamachi Sashi
+ mi\n\nCourse Three\nYuzu Miso Black Cod with Pickled Red Onion\n\nLobster 
+ Tail with Chili Lime Butter\n\nCourse Four\nSnake River Farms Wagyu Filet 
+ with Chili Ginger Sauce\n\nSweet Corn with Butter and Soy\n\nDessert\nWarm
+  Valrhona Chocolate Cake with Almond Caramel and Vanilla Ice Cream\n\nCele
+ brate the arrival of the New Year with an exceptional evening of dining at
+  Roka Akor.\nReservations: Available through OpenTable. Reservations are r
+ ecommended.\nhttps://www.opentable.com/r/roka-akor-san-francisco\n\n180\n\
+ nTickets: https://www.opentable.com/r/roka-akor-san-francisco\nDetails: ht
+ tps://dothebay.com/events/2026/12/31/new-year-s-eve-at-roka-akor-san-franc
+ isco-tickets\nSource: DoTheBay
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/36040045/c45f1ea1-8088-475a-996b-2b236d45e8de.jpg
-LAST-MODIFIED:20261217T132122Z
+LAST-MODIFIED:20261228T011730Z
 LOCATION:Roka Akor San Francisco\, 801 Montgomery St San Francisco\, CA 94
  133\, San Francisco\, CA\, 94133
 TRANSP:TRANSPARENT
@@ -486,6 +507,39 @@ LAST-MODIFIED:20261215T120353Z
 LOCATION:The San Francisco Dharma Collective\, 2929 24th Street
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/sober-years-eve-party-2027-sf/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:New Year’s Eve Live Music & Meditation | SF
+DTSTART;TZID=America/Los_Angeles:20261231T203000
+DTEND;TZID=America/Los_Angeles:20270101T000000
+DTSTAMP:20261228T011730Z
+UID:funcheap-89977@sf-cal
+SEQUENCE:0
+CATEGORIES:Eating Drinking
+DESCRIPTION:Brahma Kumaris Meditation Center - San FranciscoRing out the O
+ ld and Ring in the New with an inspiring evening dedicated to collective l
+ uminous emergence.\nJoin us for a blissful event designed to release the p
+ ast\, set powerful intentions\, and cultivate radiant energy for the year 
+ ahead.\nThe Evening Includes:\n\nPeaceful Meditations: Guided practice for
+  “Release the Past\, Embrace the New.”\nContemplative Ceremony: A powe
+ rful ritual for setting positive intentions.\nLive Music & Wisdom Insights
+ : Uplifting sounds and guidance for the year ahead.\nJoyful Connection: Co
+ nnect with a supportive community and celebrate the New Year with gratitud
+ e.\n\nThis is your opportunity to start the New Year from a place of deep 
+ alignment and clear purpose. Let’s come together to reflect\, rejuvenate
+ \, and Rise Our Light Together!\nThis event is free and no prior meditatio
+ n experience is necessary to attend the event. Please note\, this is an al
+ cohol-free celebration and they are requesting kindly visitors remove foot
+ wear before entering the party hall.\n\nFree\n\nTickets: https://www.bksan
+ francisco.org/events.php\nDetails: https://sf.funcheap.com/yagya-fire-cere
+ mony-years-eve-meditation-sf/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2019/12/371037
+ 90_10157692600887846_2944643223248699392_n.jpg
+LAST-MODIFIED:20261228T011730Z
+LOCATION:Brahma Kumaris Meditation Center\, 401 Baker St.\, San Francisco\
+ , CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/yagya-fire-ceremony-years-eve-meditation-sf/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:“Pay-What-You-Can” Taco Day at SF’s Tato (Every Friday)
