@@ -1553,9 +1553,9 @@ BEGIN:VEVENT
 SUMMARY:Y2K New Year's Eve Party feat. DJ SpydaT.E.K.
 DTSTART;TZID=America/Los_Angeles:20261231T210000
 DTEND;TZID=America/Los_Angeles:20261231T230000
-DTSTAMP:20261228T011730Z
+DTSTAMP:20261228T114642Z
 UID:dothebay-18204079@sf-cal
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:DJ/Parties
 DESCRIPTION:The final countdown… to the end of the world! Come and party
   like it’s 1999 at Emporium’s New Year’s Eve Party featuring DJ Spyd
@@ -1569,12 +1569,12 @@ DESCRIPTION:The final countdown… to the end of the world! Come and party
  r.com/event/y2k-new-years-eve-party-featuring-dj-spydat-e-k-123126/\nDetai
  ls: https://dothebay.com/events/2026/12/31/y2k-new-year-s-eve-party-feat-d
  j-spydat-e-k-tickets\nSource: DoTheBay\n\nAlso listed on:\n- https://sf.fu
- ncheap.com/y2k-nye-countdown-emporium-djs-10-free-video-game-tokens-sf/\n-
-  https://sf.funcheap.com/aaarrrgh-years-eve-pirate-party-emporium-sf/
+ ncheap.com/aaarrrgh-years-eve-pirate-party-emporium-sf/\n- https://sf.func
+ heap.com/y2k-nye-countdown-emporium-djs-10-free-video-game-tokens-sf/
 GEO:37.7753674;-122.4374787
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/36040330/26fe6005-29f6-4b22-be66-28fe6dcfd3fa.jpg
-LAST-MODIFIED:20261228T011730Z
+LAST-MODIFIED:20261228T114642Z
 LOCATION:Emporium SF\, 616 Divisadero St\, San Francisco\, CA\, 94117
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/31/y2k-new-year-s-eve-party-feat-d
@@ -1661,6 +1661,48 @@ LOCATION:White Rabbit\, 3138 Fillmore St.\, San Francisco\, CA
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/every-thursday-inner-circle-dance-party-at-whi
  te-rabbit-sf-103/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:“Drunk N’ Love” SF’s Ultimate R&B / NYE Party (Free Midnig
+ ht Toast) 2026/27
+DTSTART;TZID=America/Los_Angeles:20261231T220000
+DTEND;TZID=America/Los_Angeles:20270101T020000
+DTSTAMP:20261228T114642Z
+UID:funcheap-1539449@sf-cal
+SEQUENCE:0
+CATEGORIES:Club Dj
+DESCRIPTION:HellaFunnyRing in 2027 in style at The Function\, the city’s
+  newest Black-owned bar and nightlife destination! For our third-ever NYE 
+ celebration\, we’re bringing the heat with the hottest Hip-Hop and R&B b
+ eats\, two vibrant dance floors\, and an exclusive upstairs lounge where y
+ ou can sip\, sway\, and party the night away.\nGet $15 Tickets – $15$20 
+ – Please note Early Bird Tickets are limited and prices rise as we get c
+ loser to the event\nDrunk N Love After Party\n1.) DJ Beats Me\n2.) Hosted 
+ by Comedian Stroy Moyd (Opened for Dave Chappelle)!\n\n✨ Why Celebrate a
+ t The Function?\n\nA free midnight toast to welcome the New Year in true c
+ elebratory fashion.\nSip on specialty winter cocktails handcrafted by our 
+ expert mixologists.\nTreat yourself with VIP tables for a luxe party exper
+ ience.\nFun party favors to keep the festive spirit alive.\nJoin the elect
+ rifying midnight countdown surrounded by great vibes.\nTwo floors of enter
+ tainment: A high-energy downstairs dance floor and a luscious upstairs lou
+ nge.\nSee the midnight fireworks at the foot of Market from right outside 
+ The Function\nBe part of history at our third ever NYE bash\, limited to o
+ nly 200 tickets!\n\nLet’s make history together as we step into 2026 wit
+ h unforgettable vibes\, music\, and memories. Don’t miss your chance to 
+ experience The Function’s first-ever New Year’s Eve – the ultimate p
+ arty in the heart of downtown San Francisco!\n💃🏽🎉 Get your ticket
+ s now and be a part of this iconic night! 🎶🥂\n\n$15.00\n\nTickets: h
+ ttps://www.eventbrite.com/e/drunk-n-love-sfs-ultimate-rb-nye-party-free-mi
+ dnight-toast-202627-tickets-2004333432251?discount=FUNCHEAP\nDetails: http
+ s://sf.funcheap.com/drunk-n-love-sfs-ultimate-rb-nye-party-free-midnight-t
+ oast-202425-2/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2025/12/imgi_1
+ _image-14.png
+LAST-MODIFIED:20261228T114642Z
+LOCATION:The Function\, 1414 Market Street\, San Francisco\, CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/drunk-n-love-sfs-ultimate-rb-nye-party-free-mi
+ dnight-toast-202425-2/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:It's A New Day + Breakfast Of Champions 2027 Block Party

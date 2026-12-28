@@ -41,25 +41,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Happy Blockmas
-DTSTART;TZID=America/Los_Angeles:20261220T120000
-DTEND;TZID=America/Los_Angeles:20261220T220000
-DTSTAMP:20261202T025538Z
-UID:sf-street-events-pending-1639002-2026-12-20T12:00:00-08:00@sf-cal
-SEQUENCE:1
-CATEGORIES:Special Event
-DESCRIPTION:Closed: Keith St from Bancroft Ave to Carroll Ave\; Keith St f
- rom Armstrong Ave to Bancroft Ave\n\nPermit status: Pending Payment\nTimes
-  are SFMTA street-closure permit times and include setup and teardown\nSou
- rce: DataSF Temporary Street Closures\n\nDetails: https://data.sf.gov/d/8x
- 25-yybr\nSource: DataSF street closures (pending permit)
-GEO:37.725289;-122.393075
-LAST-MODIFIED:20261202T025538Z
-LOCATION:Keith St between Carroll Ave and Armstrong Ave\, San Francisco
-TRANSP:TRANSPARENT
-URL:https://data.sf.gov/d/8x25-yybr
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Saint Sebastian Day
 DTSTART;TZID=America/Los_Angeles:20270123T170000
 DTEND;TZID=America/Los_Angeles:20270123T235900
@@ -190,6 +171,25 @@ DESCRIPTION:Closed: 35th Ave from Irving St to Judah St\n\nPermit status:
 GEO:37.761876;-122.494205
 LAST-MODIFIED:20261222T102505Z
 LOCATION:35th Ave between Irving St and Judah St\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://data.sf.gov/d/8x25-yybr
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:En el Nombre del Pueblo II
+DTSTART;TZID=America/Los_Angeles:20270226T080000
+DTEND;TZID=America/Los_Angeles:20270226T200000
+DTSTAMP:20261228T114642Z
+UID:sf-street-events-pending-1682463-2027-02-26T08:00:00-08:00@sf-cal
+SEQUENCE:0
+CATEGORIES:Special Event
+DESCRIPTION:Closed: Capp St from 16th St to 17th St\n\nPermit status: Appl
+ ication In Review\nTimes are SFMTA street-closure permit times and include
+  setup and teardown\nSource: DataSF Temporary Street Closures\n\nDetails: 
+ https://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures (pending p
+ ermit)
+GEO:37.764303;-122.418591
+LAST-MODIFIED:20261228T114642Z
+LOCATION:Capp St between 16th St and 17th St\, San Francisco
 TRANSP:TRANSPARENT
 URL:https://data.sf.gov/d/8x25-yybr
 END:VEVENT

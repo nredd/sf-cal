@@ -40,65 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Emily Catalano
-DTSTART;TZID=America/Los_Angeles:20261220T180000
-DTEND;TZID=America/Los_Angeles:20261220T200000
-DTSTAMP:20261221T104759Z
-UID:dothebay-18066903@sf-cal
-SEQUENCE:2
-CATEGORIES:Comedy
-DESCRIPTION:Emily Catalano\nSunday\, December 20 | ​Cobb's Comedy Club\n
- \n18+\n\nDetails: https://dothebay.com/events/2026/12/20/emily-catalano-ti
- ckets\nSource: DoTheBay
-GEO:37.802989;-122.4143902
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/35435302/d3994782-9d9a-46fd-a9b6-80c0a7751436.png
-LAST-MODIFIED:20261221T104759Z
-LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
- 3
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/20/emily-catalano-tickets
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ali Wong Live
-DTSTART;TZID=America/Los_Angeles:20261220T190000
-DTEND;TZID=America/Los_Angeles:20261220T210000
-DTSTAMP:20261221T104759Z
-UID:dothebay-17006317@sf-cal
-SEQUENCE:4
-CATEGORIES:Comedy
-DESCRIPTION:Ali Wong Live\nSunday\, December 20 | The Masonic\n\nDoors ope
- n at 6pm\n\nSold out\n\nDetails: https://dothebay.com/events/2026/12/20/al
- i-wong-live-tickets\nSource: DoTheBay
-GEO:37.7911829;-122.412938
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/30459014/03e74fd6-5b38-44a9-b9d3-1f5959c805ce.jpg
-LAST-MODIFIED:20261221T104759Z
-LOCATION:The Masonic\, 1111 California St.\, San Francisco\, CA\, 94108
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/20/ali-wong-live-tickets
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:S. F. Comedy Showcase
-DTSTART;TZID=America/Los_Angeles:20261220T190000
-DTEND;TZID=America/Los_Angeles:20261220T210000
-DTSTAMP:20261221T104759Z
-UID:dothebay-17778695@sf-cal
-SEQUENCE:1
-CATEGORIES:Comedy
-DESCRIPTION:S. F. Comedy Showcase\nSunday\, December 20 | ​Punch Line Sa
- n Francisco\n\n18+\n\nDetails: https://dothebay.com/events/2026/12/20/s-f-
- comedy-showcase-tickets\nSource: DoTheBay
-GEO:37.795486;-122.4001359
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/34121913/aebb395f-21c6-40fa-b4c0-87c194432504.png
-LAST-MODIFIED:20261221T104759Z
-LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\, 
- 94111
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/20/s-f-comedy-showcase-tickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Mirthquake: Monday Live Comedy in the Richmond w/ $5 Drinks
 DTSTART;TZID=America/Los_Angeles:20261221T200000
 DTEND;TZID=America/Los_Angeles:20261221T230000
@@ -775,19 +716,17 @@ BEGIN:VEVENT
 SUMMARY:Your Next Comic - A New Faces Showcase
 DTSTART;TZID=America/Los_Angeles:20261227T160000
 DTEND;TZID=America/Los_Angeles:20261227T180000
-DTSTAMP:20261203T023344Z
+DTSTAMP:20261228T114642Z
 UID:dothebay-18006506@sf-cal
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:Comedy
 DESCRIPTION:S. F. Comedy Showcase\nSunday\, October 25 | ​Punch Line San
-  Francisco\n\n18+\n\nTickets: https://www.punchlinecomedyclub.com/artist/K
- 8vZ917O7t7/your-next-comic-a-new-faces-showcase-events\nDetails: https://d
- othebay.com/events/2026/12/27/your-next-comic-a-new-faces-showcase-1793210
- 590\nSource: DoTheBay
+  Francisco\n\n18+\n\nDetails: https://dothebay.com/events/2026/12/27/your-
+ next-comic-a-new-faces-showcase-1793210590\nSource: DoTheBay
 GEO:37.795486;-122.4001359
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35182077/b094bece-1a98-45e4-b2bf-52846d7b94ae.png
-LAST-MODIFIED:20261203T023344Z
+LAST-MODIFIED:20261228T114642Z
 LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\, 
  94111
 TRANSP:TRANSPARENT
@@ -798,19 +737,17 @@ BEGIN:VEVENT
 SUMMARY:Ismo
 DTSTART;TZID=America/Los_Angeles:20261227T190000
 DTEND;TZID=America/Los_Angeles:20261227T210000
-DTSTAMP:20261211T055657Z
+DTSTAMP:20261228T114642Z
 UID:dothebay-17702210@sf-cal
-SEQUENCE:3
+SEQUENCE:4
 CATEGORIES:Comedy
 DESCRIPTION:Ismo\nSunday\, December 27 | ​Cobb's Comedy Club\n\n18+\nSol
- d out\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?Share
- dId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fismo-san-francisco-cali
- fornia-12-27-2026%2Fevent%2F1C0064E735046CBC\nDetails: https://dothebay.co
- m/events/2026/12/27/ismo-tickets\nSource: DoTheBay
+ d out\n\nDetails: https://dothebay.com/events/2026/12/27/ismo-tickets\nSou
+ rce: DoTheBay
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/33757581/c3803964-47f8-4fab-806a-373b806d5d11.png
-LAST-MODIFIED:20261211T055657Z
+LAST-MODIFIED:20261228T114642Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -820,20 +757,17 @@ BEGIN:VEVENT
 SUMMARY:S. F. Comedy Showcase
 DTSTART;TZID=America/Los_Angeles:20261227T190000
 DTEND;TZID=America/Los_Angeles:20261227T210000
-DTSTAMP:20261028T130710Z
+DTSTAMP:20261228T114642Z
 UID:dothebay-17909115@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy
 DESCRIPTION:S. F. Comedy Showcase\nSunday\, December 27 | ​Punch Line Sa
- n Francisco\n\n18+\n\nTickets: https://ticketmaster.evyy.net/c/253185/2641
- 67/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fs-f-comedy
- -showcase-san-francisco-california-12-27-2026%2Fevent%2F1C00653D0921B8CA\n
- Details: https://dothebay.com/events/2026/12/27/s-f-comedy-showcase-ticket
- s\nSource: DoTheBay
+ n Francisco\n\n18+\n\nDetails: https://dothebay.com/events/2026/12/27/s-f-
+ comedy-showcase-tickets\nSource: DoTheBay
 GEO:37.795486;-122.4001359
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34739175/01b777e2-ad85-4837-b6eb-8171301f8446.png
-LAST-MODIFIED:20261028T130710Z
+LAST-MODIFIED:20261228T114642Z
 LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\, 
  94111
 TRANSP:TRANSPARENT
@@ -843,18 +777,17 @@ BEGIN:VEVENT
 SUMMARY:Cheaper Than Therapy\, Stand-up Comedy: Sun\, Dec 27
 DTSTART;TZID=America/Los_Angeles:20261227T190000
 DTEND;TZID=America/Los_Angeles:20261227T210000
-DTSTAMP:20261227T055628Z
+DTSTAMP:20261228T114642Z
 UID:dothebay-18236140@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy
 DESCRIPTION:$25.00\nCheaper Than Therapy\, Stand-up Comedy: Sun\, Dec 27\n
- \nTickets: https://go.airhorn.events/r/woArnD\nDetails: https://dothebay.c
- om/events/2026/12/27/cheaper-than-therapy-stand-up-comedy-sun-dec-27-ticke
- ts\nSource: DoTheBay
+ \nDetails: https://dothebay.com/events/2026/12/27/cheaper-than-therapy-sta
+ nd-up-comedy-sun-dec-27-tickets\nSource: DoTheBay
 GEO:37.78902490000001;-122.4091439
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/36179572/38c29516-2df9-45b2-8c78-a3fcbc265e31.jpg
-LAST-MODIFIED:20261227T055628Z
+LAST-MODIFIED:20261228T114642Z
 LOCATION:Cheaper Than Therapy\, 533 Sutter St\, San Francisco\, CA\, 94102
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/27/cheaper-than-therapy-stand-up-c
@@ -864,9 +797,9 @@ BEGIN:VEVENT
 SUMMARY:ISMO
 DTSTART;TZID=America/Los_Angeles:20261227T211500
 DTEND;TZID=America/Los_Angeles:20261227T231500
-DTSTAMP:20261211T055657Z
+DTSTAMP:20261228T114642Z
 UID:dothebay-18161344@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Comedy
 DESCRIPTION:Doors open 30 minutes before show time. This show is 18 & over
   with valid\, government-issued photo ID. There is a two beverage minimum 
@@ -877,15 +810,12 @@ DESCRIPTION:Doors open 30 minutes before show time. This show is 18 & over
  edygivesback.com Our events often run for multiple dates/times. Before pur
  chasing\, please ensure that you can attend the specific event\, date\, an
  d time that is listed on the event page. There are no refunds/exchanges un
- less an event is cancelled/postponed.\n\n18+\n\nTickets: https://ticketmas
- ter.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.tic
- ketmaster.com%2Fismo-live-san-francisco-california-12-27-2026%2Fevent%2F1C
- 006584C0C21285\nDetails: https://dothebay.com/events/2026/12/27/ismo-live-
- tickets\nSource: DoTheBay
+ less an event is cancelled/postponed.\n\n18+\n\nDetails: https://dothebay.
+ com/events/2026/12/27/ismo-live-tickets\nSource: DoTheBay
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35844931/6f3594e7-3a90-471d-95dc-f7af785724c3.png
-LAST-MODIFIED:20261211T055657Z
+LAST-MODIFIED:20261228T114642Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -1379,6 +1309,46 @@ LOCATION:Columbus Cafe\, 562 Green Street\, San Francisco\, CA 94133
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/coit-comedy-stand-up-comedy-free-golden-boy-pi
  zza-sf-88/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:HellaSecret Oakland New Year’s Eve Comedy Bash 2027 (Temescal)
+DTSTART;TZID=America/Los_Angeles:20261231T200000
+DTEND;TZID=America/Los_Angeles:20270101T000000
+DTSTAMP:20261228T114642Z
+UID:funcheap-1652566@sf-cal
+SEQUENCE:0
+CATEGORIES:Comedy Event Types Event
+DESCRIPTION:HellaFunny\n\nDiscover a hidden gem Temescal hotspot for Oaxac
+ an tacos\, small-batch mezcal\, traditional mole\, hilarious comedians & a
+  countdown to 2027.\n\nSpend the last night of 2026 laughing\, drinking an
+ d celebrating with some of the Bay Area’s best comedians at a HellaSecre
+ t pop-up comedy club inside a colorful mezcal bar and Oaxacan kitchen in O
+ akland’s Temescal neighborhood.\n\nGrab a craft cocktail\, enjoy traditi
+ onal Mexican food and laugh with comedians as they joke about all the ridi
+ culous stuff that went down in 2026.\n\nNEW YEAR’S EVE 2027\nHellaSecret
+  Oakland New Year’s Eve Comedy Bash\nThursday\, December 31\, 2026\nTick
+ ets start at $20 but go up as we get closer to NYE\nTwo shows – 8p + 10p
+  –\nGet Tickets – $15 $20 for super early bird w/ secret code FUNCHEAP
+  (very limited)\n\nEnjoy a 70-90 minute show with 4-5 comics on the bill w
+ ith credits like Cobbs\, Punchline\, SF Sketchfest\, Clusterfest and Outsi
+ de Lands.\n21+ Only\nSeating is first-come first served\, so arrive early 
+ to grab a drink and the best seat!\n\nTHE HELLASECRET VENUE\nWe’re trans
+ forming a hidden gem in Temescal into an intimate pop-up comedy club for N
+ ew Year’s Eve. Think glowing pendant lights\, colorful décor\, small-ba
+ tch mezcal and a cozy neighborhood vibe.\n\nCraft Cocktails – Creative m
+ ezcal and tequila cocktails\, specialty agave spirits and non-alcoholic op
+ tions.\nOaxacan Kitchen – Come hungry for tacos\, traditional mole\, enc
+ hiladas\, ceviche and more.\nSecret Location – You’ll be notified of t
+ he Oakland location before...\n\n$15.00\n\nTickets: https://www.eventbrite
+ .com/e/hellasecret-oakland-new-years-eve-comedy-cocktail-bash-2027-tickets
+ -2006076396504?discount=FUNCHEAP\nDetails: https://sf.funcheap.com/oakland
+ -nye-hellasecret/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/imgi_2
+ _image-2.png
+LAST-MODIFIED:20261228T114642Z
+LOCATION:Mesa Maguey\, 4031 Broadway Oakland\, CA 94611
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/oakland-nye-hellasecret/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:2027 HellaFunNYE Comedy Night (with Free HellaRNB After Party)!
@@ -3345,20 +3315,17 @@ BEGIN:VEVENT
 SUMMARY:Bits (mostly) Queer Comedy!
 DTSTART;TZID=America/Los_Angeles:20270115T193000
 DTEND;TZID=America/Los_Angeles:20270115T210000
-DTSTAMP:20261222T192559Z
+DTSTAMP:20261228T114642Z
 UID:caldiscovery-comedy-3848c342cfa4828f@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:comedy
 DESCRIPTION:Get up-to-date information at: https://luma.com/bvnkzq1m\n\nAd
  dress:\nCheck event page for more details.\n\nHosted by The Love Potion Li
  brary & Caleb Zeringue\n\nPublished by The Love Potion Library\nContains i
- nformation from CalDiscovery (caldiscovery.com)\, ODbL 1.0\n\nDetails: htt
- ps://luma.com/bvnkzq1m?utm_source=caldiscovery&utm_medium=ics&utm_campaign
- =san-francisco-ca\nSource: CalDiscovery
-LAST-MODIFIED:20261222T192559Z
+ nformation from CalDiscovery (caldiscovery.com)\, ODbL 1.0\n\nSource: CalD
+ iscovery
+LAST-MODIFIED:20261228T114642Z
 TRANSP:TRANSPARENT
-URL:https://luma.com/bvnkzq1m?utm_source=caldiscovery&utm_medium=ics&utm_c
- ampaign=san-francisco-ca
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:“The Stoner Comedy Jam” Friday Nights
@@ -9196,6 +9163,26 @@ LOCATION:Columbus Cafe\, 562 Green Street\, San Francisco\, CA 94133
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/coit-comedy-stand-up-comedy-free-golden-boy-pi
  zza-sf-89/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Laughs with Benefits
+DTSTART;TZID=America/Los_Angeles:20270226T190000
+DTEND;TZID=America/Los_Angeles:20270226T210000
+DTSTAMP:20261228T114642Z
+UID:caldiscovery-comedy-66cf6952ebb05bf6@sf-cal
+SEQUENCE:0
+CATEGORIES:comedy
+DESCRIPTION:point of contact: Ry 4143128287\n\nPublished by ADOBE BOOKS\nC
+ ontains information from CalDiscovery (caldiscovery.com)\, ODbL 1.0\n\nDet
+ ails: https://calendar.google.com/calendar/event?eid=ZnZmbmFsc2Y0NWI3dTJlY
+ WM5OXY0ODQ5NG8gYWRvYmVzZkBnbWFpbC5jb20&ctz=America/Los_Angeles&utm_source=
+ caldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca\nSource: CalDisc
+ overy
+LAST-MODIFIED:20261228T114642Z
+TRANSP:TRANSPARENT
+URL:https://calendar.google.com/calendar/event?eid=ZnZmbmFsc2Y0NWI3dTJlYWM
+ 5OXY0ODQ5NG8gYWRvYmVzZkBnbWFpbC5jb20&ctz=America/Los_Angeles&utm_source=ca
+ ldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:FREE TIX: “Drunk Theatre” SF’s Wildest Holiday Comedy Show (
