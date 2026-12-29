@@ -40,29 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Shab-e Yalda Night at Movida: Persian Winter Solstice Dinner
-DTSTART;TZID=America/Los_Angeles:20261221T170000
-DTEND;TZID=America/Los_Angeles:20261221T200000
-DTSTAMP:20261222T024307Z
-UID:funcheap-1651703@sf-cal
-SEQUENCE:0
-CATEGORIES:Eating Drinking
-DESCRIPTION:Submitted by the Event OrganizerCelebrate Shab-e Yalda\, the P
- ersian winter solstice and the longest night of the year\, at Movida in So
- Ma. Stay up late the traditional way with Hafez poetry readings\, a specia
- l Fesenjoon Mole stew from our Persian-Mexican kitchen\, and a pomegranate
-  dessert on the house for every table. Starts at 5 PM on Monday\, December
-  21. No cover\; food and drinks for purchase. Reservations recommended at 
- movidalounge.com\, walk-ins welcome.\n\nFree\n\nTickets: https://www.movid
- alounge.com\nDetails: https://sf.funcheap.com/shabe-yalda-night-movida-per
- sian-winter-solstice-dinner/\nSource: Funcheap SF
-LAST-MODIFIED:20261222T024307Z
-LOCATION:Movida\, 555 2nd St\, San Francisco\, CA 94107
-TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/shabe-yalda-night-movida-persian-winter-solsti
- ce-dinner/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Scopo Divino's Holiday Party
 DTSTART;TZID=America/Los_Angeles:20261223T160000
 DTEND;TZID=America/Los_Angeles:20261223T180000
@@ -728,22 +705,22 @@ BEGIN:VEVENT
 SUMMARY:International Bottled Water Tasting Class
 DTSTART;TZID=America/Los_Angeles:20270105T180000
 DTEND;TZID=America/Los_Angeles:20270105T200000
-DTSTAMP:20261223T190511Z
+DTSTAMP:20261229T071938Z
 UID:dothebay-18228581@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Food & Drink
 DESCRIPTION:Water has flavor - let’s find it together. Taste ~20 still a
  nd sparkling waters from around the world\, learn about terroir\, measure 
  total dissolved solids\, and brainstorm tasting notes as a group led by be
  verage journalist Camper English. Come try bottles from ten different coun
  tries\, including “the olive oil of water” from Australia and every ba
- rtender’s salty Spanish favorite: Vichy Catalan.\n\n$55\n\nDetails: http
- s://dothebay.com/events/2027/1/5/international-bottled-water-tasting-class
- -tickets\nSource: DoTheBay
+ rtender’s salty Spanish favorite: Vichy Catalan.\n\n$55\n\nTickets: http
+ s://alcademics.com/\nDetails: https://dothebay.com/events/2027/1/5/interna
+ tional-bottled-water-tasting-class-tickets\nSource: DoTheBay
 GEO:37.788804;-122.403016
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/36148775/8414fdd3-dd6c-4001-929c-57eb4f141bfc.jpg
-LAST-MODIFIED:20261223T190511Z
+LAST-MODIFIED:20261229T071938Z
 LOCATION:Alcademics\, 57 Post Street\, Suite 608\, San Francisco\, CA\, 94
  104
 TRANSP:TRANSPARENT

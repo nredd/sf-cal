@@ -40,28 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Gettin Knit
-DTSTART;TZID=America/Los_Angeles:20261221T170000
-DTEND;TZID=America/Los_Angeles:20261221T190000
-DTSTAMP:20261222T102505Z
-UID:dothebay-18065158@sf-cal
-SEQUENCE:1
-CATEGORIES:DJ/Parties
-DESCRIPTION:Get together on Monday nights with some very talented and crea
- tive knitters. If you can knit (or crochet hooker) or if you want to learn
-  come on by and enjoy the company of like minded folk.\n\n5p - whenever.\n
- \nDJ Bartender\n\nDetails: https://dothebay.com/events/2026/12/21/gettin-k
- nit-tickets\nSource: DoTheBay
-GEO:37.77216749999999;-122.4108778
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/35445943/31450e65-f6f2-49df-a749-4df9ffec442c.jpg
-LAST-MODIFIED:20261222T102505Z
-LOCATION:The Lone Star Saloon\, 1354 Harrison St\, San Francisco\, CA\, 94
- 103
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/21/gettin-knit-tickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:“Motown On Mondays” DJ Night (Madrone Art Bar)
 DTSTART;TZID=America/Los_Angeles:20261221T190000
 DTEND;TZID=America/Los_Angeles:20261222T020000
@@ -791,9 +769,9 @@ BEGIN:VEVENT
 SUMMARY:Programa de gestión de contingencias en español
 DTSTART;TZID=America/Los_Angeles:20261228T093000
 DTEND;TZID=America/Los_Angeles:20261228T113000
-DTSTAMP:20261029T100747Z
+DTSTAMP:20261229T071938Z
 UID:dothebay-17858312@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:LGBTQ
 DESCRIPTION:¿Le interesa cambiar\, reducir\, reevaluar o dejar de consumi
  r estimulantes como la metanfetamina o la cocaína?\n\nOfrecemos un progra
@@ -811,11 +789,9 @@ DESCRIPTION:¿Le interesa cambiar\, reducir\, reevaluar o dejar de consumi
   services\, individual counseling\, case management\, and support group wi
  th all services provided in Spanish.\n\nFor more information or to join th
  e group\, please contact Maricruz at 415-632-9722 or mmoreno@sfaf.org.\n\n
- Tickets: https://resources.sfaf.org/event/programa-de-gestion-de-contingen
- cias-en-espanol/2026-12-28/\nDetails: https://dothebay.com/events/2026/12/
- 28/programa-de-gestion-de-contingencias-en-espanol-tickets\nSource: DoTheB
- ay
-LAST-MODIFIED:20261029T100747Z
+ Details: https://dothebay.com/events/2026/12/28/programa-de-gestion-de-con
+ tingencias-en-espanol-tickets\nSource: DoTheBay
+LAST-MODIFIED:20261229T071938Z
 LOCATION:San Francisco AIDS Foundation\, San Francisco\, CA\, 94102
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/28/programa-de-gestion-de-continge
@@ -825,20 +801,19 @@ BEGIN:VEVENT
 SUMMARY:Gettin Knit
 DTSTART;TZID=America/Los_Angeles:20261228T170000
 DTEND;TZID=America/Los_Angeles:20261228T190000
-DTSTAMP:20261217T194647Z
+DTSTAMP:20261229T071938Z
 UID:dothebay-18203691@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:DJ/Parties
 DESCRIPTION:Get together on Monday nights with some very talented and crea
  tive knitters. If you can knit (or crochet hooker) or if you want to learn
   come on by and enjoy the company of like minded folk.\n\n5p - whenever.\n
- \nDJ Bartender\n\nTickets: https://www.lonestarsf.com/new-events-1/2026/8/
- 10/gettin-knit-6kwz6-ryj42-2r9xp-3sz24-99lx5-znl5m-r24jt\nDetails: https:/
- /dothebay.com/events/2026/12/28/gettin-knit-tickets\nSource: DoTheBay
+ \nDJ Bartender\n\nDetails: https://dothebay.com/events/2026/12/28/gettin-k
+ nit-tickets\nSource: DoTheBay
 GEO:37.77216749999999;-122.4108778
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/36047723/edddc8a4-a952-4880-bcc8-dabe9ec96399.jpg
-LAST-MODIFIED:20261217T194647Z
+LAST-MODIFIED:20261229T071938Z
 LOCATION:The Lone Star Saloon\, 1354 Harrison St\, San Francisco\, CA\, 94
  103
 TRANSP:TRANSPARENT
@@ -1549,6 +1524,30 @@ URL:https://dothebay.com/events/2026/12/31/y2k-new-year-s-eve-party-feat-d
  j-spydat-e-k-tickets
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:New Year's Eve 2026
+DTSTART;TZID=America/Los_Angeles:20261231T210000
+DTEND;TZID=America/Los_Angeles:20261231T230000
+DTSTAMP:20261229T071938Z
+UID:dothebay-18230619@sf-cal
+SEQUENCE:0
+CATEGORIES:DJ/Parties
+DESCRIPTION:2026 is coming to close and it's time to say goodbye with a ba
+ ng! And what better way than to go to The Lone Star Saloon\, it’s a Frid
+ ay night\, ring in the new year with some familiar locals and some outa to
+ wners.\n\nSpinning for your pleasure will be the always fabulous omnibot.\
+ n\n9p - 2a\n\nTickets: https://www.lonestarsf.com/new-events-1/2026/12/31/
+ new-years-eve-2026\nDetails: https://dothebay.com/events/2026/12/31/new-ye
+ ar-s-eve-2026-tickets\nSource: DoTheBay
+GEO:37.77216749999999;-122.4108778
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/36195442/4eeb4379-31e6-4877-a851-afc80daa0876.jpg
+LAST-MODIFIED:20261229T071938Z
+LOCATION:The Lone Star Saloon\, 1354 Harrison St\, San Francisco\, CA\, 94
+ 103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2026/12/31/new-year-s-eve-2026-tickets
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Crazy Karaoke: SF’s Wild New Thursday Night Party + $3 Shots
 DTSTART;TZID=America/Los_Angeles:20261231T210000
 DTEND;TZID=America/Los_Angeles:20270101T020000
@@ -1719,11 +1718,11 @@ URL:https://dothebay.com/events/2027/1/1/it-s-a-new-day-breakfast-of-champ
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:New Year's Day: Sunrise Street Fest 2027
-DTSTART;TZID=America/Los_Angeles:20270101T060000
-DTEND;TZID=America/Los_Angeles:20270101T080000
-DTSTAMP:20261218T094759Z
+DTSTART;TZID=America/Los_Angeles:20270101T080000
+DTEND;TZID=America/Los_Angeles:20270101T100000
+DTSTAMP:20261229T071938Z
 UID:dothebay-18069690@sf-cal
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:DJ/Parties
 DESCRIPTION:New Year's Day: Sunrise Street Fest 2027\nFriday\, January 1 |
   11th Street btwn. Folsom & Harrison\n\nHistory is being made on 11th Stre
@@ -1743,15 +1742,14 @@ DESCRIPTION:New Year's Day: Sunrise Street Fest 2027\nFriday\, January 1 |
  \n\nFREE Admission\n\n11th Street between Folsom & Harrison\n6AM - 8PM\n\n
  Lineup:\n\nDJ Garth\nDonald Glaude\nDJ Meikee Magnetic\nFrank Nitty\nKwash
  i\nWomp-Life\n& more...\n\nOne street. One community. One unforgettable wa
- y to begin the year.\n\nFree\n\nTickets: https://www.facebook.com/events/8
- 81241875011373/\nDetails: https://dothebay.com/events/2027/1/1/new-year-s-
- day-sunrise-street-festival-2027-tickets\nSource: DoTheBay\n\nAlso listed 
- on:\n- https://sf.funcheap.com/years-day-sfs-1st-sunrise-street-festival-2
- 027-soma/
+ y to begin the year.\n\nFree\n\nTickets: https://events.musicofourdesire.c
+ om/event/xu9s-sunrise-street-fest-2027-festival-san-francisco-united-state
+ s\nDetails: https://dothebay.com/events/2027/1/1/new-year-s-day-sunrise-st
+ reet-festival-2027-tickets\nSource: DoTheBay
 GEO:37.7713056;-122.4129136
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/35446723/866ec7a0-4206-47d2-a6bc-20a5842f4712.jpg
-LAST-MODIFIED:20261218T094759Z
+ et/35446723/0e420de5-52b6-4873-b7eb-e3e630b6903d.png
+LAST-MODIFIED:20261229T071938Z
 LOCATION:BuzzWorks\, 365 11th St\, San Francisco\, CA\, 94103
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/1/new-year-s-day-sunrise-street-fes
@@ -1939,6 +1937,28 @@ LAST-MODIFIED:20261203T023344Z
 LOCATION:Cat Club\, 1190 Folsom Street\, San Francisco\, CA\, 94103
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/1/music-for-the-masses-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bear Trap
+DTSTART;TZID=America/Los_Angeles:20270101T210000
+DTEND;TZID=America/Los_Angeles:20270101T230000
+DTSTAMP:20261229T071938Z
+UID:dothebay-18230621@sf-cal
+SEQUENCE:0
+CATEGORIES:DJ/Parties
+DESCRIPTION:Our first Bear Trap for the year and a great time to come in a
+ nd Trap yourself Bear. It’s the perfect place to snag yourself a cuddle 
+ buddy for the cooler months.\n\nDJ Paul Goodyear\n\n9p - 2a\n\nTickets: ht
+ tps://www.lonestarsf.com/new-events-1/2026/12/22/bear-trap\nDetails: https
+ ://dothebay.com/events/2027/1/1/bear-trap-tickets\nSource: DoTheBay
+GEO:37.77216749999999;-122.4108778
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/36195457/c994d4f3-71e3-48e5-a006-381284214171.jpg
+LAST-MODIFIED:20261229T071938Z
+LOCATION:The Lone Star Saloon\, 1354 Harrison St\, San Francisco\, CA\, 94
+ 103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/1/bear-trap-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Community Coffee Social (Elizabeth Taylor 50-Plus Network)
@@ -2727,6 +2747,32 @@ LAST-MODIFIED:20261203T023344Z
 LOCATION:Cat Club\, 1190 Folsom Street\, San Francisco\, CA\, 94103
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/9/club-gossip-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Munecas Needs Money Honey
+DTSTART;TZID=America/Los_Angeles:20270109T210000
+DTEND;TZID=America/Los_Angeles:20270109T230000
+DTSTAMP:20261229T071938Z
+UID:dothebay-18230620@sf-cal
+SEQUENCE:0
+CATEGORIES:DJ/Parties
+DESCRIPTION:Gird your loins cause we are taking over the Lonestar!\n\nJANU
+ ARY 9 Muñecas will be handling the decks for a punk rock take over. Expec
+ t some noise\, some fabulous merch\, epic amazing performances\, and aweso
+ me shenanigans.\n\nDJs Horchata\, Cholula\, and Tamale. Drag by TBD. Door 
+ by ThatBitch. This is a fundraiser to send Muñecas on the road in June so
+  let's help spread their filth to some other states!\n\n9p - 2a\n\nTickets
+ : https://www.lonestarsf.com/new-events-1/2027/1/16/munecas-needs-money-ho
+ ney\nDetails: https://dothebay.com/events/2027/1/9/munecas-needs-money-hon
+ ey-tickets\nSource: DoTheBay
+GEO:37.77216749999999;-122.4108778
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/36157639/06c578b1-f2d8-417e-9f9d-df351726ac19.jpg
+LAST-MODIFIED:20261229T071938Z
+LOCATION:The Lone Star Saloon\, 1354 Harrison St\, San Francisco\, CA\, 94
+ 103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/9/munecas-needs-money-honey-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Programa de gestión de contingencias en español

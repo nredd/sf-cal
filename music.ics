@@ -40,74 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Union Square’s “Winter Walk” 2026: European-Style Holiday Ma
- rket (Dec. 8-27)
-DTSTART;TZID=America/Los_Angeles:20261221T110000
-DTEND;TZID=America/Los_Angeles:20261221T190000
-DTSTAMP:20261211T055657Z
-UID:funcheap-1650764@sf-cal
-SEQUENCE:0
-CATEGORIES:Live Music Event
-DESCRIPTION:Union Square’s “Winter Walk” 2026: European-Style Holida
- y Market (Dec. 8-27)\nUnion Square Alliance\nWinter Walk returns for the 2
- 026 holiday season\, reimagined as a European-Style Holiday Market on Maid
- en Lane in the heart of Union Square.\nSet against the backdrop of all San
-  Francisco’s iconic holiday experiences\, including the Great Tree\, Ice
-  Skating\, historic restaurants\, luxury shopping and more.\nA tradition b
- eloved by both San Francisco locals and Bay Area visitors\, Winter Walk is
-  a complete holiday experience with something for all ages. Enjoy daily pe
- rformances\, cocktails\, visits from Santa\, and a selection of rotating v
- endors.\nUnion Square’s “Winter Walk” 2026\nDecember 8-27\, 2026\nMo
- nday-Wednesday\, 11a – 7p\nThursday-Sunday\, 11a – 8p\nMaiden Lane\, U
- nion Square\, SF\nFREE | All ages\nFull Schedule:\n\nSoft Opening: Tuesday
- \, December 8\, 2026\nGrand Opening: Wednesday\, December 9\, 2026\n– Ho
- liday playlist all day\n– 24 vendors\, Holiday Bar\n– and the Ribbon C
- utting will be at 4:50pm.\nFull Run: December 9 – December 27\, 2026\n\n
- * Winter Walk closes at 5:00 PM on Christmas Eve\n* Closed Christmas Day\n
- \nWinter Walk Daily Calendar\nExperience activities for all ages daily at 
- Winter Walk! Enjoy rotating musical performances on Grant Ave and the Holi
- day Bar serving hot cocoa\, cocktails and non-alcoholic holiday beverages 
- every day. Explore the calendar below for the day-by-day schedule\, and fo
- llow us on social media for updates.\n\nUnion Square Alliance\n\nEnjoy the
-  Holidays in Union Square\nThe fun...\n\nFree\n\nTickets: https://visituni
- onsquaresf.com/winter-walk\nDetails: https://sf.funcheap.com/union-squares
- -winter-walk-2026-european-style-holiday-market-dec-8-27-9/\nSource: Funch
- eap SF
-IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/Untitl
- ed-Design-4.png
-LAST-MODIFIED:20261211T055657Z
-LOCATION:Maiden Lane\, Union Square\, Maiden Lane\, San Francisco\, CA
-TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/union-squares-winter-walk-2026-european-style-
- holiday-market-dec-8-27-9/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Free Live Music: PSCD Band Plays Jazz Blues + Classical (San Rafae
- l)
-DTSTART;TZID=America/Los_Angeles:20261221T180000
-DTEND;TZID=America/Los_Angeles:20261221T210000
-DTSTAMP:20261222T024307Z
-UID:funcheap-1651280@sf-cal
-SEQUENCE:0
-CATEGORIES:Live Music Event
-DESCRIPTION:Submitted by the Event OrganizerJoin us for a wonderful Monday
-  evening featuring the talented PSCD Band\, bringing together an exciting 
- blend of classical music\, jazz\, and blues!\nExperience beautiful melodie
- s\, soulful rhythms\, and captivating live performances while enjoying del
- icious food\, your favorite drinks\, and our warm\, welcoming atmosphere.\
- n\nMonday\, December 21\n⏰ 6 PM\nRed Rooster Brick Oven\n901 B Street\, 
- San Rafael\, CA\n\nFree\n\nTickets: https://www.facebook.com/events/168919
- 9202996427/\nDetails: https://sf.funcheap.com/free-live-music-pscd-band-pl
- ays-jazz-blues-classical-san-rafael/\nSource: Funcheap SF
-IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/Red-Ro
- oster-Live-Music-Poster-23.png
-LAST-MODIFIED:20261222T024307Z
-LOCATION:Red Rooster Brick Oven\, 901 B St\, San Rafael
-TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/free-live-music-pscd-band-plays-jazz-blues-cla
- ssical-san-rafael/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Live Music with Janet Lee
 DTSTART;TZID=America/Los_Angeles:20261222T180000
 DTEND;TZID=America/Los_Angeles:20261222T210000
@@ -831,18 +763,17 @@ BEGIN:VEVENT
 SUMMARY:Man or Astro-man?\, The Subsonics
 DTSTART;TZID=America/Los_Angeles:20261228T200000
 DTEND;TZID=America/Los_Angeles:20261228T220000
-DTSTAMP:20261228T223737Z
+DTSTAMP:20261229T071938Z
 UID:dothebay-17981801@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Music
 DESCRIPTION:Man or Astro-man?\, The Subsonics\nMonday\, December 28 | Bott
- om Of The Hill\n\n$40\, All Ages\n\nTickets: http://www.bottomofthehill.co
- m/20261228.html\nDetails: https://dothebay.com/events/2026/12/28/man-or-as
- tro-man-the-subsonics-tickets\nSource: DoTheBay
+ om Of The Hill\n\n$40\, All Ages\n\nDetails: https://dothebay.com/events/2
+ 026/12/28/man-or-astro-man-the-subsonics-tickets\nSource: DoTheBay
 GEO:37.7649597;-122.3964408
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35077184/be9d7c7c-faa5-4e59-a82d-67fc803bfaba.jpg
-LAST-MODIFIED:20261228T223737Z
+LAST-MODIFIED:20261229T071938Z
 LOCATION:Bottom Of The Hill\, 1233 17th Street\, San Francisco\, CA\, 9410
  7
 TRANSP:TRANSPARENT
@@ -1087,26 +1018,47 @@ BEGIN:VEVENT
 SUMMARY:Thievery Corporation
 DTSTART;TZID=America/Los_Angeles:20261230T210000
 DTEND;TZID=America/Los_Angeles:20261230T230000
-DTSTAMP:20261223T012747Z
+DTSTAMP:20261229T071938Z
 UID:dothebay-18156125@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Music
 DESCRIPTION:2nd Show Added by Popular Demand!Another Planet Entertainment 
  Presents\nThievery Corporation\nWednesday\, December 30 | The Independent\
- n\n$99.95\, 21+\nAnother Planet Entertainment Presents - Two Nights!\n\nTi
- ckets: https://ticketmaster.evyy.net/c/253185/264167/4272?SharedId=DoStuff
- &u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fthievery-corporation-the-inde
- pendent-tickets%2F15082963%3FREFERRAL_ID%3Dtmfeedbuyat234705%26wt.mc_id%3D
- aff_BUYAT_234705%26camefrom%3DCFC_BUYAT_234705\nDetails: https://dothebay.
- com/events/2026/12/30/thievery-corporation-tickets\nSource: DoTheBay
+ n\n$99.95\, 21+\nSold out\nAnother Planet Entertainment Presents - Two Nig
+ hts!\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?Shared
+ Id=DoStuff&u=https%3A%2F%2Fwww.ticketweb.com%2Fevent%2Fthievery-corporatio
+ n-the-independent-tickets%2F15082963%3FREFERRAL_ID%3Dtmfeedbuyat234705%26w
+ t.mc_id%3Daff_BUYAT_234705%26camefrom%3DCFC_BUYAT_234705\nDetails: https:/
+ /dothebay.com/events/2026/12/30/thievery-corporation-tickets\nSource: DoTh
+ eBay
 GEO:37.7755362;-122.4376556
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35819973/27fcd0f9-f529-47d1-9ef1-90161d175e07.jpg
-LAST-MODIFIED:20261223T012747Z
+LAST-MODIFIED:20261229T071938Z
 LOCATION:The Independent\, 628 Divisadero Street\, San Francisco\, CA\, 94
  117
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/30/thievery-corporation-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Disco Dive DJ Night
+DTSTART;TZID=America/Los_Angeles:20261230T210000
+DTEND;TZID=America/Los_Angeles:20261230T230000
+DTSTAMP:20261229T071938Z
+UID:dothebay-18234218@sf-cal
+SEQUENCE:0
+CATEGORIES:Music
+DESCRIPTION:DISCO DIVE!\n\n9pm-Close\n\nNO COVER!\n\nPresented by Kilowatt
+ .\n\nThis is a 21+ event\n\nFree\nPresented by Kilowatt.\n\nTickets: https
+ ://link.dice.fm/U5df35f6ffd9?pid=717f1d8a\nDetails: https://dothebay.com/e
+ vents/2026/12/30/disco-dive-dj-night-tickets\nSource: DoTheBay
+GEO:37.7650767;-122.423278
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/36170551/138a0afe-547d-482a-b46d-7f73bd841391.jpg
+LAST-MODIFIED:20261229T071938Z
+LOCATION:Kilowatt\, 3160 16th St\, San Francisco\, CA\, 94103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2026/12/30/disco-dive-dj-night-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CALITALO DISCO - DJ Nino Msk & Friends Afro\, Italo\, Funky\, Nu\,
@@ -1463,31 +1415,6 @@ URL:https://dothebay.com/events/2026/12/31/nocturna-new-years-masquerade-t
  ickets
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Deltron 3030 w/ Souls of Mischief & DJ Prince Paul
-DTSTART;TZID=America/Los_Angeles:20261231T203000
-DTEND;TZID=America/Los_Angeles:20261231T223000
-DTSTAMP:20261216T172203Z
-UID:dothebay-17850600@sf-cal
-SEQUENCE:2
-CATEGORIES:Music
-DESCRIPTION:Goldenvoice & KEXP Present\nNYE 2027\nPerforming "Deltron 3030
- "\nDeltron 3030\nwith Souls of Mischief & DJ Prince Paul\n\nThursday\, Dec
- ember 31 | ​The Warfield\n\nAll Ages\nGoldenvoice & KEXP Present: NYE 20
- 27 - Performing "Deltron 3030"\n\nTickets: https://www.axs.com/events/1608
- 390/deltron-3030-performing-deltron-3030-tickets?skin=warfield&src=AEGLIVE
- _WWRFLSFO022715VEN001?cid=usaffdostuff\nDetails: https://dothebay.com/even
- ts/2026/12/31/deltron-3030-performing-deltron-3030-with-dj-prince-paul-sou
- ls-of-mischief-tickets\nSource: DoTheBay
-GEO:37.7827039;-122.4103578
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/34458651/81d95626-d46b-4a31-96f1-905b1898dab8.jpg
-LAST-MODIFIED:20261216T172203Z
-LOCATION:The Warfield\, 982 Market St\, San Francisco\, CA\, 94102
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/31/deltron-3030-performing-deltron
- -3030-with-dj-prince-paul-souls-of-mischief-tickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Above & Beyond New Year's Eve
 DTSTART;TZID=America/Los_Angeles:20261231T210000
 DTEND;TZID=America/Los_Angeles:20261231T230000
@@ -1841,6 +1768,41 @@ LOCATION:The Midway\, 900 Marin St.\, San Francisco\, CA\, 94124
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/31/feral-start-with-jstjr-extended
  -set-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:New Year’s Day: SF’s 1st Sunrise Street Festival 2027 (SoMa)
+DTSTART;TZID=America/Los_Angeles:20270101T060000
+DTEND;TZID=America/Los_Angeles:20270102T010000
+DTSTAMP:20261229T071938Z
+UID:funcheap-1648894@sf-cal
+SEQUENCE:0
+CATEGORIES:Live Music Event
+DESCRIPTION:WomplifeHistory is being made on 11th Street!\nNEW YEARS DAY S
+ UNRISE STREET FAIR\nThis New Year’s Day\, San Francisco’s nightlife co
+ mmunity comes together to create the first-ever block party and music fest
+ ival on 11th Street. For one day only\, the heart of the city’s entertai
+ nment district transforms into a massive open-air celebration featuring 10
+ 0+ DJs\, 8 stages\, food trucks\, local vendors\, and thousands of music l
+ overs welcoming the first sunrise of the year together.\n\nHosted across p
+ articipating venues including DNA Lounge\, Butter\, BuzzWorks\, The Budda\
+ , Bella\, and outdoor street stages\, Sunrise Street Fest turns an iconic 
+ stretch of San Francisco into an all-day dance floor from dawn until dusk.
+  Whether you’re continuing the celebration from New Year’s Eve or star
+ ting your year fresh under the morning sun\, this is your chance to be par
+ t of a historic moment for the city’s music scene.\nFirst-Ever Block Par
+ ty on 11th Street\n100+ DJs\n8 Stages & Participating Venues\nFood Trucks 
+ & Vendors\nFREE Admission 11th Street between Folsom & Harrison\n6AM – 1
+ AM\n11th Street Folsom-Harrison in San Francisco\nOne street. One communit
+ y. One unforgettable way to begin the year\n\nFree\n\nTickets: https://www
+ .facebook.com/events/881241875011373\nDetails: https://sf.funcheap.com/yea
+ rs-day-sfs-1st-sunrise-street-festival-2027-soma/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/11/JAN1_N
+ ewYearsDay.png
+LAST-MODIFIED:20261229T071938Z
+LOCATION:BuzzWorks\, 365 11th St.\, San Francisco\, CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/years-day-sfs-1st-sunrise-street-festival-2027
+ -soma/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:ILLENIUM
@@ -2316,12 +2278,12 @@ URL:https://dothebay.com/events/2027/1/5/techno-tuesday-w-dj-glassjack-tic
  kets
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:MUTANTS Concert
+SUMMARY:MUTANTS Concert - CANCELLED
 DTSTART;TZID=America/Los_Angeles:20270106T173000
 DTEND;TZID=America/Los_Angeles:20270106T193000
-DTSTAMP:20261228T223737Z
+DTSTAMP:20261229T071938Z
 UID:dothebay-18212256@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Music
 DESCRIPTION:Legendary San Francisco local band\, MUTANTS\, take the San Fr
  ancisco Public Library Koret Auditorium stage as part of the opening recep
@@ -2349,7 +2311,7 @@ DESCRIPTION:Legendary San Francisco local band\, MUTANTS\, take the San Fr
 GEO:37.77902;-122.415838
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/36077618/84ff6119-143a-49e2-8882-64c6c82af13f.jpg
-LAST-MODIFIED:20261228T223737Z
+LAST-MODIFIED:20261229T071938Z
 LOCATION:Koret Auditorium (SF Public Library)\, 100 Larkin St\, San Franci
  sco\, CA\, 94102
 TRANSP:TRANSPARENT
