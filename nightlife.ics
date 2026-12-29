@@ -40,43 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:“Motown On Mondays” DJ Night (Madrone Art Bar)
-DTSTART;TZID=America/Los_Angeles:20261221T190000
-DTEND;TZID=America/Los_Angeles:20261222T020000
-DTSTAMP:20261027T222129Z
-UID:funcheap-1644550@sf-cal
-SEQUENCE:0
-CATEGORIES:Club Dj
-DESCRIPTION:Submitted by the Event Organizer“Motown On Mondays” DJ Nig
- ht (Madrone Art Bar)\nMotown on Mondays\nEvery Monday at Madrone\, dance t
- he night away with hosts DJ Gordo Cabeza and guest DJS spinning originals\
- , exclusive remixes\, and close relatives of your favorite Motown songs du
- ring M.O.M. Motown on Mondays.\nMotown on Mondays\nEvery Monday | 7 pm to 
- 2 am\nMadrone Art Bar\, 500 Divisadero St. (at Fell)\, NoPa\nFREE before 8
-  pm\; $5 cover charge after. 21+\n\nUpdated 6/21/21 – Event info last ch
- ecked via http://madroneartbar.com/calendar/website\n\nUpcoming “Motown 
- On Mondays” DJ Night (Madrone Art Bar) Events\nMon 11/2 “Motown On Mon
- days” DJ Night (Madrone Art Bar)Mon 11/9 “Motown On Mondays” DJ Nigh
- t (Madrone Art Bar)Mon 11/16 “Motown On Mondays” DJ Night (Madrone Art
-  Bar)Mon 11/23 “Motown On Mondays” DJ Night (Madrone Art Bar)Mon 11/30
-  “Motown On Mondays” DJ Night (Madrone Art Bar)Mon 12/7 “Motown On M
- ondays” DJ Night (Madrone Art Bar)Mon 12/14 “Motown On Mondays” DJ N
- ight (Madrone Art Bar)Mon 12/21 “Motown On Mondays” DJ Night (Madrone 
- Art Bar)Disclaimer: Please double check event information with the event o
- rganizer as events can be canceled\, details can change after they are add
- ed to our calendar\, and errors do occur.\n\nFree\n\nTickets: http://madro
- neartbar.com/calendar/\nDetails: https://sf.funcheap.com/motown-on-mondays
- -dj-night-madrone-art-bar-293/\nSource: Funcheap SF
-IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2013/09/139845
- 7_10153516577385360_391433010_o1.jpg
-LAST-MODIFIED:20261027T222129Z
-LOCATION:Madrone Art Bar\, 500 Divisadero Street\, San Francisco\, CA 9411
- 7
-TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/motown-on-mondays-dj-night-madrone-art-bar-293
- /
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Grupo de Asistencia Legal del Programa Latino
 DTSTART;TZID=America/Los_Angeles:20261222T150000
 DTEND;TZID=America/Los_Angeles:20261222T170000
@@ -2773,6 +2736,36 @@ LOCATION:The Lone Star Saloon\, 1354 Harrison St\, San Francisco\, CA\, 94
  103
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/9/munecas-needs-money-honey-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:City Saturdays by Good Excuse
+DTSTART;TZID=America/Los_Angeles:20270109T220000
+DTEND;TZID=America/Los_Angeles:20270110T000000
+DTSTAMP:20261229T172204Z
+UID:dothebay-18240456@sf-cal
+SEQUENCE:0
+CATEGORIES:DJ/Parties
+DESCRIPTION:Presented by Good Excuse\nCity Saturdays\nSaturday\, January 9
+  | Privé San Francisco\nGood Excuse presents City Saturdays at Privé\, h
+ osted by JairrenLillard. Soundtrack by HerbMadeThisBeat\, NateJucce and Cl
+ o Money.\nDoors at 10 PM\, music until 2 AM. RSVP on Eventbrite and be at 
+ the door before 11 PM to get in free. After 11 PM it's $30 at the door. Up
+ scale attire. 21 and over with valid government photo ID.\nPrivé is a nig
+ htclub at 1535 Folsom Street in SoMa\, open since November 2026\, with two
+  bars\, a DJ booth set into the floor and curved banquettes along every wa
+ ll. Table reservations at privesflounge.com.\n\nFree with RSVP before 11 P
+ M\, $30 after. 21 and over with valid government photo ID.\nGood Excuse pr
+ esents:\n\nTickets: https://consumer.pxf.io/APvP5J?u=https%3A%2F%2Fwww.eve
+ ntbrite.com%2Fe%2F2008140250547\nDetails: https://dothebay.com/events/2027
+ /1/9/city-saturdays-by-good-excuse-tickets\nSource: DoTheBay
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/36199844/c131cdcd-c9c7-4962-9eff-34d1843c6be4.jpg
+LAST-MODIFIED:20261229T172204Z
+LOCATION:Privé San Francisco\, 1535 Folsom Street\, San Francisco\, CA\, 
+ 94103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/1/9/city-saturdays-by-good-excuse-tic
+ kets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Programa de gestión de contingencias en español

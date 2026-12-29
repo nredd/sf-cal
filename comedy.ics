@@ -781,27 +781,6 @@ TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/27/ismo-live-tickets
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Haight Laughsbury Comedy Show (San Francisco)
-DTSTART;TZID=America/Los_Angeles:20261228T193000
-DTEND;TZID=America/Los_Angeles:20261228T210000
-DTSTAMP:20261227T055628Z
-UID:caldiscovery-comedy-0b9d527f541dfff6@sf-cal
-SEQUENCE:2
-CATEGORIES:comedy
-DESCRIPTION:Showcase of Bay Area comedy stars at O’Reilly’s Pub\, San 
- Francisco!\n\nPublished by Doug Cordell\nContains information from CalDisc
- overy (caldiscovery.com)\, ODbL 1.0\n\nDetails: http://www.dougcordell.com
- /events/2026/2/9/haight-laughsbury-comedy-show-san-francisco-kd45c-hrbkp?u
- tm_source=caldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca\nSourc
- e: CalDiscovery
-LAST-MODIFIED:20261227T055628Z
-LOCATION:O'Reilly's Pub\, 1840 Haight Street\, San Francisco\, CA\, 94117
-TRANSP:TRANSPARENT
-URL:http://www.dougcordell.com/events/2026/2/9/haight-laughsbury-comedy-sh
- ow-san-francisco-kd45c-hrbkp?utm_source=caldiscovery&utm_medium=ics&utm_ca
- mpaign=san-francisco-ca
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Emily Van Dyke
 DTSTART;TZID=America/Los_Angeles:20261228T193000
 DTEND;TZID=America/Los_Angeles:20261228T213000
@@ -820,38 +799,6 @@ LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\,
  94111
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/28/emily-van-dyke-tickets
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Monday Night Hubba: The Star Wars Holiday Show
-DTSTART;TZID=America/Los_Angeles:20261228T200000
-DTEND;TZID=America/Los_Angeles:20261228T220000
-DTSTAMP:20261105T012941Z
-UID:caldiscovery-comedy-95e148b3f99d84c5@sf-cal
-SEQUENCE:1
-CATEGORIES:comedy,dance
-DESCRIPTION:Hubba Hubba Revue presents\nMONDAY NIGHT HUBBA: THE STAR WARS 
- HOLIDAY SHOW\n\nFeaturing performances by:\n\nDame\nSophie Rose Bisou\nLil
- ' Miss Becca & Ace Reddick\nPearl E. Gates\nAfternoon Delight\nLuma Jaguar
- \nOphelia Coeur de Noir\n\nHosted by:\n\nAdmiral Kingfish & Red Guard Bett
- ie\n\nIt's just not Life Day without burlesque!\n\nMonday Night Hubba is t
- he perfect way to start your week sexy: with cocktails\, tease\, comedy an
- d a more intimate experience than Hubba's big monthly extravaganzas! Each 
- Monday night is a fun-filled\, shimmering showcase of local\, national and
-  international burlesque and variety talent -- and a chance to see the mos
- t dazzling debuts before they hit it big!\n\nBuy tickets: https://www.dnal
- ounge.com/calendar/2026/12-28d.html\n\nWatch and listen:\nHubba Hubba Revu
- e: Promo Reel: https://youtu.be/kCiLZYFLf78\n\nburlesque.\ndoors @ 8pm\;\n
- show @ 9pm - 10:30pm.\n18+ with ID.\n\nGen. Adm.: $10 advance\;\n$15 door\
- ;\nReserved Seating: $15 advance\;\n$20 door.\n\nPublished by DNA Lounge\n
- Contains information from CalDiscovery (caldiscovery.com)\, ODbL 1.0\n\nDe
- tails: https://www.dnalounge.com/calendar/2026/12-28d.html?utm_source=cald
- iscovery&utm_medium=ics&utm_campaign=san-francisco-ca\nSource: CalDiscover
- y
-LAST-MODIFIED:20261105T012941Z
-LOCATION:DNA Lounge\, 375 Eleventh Street\, San Francisco\, CA 94103
-TRANSP:TRANSPARENT
-URL:https://www.dnalounge.com/calendar/2026/12-28d.html?utm_source=caldisc
- overy&utm_medium=ics&utm_campaign=san-francisco-ca
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Mirthquake: Monday Live Comedy in the Richmond w/ $5 Drinks
@@ -3439,17 +3386,20 @@ BEGIN:VEVENT
 SUMMARY:Bits (mostly) Queer Comedy!
 DTSTART;TZID=America/Los_Angeles:20270115T193000
 DTEND;TZID=America/Los_Angeles:20270115T210000
-DTSTAMP:20261228T114642Z
+DTSTAMP:20261229T172204Z
 UID:caldiscovery-comedy-3848c342cfa4828f@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:comedy
 DESCRIPTION:Get up-to-date information at: https://luma.com/bvnkzq1m\n\nAd
  dress:\nCheck event page for more details.\n\nHosted by The Love Potion Li
  brary & Caleb Zeringue\n\nPublished by The Love Potion Library\nContains i
- nformation from CalDiscovery (caldiscovery.com)\, ODbL 1.0\n\nSource: CalD
- iscovery
-LAST-MODIFIED:20261228T114642Z
+ nformation from CalDiscovery (caldiscovery.com)\, ODbL 1.0\n\nDetails: htt
+ ps://luma.com/bvnkzq1m?utm_source=caldiscovery&utm_medium=ics&utm_campaign
+ =san-francisco-ca\nSource: CalDiscovery
+LAST-MODIFIED:20261229T172204Z
 TRANSP:TRANSPARENT
+URL:https://luma.com/bvnkzq1m?utm_source=caldiscovery&utm_medium=ics&utm_c
+ ampaign=san-francisco-ca
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:“The Stoner Comedy Jam” Friday Nights
