@@ -2720,17 +2720,20 @@ BEGIN:VEVENT
 SUMMARY:Anna von Hausswolff
 DTSTART;TZID=America/Los_Angeles:20270109T200000
 DTEND;TZID=America/Los_Angeles:20270109T220000
-DTSTAMP:20261127T014655Z
+DTSTAMP:20261229T234452Z
 UID:dothebay-17049597@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Music
-DESCRIPTION:$25-$30\n\nTickets: https://wl.seetickets.us/event/anna-von-ha
- usswolff/683672?afflky=GreatAmericanMusicHall\nDetails: https://dothebay.c
- om/events/2027/1/9/anna-von-hausswolff-tickets\nSource: DoTheBay
+DESCRIPTION:Anna von Hausswolff is a Swedish known for her gothic\, organ
+ ‑driven music and acclaimed albums such as Ceremony\, The Miraculous\, D
+ ead Magic\, and her 2025 release ICONOCLASTS.\n\n$25-$30\n\nTickets: https
+ ://wl.seetickets.us/event/anna-von-hausswolff/683672?afflky=GreatAmericanM
+ usicHall\nDetails: https://dothebay.com/events/2027/1/9/anna-von-hausswolf
+ f-tickets\nSource: DoTheBay
 GEO:37.7848325;-122.418809
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/30730191/50682547-35c7-4a61-8a3a-de8f0e006256.jpg
-LAST-MODIFIED:20261127T014655Z
+LAST-MODIFIED:20261229T234452Z
 LOCATION:Great American Music Hall\, 859 O'farrell Street\, San Francisco\
  , CA\, 94109
 TRANSP:TRANSPARENT
@@ -6299,6 +6302,40 @@ TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/2/12/omar-sold-out-tickets
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Ali Farahani (Open 2 Close)
+DTSTART;TZID=America/Los_Angeles:20270212T220000
+DTEND;TZID=America/Los_Angeles:20270213T000000
+DTSTAMP:20261229T234452Z
+UID:dothebay-18232084@sf-cal
+SEQUENCE:0
+CATEGORIES:Music
+DESCRIPTION:Safra & Set Underground are excited to welcome Ali Farahani ba
+ ck to San Francisco on Friday\, February 12th\, at Public Works.\n\nFriday
+ \, February 12th\, 10pm - 3am\n\nMain Room / 21+ / Limited Capacity\n\nWan
+ t free entry? Check out the PW Union where members get event access\, drin
+ ks\, skip the line\, and more starting at just $12/month or $10 with an an
+ nual plan: www.publicsf.com/membership\n\nAli Farahani (Open 2 Close)\n\nS
+ afra & Set Underground are excited to welcome Ali Farahani back to San Fra
+ ncisco on Friday\, February 12th\, at Public Works.\n\nKnown for his uniqu
+ e blend of deep and organic house with Middle Eastern influences\, Ali has
+  become a favorite among the underground music community.\n\nJoin us for a
+  night of great music\, good people\, and dancing at one of San Francisco
+ ’s favorite clubs.\n\nSee you on the dance floor!\n\n**Friday\, February
+  12th\, 2027**\n\nPublic Works\, San Francisco\n\nPresented by Safra & Set
+  Underground\n\nTickets: https://consumer.pxf.io/APvP5J?u=https%3A%2F%2Fww
+ w.eventbrite.com%2Fe%2Fali-farahani-open-2-close-tickets-2007776978992\nDe
+ tails: https://dothebay.com/events/2027/2/12/ali-farahani-open-2-close-tic
+ kets\nSource: DoTheBay
+GEO:37.7688759;-122.4194268
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/36195356/c0a0e108-f429-4e79-8896-83b44c2c6dd2.jpg
+LAST-MODIFIED:20261229T234452Z
+LOCATION:Public Works\, 161 Erie Street\, San Francisco\, CA\, 94103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/2/12/ali-farahani-open-2-close-ticket
+ s
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:“Sketchboard”: Figure Drawing Art Class & Live Music | SF
 DTSTART;TZID=America/Los_Angeles:20270213T140000
 DTEND;TZID=America/Los_Angeles:20270213T170000
@@ -7545,6 +7582,162 @@ LAST-MODIFIED:20261228T223737Z
 LOCATION:1015 Folsom St\, San Francisco\, CA\, 94103
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/2/26/ben-sterling-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Earlybirds Club
+DTSTART;TZID=America/Los_Angeles:20270227T180000
+DTEND;TZID=America/Los_Angeles:20270227T200000
+DTSTAMP:20261229T234452Z
+UID:dothebay-18149250@sf-cal
+SEQUENCE:0
+CATEGORIES:Music
+DESCRIPTION:Earlybirds Club\nSaturday\, February 27 | August Hall\n\n21+\n
+ Sold out\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?Sh
+ aredId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fearlybirds-club-san-
+ francisco-california-02-27-2027%2Fevent%2F1C006572D3828313\nDetails: https
+ ://dothebay.com/events/2027/2/27/earlybirds-club-tickets\nSource: DoTheBay
+GEO:37.7875878;-122.4096056
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35791516/7c58ab11-66d4-41ec-a891-10cf444a4eba.jpg
+LAST-MODIFIED:20261229T234452Z
+LOCATION:August Hall\, 420 Mason St\, San Francisco\, CA\, 94102
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/2/27/earlybirds-club-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Caroline Rose
+DTSTART;TZID=America/Los_Angeles:20270227T190000
+DTEND;TZID=America/Los_Angeles:20270227T210000
+DTSTAMP:20261229T234452Z
+UID:dothebay-17979128@sf-cal
+SEQUENCE:0
+CATEGORIES:Music
+DESCRIPTION:Another Planet Entertainment & Noise Pop Festival 2027 present
+ \nUncle Carol's World of Fun Tour\nCaroline Rose\n\nSaturday\, February 27
+  | The Castro\n\nFishtailing across a trimmed sod lawn\, the parking lot o
+ f a box-store strip mall\, a fast food drive-thru––it’s a hyperreal 
+ Americana fantasy that calls Caroline Rose (she/they) home on Gentling the
+  Horse at the Walt Whitman Mall. The release doubles as the debut of SUCK 
+ records\, the LA based artist’s own imprint—a fitting next form for an
+  enigmatic musician whose work resists settling into one shape.\n\nGentlin
+ g the Horse at the Walt Whitman Mall stretches the ordinary into the uncan
+ ny. The record pairs sharply observed\, memoiristic songwriting with expan
+ sive guitar textures that render the everyday with violent clarity and myt
+ hic scale. Beneath its melodic sweep and signature hooks runs a current of
+  violence and American dream leakage.\n\nIt’s Ennio Morricone with an AR
+ 15: surf guitars\, spaghetti westerns\, and suburban dread colliding until
+  they become their own sharp vernacular. Reality is unstable\, so we’ll 
+ keep telling stories—and for Rose\, the sinister slickness of the everyd
+ ay grows a new head.\n\nWorking with producer John Congleton\, Rose built 
+ the record through humor\, layering\, and instinct rather than polish. Son
+ gs like “Conversations with Shiv\,” “Goddamn Train\,” and “Every
+ thing in its Right Place” were recorded in studio for the first time\, w
+ ith sessions that prized first impulses over perfection. The result is pan
+ oramic but ne...\n\nall ages\nAnother Planet Entertainment & Noise Pop Fes
+ tival 2027 present: Uncle Carol's World of Fun Tour\nListed time is doors\
+ n\nTickets: https://thecastro.com/events/caroline-rose-270227\nDetails: ht
+ tps://dothebay.com/events/2027/2/27/caroline-rose-tickets\nSource: DoTheBa
+ y
+GEO:37.7619917;-122.4347365
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35065404/e1e7add5-f380-4b04-94f8-9341aa4be49d.jpg
+LAST-MODIFIED:20261229T234452Z
+LOCATION:The Castro\, 429 Castro St\, San Francisco\, CA\, 94114
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/2/27/caroline-rose-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sullivan King
+DTSTART;TZID=America/Los_Angeles:20270227T190000
+DTEND;TZID=America/Los_Angeles:20270227T210000
+DTSTAMP:20261229T234452Z
+UID:dothebay-18073097@sf-cal
+SEQUENCE:0
+CATEGORIES:Music
+DESCRIPTION:ENTER TO WIN A PAIR OF TICKETS ON OUR INSTAGRAM!\n\nAnother Pl
+ anet Entertainment Presents\nSullivan King\nwith CHYL\, Paper Skies\, 2DY4
+ \n\nSaturday\, February 27 | Bill Graham Civic Auditorium\n\nPRESALE: WEDN
+ ESDAY\, NOVEMBER 18 @ 11AM with PASSWORD 'BONEBREAKER'\nON SALE: THURSDAY\
+ , NOVEMBER 19 @ 11AM\n\nSullivan King makes music to rage to. As a produce
+ r\, guitarist\, vocalist\, and songwriter he fuses dubstep and rock creati
+ ng his own space in the electronic and alternative scenes. Sullivan King
+ ’s unique live show finds the artist shredding on guitar\, singing\, DJi
+ ng\, and jumping into the pit. 2026 starts with Sullivan King’s first he
+ adline European tour\, followed by a packed festival season including Welc
+ ome to Rockville and headlining Ultra Europe\, the continuation of his Veg
+ as residency and a diverse music release schedule featuring upcoming colla
+ borations with heavyweight names across Hard Rock\, Alternative and Electr
+ onic. The King has previously worked with T-Pain\, Holy Priest\, Trym\, NG
+ HTMRE\, Excision\, Ice Nine Kills\, Subtronics\, Kayzo\, SVDDEN Death\, Sl
+ ander\, DJ Diesel (Shaq)\, and Papa Roach.\n\n“Raised on a diet of as mu
+ ch post-hardcore as dubstep\, he’s setting out to bring the rock and EDM
+  communities together in a way that no-one has done before.” – Jack Ro
+ gers\, Rock Sound\n\nCHYL is a Los Angeles-based electronic dance music pr
+ oducer and DJ who’s passion for speed has infected dance floors\, fashio
+ n\, and car culture worldwide.\n\nTrading a finance degree from Columbia U
+ niversity for the wo...\n\n18+\nAnother Planet Entertainment Presents\n\nT
+ ickets: https://ticketmaster.evyy.net/c/253185/264167/4272?SharedId=DoStuf
+ f&u=https%3A%2F%2Fwww.ticketmaster.com%2Fsullivan-king-18-san-francisco-ca
+ lifornia-02-27-2027%2Fevent%2F1C00655AFBEFF91C%3Fcamefrom%3DCFC_ANOTHERPLA
+ NET_web%26brand%3Danotherplanet\nDetails: https://dothebay.com/events/2027
+ /2/27/sullivan-king-bill-graham-civic-auditorium-tickets\nSource: DoTheBay
+GEO:37.77814499999999;-122.4174374
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35460956/257f12b6-8cb2-4452-94e8-1c9a33499cd4.jpg
+LAST-MODIFIED:20261229T234452Z
+LOCATION:Bill Graham Civic Auditorium\, 99 Grove Street\, San Francisco\, 
+ CA\, 94102
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/2/27/sullivan-king-bill-graham-civic-
+ auditorium-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Santana
+DTSTART;TZID=America/Los_Angeles:20270227T200000
+DTEND;TZID=America/Los_Angeles:20270227T220000
+DTSTAMP:20261229T234452Z
+UID:dothebay-18092007@sf-cal
+SEQUENCE:0
+CATEGORIES:Music
+DESCRIPTION:Planet of Free Will Global Tour 2027\nSantana\nSaturday\, Febr
+ uary 27 | The Fillmore\n\nSold out\nPlanet of Free Will Global Tour 2027\n
+ \nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?SharedId=DoS
+ tuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fsantana-planet-of-free-will-gl
+ obal-san-francisco-california-02-27-2027%2Fevent%2F1C00656D9AFDB4A9\nDetai
+ ls: https://dothebay.com/events/2027/2/27/santana-planet-of-free-will-glob
+ al-tour-2027-tickets\nSource: DoTheBay
+GEO:37.7840042;-122.4331332
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35541630/ea07ba31-a93e-4e63-b92e-ed7181fd29d7.png
+LAST-MODIFIED:20261229T234452Z
+LOCATION:The Fillmore\, 1805 Geary Boulevard\, San Francisco\, CA\, 94115
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/2/27/santana-planet-of-free-will-glob
+ al-tour-2027-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MC4D
+DTSTART;TZID=America/Los_Angeles:20270227T210000
+DTEND;TZID=America/Los_Angeles:20270227T230000
+DTSTAMP:20261229T234452Z
+UID:dothebay-18064467@sf-cal
+SEQUENCE:0
+CATEGORIES:Music
+DESCRIPTION:Please note - there is a delivery delay set for 2 weeks prior 
+ to show.\n\n21+\nAnother Planet Entertainment Presents\n\nTickets: https:/
+ /ticketmaster.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u=https%3A%2F
+ %2Fwww.ticketweb.com%2Fevent%2Fmc4d-the-independent-tickets%2F14414134%3FR
+ EFERRAL_ID%3Dtmfeedbuyat234705%26wt.mc_id%3Daff_BUYAT_234705%26camefrom%3D
+ CFC_BUYAT_234705\nDetails: https://dothebay.com/events/2027/2/27/mc4d-tick
+ ets\nSource: DoTheBay
+GEO:37.7755362;-122.4376556
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35423874/714b3687-fe05-462d-9245-80192e378ce3.jpg
+LAST-MODIFIED:20261229T234452Z
+LOCATION:The Independent\, 628 Divisadero Street\, San Francisco\, CA\, 94
+ 117
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/2/27/mc4d-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:2027 Stern Grove Festival Season Opening: E-40
