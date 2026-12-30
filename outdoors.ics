@@ -40,47 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Japanese Tea Garden’s Free Admission Hour (Golden Gate Park)
-DTSTART;TZID=America/Los_Angeles:20261223T090000
-DTEND;TZID=America/Los_Angeles:20261223T100000
-DTSTAMP:20261030T011525Z
-UID:funcheap-1644882@sf-cal
-SEQUENCE:0
-CATEGORIES:Outdoors
-DESCRIPTION:Japanese Tea Garden’s Free Admission Hour (Golden Gate Park)
- \nJapanese Tea Garden\nThe Japanese Tea Garden provides visitors from arou
- nd the world with an opportunity to experience the natural beauty\, tranqu
- ility\, and harmony of a Japanese-style garden in the heart of San Francis
- co’s Golden Gate Park.\nOriginally created as a “Japanese Village” e
- xhibit for the 1894 California Midwinter International Exposition\, the Ja
- panese Tea Garden endures as one of the most popular attractions in San Fr
- ancisco\, featuring classic elements such as an arched drum bridge\, pagod
- as\, stone lanterns\, stepping stone paths\, native Japanese plants\, sere
- ne koi ponds\, and a zen garden. Cherry blossom trees bloom throughout the
-  garden in March and April.\nAdmission to the Japanese Tea Garden is free 
- for San Francisco residents with valid ID. Free hours for everyone (even n
- on-residents) are 9-10 am every Monday\, Wednesday and Friday.\n\nPlease n
- ote that hours and costs change frequently.\nJapanese Tea Garden\n75 Hagiw
- ara Tea Garden\, Golden Gate Park\, SF\nFREE for San Francisco Residents w
- / ID\nFREE for Everyone from 9-10 am on Mondays\, Wednesdays and Fridays\n
- Non Resident Fees\nAdults: Tickets start at $16 (depends on season)\nSenio
- rs (ages 65+ w/ID) $7\nYouth (ages 12-17) $7\nChildren (ages 5-11) $3\nChi
- ldren (under 5) FREE\nOpen Daily at 9am-Last Entry\nLast entry is 30 minut
- es before closing. Last entry changes seasonally.\nSpring – Summer Last 
- Entry\nMarch – October: 5:30pm\nFall – Winter Last Entry\nNovember –
-  February:...\n\nFree\n\nTickets: https://www.japaneseteagardensf.com/vist
- \nDetails: https://sf.funcheap.com/japanese-tea-gardens-free-admission-hou
- r-golden-gate-park-469/\nSource: Funcheap SF
-IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2020/07/japane
- seteagarden-scaled-e1595352236641.jpeg
-LAST-MODIFIED:20261030T011525Z
-LOCATION:Japanese Tea Garden\, 75 Hagiwara Tea Garden Dr\, San Francisco\,
-  CA
-TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/japanese-tea-gardens-free-admission-hour-golde
- n-gate-park-469/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:SF’s Christmas Eve Ice Skating at Union Square
 DTSTART;TZID=America/Los_Angeles:20261224T100000
 DTEND;TZID=America/Los_Angeles:20261224T230000
@@ -817,6 +776,49 @@ LOCATION:San Francisco Botanical Garden\, 1199 9th Avenue\, San Francisco\
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/nye-at-lightscape-immersive-holiday-light-trai
  l-golden-gate-park-2/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:New Year’s Eve 2026 Roller Disco + Balloon Drop (Church of 8 Whe
+ els)
+DTSTART;TZID=America/Los_Angeles:20261231T190000
+DTEND;TZID=America/Los_Angeles:20270101T003000
+DTSTAMP:20261230T234306Z
+UID:funcheap-1652987@sf-cal
+SEQUENCE:0
+CATEGORIES:Sports Fitness
+DESCRIPTION:D. Miles Jr. The GodFather of SkateChurch Of 8 Wheels hosts an
+  all-ages New Year’s Eve roller-skating session from 7:00 PM to 12:30 AM
+ \, with D. Miles Jr. as host. The evening includes a midnight balloon drop
+  and champagne toast\, with apple cider for minors. Skate rental is availa
+ ble separately.\nOriginal Event Description:\n_Skate New Year’s Eve at t
+ he Church of 8 Wheels. It’s time to celebrate 2026 and look forward to 2
+ 027 at the Church of 8 Wheels!!!Come celebrate New Year’s Eve with us at
+  the Church of 8 Wheels!!! We are presenting a special session from 7PM to
+  12:30 AM. All ages are welcome!!! There will be a balloon drop and champa
+ gne toast at midnight. Apple cide for minors!!! The GodFather of Skate\, D
+ . Miles Jr. will be your host for the evening!!!GET YOUR TICKETS NOW!!! $3
+ 0 TO ENTER – $5 FOR SKATE RENTAL. THERE WILL BE A LIMITED TICKET SUPPLY!
+ !! GET YOURS NOW!!!NO REFUNDS!!! Attendees are NOT allowed to transfer the
+ ir registration between this event and another event. Be sure you are sele
+ cting the proper date and time you want to skateWant to bring a group? Que
+ stions? E-mail rose.miles5@gmail.comThis is a 360 VR video. Place your mou
+ se on the screen\, click and hold to move the view. General Admission – 
+ 34.67 Skate Rental – $8.32_\nText extracted from provided image:\nTHURS.
+  DECEMBER 31 • 7PM to MIDNIGHT\nChurch of 8 Wheels\nNEW YEAR’S EVE\n20
+ 27\nROLLER DISCO\nMIDNIGHT BALLOON DROP + TOAST\nALL AGES WELCOME • $30 
+ ADMISSION • $5 SKATE RENTAL\n\n$34.67\n\nTickets: https://www.eventbrite
+ .com/e/skate-new-years-eve-at-the-church-of-8-wheels-tickets-2005428046271
+ \nDetails: https://sf.funcheap.com/years-eve-2026-roller-disco-balloon-dro
+ p-church-8-wheels/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/https-
+ 3A-2F-2Fcdn.evbuc_.com-2Fimages-2F1198647871-2F146401415103-2F1-2Foriginal
+ .20261124-231055.jpg
+LAST-MODIFIED:20261230T234306Z
+LOCATION:Church Of 8 Wheels\, 554 Fillmore Street\, San Francisco\, CA 941
+ 17
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/years-eve-2026-roller-disco-balloon-drop-churc
+ h-8-wheels/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Free Admission Day at SF Botanical Garden for New Year’s Day 202
@@ -3641,6 +3643,50 @@ LOCATION:The Great Highway\, Judah and Great Highway\, San Francisco\, CA
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/sfs-sundays-at-the-beach-free-yoga-day-great-h
  ighway-43/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Santa Cruz Warriors Vs. Austin Spurs
+DTSTART;TZID=America/Los_Angeles:20270228T130000
+DTEND;TZID=America/Los_Angeles:20270228T150000
+DTSTAMP:20261230T234306Z
+UID:dothebay-18108610@sf-cal
+SEQUENCE:0
+CATEGORIES:Sports
+DESCRIPTION:Santa Cruz Warriors Vs. Austin Spurs\n\nTickets: https://ticke
+ tmaster.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww
+ .ticketmaster.com%2Fsanta-cruz-warriors-vs-austin-spurs-san-francisco-cali
+ fornia-02-28-2027%2Fevent%2F1C00656DD4FF42B5\nDetails: https://dothebay.co
+ m/events/2027/2/28/santa-cruz-warriors-vs-austin-spurs-tickets\nSource: Do
+ TheBay
+GEO:37.7688295;-122.3894164
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35617321/f9acbb8d-6344-4958-8793-e4a78ff0381a.png
+LAST-MODIFIED:20261230T234306Z
+LOCATION:Chase Center\, 300 South Street\, San Francisco\, CA\, 94158
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/2/28/santa-cruz-warriors-vs-austin-sp
+ urs-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:San Francisco Giants vs. Cincinnati Reds
+DTSTART;TZID=America/Los_Angeles:20270228T190000
+DTEND;TZID=America/Los_Angeles:20270228T210000
+DTSTAMP:20261230T234306Z
+UID:dothebay-17817149@sf-cal
+SEQUENCE:0
+CATEGORIES:Sports
+DESCRIPTION:Watch San Francisco Giants vs. Cincinnati Reds\n\nAll Ages\n\n
+ Tickets: https://www.mlb.com/giants/schedule/\nDetails: https://dothebay.c
+ om/events/2027/2/28/san-francisco-giants-vs-cincinnati-reds-tickets\nSourc
+ e: DoTheBay
+GEO:37.778349;-122.3877
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/34320984/666b281b-d8d9-4d99-95ca-ec1ff6540e74.jpg
+LAST-MODIFIED:20261230T234306Z
+LOCATION:Oracle Park\, 24 Willie Mays Plaza\, San Francisco\, CA\, 94107
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/2/28/san-francisco-giants-vs-cincinna
+ ti-reds-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Intro to Personal Safety & Self-Defense Class | SF
