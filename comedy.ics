@@ -41,67 +41,6 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 SUMMARY:Ali Wong Live
-DTSTART;TZID=America/Los_Angeles:20261222T190000
-DTEND;TZID=America/Los_Angeles:20261222T210000
-DTSTAMP:20261223T102007Z
-UID:dothebay-17099296@sf-cal
-SEQUENCE:4
-CATEGORIES:Comedy
-DESCRIPTION:Ali Wong Live\nTuesday\, December 22 | The Masonic\n\nDoors op
- en at 6pm\n\nSold out\n\nDetails: https://dothebay.com/events/2026/12/22/a
- li-wong-live-tickets\nSource: DoTheBay
-GEO:37.7911829;-122.412938
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/30907421/db9863e8-23fe-44db-aa45-a478bc4d557d.png
-LAST-MODIFIED:20261223T102007Z
-LOCATION:The Masonic\, 1111 California St.\, San Francisco\, CA\, 94108
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/22/ali-wong-live-tickets
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Sammy Obeid
-DTSTART;TZID=America/Los_Angeles:20261222T190000
-DTEND;TZID=America/Los_Angeles:20261222T210000
-DTSTAMP:20261223T102007Z
-UID:dothebay-18095549@sf-cal
-SEQUENCE:2
-CATEGORIES:Comedy
-DESCRIPTION:Sammy Obeid\nTuesday\, December 22 | ​Cobb's Comedy Club\n\n
- 18+\n\nDetails: https://dothebay.com/events/2026/12/22/sammy-obeid-tickets
- \nSource: DoTheBay
-GEO:37.802989;-122.4143902
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/35557509/dc862a77-e35b-4441-92d0-a72b3d612b7a.png
-LAST-MODIFIED:20261223T102007Z
-LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
- 3
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/22/sammy-obeid-tickets
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Joe Klocek & Friends
-DTSTART;TZID=America/Los_Angeles:20261222T193000
-DTEND;TZID=America/Los_Angeles:20261222T213000
-DTSTAMP:20261223T102007Z
-UID:dothebay-17909118@sf-cal
-SEQUENCE:4
-CATEGORIES:Comedy
-DESCRIPTION:Joe Klocek & Friends\nTuesday\, December 22 | ​Punch Line Sa
- n Francisco\n\n18+\n\nDetails: https://dothebay.com/events/2026/12/22/joe-
- klocek-friends-tickets\nSource: DoTheBay\n\nAlso listed on:\n- https://sf.
- funcheap.com/sfs-iconic-punchline-comedy-club-secret-guest-list-joe-klocek
- -friends-3/
-GEO:37.795486;-122.4001359
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/34739199/a99feb64-b066-476c-ae5e-21a3a188dd11.png
-LAST-MODIFIED:20261223T102007Z
-LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\, 
- 94111
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/22/joe-klocek-friends-tickets
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ali Wong Live
 DTSTART;TZID=America/Los_Angeles:20261223T190000
 DTEND;TZID=America/Los_Angeles:20261223T210000
 DTSTAMP:20261224T103544Z
@@ -845,19 +784,17 @@ BEGIN:VEVENT
 SUMMARY:Ruby Setnik
 DTSTART;TZID=America/Los_Angeles:20261229T193000
 DTEND;TZID=America/Los_Angeles:20261229T213000
-DTSTAMP:20261203T023344Z
+DTSTAMP:20261230T064414Z
 UID:dothebay-17778697@sf-cal
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:Comedy
 DESCRIPTION:Ruby Setnik\nTuesday\, December 29 | ​Punch Line San Francis
- co\n\n18+\n\nTickets: https://ticketmaster.evyy.net/c/253185/264167/4272?S
- haredId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com%2Fruby-setnik-san-fra
- ncisco-california-12-29-2026%2Fevent%2F1C0065199516B38A\nDetails: https://
- dothebay.com/events/2026/12/29/ruby-setnik-tickets\nSource: DoTheBay
+ co\n\n18+\n\nDetails: https://dothebay.com/events/2026/12/29/ruby-setnik-t
+ ickets\nSource: DoTheBay
 GEO:37.795486;-122.4001359
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34121931/25d32026-03d6-4a9f-9fb3-d2b2fea51681.png
-LAST-MODIFIED:20261203T023344Z
+LAST-MODIFIED:20261230T064414Z
 LOCATION:Punch Line San Francisco\, 444 Battery St\, San Francisco\, CA\, 
  94111
 TRANSP:TRANSPARENT
@@ -867,21 +804,18 @@ BEGIN:VEVENT
 SUMMARY:Comedy Allstars featuring Taylor Williamson
 DTSTART;TZID=America/Los_Angeles:20261229T193000
 DTEND;TZID=America/Los_Angeles:20261229T213000
-DTSTAMP:20261203T023344Z
+DTSTAMP:20261230T064414Z
 UID:dothebay-17985537@sf-cal
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:Comedy
 DESCRIPTION:Comedy Allstars featuring Taylor Williamson\nTuesday\, Decembe
- r 29 | ​Cobb's Comedy Club\n\n18+\n\nTickets: https://ticketmaster.evyy.
- net/c/253185/264167/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster
- .com%2Fcomedy-allstars-featuring-taylor-williamson-san-francisco-californi
- a-12-29-2026%2Fevent%2F1C0065540D2C8E69\nDetails: https://dothebay.com/eve
- nts/2026/12/29/comedy-allstars-featuring-taylor-williamson-tickets\nSource
- : DoTheBay
+ r 29 | ​Cobb's Comedy Club\n\n18+\n\nDetails: https://dothebay.com/event
+ s/2026/12/29/comedy-allstars-featuring-taylor-williamson-tickets\nSource: 
+ DoTheBay
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35095273/d5cb9fa7-405e-4321-bb88-0bcdf9d836f3.png
-LAST-MODIFIED:20261203T023344Z
+LAST-MODIFIED:20261230T064414Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
@@ -892,15 +826,15 @@ BEGIN:VEVENT
 SUMMARY:Silver Cloud Comedy: A Bay Area Stand-Up Showcase
 DTSTART;TZID=America/Los_Angeles:20261229T200000
 DTEND;TZID=America/Los_Angeles:20261229T220000
-DTSTAMP:20261227T055628Z
+DTSTAMP:20261230T064414Z
 UID:dothebay-18236144@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy
-DESCRIPTION:$0.00\nSilver Cloud Comedy: A Bay Area Stand-Up Showcase\n\nTi
- ckets: https://go.airhorn.events/r/wG8aJO\nDetails: https://dothebay.com/e
- vents/2026/12/29/silver-cloud-comedy-a-bay-area-stand-up-showcase-tickets\
- nSource: DoTheBay
-LAST-MODIFIED:20261227T055628Z
+DESCRIPTION:$0.00\nSilver Cloud Comedy: A Bay Area Stand-Up Showcase\n\nDe
+ tails: https://dothebay.com/events/2026/12/29/silver-cloud-comedy-a-bay-ar
+ ea-stand-up-showcase-tickets\nSource: DoTheBay\n\nAlso listed on:\n- https
+ ://sf.funcheap.com/silver-cloud-comedy-bay-area-standup-showcase/
+LAST-MODIFIED:20261230T064414Z
 LOCATION:Silver Cloud Restaurant & Kareoke Bar\, 1994 Lombard Street\, San
   Francisco\, CA\, 94123
 TRANSP:TRANSPARENT
@@ -911,18 +845,17 @@ BEGIN:VEVENT
 SUMMARY:COMEDY CONFESSIONALS ( A STAND UP COMEDY SHOW)
 DTSTART;TZID=America/Los_Angeles:20261229T200000
 DTEND;TZID=America/Los_Angeles:20261229T220000
-DTSTAMP:20261227T055628Z
+DTSTAMP:20261230T064414Z
 UID:dothebay-18236147@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy
-DESCRIPTION:Free\nCOMEDY CONFESSIONALS ( A STAND UP COMEDY SHOW)\n\nTicket
- s: https://go.airhorn.events/r/D5jQYe\nDetails: https://dothebay.com/event
- s/2026/12/29/comedy-confessionals-a-stand-up-comedy-show-tickets\nSource: 
- DoTheBay
+DESCRIPTION:Free\nCOMEDY CONFESSIONALS ( A STAND UP COMEDY SHOW)\n\nDetail
+ s: https://dothebay.com/events/2026/12/29/comedy-confessionals-a-stand-up-
+ comedy-show-tickets\nSource: DoTheBay
 GEO:37.7695082;-122.4525845
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/36179607/adf5804a-4472-4b1c-a295-4ca88587afee.jpg
-LAST-MODIFIED:20261227T055628Z
+LAST-MODIFIED:20261230T064414Z
 LOCATION:O'Reilly's Pub\, 1840 Haight St\, San Francisco\, CA\, 94117
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/29/comedy-confessionals-a-stand-up
@@ -977,6 +910,40 @@ LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/30/comedy-allstars-featuring-taylo
  r-williamson-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Stand-Up Comedy Show: Stand-Up at The Garden
+DTSTART;TZID=America/Los_Angeles:20261230T193000
+DTEND;TZID=America/Los_Angeles:20261230T210000
+DTSTAMP:20261230T064414Z
+UID:funcheap-1652321@sf-cal
+SEQUENCE:0
+CATEGORIES:Comedy Event Types Event
+DESCRIPTION:Submitted by the Event OrganizerEmon DismoreThe Party Starts E
+ arly this Year! Come get your Laughs in Before New Year’s Eve!\n“Stand
+ -Up @The Garden” is the newest & hottest comedy show in the Peninsula an
+ d it takes place at Marvin Gardens on Wednesday\, December 30th. Marvin Ga
+ rdens is a true Hidden Gem of the Peninsula. It’s a gorgeous venue that 
+ provides the perfect atmosphere for stand-up comedy. Once a month\, a fres
+ h batch of local Stand-Up Comedians hit the stage to showcase their skills
+ .\n\nThis month’s featuring comedians are: Keanu Carmona (Don’t Tell C
+ omedy)\, Bailey Miller (Cobbs Comedy Club)\, Charley Norton (Birdhouse Com
+ edy)\, Dave Hay (Up The Creek)\, Xzavier Bronson (San Jose Improv)\, Emon 
+ Dismore (Peninsula Comedy)\, and our headliner is Nate Schwartz (San Franc
+ isco Punchline). This comedy show is hosted & produced by Peninsula Comedy
+ . Peninsula Comedy is the premier comedy company in the Peninsula. Peninsu
+ la Comedy runs Nine Comedy Shows throughout San Mateo County. Follow Us @p
+ eninsulacomedy and @emondismore to stay updated on all of our events.\nFol
+ low us on Instagram: @peninsulacomedy and @emondismore\n\nFree\n\nTickets:
+  https://www.eventbrite.com/e/2007899469364?aff=oddtdtcreator\nDetails: ht
+ tps://sf.funcheap.com/standup-comedy-show-standup-garden-3/\nSource: Funch
+ eap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/MG.DEC
+ _.30.FINAL_.jpg
+LAST-MODIFIED:20261230T064414Z
+LOCATION:Marvin Gardens\, 1160 Old County Rd\, Belmont
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/standup-comedy-show-standup-garden-3/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Greg Proops: Live Album Recording
@@ -1070,6 +1037,45 @@ URL:https://dothebay.com/events/2026/12/31/greg-proops-new-year-s-eve-show
  -tickets
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Laugh City: Oakland New Year’s Eve Comedy Show
+DTSTART;TZID=America/Los_Angeles:20261231T190000
+DTEND;TZID=America/Los_Angeles:20261231T223000
+DTSTAMP:20261230T064414Z
+UID:funcheap-1652059@sf-cal
+SEQUENCE:0
+CATEGORIES:Comedy Event Types Event
+DESCRIPTION:Submitted by the Event OrganizerLaugh City Media Press Kit\n\n
+ Laugh City presents an intimate New Year’s Eve—premium comedy followed
+  by a DJ and a smooth countdown into midnight.\n\nNew Year’s Eve should 
+ feel special—not overcrowded\, chaotic\, or impersonal. This night moves
+  from stand-up comedy into a DJ afterparty and a midnight countdown\, unfo
+ lding in a dimly lit\, well-paced setting designed to flow smoothly from l
+ aughs to cocktails\, music\, and dancing.\n\nAbout The Venue: Black Owned 
+ vinyl-focused cocktail lounge in the heart of Downtown Oakland\, this is a
+  small-capacity\, first-rate comedy affair designed for people who prefer 
+ connection over crowds. Sharp stand-up\, great drinks\, and a room that fe
+ els more like a private gathering than a public event.\nAfter the show\, s
+ tay for our DJ and ease into the countdown with good music and good compan
+ y. A smooth\, members-only–adjacent New Year’s Eve you won’t find an
+ ywhere else.\nShowtimes\n7:00 PM – Perfect for late night dinner plans\,
+  a party or if want to be home before midnight.\n9:00 PM – Ideal for tho
+ se who want to stay\, drink\, and dance as the DJ takes over after the sho
+ w.\nWalkable from BART\nFull Bar\nDJ After the Show — Reggae\, Dancehall
+  & Soca\n🥂 Complimentary Midnight Champagne Toast\nOpen Until 2AM\nLaug
+ h City: Oakland New Year’s Eve Comedy Show Performers\nLyall Behrens: Hu
+ lu\, Netflix Is A Joke Fest\, Voted Best Of The Fest at 2026 SLO Comedy Fe
+ stival\,Album debuted number one on iTunes Comedy Charts\, Known for celeb
+ rity impressions\nNic...\n\nFree\n\nTickets: https://laughcitynye2027.even
+ tbrite.com/?aff=funcheap\nDetails: https://sf.funcheap.com/laugh-city-oakl
+ and-years-eve-comedy-show-2/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/Laugh-
+ City-NYE-White-Flyer-v10.png
+LAST-MODIFIED:20261230T064414Z
+LOCATION:Sessions On 15th\, 406 15th Street Oakland\, CA 94612
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/laugh-city-oakland-years-eve-comedy-show-2/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:$10 Tix: SF’s New Year’s Eve Comedy Bash 2027 + FREE After Par
  ty (The Function)
 DTSTART;TZID=America/Los_Angeles:20261231T190000
@@ -1160,9 +1166,9 @@ BEGIN:VEVENT
 SUMMARY:Comedy Countdown
 DTSTART;TZID=America/Los_Angeles:20261231T193000
 DTEND;TZID=America/Los_Angeles:20261231T213000
-DTSTAMP:20261211T055657Z
+DTSTAMP:20261230T064414Z
 UID:dothebay-17985540@sf-cal
-SEQUENCE:5
+SEQUENCE:6
 CATEGORIES:Comedy
 DESCRIPTION:Comedy Countdown\nWith Lance Woods\, Lachlan Patterson\, Orion
   Levine\, Ruby Setnik\, Taylor Williamson\, Chris Estrada & hosted by Mary
@@ -1170,11 +1176,13 @@ DESCRIPTION:Comedy Countdown\nWith Lance Woods\, Lachlan Patterson\, Orion
  kets: https://ticketmaster.evyy.net/c/253185/264167/4272?SharedId=DoStuff&
  u=https%3A%2F%2Fwww.ticketmaster.com%2Fcomedy-countdown-san-francisco-cali
  fornia-12-31-2026%2Fevent%2F1C00655412469029\nDetails: https://dothebay.co
- m/events/2026/12/31/comedy-countdown-tickets\nSource: DoTheBay
+ m/events/2026/12/31/comedy-countdown-tickets\nSource: DoTheBay\n\nAlso lis
+ ted on:\n- https://sf.funcheap.com/years-eve-dinner-dance-party-cosmo-alle
+ ycats/
 GEO:37.802989;-122.4143902
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35095292/9b2926ca-22e8-4d88-bc3b-21c69ad35811.png
-LAST-MODIFIED:20261211T055657Z
+LAST-MODIFIED:20261230T064414Z
 LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT

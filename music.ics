@@ -40,70 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Live Music with Janet Lee
-DTSTART;TZID=America/Los_Angeles:20261222T180000
-DTEND;TZID=America/Los_Angeles:20261222T210000
-DTSTAMP:20261222T024307Z
-UID:funcheap-1651283@sf-cal
-SEQUENCE:0
-CATEGORIES:Live Music Event
-DESCRIPTION:Submitted by the Event OrganizerJoin us at Red Rooster Brick O
- ven for a wonderful Tuesday evening featuring the talented Janet Lee! Enjo
- y beautiful vocals\, captivating melodies\, delicious food\, and your favo
- rite drinks in our warm and welcoming atmosphere.\nCelebrate the holiday s
- eason with friends and family while supporting our talented local musician
- s!\n\nTuesday\, December 22\n⏰ 6 PM\nRed Rooster Brick Oven\n901 B Stree
- t\, San Rafael\, CA\n\nFree\n\nTickets: https://www.facebook.com/events/23
- 57995231625452/\nDetails: https://sf.funcheap.com/live-music-janet-lee/\nS
- ource: Funcheap SF
-IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/Live-M
- usic-at-Red-Rooster-8.png
-LAST-MODIFIED:20261222T024307Z
-LOCATION:Red Rooster Brick Oven\, 901 B St\, San Rafael
-TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/live-music-janet-lee/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Sad Bastard Club
-DTSTART;TZID=America/Los_Angeles:20261222T193000
-DTEND;TZID=America/Los_Angeles:20261222T213000
-DTSTAMP:20261223T102007Z
-UID:dothebay-17686350@sf-cal
-SEQUENCE:1
-CATEGORIES:Music
-DESCRIPTION:Free\n\nDetails: https://dothebay.com/events/2026/12/22/sad-ba
- stard-club-tickets\nSource: DoTheBay
-GEO:37.7552647;-122.4193588
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/33675623/f1813a3f-8df1-496b-b2de-4a850d7a4921.jpg
-LAST-MODIFIED:20261223T102007Z
-LOCATION:Make-Out Room\, 3225 22nd St.\, San Francisco\, CA\, 94110
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/22/sad-bastard-club-tickets
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Interzone Sf ~ Free Darkwave Dance Party
-DTSTART;TZID=America/Los_Angeles:20261222T210000
-DTEND;TZID=America/Los_Angeles:20261222T230000
-DTSTAMP:20261224T013150Z
-UID:dothebay-18197717@sf-cal
-SEQUENCE:0
-CATEGORIES:Music
-DESCRIPTION:Darkwave\, Goth\, EBM\, Industrial\, Witchhouse and Dark Techn
- o Tuesdays\n\n::::::::::::::::::::::::::::::::::::::::::::\n\nDARK DANCE P
- ARTY\n\nDJs Hex\, Impirium Crypt\, and featured Guest sets!\n\nFree before
-  10PM $5 after\n\n21+\n\nFree\n\nDetails: https://dothebay.com/events/2026
- /12/22/interzone-sf-free-darkwave-dance-party-tickets\nSource: DoTheBay
-GEO:37.7752779;-122.4100711
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/36010112/e92ba810-4a6c-4343-9df4-24bc4a8b5fb4.jpg
-LAST-MODIFIED:20261224T013150Z
-LOCATION:F8\, 1192 Folsom St\, San Francisco\, CA\, 94103
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/22/interzone-sf-free-darkwave-danc
- e-party-tickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Swingin' Utters\, Western Addiction\, Seized Up
 DTSTART;TZID=America/Los_Angeles:20261223T193000
 DTEND;TZID=America/Los_Angeles:20261223T213000
@@ -814,17 +750,16 @@ BEGIN:VEVENT
 SUMMARY:Dj Stress33 and dj puto Escobar - FREE!
 DTSTART;TZID=America/Los_Angeles:20261229T180000
 DTEND;TZID=America/Los_Angeles:20261229T200000
-DTSTAMP:20261226T011706Z
+DTSTAMP:20261230T064414Z
 UID:dothebay-18234214@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Music
-DESCRIPTION:Free\n\nTickets: http://makeoutroom.com\nDetails: https://doth
- ebay.com/events/2026/12/29/dj-stress33-and-dj-puto-escobar-free-tickets\nS
- ource: DoTheBay
+DESCRIPTION:Free\n\nDetails: https://dothebay.com/events/2026/12/29/dj-str
+ ess33-and-dj-puto-escobar-free-tickets\nSource: DoTheBay
 GEO:37.7552647;-122.4193588
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/36170528/3ca09b74-2936-40d9-889e-455f3f13279f.jpg
-LAST-MODIFIED:20261226T011706Z
+LAST-MODIFIED:20261230T064414Z
 LOCATION:Make-Out Room\, 3225 22nd St.\, San Francisco\, CA\, 94110
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/29/dj-stress33-and-dj-puto-escobar
@@ -834,18 +769,17 @@ BEGIN:VEVENT
 SUMMARY:Man or Astro-man?\, The Subsonics
 DTSTART;TZID=America/Los_Angeles:20261229T200000
 DTEND;TZID=America/Los_Angeles:20261229T220000
-DTSTAMP:20261228T223737Z
+DTSTAMP:20261230T064414Z
 UID:dothebay-17981802@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Music
 DESCRIPTION:Man or Astro-man?\, The Subsonics\nTuesday\, December 29 | Bot
- tom Of The Hill\n\n$40\, All Ages\n\nTickets: http://www.bottomofthehill.c
- om/20261229.html\nDetails: https://dothebay.com/events/2026/12/29/man-or-a
- stro-man-the-subsonics-tickets\nSource: DoTheBay
+ tom Of The Hill\n\n$40\, All Ages\n\nDetails: https://dothebay.com/events/
+ 2026/12/29/man-or-astro-man-the-subsonics-tickets\nSource: DoTheBay
 GEO:37.7649597;-122.3964408
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35077192/05c1ea76-5e74-4ea3-a2ae-d1e39facf3e7.jpg
-LAST-MODIFIED:20261228T223737Z
+LAST-MODIFIED:20261230T064414Z
 LOCATION:Bottom Of The Hill\, 1233 17th Street\, San Francisco\, CA\, 9410
  7
 TRANSP:TRANSPARENT
@@ -853,19 +787,41 @@ URL:https://dothebay.com/events/2026/12/29/man-or-astro-man-the-subsonics-
  tickets
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Local Edition Jazz Orchestra\, Big Band Tuesday
+DTSTART;TZID=America/Los_Angeles:20261229T200000
+DTEND;TZID=America/Los_Angeles:20261229T230000
+DTSTAMP:20261230T064414Z
+UID:funcheap-1652414@sf-cal
+SEQUENCE:0
+CATEGORIES:Live Music Event
+DESCRIPTION:Submitted by the Event OrganizerAnother big band Tuesday at Lo
+ cal Edition\, 691 Market St\, San Francisco. Music at 8 PM\, no cover. Dir
+ ected by Niel Levonius niel.com/gigs https://go.airhorn.events/r/DEabLD\n\
+ nFree\n\nTickets: https://go.airhorn.events/r/DEabLD\nDetails: https://sf.
+ funcheap.com/local-edition-jazz-orchestra-big-band-tuesday-2/\nSource: Fun
+ cheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/Screen
+ shot-2026-12-25-at-1.17.17-AM.png
+LAST-MODIFIED:20261230T064414Z
+LOCATION:Local Edition\, 691 Market Street\, San Francisco\, CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/local-edition-jazz-orchestra-big-band-tuesday-
+ 2/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Dj Huffy ~House/Not House
 DTSTART;TZID=America/Los_Angeles:20261229T210000
 DTEND;TZID=America/Los_Angeles:20261229T230000
-DTSTAMP:20261216T055916Z
+DTSTAMP:20261230T064414Z
 UID:dothebay-18141728@sf-cal
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:Music
-DESCRIPTION:Free\n\nTickets: http://makeoutroom.com\nDetails: https://doth
- ebay.com/events/2026/12/29/house-not-house-tickets\nSource: DoTheBay
+DESCRIPTION:Free\n\nDetails: https://dothebay.com/events/2026/12/29/house-
+ not-house-tickets\nSource: DoTheBay
 GEO:37.7552647;-122.4193588
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35758113/5c128f62-d1dd-43dc-bff7-91f6d206a0c8.jpg
-LAST-MODIFIED:20261216T055916Z
+LAST-MODIFIED:20261230T064414Z
 LOCATION:Make-Out Room\, 3225 22nd St.\, San Francisco\, CA\, 94110
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/29/house-not-house-tickets
@@ -1247,6 +1203,93 @@ URL:https://sf.funcheap.com/nye-2027-journey-tribute-rockin-year-carnival-
  alameda/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Boots & Bubbles New Year’s Eve Bash
+DTSTART;TZID=America/Los_Angeles:20261231T193000
+DTEND;TZID=America/Los_Angeles:20261231T223000
+DTSTAMP:20261230T064414Z
+UID:funcheap-1651713@sf-cal
+SEQUENCE:0
+CATEGORIES:Live Music Event
+DESCRIPTION:Submitted by the Event OrganizerCoyote SonomaDate: Saturday\, 
+ December 31\, 2026\n\nTime: Doors 7 PM | Show 7:30 PM\n\n21+ Only\n\nRing 
+ in the New Year\, country style\, at Boots & Bubbles: Coyote Sonoma’s Co
+ untry New Year’s Eve Bash! Get ready for a full night of live music\, da
+ ncing\, drink specials\, special guest vendors\, and plenty of New Year’
+ s Eve energy.\n\nDoors open at 7 PM for show-only guests\, with live music
+  beginning at 7:30 PM. We’re bringing the country music festival vibes t
+ o Coyote Sonoma with three live acts taking the stage throughout the night
+ : Vinny and The Shouts\, Nicole Marden\, and headliner Max Vogel and The P
+ ickups. Expect a night rooted in country\, with plenty of crowd-pleasing f
+ avorites mixed in\, including rock classics and other dance-floor hits eve
+ ryone can sing along to.\nGrab a drink\, hit the dance floor\, explore our
+  special guest vendors\, and enjoy an evening packed with country music an
+ d celebration. Later in the night\, refuel at our Late Night Munchies Bar 
+ before we gather for a Midnight Champagne Toast & Balloon Drop and countdo
+ wn to the New Year with us.\nWant to make a full night of it? An optional 
+ Prime Rib Dinner begins at 6:30 PM and is available with a separate dinner
+  add-on ticket.\nDust off your boots\, add a little sparkle\, and come cel
+ ebrate New Year’s Eve festival-style at Coyote Sonoma!\n\nCoyote Sonoma 
+ Club Members $65\nStandard Tickets: $75\nDoor $85\nPre-Show Dinner Add-On 
+ Tickets $65\n\n$65.00\n\nTickets: https://shop.coyotesonoma.com/2026-boots
+ --bubbles-new-years-eve-bash-1231-p273.aspx\nDetails: https://sf.funcheap.
+ com/boots-bubbles-years-eve-bash/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/BootsB
+ ubs.png
+LAST-MODIFIED:20261230T064414Z
+LOCATION:Coyote Sonoma\, 44F Mill St\, Healdsburg
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/boots-bubbles-years-eve-bash/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:NYE Carnaval of The Americas
+DTSTART;TZID=America/Los_Angeles:20261231T193000
+DTEND;TZID=America/Los_Angeles:20270101T010000
+DTSTAMP:20261230T064414Z
+UID:funcheap-1652388@sf-cal
+SEQUENCE:0
+CATEGORIES:Live Music Event
+DESCRIPTION:Submitted by the Event OrganizerpenapachamamaWith renowned vio
+ linist Georges Lammam\, two time Latin Grammy nominee Eddy Navia\, Quentin
+  Navia\, Peruvian choreographer and dancer Luis Valverde\, Flamenco dancer
+  Ivy Lee Aires\, master guitarist Gabriel Navia and special guests.\n\n$15
+ 5.00\n\nTickets: https://penapachamama.com/\nDetails: https://sf.funcheap.
+ com/nye-carnaval-americas/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/nye-da
+ nce.jpg
+LAST-MODIFIED:20261230T064414Z
+LOCATION:Peña Pachamama\, 1630 Powell St\, San Francisco\, CA 94133
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/nye-carnaval-americas/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Above & Beyond New Year's Eve
+DTSTART;TZID=America/Los_Angeles:20261231T200000
+DTEND;TZID=America/Los_Angeles:20261231T220000
+DTSTAMP:20261230T064414Z
+UID:dothebay-17897512@sf-cal
+SEQUENCE:2
+CATEGORIES:Music
+DESCRIPTION:DJ Dials & 1015 Folsom Present\nAbove & Beyond New Year's Eve\
+ nCelebrating 40 Years of 1015\n\nThursday\, December 31 | 1015 Folsom\n\nT
+ hursday December 31st\, 2026\nDJ Dials & 1015 Folsom Present:\n\nAbove & B
+ eyond\nCelebrating 40 Years of 1015\n\nJody Wisternoff\nMelevate B2B Agap
+ ē\nAngel & Artimus\nJohn Beaver\nNisene\n\nLin Lounge:\n\nAngelo Melodic 
+ B2B Artavius\nAnimated B2B Justin Duke\nAlmas B2B Pixxie\nAphex\nBlurr\nSt
+ üx\n\n8pm • 21+ Only\nTable Reservations: BottleService@1015.com\n\n21+
+ \nDJ Dials & 1015 Folsom Present: Celebrating 40 Years of 1015\n\nTickets:
+  https://wl.eventim.us/event/above-and-beyond-nye-celebrating-40-years-of-
+ 1015/706857?afflky=1015Folsom\nDetails: https://dothebay.com/events/2026/1
+ 2/31/above-beyond-new-years-eve-1015-folsom-tickets\nSource: DoTheBay
+GEO:37.7781117;-122.4058001
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/34686398/856f3e2e-f830-481b-98be-113a6c651a20.png
+LAST-MODIFIED:20261230T064414Z
+LOCATION:1015 Folsom St\, San Francisco\, CA\, 94103
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2026/12/31/above-beyond-new-years-eve-1015
+ -folsom-tickets
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Jamie xx w/ Honey Dijon\, 3kelves b2b Dylan C. Greene
 DTSTART;TZID=America/Los_Angeles:20261231T200000
 DTEND;TZID=America/Los_Angeles:20261231T220000
@@ -1296,9 +1339,9 @@ SUMMARY:Dante’s New Year’s Eve Gala–A Night for Saints & Sinners w/
  Big Sean + More
 DTSTART;TZID=America/Los_Angeles:20261231T200000
 DTEND;TZID=America/Los_Angeles:20261231T220000
-DTSTAMP:20261212T145329Z
+DTSTAMP:20261230T064414Z
 UID:dothebay-18106468@sf-cal
-SEQUENCE:4
+SEQUENCE:5
 CATEGORIES:Music
 DESCRIPTION:Dante's New Year's Eve Gala – A Night for Saints & Sinners\n
  Featuring Big Sean\, Leon Thomas with Toney Handsome\, Rochelle Jordan\, D
@@ -1326,10 +1369,11 @@ DESCRIPTION:Dante's New Year's Eve Gala – A Night for Saints & Sinners\n
  %2Fdantes-new-years-eve-gala-a-night-for-saints-sinners-tickets-2004088997
  139%3Faff%3Doddtdtcreator\nDetails: https://dothebay.com/events/2026/12/31
  /dante-s-inferno-new-year-s-eve-gala-a-night-for-saints-sinners-tickets\nS
- ource: DoTheBay
+ ource: DoTheBay\n\nAlso listed on:\n- https://sf.funcheap.com/dantes-infer
+ no-years-eve-gala-night-saints-sinners/
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35954546/ad970d36-b365-476d-8051-78b635cfe12c.jpg
-LAST-MODIFIED:20261212T145329Z
+LAST-MODIFIED:20261230T064414Z
 LOCATION:The Hibernia\, 1 Jones Street\, San Francisco\, CA\, 94102
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/31/dante-s-inferno-new-year-s-eve-
@@ -1413,34 +1457,6 @@ LOCATION:Gold Bar Distillery\, Treasure Island\, 1 Avenue of the Palms\, S
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/31/nocturna-new-years-masquerade-t
  ickets
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Above & Beyond New Year's Eve
-DTSTART;TZID=America/Los_Angeles:20261231T210000
-DTEND;TZID=America/Los_Angeles:20261231T230000
-DTSTAMP:20261218T004343Z
-UID:dothebay-17897512@sf-cal
-SEQUENCE:1
-CATEGORIES:Music
-DESCRIPTION:DJ Dials & 1015 Folsom Present\nAbove & Beyond New Year's Eve\
- nCelebrating 40 Years of 1015\n\nThursday\, December 31 | 1015 Folsom\n\nT
- hursday December 31st\, 2026\nDJ Dials & 1015 Folsom Present:\n\nAbove & B
- eyond\nCelebrating 40 Years of 1015\n\nJody Wisternoff\nMelevate B2B Agap
- ē\nAngel & Artimus\nJohn Beaver\nNisene\n\nLin Lounge:\n\nAngelo Melodic 
- B2B Artavius\nAnimated B2B Justin Duke\nAlmas B2B Pixxie\nAphex\nBlurr\nSt
- üx\n\n8pm • 21+ Only\nTable Reservations: BottleService@1015.com\n\n21+
- \nDJ Dials & 1015 Folsom Present: Celebrating 40 Years of 1015\n\nTickets:
-  https://wl.eventim.us/event/above-and-beyond-nye-celebrating-40-years-of-
- 1015/706857?afflky=1015Folsom\nDetails: https://dothebay.com/events/2026/1
- 2/31/above-beyond-new-years-eve-1015-folsom-tickets\nSource: DoTheBay
-GEO:37.7781117;-122.4058001
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/34686398/856f3e2e-f830-481b-98be-113a6c651a20.png
-LAST-MODIFIED:20261218T004343Z
-LOCATION:1015 Folsom St\, San Francisco\, CA\, 94103
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/31/above-beyond-new-years-eve-1015
- -folsom-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:New Year's Eve with Tainted Love
@@ -1743,6 +1759,36 @@ TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/31/new-bohemia-nye-2027-tickets
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:NYE at Shotski’s “Alpine Lodge” with EnterRoomTwo
+DTSTART;TZID=America/Los_Angeles:20261231T210000
+DTEND;TZID=America/Los_Angeles:20270101T013000
+DTSTAMP:20261230T064414Z
+UID:funcheap-1651894@sf-cal
+SEQUENCE:0
+CATEGORIES:Live Music Event
+DESCRIPTION:Shotski's Alpine Lodge\n\nRing in 2027 at Shotski’s Alpine L
+ odge with house and techno from the ENTERROOMTWO collective. No cover\, 9p
+ m–1:30am.\n\nClose out 2026 at the lodge.\nShotski’s Alpine Lodge is t
+ hrowing a free New Year’s Eve party\, and the DJ collective ENTERROOMTWO
+  is taking over for the night. Expect a steady build of house and techno f
+ rom 9pm until 1:30am\, with a midnight countdown.\nLineup:\nCAHTZ\nMario M
+ inds\njheeran\nThe details:\n\nNo cover. Free entry all night.\nMusic from
+  9pm to 1:30am\nHouse and techno\nShotskis\, chambongs\, and full bar serv
+ ice\n21+ with valid ID\n\nRSVP is free and helps us plan for the night. It
+  doesn’t guarantee entry\, and capacity is first come\, first served\, s
+ o get here early.\nLocation:\nShotski’s Alpine Lodge\n239 Kearny St\nSan
+  Francisco\, CA\n\nFree\n\nTickets: https://www.eventbrite.com/e/nye-at-sh
+ otskis-enterroomtwo-house-techno-no-cover-tickets-2007378487092?aff=oddtdt
+ creator&amp\;keep_tld=true\nDetails: https://sf.funcheap.com/nye-shotskis-
+ alpine-lodge-enterroomtwo-sf/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/IMG_02
+ 13-2.jpg
+LAST-MODIFIED:20261230T064414Z
+LOCATION:shotski's alpine lodge\, 239 kearny st. san Francisco 94108
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/nye-shotskis-alpine-lodge-enterroomtwo-sf/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Feral Start with JSTJR (Extended Set)
 DTSTART;TZID=America/Los_Angeles:20261231T220000
 DTEND;TZID=America/Los_Angeles:20270101T000000
@@ -1839,19 +1885,20 @@ BEGIN:VEVENT
 SUMMARY:Beltran (6 Hour Set)
 DTSTART;TZID=America/Los_Angeles:20270101T200000
 DTEND;TZID=America/Los_Angeles:20270101T220000
-DTSTAMP:20261223T012747Z
+DTSTAMP:20261230T064414Z
 UID:dothebay-17941270@sf-cal
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:Music
 DESCRIPTION:Goldenvoice Presents\nClub Darc Season 2: NYE Week\nBeltran (6
   Hour Set)\nFriday\, January 1 | Shed A at Pier 48\n\n$65\, 21+\nGoldenvoi
  ce Presents: Club Darc Season 2 - NYE Week\n\nTickets: https://www.axs.com
  /events/1629416/beltran-open-to-close-tickets?skin=goldenvoice?cid=usaffdo
  stuff\nDetails: https://dothebay.com/events/2027/1/1/beltran-open-to-close
- -tickets\nSource: DoTheBay
+ -tickets\nSource: DoTheBay\n\nAlso listed on:\n- https://sf.funcheap.com/b
+ eltran-open-close/
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/34889007/2a8cdd35-9c0c-437c-87c5-94b776dd5f1e.jpg
-LAST-MODIFIED:20261223T012747Z
+LAST-MODIFIED:20261230T064414Z
 LOCATION:Shed A at Pier 48\, San Francisco\, CA\, 94158
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/1/beltran-open-to-close-tickets
@@ -1877,6 +1924,34 @@ LOCATION:The Midway\, 900 Marin St.\, San Francisco\, CA\, 94124
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/1/re-fresh-with-madeon-dj-set-ticke
  ts
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Illenium New Year’s Day at Bill Graham Civic Auditorium
+DTSTART;TZID=America/Los_Angeles:20270101T200000
+DTEND;TZID=America/Los_Angeles:20270101T230000
+DTSTAMP:20261230T064414Z
+UID:funcheap-1652842@sf-cal
+SEQUENCE:0
+CATEGORIES:Live Music Event
+DESCRIPTION:Submitted by the Event OrganizerLive Nation/TicketmasterIlleni
+ um closes out a three-night New Year’s run at Bill Graham Civic Auditori
+ um on Friday\, January 1 at 8pm\, with Eazybaked and Aydo8 also on the bil
+ l. The 18+ show is a big-room electronic night in the heart of Civic Cente
+ r to start 2027. Heads up on tickets: when checked on December 29\, regula
+ r general admission was not listed on Ticketmaster and the only available 
+ ticket was Official Platinum general admission at $136.80 including fees b
+ efore taxes\, and Platinum prices can change\, so check the Ticketmaster l
+ isting for current availability before making plans.\n\n$137.00\n\nTickets
+ : https://www.ticketmaster.com/illenium-18-san-francisco-california-01-01-
+ 2027/event/1C00653D9D023EF4\nDetails: https://sf.funcheap.com/illenium-yea
+ rs-day-bill-graham-civic-auditorium-sf/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/illeni
+ um.jpg
+LAST-MODIFIED:20261230T064414Z
+LOCATION:Bill Graham Civic Auditorium\, 99 Grove St\, San Francisco\, CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/illenium-years-day-bill-graham-civic-auditoriu
+ m-sf/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Sweet Sensations feat. DJs Ochenta\, Maryzelle\, Juicy Stemz\, & M
@@ -1925,6 +2000,48 @@ LAST-MODIFIED:20261228T223737Z
 LOCATION:1015 Folsom St\, San Francisco\, CA\, 94103
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/1/ayybo-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Desi Heat: South Meets North | Hangover Edition
+DTSTART;TZID=America/Los_Angeles:20270101T220000
+DTEND;TZID=America/Los_Angeles:20270102T010000
+DTSTAMP:20261230T064414Z
+UID:funcheap-1651910@sf-cal
+SEQUENCE:0
+CATEGORIES:Live Music Event
+DESCRIPTION:Submitted by the Event OrganizerdjkarthickDESI HEAT: SOUTH MEE
+ TS NORTH – HANGOVER EDITION Bollywood • Bhangra • Punjabi • Tolly 
+ • Tamil • Pan-Indian Anthems Presented by Desi DJ Party\nBy popular re
+ quest — DESI HEAT is BACK! ✨ After our near-sold-out Sunehri Raat edit
+ ion\, you asked us to bring back the Bay Area’s favorite crossover night
+ —and we’re kicking off 2027 in full force!\n\nSURVIVED NYE? NOW LET’
+ S ACTUALLY DANCE. Forget the stiff dress codes\, overpriced NYE table mini
+ mums\, and standing around in dress shoes. On Friday\, January 1\, Desi He
+ at: South Meets North – Hangover Edition takes over MYTH Nightclub in Do
+ wntown San Jose for the ultimate New Year’s Day dance-floor recovery.\nE
+ xpect the songs you know\, the beats you can’t stand still to\, and a ni
+ ght packed with Bollywood\, Bhangra\, Punjabi\, Tolly\, Tamil & Pan-Indian
+  anthems. From North Indian party favorites to South Indian mass bangers 
+ — one night\, all the Desi heat.\nSounds by DJ Karthick Bringing the big
+ gest Bollywood\, Bhangra\, Punjabi\, Tamil\, Telugu & Pan-Indian hits\, vi
+ ral favorites\, throwbacks\, and high-energy remixes all night long.\n✨ 
+ WHAT TO EXPECT\n\nBollywood\, Bhangra\, Punjabi\, Tolly & Tamil hits\nPan-
+ Indian dance-floor anthems & viral remixes\nThrowback favorites & heavy cl
+ ub bass\nNo stiff NYE dress codes — come ready to dance\nOne dance floor
+ . Zero borders.\n\nEVENT DETAILS\nDate: Friday\, January 1\, 2027\nDoors O
+ pen: 10:00 PM onwards\nVenue: MYTH – San Jose Nightclub (152 Post Street
+ \, San Jose\, CA)\nAge: 21+ Event (Valid...\n\n$15.00\n\nTickets: https://
+ www.eventbrite.com/e/desi-heat-south-meets-north-hangover-edition-jan-1-fr
+ iday-myth-tickets-2005766502603?aff=ebdsshcopyurl&amp\;utm-campaign=social
+ &amp\;utm-content=attendeeshare&amp\;utm-medium=discovery&amp\;utm-term=es
+ 1-listing-c\nDetails: https://sf.funcheap.com/desi-heat-south-meets-north-
+ hangover-edition/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/Gemini
+ _Generated_Image_1padh71padh71pad.jpg
+LAST-MODIFIED:20261230T064414Z
+LOCATION:Myth Lounge\, 152 Post Street  San Jose\, CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/desi-heat-south-meets-north-hangover-edition/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Fresh Start w/ Teletech

@@ -40,43 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:$1 Margaritas & “Disco Taco Tuesday” at Underdogs (SoMa)
-DTSTART;TZID=America/Los_Angeles:20261222T193000
-DTEND;TZID=America/Los_Angeles:20261222T220000
-DTSTAMP:20261112T004845Z
-UID:funcheap-1646999@sf-cal
-SEQUENCE:0
-CATEGORIES:Club Dj
-DESCRIPTION:$1 Margaritas & “Disco Taco Tuesday” at Underdogs (SoMa)\n
- Underdogs Cantina\nJoin us for a Disco Taco Tuesday at Underdogs Cantina w
- ith $1 MARGARITAS from 7:30pm – 8pm!\n$1 Margs & Disco Taco Tuesday\nEve
- ry Tuesday at 7:30pm\nUnderdogs Cantina\, 128 King St. (Across from ballpa
- rk)\, SF\nFREE (No Cover)\n$1 MARGARITAS from 7:30pm – 8:00pm\n\nMarch 1
- 7th\nMarch 24th\nMarch 31st\n\n25+ TVs // 300+ Capacity // Arcade Games\nH
- APPY HOUR ALL NIGHT LONG!\n\nUnderdogs Cantina\n\nUpcoming $1 Margaritas &
-  “Disco Taco Tuesday” at Underdogs (SoMa) Events\nTue 11/17 $1 Margari
- tas & “Disco Taco Tuesday” at Underdogs (SoMa)Tue 11/24 $1 Margaritas 
- & “Disco Taco Tuesday” at Underdogs (SoMa)Tue 12/1 $1 Margaritas & “
- Disco Taco Tuesday” at Underdogs (SoMa)Tue 12/8 $1 Margaritas & “Disco
-  Taco Tuesday” at Underdogs (SoMa)Tue 12/15 $1 Margaritas & “Disco Tac
- o Tuesday” at Underdogs (SoMa)Tue 12/22 $1 Margaritas & “Disco Taco Tu
- esday” at Underdogs (SoMa)Tue 12/29 $1 Margaritas & “Disco Taco Tuesda
- y” at Underdogs (SoMa)Tue 1/5 $1 Margaritas & “Disco Taco Tuesday” a
- t Underdogs (SoMa)Disclaimer: Please double check event information with t
- he event organizer as events can be canceled\, details can change after th
- ey are added to our calendar\, and errors do occur.\n\nFree\n\nTickets: ht
- tps://www.eventbrite.com/cc/1-margs-disco-taco-tuesday-2704929\nDetails: h
- ttps://sf.funcheap.com/1-margaritas-disco-taco-tuesday-at-underdogs-soma-1
- 28/\nSource: Funcheap SF
-IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2024/04/1-Marg
- s-Eventbrite-Cover.png
-LAST-MODIFIED:20261112T004845Z
-LOCATION:Underdogs Cantina\, 128 King St.\, San Francisco\, CA
-TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/1-margaritas-disco-taco-tuesday-at-underdogs-s
- oma-128/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:TransLife Drop-In
 DTSTART;TZID=America/Los_Angeles:20261223T130000
 DTEND;TZID=America/Los_Angeles:20261223T150000
@@ -769,9 +732,9 @@ BEGIN:VEVENT
 SUMMARY:Grupos de Educación sobre Salud del Programa Latino
 DTSTART;TZID=America/Los_Angeles:20261229T150000
 DTEND;TZID=America/Los_Angeles:20261229T170000
-DTSTAMP:20261030T101008Z
+DTSTAMP:20261230T064414Z
 UID:dothebay-17858311@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:LGBTQ
 DESCRIPTION:Únase a nosotros para aprender sobre el VIH\, la prevención\
  , los servicios sociales y mucho más. Este grupo está abierto a todas la
@@ -781,11 +744,10 @@ DESCRIPTION:Únase a nosotros para aprender sobre el VIH\, la prevención\
  ion Groups\n\nJoin us to learn about HIV\, prevention\, social services\, 
  and more. This group is open to all people and will be facilitated in Span
  ish.\n\nFor more information or to join the group\, contact Eduardo at 415
- -350-3315 or esiqueiros@sfaf.org.\n\nTickets: https://resources.sfaf.org/e
- vent/grupos-de-educacion-sobre-salud-del-programa-latino/2026-12-29/\nDeta
- ils: https://dothebay.com/events/2026/12/29/grupos-de-educacion-sobre-salu
- d-del-programa-latino-tickets\nSource: DoTheBay
-LAST-MODIFIED:20261030T101008Z
+ -350-3315 or esiqueiros@sfaf.org.\n\nDetails: https://dothebay.com/events/
+ 2026/12/29/grupos-de-educacion-sobre-salud-del-programa-latino-tickets\nSo
+ urce: DoTheBay
+LAST-MODIFIED:20261230T064414Z
 LOCATION:San Francisco AIDS Foundation\, San Francisco\, CA\, 94102
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/29/grupos-de-educacion-sobre-salud
@@ -795,9 +757,9 @@ BEGIN:VEVENT
 SUMMARY:Grupo de Asistencia Legal del Programa Latino
 DTSTART;TZID=America/Los_Angeles:20261229T150000
 DTEND;TZID=America/Los_Angeles:20261229T170000
-DTSTAMP:20261030T101008Z
+DTSTAMP:20261230T064414Z
 UID:dothebay-17858316@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:LGBTQ
 DESCRIPTION:¿Busca ayuda para resolver cuestiones legales\, como asuntos 
  de inmigración y problemas relacionados con la vivienda y el alquiler?\n\
@@ -812,11 +774,9 @@ DESCRIPTION:¿Busca ayuda para resolver cuestiones legales\, como asuntos
  ring with AIDS Legal Referral Panel and PODER to offer drop-in advice and 
  support for free to our clients and community.\n\nFor more information or 
  to join the group\, contact Eduardo at 415-350-3315 or esiqueiros@sfaf.org
- .\n\nTickets: https://resources.sfaf.org/event/grupo-de-asistencia-legal-d
- el-programa-latino/2026-12-29/\nDetails: https://dothebay.com/events/2026/
- 12/29/grupo-de-asistencia-legal-del-programa-latino-tickets\nSource: DoThe
- Bay
-LAST-MODIFIED:20261030T101008Z
+ .\n\nDetails: https://dothebay.com/events/2026/12/29/grupo-de-asistencia-l
+ egal-del-programa-latino-tickets\nSource: DoTheBay
+LAST-MODIFIED:20261230T064414Z
 LOCATION:San Francisco AIDS Foundation\, San Francisco\, CA\, 94102
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/29/grupo-de-asistencia-legal-del-p
@@ -827,9 +787,9 @@ SUMMARY:Texas Tuesdays - Line Dancing with Emani "BowTie" White - Tuesday\
  , December 29\, 2026
 DTSTART;TZID=America/Los_Angeles:20261229T190000
 DTEND;TZID=America/Los_Angeles:20261229T210000
-DTSTAMP:20261127T014655Z
+DTSTAMP:20261230T064414Z
 UID:dothebay-18106791@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:DJ/Parties
 DESCRIPTION:Join Texas Tuesdays at\nCigar Bar & Grill with Emani "BowTie" 
  White for beginner-friendly\nline dancing\, country music\, and a lively n
@@ -839,14 +799,13 @@ DESCRIPTION:Join Texas Tuesdays at\nCigar Bar & Grill with Emani "BowTie"
  rinks\, dining\, and social dancing.\n\nCheck-in:\n7:00 PM.\nLessons:\n7:3
  0-9:00 PM.\nSocial\ndancing: 9:00 PM and beyond.\nNo\npartner needed.\nAdm
  ission: $10\n\nVenue: Cigar Bar & Grill\, 850 Montgomery St.\, San Francis
- co.\n\nNO REFUNDS - Must be 21+\n\n$10\nCigar Bar & Grill PRESENTS:\n\nTic
- kets: https://www.cigarbarandgrill.com/index.php/entertainment\nDetails: h
- ttps://dothebay.com/events/2026/12/29/texas-tuesdays-line-dancing-with-ema
- ni-bowtie-white-tuesday-december-29-2026-tickets\nSource: DoTheBay
+ co.\n\nNO REFUNDS - Must be 21+\n\n$10\nCigar Bar & Grill PRESENTS:\n\nDet
+ ails: https://dothebay.com/events/2026/12/29/texas-tuesdays-line-dancing-w
+ ith-emani-bowtie-white-tuesday-december-29-2026-tickets\nSource: DoTheBay
 GEO:37.79715729999999;-122.4034061
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35608224/8e26f1eb-d00a-46b2-a6bd-f481c451b8dc.jpg
-LAST-MODIFIED:20261127T014655Z
+LAST-MODIFIED:20261230T064414Z
 LOCATION:Cigar Bar & Grill\, 850 Montgomery St.\, San Francisco\, CA\, 941
  33
 TRANSP:TRANSPARENT
@@ -1093,6 +1052,30 @@ URL:https://dothebay.com/events/2026/12/31/el-grupo-de-apoyo-latino-ticket
  s
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Early Bird New Years Party at Gratta Wines
+DTSTART;TZID=America/Los_Angeles:20261231T180000
+DTEND;TZID=America/Los_Angeles:20261231T220000
+DTSTAMP:20261230T064414Z
+UID:funcheap-1651358@sf-cal
+SEQUENCE:0
+CATEGORIES:Lgbtq
+DESCRIPTION:Submitted by the Event Organizercanva/Gratta WinesStart your N
+ ew Years Eve off with us for an Early Bird Celebration. Enjoy a 5 course a
+ ppetizer and wine pairing menu leading up to the Ball dropping in Times Sq
+ uare East Coast Time. We’ll send you off\, either to bed or out for roun
+ d two to celebrate with the late night antics on West Coast Time.\n\n$80.0
+ 0\n\nTickets: https://www.grattawines.com/order-gratta-online-3PmGB/p/east
+ -coast-early-bird-new-years-party\nDetails: https://sf.funcheap.com/early-
+ bird-years-party-gratta-wines/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/New-Ye
+ ars-Early-Bird-2026.jpg
+LAST-MODIFIED:20261230T064414Z
+LOCATION:Gratta Wines Lounge and Winery\, 5299 3RD ST San Francisco CA 941
+ 24
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/early-bird-years-party-gratta-wines/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Dark Alleys: RIP 2026
 DTSTART;TZID=America/Los_Angeles:20261231T190000
 DTEND;TZID=America/Los_Angeles:20261231T210000
@@ -1123,6 +1106,30 @@ LOCATION:Mission Bowling Club\, 3176 17th Street\, San Francisco\, CA\, 94
  110
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/31/dark-alleys-rip-2026-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:NYE at Mad Oak
+DTSTART;TZID=America/Los_Angeles:20261231T190000
+DTEND;TZID=America/Los_Angeles:20270101T013000
+DTSTAMP:20261230T064414Z
+UID:funcheap-1652110@sf-cal
+SEQUENCE:0
+CATEGORIES:Club Dj
+DESCRIPTION:Submitted by the Event OrganizerMad Oak🪩 BUBBLES & BEATS 
+ — NYE AT MAD OAK\nBig NYE energy. Neighborhood bar vibes.\nRing in 2027 
+ with DJ Veyn\, rooftop dancing\, good drinks and your favorite people.\n
+ 🥂 Champagne & spritz specials\nHip hop\, club hits & more\n✨ Two leve
+ ls. Two vibes. One soundtrack.\nNo expensive tickets. No cover. Just a dam
+ n good party.\nThursday\, December 31\nMad Oak Bar ’n’ Yard | Oakland 
+ | 21+\n\nFree\n\nTickets: https://madoaknye2027.eventbrite.com/\nDetails: 
+ https://sf.funcheap.com/nye-mad-oak/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/IMG_28
+ 12.jpg
+LAST-MODIFIED:20261230T064414Z
+LOCATION:Mad Oak Bar ‘N’ Yard\, 135 12th Street Oakland\, CA 94607 Uni
+ ted States
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/nye-mad-oak/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:New Year's Eve 2027 Gala with Pepe Y Su Orquesta - Thursday\, Dece
@@ -1375,9 +1382,9 @@ BEGIN:VEVENT
 SUMMARY:New Year's Eve at Privé San Francisco
 DTSTART;TZID=America/Los_Angeles:20261231T210000
 DTEND;TZID=America/Los_Angeles:20261231T230000
-DTSTAMP:20261227T055628Z
+DTSTAMP:20261230T064414Z
 UID:dothebay-18199425@sf-cal
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:DJ/Parties
 DESCRIPTION:Presented by Privé San Francisco\nNew Year's Eve at Privé\nT
  hursday\, December 31 | Privé San Francisco\nPrivé brings in 2027 from S
@@ -1391,10 +1398,12 @@ DESCRIPTION:Presented by Privé San Francisco\nNew Year's Eve at Privé\nT
  ment photo ID.\n\nTickets: https://consumer.pxf.io/APvP5J?u=https%3A%2F%2F
  www.eventbrite.com%2Fe%2Fnew-years-eve-at-prive-san-francisco-tickets-2006
  673427239\nDetails: https://dothebay.com/events/2026/12/31/new-year-s-eve-
- at-prive-san-francisco-tickets\nSource: DoTheBay
+ at-prive-san-francisco-tickets\nSource: DoTheBay\n\nAlso listed on:\n- htt
+ ps://sf.funcheap.com/years-eve-2027-party-dj-amen-midnight-confetti-priv-s
+ oma/
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/36018108/000216c4-e1fe-4770-b4cb-2a3f7821b5d7.jpg
-LAST-MODIFIED:20261227T055628Z
+LAST-MODIFIED:20261230T064414Z
 LOCATION:Privé San Francisco\, 1535 Folsom Street\, San Francisco\, CA\, 
  94103
 TRANSP:TRANSPARENT
@@ -1537,6 +1546,27 @@ LOCATION:White Rabbit\, 3138 Fillmore St.\, San Francisco\, CA
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/every-thursday-inner-circle-dance-party-at-whi
  te-rabbit-sf-103/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Boogie Nye at Phonobar with Discoesq and On the Rocks
+DTSTART;TZID=America/Los_Angeles:20261231T210000
+DTEND;TZID=America/Los_Angeles:20270101T000000
+DTSTAMP:20261230T064414Z
+UID:funcheap-1652492@sf-cal
+SEQUENCE:0
+CATEGORIES:Club Dj
+DESCRIPTION:Submitted by the Event OrganizerPhonobarLet’s boogie this NY
+ E at Phonobar! DJs discoesq and On the Rocks will be spinning disco\, hous
+ e\, boogie\, funk\, global grooves and more all night.\n\nFree all night\,
+  but come early\, we will reach capacity!\n\nFree\n\nTickets: https://www.
+ instagram.com/p/Dg8w9TnAVw0/\nDetails: https://sf.funcheap.com/boogie-nye-
+ phonobar-discoesq-rocks/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/IMG_20
+ 261209_111700_962.jpg
+LAST-MODIFIED:20261230T064414Z
+LOCATION:Phonobar\, 370 Grove Street\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/boogie-nye-phonobar-discoesq-rocks/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:“Drunk N’ Love” SF’s Ultimate R&B / NYE Party (Free Midnig
@@ -1712,6 +1742,32 @@ TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/haight-social-club/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:R&B and Ribs NYD 2027 Day Party at 1015 Folsom
+DTSTART;TZID=America/Los_Angeles:20270101T140000
+DTEND;TZID=America/Los_Angeles:20270101T190000
+DTSTAMP:20261230T064414Z
+UID:funcheap-1652830@sf-cal
+SEQUENCE:0
+CATEGORIES:Club Dj
+DESCRIPTION:Submitted by the Event Organizer15Utah/EventbriteEase into 202
+ 7 with an afternoon of R&B\, dancing and barbecue in SoMa. R&B and Ribs re
+ turns for New Year’s Day on Friday\, January 1 from 2 to 7pm\, and this 
+ year it moves indoors to 1015 Folsom because of the rain forecast\, so do 
+ not head to the Phoenix Hotel. The 21+ day party pairs slow jams and sing-
+ alongs with BBQ and drinks available to buy on site. Budget note: your tic
+ ket covers admission only\, so food and drinks cost extra. Check Eventbrit
+ e for the current ticket tier before buying\, since the cheapest tier has 
+ already sold out.\n\n$48.03\n\nTickets: https://www.eventbrite.com/e/rb-an
+ d-ribs-nyd-2027-tickets-2005413033367\nDetails: https://sf.funcheap.com/rb
+ -ribs-nyd-2027-day-party-1015-folsom-sf/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/rb-rib
+ s.jpg
+LAST-MODIFIED:20261230T064414Z
+LOCATION:1015 Folsom St\, San Francisco\, CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/rb-ribs-nyd-2027-day-party-1015-folsom-sf/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Supper of Survivors XIV
 DTSTART;TZID=America/Los_Angeles:20270101T160000
 DTEND;TZID=America/Los_Angeles:20270101T180000
@@ -1868,6 +1924,31 @@ LOCATION:The Lone Star Saloon\, 1354 Harrison St\, San Francisco\, CA\, 94
  103
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/1/bear-trap-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Strut SF & F8 NYD Sun Down Get Down: Free Before 11pm
+DTSTART;TZID=America/Los_Angeles:20270101T210000
+DTEND;TZID=America/Los_Angeles:20270102T030000
+DTSTAMP:20261230T064414Z
+UID:funcheap-1652823@sf-cal
+SEQUENCE:0
+CATEGORIES:Club Dj
+DESCRIPTION:Strut SF/EventbriteKeep New Year’s Day going after dark. Str
+ ut SF and F8 present Sun Down Get Down on Friday\, January 1 from 9pm to 3
+ am at F8 in SoMa\, a 21+ late-night dance party to start 2027 on the floor
+  instead of on the couch. The money-saving move is to RSVP on Eventbrite a
+ nd arrive before 11pm for free entry\; general admission is $12.51 includi
+ ng fees if you come later. Check the Eventbrite listing for the current li
+ neup and any entry updates before you head out.\n\nFree\n\nTickets: https:
+ //www.eventbrite.com/e/strut-sf-f8-present-nyd-sun-down-get-down-tickets-2
+ 006011875520\nDetails: https://sf.funcheap.com/strut-sf-f8-nyd-sun-free-11
+ pm-sf/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/strut-
+ f8.jpg
+LAST-MODIFIED:20261230T064414Z
+LOCATION:F8\, 1192 Folsom St.\, San Francisco\, CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/strut-sf-f8-nyd-sun-free-11pm-sf/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Community Coffee Social (Elizabeth Taylor 50-Plus Network)

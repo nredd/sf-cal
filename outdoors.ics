@@ -40,26 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Golden State Warriors vs. Dallas Mavericks
-DTSTART;TZID=America/Los_Angeles:20261222T193000
-DTEND;TZID=America/Los_Angeles:20261222T213000
-DTSTAMP:20261223T102007Z
-UID:dothebay-17728005@sf-cal
-SEQUENCE:1
-CATEGORIES:Sports
-DESCRIPTION:Golden State Warriors vs. Dallas Mavericks\n\nDetails: https:/
- /dothebay.com/events/2026/12/22/golden-state-warriors-vs-dallas-mavericks-
- tickets\nSource: DoTheBay
-GEO:37.7688295;-122.3894164
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/33883536/d5614c3a-e82b-4d9b-9f33-06478124a098.png
-LAST-MODIFIED:20261223T102007Z
-LOCATION:Chase Center\, 300 South Street\, San Francisco\, CA\, 94158
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/22/golden-state-warriors-vs-dallas
- -mavericks-tickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Japanese Tea Garden’s Free Admission Hour (Golden Gate Park)
 DTSTART;TZID=America/Los_Angeles:20261223T090000
 DTEND;TZID=America/Los_Angeles:20261223T100000
@@ -758,6 +738,37 @@ URL:https://sf.funcheap.com/sfs-holiday-ice-skating-session-at-union-squar
  e-new-years-eve-2/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Free 2026 Year-End Trivia Race in Downtown SF Park (Dec. 31-Jan. 3
+ )
+DTSTART;TZID=America/Los_Angeles:20261231T100000
+DTEND;TZID=America/Los_Angeles:20261231T200000
+DTSTAMP:20261230T064414Z
+UID:funcheap-1652486@sf-cal
+SEQUENCE:0
+CATEGORIES:Outdoors
+DESCRIPTION:GeoRaceJoin The Midnight Countdown: This Past Year in Trivia\,
+  a GPS-powered GeoRace outdoor challenge at Sue Bierman Park in San Franci
+ sco\, California. The race opens Thursday\, December 31 at 10:00 AM local 
+ time. Reach the checkpoints and answer the same featured questions as race
+ rs in other participating cities. Head to Sue Bierman Park any time Thu De
+ c 31 – Sun Jan 3 between 10 AM and 8 PM with the GeoRace app\, and play 
+ solo or as a team. All ages welcome.\nAnd the best part? You can play this
+  race right now for free\, and copy it to any park near you with the GeoRa
+ ce app.\nDetails: https://georace.ca/events/san-francisco/2026-12-31-the-m
+ idnight-countdown-this-past-year-in-trivia-573db124\n\nFree\n\nTickets: ht
+ tps://georace.ca/events/san-francisco/2026-12-31-the-midnight-countdown-th
+ is-past-year-in-trivia-573db124\nDetails: https://sf.funcheap.com/free-202
+ 6-yearend-trivia-race-downtown-sf-park-dec-31jan-3/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/social
+ 1.jpg
+LAST-MODIFIED:20261230T064414Z
+LOCATION:Sue Bierman Park\, Drumm St. and Washington St.\, San Francisco\,
+  CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/free-2026-yearend-trivia-race-downtown-sf-park
+ -dec-31jan-3/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:NYE at “Lightscape”: Immersive Holiday Light Trail (Golden Gat
  e Park)
 DTSTART;TZID=America/Los_Angeles:20261231T170000
@@ -1061,6 +1072,32 @@ LOCATION:San Francisco Botanical Garden\, 1199 9th Avenue\, San Francisco\
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/new-years-day-at-lightscape-immersive-holiday-
  light-trail-2/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Pier 39 New Year’s Day Hourly Snowfall & 60-Foot Tree
+DTSTART;TZID=America/Los_Angeles:20270101T170000
+DTEND;TZID=America/Los_Angeles:20270101T210000
+DTSTAMP:20261230T064414Z
+UID:funcheap-1652820@sf-cal
+SEQUENCE:0
+CATEGORIES:Outdoors
+DESCRIPTION:PIER 39Start the new year with a little waterfront winter. On 
+ Friday\, January 1\, PIER 39 makes it snow in the Entrance Plaza every hou
+ r from 5 to 9pm\, with showings at 5\, 6\, 7\, 8 and 9pm near the 60-foot 
+ tree. It is free to watch\, so you can time a stroll along the Embarcadero
+  to catch one of the hourly flurries. The snowfall runs daily December 4 t
+ hrough January 10\, weather and schedule permitting\, so check the officia
+ l PIER 39 snow page before heading out in case anything changes.\n\nFree\n
+ \nTickets: https://www.pier39.com/snow/\nDetails: https://sf.funcheap.com/
+ pier-39-years-day-hourly-snowfall-60foot-tree-sf/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/pier39
+ -96-1.png
+LAST-MODIFIED:20261230T064414Z
+LOCATION:PIER 39 Entrance Plaza\, Beach St & Embarcadero\, San Francisco\,
+  CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/pier-39-years-day-hourly-snowfall-60foot-tree-
+ sf/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:San Francisco Bike Party (First Fridays)
