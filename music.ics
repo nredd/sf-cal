@@ -1462,9 +1462,9 @@ BEGIN:VEVENT
 SUMMARY:New Year's Eve with Tainted Love
 DTSTART;TZID=America/Los_Angeles:20261231T210000
 DTEND;TZID=America/Los_Angeles:20261231T230000
-DTSTAMP:20261223T102007Z
+DTSTAMP:20261230T170610Z
 UID:dothebay-17975801@sf-cal
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:Music
 DESCRIPTION:New Year's Eve with Tainted Love\nThursday\, December 31 | Bim
  bo's 365 Club\n\nPlease join us for a very special New Year's Eve with Tai
@@ -1478,11 +1478,12 @@ DESCRIPTION:New Year's Eve with Tainted Love\nThursday\, December 31 | Bim
  com%2Fevent%2Fnew-years-eve-with-tainted-bimbos-365-club-tickets%2F1438633
  4\nDetails: https://dothebay.com/events/2026/12/31/new-year-s-eve-with-tai
  nted-love-tickets\nSource: DoTheBay\n\nAlso listed on:\n- https://sf.funch
- eap.com/years-eve-brunos/
+ eap.com/years-eve-brunos/\n- https://sf.funcheap.com/nye-shotskis-alpine-l
+ odge-enterroomtwo-sf/
 GEO:37.8036989;-122.4156675
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35050885/1f525af8-2c79-4001-8e22-0df4896ab5d2.png
-LAST-MODIFIED:20261223T102007Z
+LAST-MODIFIED:20261230T170610Z
 LOCATION:Bimbo's 365 Club\, 1025 Columbus Ave\, San Francisco\, CA\, 94133
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/31/new-year-s-eve-with-tainted-lov
@@ -1757,36 +1758,6 @@ LAST-MODIFIED:20261209T211541Z
 LOCATION:The San Francisco Mint\, 88 5th St\, San Francisco\, CA\, 94103
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/31/new-bohemia-nye-2027-tickets
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:NYE at Shotski’s “Alpine Lodge” with EnterRoomTwo
-DTSTART;TZID=America/Los_Angeles:20261231T210000
-DTEND;TZID=America/Los_Angeles:20270101T013000
-DTSTAMP:20261230T064414Z
-UID:funcheap-1651894@sf-cal
-SEQUENCE:0
-CATEGORIES:Live Music Event
-DESCRIPTION:Shotski's Alpine Lodge\n\nRing in 2027 at Shotski’s Alpine L
- odge with house and techno from the ENTERROOMTWO collective. No cover\, 9p
- m–1:30am.\n\nClose out 2026 at the lodge.\nShotski’s Alpine Lodge is t
- hrowing a free New Year’s Eve party\, and the DJ collective ENTERROOMTWO
-  is taking over for the night. Expect a steady build of house and techno f
- rom 9pm until 1:30am\, with a midnight countdown.\nLineup:\nCAHTZ\nMario M
- inds\njheeran\nThe details:\n\nNo cover. Free entry all night.\nMusic from
-  9pm to 1:30am\nHouse and techno\nShotskis\, chambongs\, and full bar serv
- ice\n21+ with valid ID\n\nRSVP is free and helps us plan for the night. It
-  doesn’t guarantee entry\, and capacity is first come\, first served\, s
- o get here early.\nLocation:\nShotski’s Alpine Lodge\n239 Kearny St\nSan
-  Francisco\, CA\n\nFree\n\nTickets: https://www.eventbrite.com/e/nye-at-sh
- otskis-enterroomtwo-house-techno-no-cover-tickets-2007378487092?aff=oddtdt
- creator&amp\;keep_tld=true\nDetails: https://sf.funcheap.com/nye-shotskis-
- alpine-lodge-enterroomtwo-sf/\nSource: Funcheap SF
-IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/IMG_02
- 13-2.jpg
-LAST-MODIFIED:20261230T064414Z
-LOCATION:shotski's alpine lodge\, 239 kearny st. san Francisco 94108
-TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/nye-shotskis-alpine-lodge-enterroomtwo-sf/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Feral Start with JSTJR (Extended Set)
