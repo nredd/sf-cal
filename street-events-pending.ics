@@ -41,6 +41,26 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+SUMMARY:Press Conference/Rally
+DTSTART;TZID=America/Los_Angeles:20270113T060000
+DTEND;TZID=America/Los_Angeles:20270113T160000
+DTSTAMP:20261231T234140Z
+UID:sf-street-events-pending-1692842-2027-01-13T06:00:00-08:00@sf-cal
+SEQUENCE:0
+CATEGORIES:Special Event
+DESCRIPTION:Closed: Dr Carlton B Goodlett Pl from Grove St to Polk St\n\nP
+ ermit status: Application In Review\nTimes are SFMTA street-closure permit
+  times and include setup and teardown\nSource: DataSF Temporary Street Clo
+ sures\n\nDetails: https://data.sf.gov/d/8x25-yybr\nSource: DataSF street c
+ losures (pending permit)
+GEO:37.779375;-122.418413
+LAST-MODIFIED:20261231T234140Z
+LOCATION:Dr Carlton B Goodlett Pl between Grove St and Mcallister St\, San
+  Francisco
+TRANSP:TRANSPARENT
+URL:https://data.sf.gov/d/8x25-yybr
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Saint Sebastian Day
 DTSTART;TZID=America/Los_Angeles:20270123T170000
 DTEND;TZID=America/Los_Angeles:20270123T235900
@@ -99,6 +119,25 @@ TRANSP:TRANSPARENT
 URL:https://data.sf.gov/d/8x25-yybr
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Red’s Place Farewell Block Party
+DTSTART;TZID=America/Los_Angeles:20270130T110000
+DTEND;TZID=America/Los_Angeles:20270130T190000
+DTSTAMP:20261231T234140Z
+UID:sf-street-events-pending-16932821-2027-01-30T11:00:00-08:00@sf-cal
+SEQUENCE:0
+CATEGORIES:Special Event
+DESCRIPTION:Closed: Jackson St from Beckett St to Grant Ave\n\nPermit stat
+ us: Pending Payment\nTimes are SFMTA street-closure permit times and inclu
+ de setup and teardown\nSource: DataSF Temporary Street Closures\n\nDetails
+ : https://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures (pending
+  permit)
+GEO:37.796043;-122.406502
+LAST-MODIFIED:20261231T234140Z
+LOCATION:Jackson St between Grant Ave and Beckett St\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://data.sf.gov/d/8x25-yybr
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Designers Night Market Showcase
 DTSTART;TZID=America/Los_Angeles:20270130T140000
 DTEND;TZID=America/Los_Angeles:20270130T230000
@@ -113,6 +152,25 @@ DESCRIPTION:Closed: Maiden Ln from Grant Ave to Stockton St\n\nPermit stat
  ending permit)
 GEO:37.788132;-122.405907
 LAST-MODIFIED:20261217T001632Z
+LOCATION:Maiden Ln between Stockton St and Grant Ave\, San Francisco
+TRANSP:TRANSPARENT
+URL:https://data.sf.gov/d/8x25-yybr
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Designers Night Market Showcase
+DTSTART;TZID=America/Los_Angeles:20270213T140000
+DTEND;TZID=America/Los_Angeles:20270213T230000
+DTSTAMP:20261231T234140Z
+UID:sf-street-events-pending-16258421-2027-02-13T14:00:00-08:00@sf-cal
+SEQUENCE:0
+CATEGORIES:Special Event
+DESCRIPTION:Closed: Maiden Ln from Grant Ave to Stockton St\n\nPermit stat
+ us: Application In Review\nTimes are SFMTA street-closure permit times and
+  include setup and teardown\nSource: DataSF Temporary Street Closures\n\nD
+ etails: https://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures (p
+ ending permit)
+GEO:37.788132;-122.405907
+LAST-MODIFIED:20261231T234140Z
 LOCATION:Maiden Ln between Stockton St and Grant Ave\, San Francisco
 TRANSP:TRANSPARENT
 URL:https://data.sf.gov/d/8x25-yybr
@@ -133,25 +191,6 @@ DESCRIPTION:Closed: 20th St from Harrison St to Treat Ave\; 20th St from T
 GEO:37.758995;-122.41305
 LAST-MODIFIED:20261218T004343Z
 LOCATION:20th St between Folsom St and Harrison St\, San Francisco
-TRANSP:TRANSPARENT
-URL:https://data.sf.gov/d/8x25-yybr
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:BGCA - UNPK
-DTSTART;TZID=America/Los_Angeles:20270217T000100
-DTEND;TZID=America/Los_Angeles:20270217T235900
-DTSTAMP:20261225T012459Z
-UID:sf-street-events-pending-1688250-2027-02-17T00:01:00-08:00@sf-cal
-SEQUENCE:1
-CATEGORIES:Special Event
-DESCRIPTION:Closed: Grove St from Larkin St to Dr Carlton B Goodlett Pl\n\
- nPermit status: Pending Payment\nTimes are SFMTA street-closure permit tim
- es and include setup and teardown\nSource: DataSF Temporary Street Closure
- s\n\nDetails: https://data.sf.gov/d/8x25-yybr\nSource: DataSF street closu
- res (pending permit)
-GEO:37.778573;-122.417403
-LAST-MODIFIED:20261225T012459Z
-LOCATION:Grove St between Larkin St and Polk St\, San Francisco
 TRANSP:TRANSPARENT
 URL:https://data.sf.gov/d/8x25-yybr
 END:VEVENT

@@ -40,32 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Werwulf
-DTSTART;TZID=America/Los_Angeles:20261224T093000
-DTEND;TZID=America/Los_Angeles:20261224T113000
-DTSTAMP:20261225T104430Z
-UID:dothebay-18119476@sf-cal
-SEQUENCE:1
-CATEGORIES:Film
-DESCRIPTION:Robert Eggers has never met a bleak 13th-century folktale he d
- idn't want to translate onto the big screen. The filmmaker behind NOSFERAT
- U\, THE LIGHTHOUSE\, and THE WITCH returns with a gothic horror tale of bl
- ood and damnation in 13th-century England\, where apparently the sun has b
- een permanently canceled. A fearsome beast stalks the countryside. Willem 
- Dafoe hunts it. Aaron Taylor-Johnson becomes it. Shot on grainy\, desatura
- ted 35mm film\, it’s one more moon\, and one very Eggers way to spell we
- rewolf.\n\nDetails: https://dothebay.com/events/2026/12/24/werwulf-tickets
- \nSource: DoTheBay
-GEO:37.7562198;-122.419185
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/35664253/6557b51c-5cba-4ad1-8766-069577bcf464.jpg
-LAST-MODIFIED:20261225T104430Z
-LOCATION:Alamo Drafthouse Cinema\, 2550 Mission St\, San Francisco\, CA\, 
- 94110
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/24/werwulf-tickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:A Charlie Brown Christmas
 DTSTART;TZID=America/Los_Angeles:20261224T161500
 DTEND;TZID=America/Los_Angeles:20261224T181500

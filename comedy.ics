@@ -1125,12 +1125,13 @@ URL:https://sf.funcheap.com/coit-comedy-stand-up-comedy-free-golden-boy-pi
  zza-sf-88/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:HellaSecret Oakland New Year’s Eve Comedy Bash 2027 (Temescal)
+SUMMARY:HellaSecret’s $15 Oakland New Year’s Eve Comedy Bash 2027 + Mi
+ dnight Countdown (Temescal)
 DTSTART;TZID=America/Los_Angeles:20261231T200000
 DTEND;TZID=America/Los_Angeles:20270101T000000
-DTSTAMP:20261228T114642Z
+DTSTAMP:20261231T234140Z
 UID:funcheap-1652566@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Comedy Event Types Event
 DESCRIPTION:HellaFunny\n\nDiscover a hidden gem Temescal hotspot for Oaxac
  an tacos\, small-batch mezcal\, traditional mole\, hilarious comedians & a
@@ -1159,7 +1160,7 @@ DESCRIPTION:HellaFunny\n\nDiscover a hidden gem Temescal hotspot for Oaxac
  -nye-hellasecret/\nSource: Funcheap SF
 IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/imgi_2
  _image-2.png
-LAST-MODIFIED:20261228T114642Z
+LAST-MODIFIED:20261231T234140Z
 LOCATION:Mesa Maguey\, 4031 Broadway Oakland\, CA 94611
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/oakland-nye-hellasecret/
@@ -9408,6 +9409,31 @@ LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
  3
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/2/28/drunk-black-history-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Fin Taylor: The Pre-Emptive Comeback Special
+DTSTART;TZID=America/Los_Angeles:20270301T190000
+DTEND;TZID=America/Los_Angeles:20270301T210000
+DTSTAMP:20261231T234140Z
+UID:dothebay-18095557@sf-cal
+SEQUENCE:0
+CATEGORIES:Comedy
+DESCRIPTION:Fin Taylor: The Pre-Emptive Comeback Special\nMonday\, March 1
+  | ​Cobb's Comedy Club\n\n18+\n\nTickets: https://ticketmaster.evyy.net/
+ c/253185/264167/4272?SharedId=DoStuff&u=https%3A%2F%2Fwww.ticketmaster.com
+ %2Ffin-taylor-the-preemptive-comeback-special-san-francisco-california-03-
+ 01-2027%2Fevent%2F1C00656FA2B75B71\nDetails: https://dothebay.com/events/2
+ 027/3/1/fin-taylor-the-pre-emptive-comeback-special-tickets\nSource: DoThe
+ Bay
+GEO:37.802989;-122.4143902
+IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
+ et/35557566/f5f08fa1-c108-4873-a609-6491586d3e71.png
+LAST-MODIFIED:20261231T234140Z
+LOCATION:Cobb's Comedy Club\, 915 Columbus Ave\, San Francisco\, CA\, 9413
+ 3
+TRANSP:TRANSPARENT
+URL:https://dothebay.com/events/2027/3/1/fin-taylor-the-pre-emptive-comeba
+ ck-special-tickets
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Monday Night Hubba

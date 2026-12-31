@@ -40,35 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:The Outsiders
-DTSTART;TZID=America/Los_Angeles:20261224T130000
-DTEND;TZID=America/Los_Angeles:20261224T150000
-DTSTAMP:20261225T104430Z
-UID:dothebay-18217693@sf-cal
-SEQUENCE:1
-CATEGORIES:Theatre & Performing Arts
-DESCRIPTION:US Tour - 2 venues\n\nThe Outsiders brings S.E. Hinton's novel
-  and the iconic film to the stage in a powerful new musical. Follow Ponybo
- y Curtis and his Greaser family as they navigate friendship\, identity\, a
- nd belonging in 1967 Tulsa\, Oklahoma.\n\nAdapted from S.E. Hinton’s sem
- inal novel and Francis Ford Coppola’s iconic film\, this thrilling new m
- usical features a book by Adam Rapp with Justin Levine\, music and lyrics 
- by Jamestown Revival (Jonathan Clay & Zach Chance) and Justin Levine\, mus
- ic supervision\, orchestration\, and arrangements by Justin Levine\, chore
- ography by Rick Kuperman & Jeff Kuperman\, and direction by Tony Award® w
- inner Danya Taymor. Entertainment Weekly says\, "It has the power to inspi
- re an entire generation."\n\nOrpheum Theatre\n\nThrough Sun\, Dec 27\, 202
- 6\n\nSaenger Theatre\n\nTue\, Mar 30 - Sun\, Apr 4\, 2027\n\nDetails: http
- s://dothebay.com/events/2026/12/24/the-outsiders-tickets\nSource: DoTheBay
-GEO:37.779246;-122.4145712
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/36109935/90ec0da8-d6fe-45e3-a85f-6daae0dc2ed4.jpg
-LAST-MODIFIED:20261225T104430Z
-LOCATION:Orpheum Theatre\, 1192 Market Street\, San Francisco\, CA\, 94102
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/24/the-outsiders-tickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:A Charlie Brown Christmas
 DTSTART;TZID=America/Los_Angeles:20261224T161500
 DTEND;TZID=America/Los_Angeles:20261224T181500
