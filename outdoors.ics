@@ -2225,9 +2225,9 @@ BEGIN:VEVENT
 SUMMARY:2027 JFK Drive 8K Race (Golden Gate Park)
 DTSTART;TZID=America/Los_Angeles:20270117T090000
 DTEND;TZID=America/Los_Angeles:20270117T110000
-DTSTAMP:20261231T064203Z
+DTSTAMP:20261231T171805Z
 UID:funcheap-1653132@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Outdoors
 DESCRIPTION:DSE RunnersHow long is 8K?? No one knows. It’s just long eno
  ugh to wonder why you didn’t stop at a 5K\, and not as long as the pain 
@@ -2252,15 +2252,15 @@ DESCRIPTION:DSE RunnersHow long is 8K?? No one knows. It’s just long eno
  nStart/Finish: South side of the Polo Field on Middle Drive\, near Metson 
  Road\, Golden...\n\n$10.00\n\nTickets: https://www.active.com/san-francisc
  o-ca/running/distance-running-races/kennedy-drive-8k-jan-2027\nDetails: ht
- tps://sf.funcheap.com/2027-jfk-drive-8k-race-golden-gate-park/\nSource: Fu
- ncheap SF
+ tps://sf.funcheap.com/2027-jfk-drive-8k-race-golden-gate-park-sf/\nSource:
+  Funcheap SF
 IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/DSE-go
  lden-gate-park-800x1000-1.jpg
-LAST-MODIFIED:20261231T064203Z
-LOCATION:Golden Gate Park - Polo Fields\, Middle Drive West & Metson Road 
- San Francisco\, CA
+LAST-MODIFIED:20261231T171805Z
+LOCATION:Golden Gate Park\, Polo Field\, Middle Drive West & Metson Road S
+ an Francisco\, CA
 TRANSP:TRANSPARENT
-URL:https://sf.funcheap.com/2027-jfk-drive-8k-race-golden-gate-park/
+URL:https://sf.funcheap.com/2027-jfk-drive-8k-race-golden-gate-park-sf/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SF’s Free “Sundays at the Beach” Tai Chi Day (Great Highway)
@@ -2585,6 +2585,46 @@ URL:https://dothebay.com/events/2027/1/22/golden-state-warriors-vs-milwauk
  ee-bucks-tickets
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:2027 Sierra Point 5K + 10-Mile Race (Brisbane)
+DTSTART;TZID=America/Los_Angeles:20270124T090000
+DTEND;TZID=America/Los_Angeles:20270124T120000
+DTSTAMP:20261231T171805Z
+UID:funcheap-1653137@sf-cal
+SEQUENCE:0
+CATEGORIES:Outdoors
+DESCRIPTION:DSE RunnersJoin us for a flat\, fast\, and scenic out and back
+  run along the beautiful Bay Trail. In a nutshell\, you’ll start\, run s
+ outh on the Bay Trail for either 5m or 1.55m\, and return to the start.\nD
+ SE Runners is a San Francisco running club that has put on low-cost Sunday
+  races since 1966. Every race is timed\, results are posted online and top
+  finishers get ribbons. It’s an easy\, low-key way to try a race or star
+ t a new year’s running habit. All paces will be there (for paces 15+ min
+ utes/mile\, use our self-timer option!\nSierra Point 5K and 10M Race\nSund
+ ay\, January 24\, 2027 | 9a\nSierra Point Marina\, 400 Sierra Point Pkwy B
+ risbane\nRegister Now: $10 adults\, $3 for teens 13-17\, free for kids und
+ er 13.\nSign up online\, or on-site at check-in from 8:15-8:45am on race d
+ ay.\nLike it? There’s a DSE race almost every Sunday\, all at 9am and al
+ l $10.\nSee the full schedule.\n\nJan 10: Lake Merced 4.5 mile\nJan 17: JF
+ K Drive 8K (~5 miles)\, Golden Gate Park\nJan 24: Sierra Point 5K and 10M\
+ , Brisbane\nJan 31: Lands End 5K\nFeb 14: Fort to Fort 10K\nFeb 21: Missio
+ n Bay 5K\nFeb 28: Twin Peaks 4 mile\n\n10M Course\nRun southbound on paved
+  Bay Trail\, past Oyster Point\, Genentech\, and Point San Bruno to the tu
+ rnaround. Return same way to finish.\nSierra Point 10M course map\n5K Cour
+ se\nRun southbound on paved Bay Trail towards Oyster Point and return same
+  way to finish. Course start/finish is the same as the 10 mile course\, bu
+ t with the turnaround at 1.55 miles.\nSierra Point 5K course map\nStart/Fi
+ nish: South...\n\n$10.00\n\nTickets: https://www.active.com/brisbane-ca/ru
+ nning/distance-running-races/sierra-point-5k-10m-jan-2027\nDetails: https:
+ //sf.funcheap.com/2027-sierra-point-5k-10mile-race-brisbane/\nSource: Func
+ heap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/DSE-go
+ lden-gate-park-800x1000-1.jpg
+LAST-MODIFIED:20261231T171805Z
+LOCATION:Sierra Point Marina\, 400 Sierra Point Pkwy Brisbane\, CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/2027-sierra-point-5k-10mile-race-brisbane/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:SF’s “Sundays at the Beach” Free Yoga Day (Great Highway)
 DTSTART;TZID=America/Los_Angeles:20270124T120000
 DTEND;TZID=America/Los_Angeles:20270124T150000
@@ -2899,6 +2939,46 @@ LOCATION:Chase Center\, 300 South Street\, San Francisco\, CA\, 94158
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/30/golden-state-warriors-vs-san-ant
  onio-spurs-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:2027 Lands End 5K Trail Run
+DTSTART;TZID=America/Los_Angeles:20270131T090000
+DTEND;TZID=America/Los_Angeles:20270131T110000
+DTSTAMP:20261231T171805Z
+UID:funcheap-1653144@sf-cal
+SEQUENCE:0
+CATEGORIES:Outdoors
+DESCRIPTION:DSE RunnersCliffs\, cypress and ocean views on the Lands End t
+ rail\, winter edition.\nDSE Runners is a San Francisco running club that h
+ as put on low-cost Sunday races since 1966. Every race is timed\, results 
+ are posted online and top finishers get ribbons. It’s an easy\, low-key 
+ way to try a race or start a new year’s running habit. All paces will be
+  there (for paces 15+ minutes/mile\, use our self-timer option!\nLands End
+  5K Trail Run\nSunday\, January 31\, 2027 | 9a\nUSSSF Monument\, Seal Rock
+  Drive & El Camino del Mar\, San Francisco\nRegister Now: $10 adults\, $3 
+ for teens 13-17\, free for kids under 13.\nSign up online\, or on-site at 
+ check-in from 8:15-8:45am on race day.\nLike it? There’s a DSE race almo
+ st every Sunday\, all at 9am and all $10.\nSee the full schedule.\n\nJan 1
+ 0: Lake Merced 4.5 mile\nJan 17: JFK Drive 8K (~5 miles)\, Golden Gate Par
+ k\nJan 24: Sierra Point 5K and 10M\, Brisbane\nJan 31: Lands End 5K\nFeb 1
+ 4: Fort to Fort 10K\nFeb 21: Mission Bay 5K\nFeb 28: Twin Peaks 4 mile\n\n
+ Course\nRun south from the USSSF parking lot toward Point Lobos Ave\, make
+  a sharp turn at Point Lobos\, then follow the Lands End Trail toward El C
+ amino Del Mar. Turn around before Lincoln Highway and return.\nLands End 5
+ K course map\nStart/Finish: USSSF Monument parking lot\, end of El Camino 
+ Del Mar (near Seal Rock Dr).\nFinisher ribbons for everyone\, and place ri
+ bbons to the top 5 overall men\, women and non-binary runners. Race is hel
+ d rain or shine\; we regret no refunds.\nFull course description and map: 
+ dserunne...\n\n$10.00\n\nTickets: https://www.active.com/san-francisco-ca/
+ running/distance-running-races/lands-end-5k-jan-2027\nDetails: https://sf.
+ funcheap.com/2027-sf-lands-end-5k-trail-run/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/DSE-go
+ lden-gate-park-800x1000-1.jpg
+LAST-MODIFIED:20261231T171805Z
+LOCATION:USSSF Monument\, Seal Rock Drive & El Camino del Mar San Francisc
+ o\, CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/2027-sf-lands-end-5k-trail-run/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Golden Gate Park Sunday Roller Disco Party
@@ -3298,6 +3378,46 @@ TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/free-beginner-parkour-urban-ninja-class-133/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:2027 Valentine’s Day Fort to Fort 10K Race
+DTSTART;TZID=America/Los_Angeles:20270214T090000
+DTEND;TZID=America/Los_Angeles:20270214T110000
+DTSTAMP:20261231T171805Z
+UID:funcheap-1653147@sf-cal
+SEQUENCE:0
+CATEGORIES:Outdoors
+DESCRIPTION:DSE RunnersFort Mason to Fort Point and back. Bring your Valen
+ tine! The whole Crissy Field promenade\, with the Golden Gate Bridge ahead
+  of you all the way out.\nDSE Runners is a San Francisco running club that
+  has put on low-cost Sunday races since 1966. Every race is timed\, result
+ s are posted online and top finishers get ribbons. It’s an easy\, low-ke
+ y way to try a race or start a new year’s running habit. All paces will 
+ be there (for paces 15+ minutes/mile\, use our self-timer option!\nFort to
+  Fort 10K Race\nSunday\, February 14\, 2027 | 9a\nGreat Meadow\, Fort Maso
+ n\, 2 Marina Blvd.\,San Francisco\nRegister Now: $10 adults\, $3 for teens
+  13-17\, free for kids under 13.\nSign up online\, or on-site at check-in 
+ from 8:15-8:45am on race day.\nLike it? There’s a DSE race almost every 
+ Sunday\, all at 9am and all $10.\nSee the full schedule.\n\nJan 10: Lake M
+ erced 4.5 mile\nJan 17: JFK Drive 8K (~5 miles)\, Golden Gate Park\nJan 24
+ : Sierra Point 5K and 10M\, Brisbane\nJan 31: Lands End 5K\nFeb 14: Fort t
+ o Fort 10K\nFeb 21: Mission Bay 5K\nFeb 28: Twin Peaks 4 mile\n\nCourse\nA
+  0.3-mile clockwise loop of the Great Meadow\, out onto Marina Blvd\, thro
+ ugh the Yacht Harbor parking lot\, then the full Crissy Field promenade to
+  the turnaround at Hopper’s Hands and back.\nFort to Fort 10K course map
+ \nStart/Finish: Fort Mason Hill\, near the Great Meadow.\nFinisher ribbons
+  for everyone\, and place ribbons to the top 5 overall men\, women and non
+ -binary runners. Race is held rain or shine\; we regret no refunds.\nFull 
+ course desc...\n\n$10.00\n\nTickets: https://www.active.com/san-francisco-
+ ca/running/distance-running-races/fort-to-fort-10k-feb-2027\nDetails: http
+ s://sf.funcheap.com/2027-valentines-day-fort-to-fort-10k-race-sf/\nSource:
+  Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/DSE-go
+ lden-gate-park-800x1000-1.jpg
+LAST-MODIFIED:20261231T171805Z
+LOCATION:Great Meadow\, Fort Mason\, 2 Marina Blvd. San Francisco\, CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/2027-valentines-day-fort-to-fort-10k-race-sf/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:2nd Sunday Serenades
 DTSTART;TZID=America/Los_Angeles:20270214T120000
 DTEND;TZID=America/Los_Angeles:20270214T140000
@@ -3481,6 +3601,46 @@ LOCATION:Secret Location (SF)\, San Francisco\, CA
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/san-francisco-midnight-mystery-ride-every-thir
  d-saturday-16/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:2027 Mission Bay Waterfront 5K Race
+DTSTART;TZID=America/Los_Angeles:20270221T090000
+DTEND;TZID=America/Los_Angeles:20270221T110000
+DTSTAMP:20261231T171805Z
+UID:funcheap-1653152@sf-cal
+SEQUENCE:0
+CATEGORIES:Outdoors
+DESCRIPTION:DSE RunnersA waterfront 5K from Crane Cove Park\, with a loop 
+ around Oracle Park.\nDSE Runners is a San Francisco running club that has 
+ put on low-cost Sunday races since 1966. Every race is timed\, results are
+  posted online and top finishers get ribbons. It’s an easy\, low-key way
+  to try a race or start a new year’s running habit. All paces will be th
+ ere (for paces 15+ minutes/mile\, use our self-timer option!\nMission Bay 
+ 5K Race\nSunday\, February 21\, 2027 | 9a\nCrane Cove Park\, 18th street a
+ nd Illinois St San Francisco\nRegister Now: $10 adults\, $3 for teens 13-1
+ 7\, free for kids under 13.\nSign up online\, or on-site at check-in from 
+ 8:15-8:45am on race day.\nLike it? There’s a DSE race almost every Sunda
+ y\, all at 9am and all $10.\nSee the full schedule.\n\nJan 10: Lake Merced
+  4.5 mile\nJan 17: JFK Drive 8K (~5 miles)\, Golden Gate Park\nJan 24: Sie
+ rra Point 5K and 10M\, Brisbane\nJan 31: Lands End 5K\nFeb 14: Fort to For
+ t 10K\nFeb 21: Mission Bay 5K\nFeb 28: Twin Peaks 4 mile\n\nCourse\nStart 
+ at Crane Cove Park\, head north along the waterfront\, loop clockwise arou
+ nd Oracle Park\, then return along the waterfront to finish at Crane Cove 
+ Park.\nMission Bay 5K course map\nStart/Finish: Crane Cove Park\, 18th St 
+ & Illinois St.\nFinisher ribbons for everyone\, and place ribbons to the t
+ op 5 overall men\, women and non-binary runners. Race is held rain or shin
+ e\; we regret no refunds.\nFull course description and map: dserunners.com
+ /race-schedule\nFast or slow\, members or not\, everyone’s welcome!\nEve
+ ry DSE race i...\n\n$10.00\n\nTickets: https://www.active.com/san-francisc
+ o-ca/running/distance-running-races/mission-bay-5k-feb-2027\nDetails: http
+ s://sf.funcheap.com/2027-mission-bay-waterfront-5k-race-sf/\nSource: Funch
+ eap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/DSE-go
+ lden-gate-park-800x1000-1.jpg
+LAST-MODIFIED:20261231T171805Z
+LOCATION:Crane Cove Park\, 18th street and Illinois St San Francisco\, CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/2027-mission-bay-waterfront-5k-race-sf/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SF’s Free “Sundays at the Beach” Tai Chi Day (Great Highway)
@@ -3688,6 +3848,46 @@ URL:https://dothebay.com/events/2027/2/26/san-francisco-giants-vs-clevelan
  d-guardians-tickets
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:2027 Twin Peaks 4-Mile Road Race
+DTSTART;TZID=America/Los_Angeles:20270228T090000
+DTEND;TZID=America/Los_Angeles:20270228T110000
+DTSTAMP:20261231T171805Z
+UID:funcheap-1653154@sf-cal
+SEQUENCE:0
+CATEGORIES:Outdoors
+DESCRIPTION:DSE RunnersThe view from the top is worth it. Probably. Four h
+ illy miles on city streets\, up and over Twin Peaks.\nDSE Runners is a San
+  Francisco running club that has put on low-cost Sunday races since 1966. 
+ Every race is timed\, results are posted online and top finishers get ribb
+ ons. It’s an easy\, low-key way to try a race or start a new year’s ru
+ nning habit. All paces will be there (for paces 15+ minutes/mile\, use our
+  self-timer option!\nTwin Peaks 4-Mile Race\nSunday\, February 28\, 2027 |
+  9a\nMidtown Terrace\, Clarendon Avenue & Galewood Terrace\, San Francisco
+ \nRegister Now: $10 adults\, $3 for teens 13-17\, free for kids under 13.\
+ nSign up online\, or on-site at check-in from 8:15-8:45am on race day.\nLi
+ ke it? There’s a DSE race almost every Sunday\, all at 9am and all $10.\
+ nSee the full schedule.\n\nJan 10: Lake Merced 4.5 mile\nJan 17: JFK Drive
+  8K (~5 miles)\, Golden Gate Park\nJan 24: Sierra Point 5K and 10M\, Brisb
+ ane\nJan 31: Lands End 5K\nFeb 14: Fort to Fort 10K\nFeb 21: Mission Bay 5
+ K\nFeb 28: Twin Peaks 4 mile\n\nCourse\nStart near the reservoir at Claren
+ don Ave & Galewood Circle and loop around the reservoir. Head west to Lagu
+ na Honda Blvd and run south past Laguna Honda Hospital\, then east on Wood
+ side Ave. Climb up to Twin Peaks Blvd\, wind over the summit\, come down t
+ o Clarendon Ave and run back to the finish by the reservoir. All on street
+ s.\nTwin Peaks 4M course map\nStart/Finish: Near the reservoir at Clarendo
+ n Ave & Galewood Circle (Midtown Terrace).\nParking: Street parking nearby
+ .\nF...\n\n$10.00\n\nTickets: https://www.active.com/san-francisco-ca/runn
+ ing/distance-running-races/twin-peaks-4m-feb-2027\nDetails: https://sf.fun
+ cheap.com/2027-twin-peaks-4mile-road-race-sf/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/DSE-go
+ lden-gate-park-800x1000-1.jpg
+LAST-MODIFIED:20261231T171805Z
+LOCATION:Midtown Terrace\, Clarendon Avenue & Galewood Terrace San Francis
+ co\, CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/2027-twin-peaks-4mile-road-race-sf/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:SF’s “Sundays at the Beach” Free Yoga Day (Great Highway)
 DTSTART;TZID=America/Los_Angeles:20270228T120000
 DTEND;TZID=America/Los_Angeles:20270228T150000
@@ -3765,6 +3965,23 @@ LOCATION:Oracle Park\, 24 Willie Mays Plaza\, San Francisco\, CA\, 94107
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/2/28/san-francisco-giants-vs-cincinna
  ti-reds-tickets
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Chair Yoga
+DTSTART;TZID=America/Los_Angeles:20270301T140000
+DTEND;TZID=America/Los_Angeles:20270301T150000
+DTSTAMP:20261231T171805Z
+UID:sfrecpark-main-c64708551e2a3b79@sf-cal
+SEQUENCE:0
+DESCRIPTION:Come out to Sunset Dunes on the first Sunday of the month for 
+ Chair Yoga at 1400 Upper Great Highway from 2:00 pm - 3:00 pm https://recp
+ ark.sf.gov/calendar.aspx?EID=10480\n\nDetails: /common/modules/iCalendar/i
+ Calendar.aspx?feed=calendar&catID=14\nSource: SF Rec & Park
+LAST-MODIFIED:20261231T171805Z
+LOCATION:Sunset Dunes - Great Highway\, between Lincoln and Sloat San Fran
+ cisco CA 94122
+TRANSP:TRANSPARENT
+URL:/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=14
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Intro to Personal Safety & Self-Defense Class | SF

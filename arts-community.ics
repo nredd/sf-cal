@@ -4883,16 +4883,20 @@ BEGIN:VEVENT
 SUMMARY:JoyCon: A Festival for Joy
 DTSTART;TZID=America/Los_Angeles:20270116T090000
 DTEND;TZID=America/Los_Angeles:20270117T180000
-DTSTAMP:20261230T234306Z
+DTSTAMP:20261231T171805Z
 UID:caldiscovery-festival-de6a63389b54d20f@sf-cal
-SEQUENCE:3
+SEQUENCE:4
 CATEGORIES:festival
 DESCRIPTION:Get up-to-date information at: https://luma.com/joycon\n\nAddr
  ess:\nCheck event page for more details.\n\nHosted by Mike Wang & Cyan Ban
  ister\n\nPublished by Bay Area Founders Club\nContains information from Ca
- lDiscovery (caldiscovery.com)\, ODbL 1.0\n\nSource: CalDiscovery
-LAST-MODIFIED:20261230T234306Z
+ lDiscovery (caldiscovery.com)\, ODbL 1.0\n\nDetails: https://luma.com/joyc
+ on?utm_source=caldiscovery&utm_medium=ics&utm_campaign=san-francisco-ca\nS
+ ource: CalDiscovery
+LAST-MODIFIED:20261231T171805Z
 TRANSP:TRANSPARENT
+URL:https://luma.com/joycon?utm_source=caldiscovery&utm_medium=ics&utm_cam
+ paign=san-francisco-ca
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Free “Legion of Honor” Museum Day for Bay Area Residents (Ever
