@@ -637,20 +637,17 @@ BEGIN:VEVENT
 SUMMARY:Golden State Warriors vs. Houston Rockets
 DTSTART;TZID=America/Los_Angeles:20261230T190000
 DTEND;TZID=America/Los_Angeles:20261230T210000
-DTSTAMP:20261031T124306Z
+DTSTAMP:20261231T064203Z
 UID:dothebay-17728006@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Sports
-DESCRIPTION:Golden State Warriors vs. Houston Rockets\n\nTickets: https://
- ticketmaster.evyy.net/c/253185/264167/4272?SharedId=DoStuff&u=https%3A%2F%
- 2Fwww.ticketmaster.com%2Fgolden-state-warriors-vs-houston-rockets-san-fran
- cisco-california-12-30-2026%2Fevent%2F1C00650AB3B7D855\nDetails: https://d
- othebay.com/events/2026/12/30/golden-state-warriors-vs-houston-rockets-tic
- kets\nSource: DoTheBay
+DESCRIPTION:Golden State Warriors vs. Houston Rockets\n\nDetails: https://
+ dothebay.com/events/2026/12/30/golden-state-warriors-vs-houston-rockets-ti
+ ckets\nSource: DoTheBay
 GEO:37.7688295;-122.3894164
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/33883539/96c47325-1550-4a1b-bd92-97ba2f0eecdf.png
-LAST-MODIFIED:20261031T124306Z
+LAST-MODIFIED:20261231T064203Z
 LOCATION:Chase Center\, 300 South Street\, San Francisco\, CA\, 94158
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/30/golden-state-warriors-vs-housto
@@ -1777,6 +1774,46 @@ URL:https://dothebay.com/events/2027/1/9/golden-state-warriors-vs-chicago-
  bulls-tickets
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:SF’s Lake Merced 4.5-Mile Race (Jan. 10)
+DTSTART;TZID=America/Los_Angeles:20270110T090000
+DTEND;TZID=America/Los_Angeles:20270110T110000
+DTSTAMP:20261231T064203Z
+UID:funcheap-1653122@sf-cal
+SEQUENCE:0
+CATEGORIES:Outdoors
+DESCRIPTION:DSE RunnersKick off 2027 with a friendly\, timed 5K race in Go
+ lden Gate Park.\nOne flat\, friendly loop around Lake Merced. 4.5 miles on
+  the paved path all the way around the lake\, with no hills worth complain
+ ing about.\nDSE Runners is a San Francisco running club that has put on lo
+ w-cost Sunday races since 1966. Every race is timed\, results are posted o
+ nline and top finishers get ribbons. It’s an easy\, low-key way to try a
+  race or start a new year’s running habit. All paces will be there (for 
+ paces 15+ minutes/mile\, use our self-timer option!\nLake Merced 4.5-Mile 
+ Race\nSunday\, January 10\, 2027 | 9a\nLake Merced Main Parking Lot\, Lake
+  Merced & Sunset Blvds. SF\nRegister Now: $10 adults\, $3 for teens 13-17\
+ , free for kids under 13.\nSign up online\, or on-site at check-in from 8:
+ 15-8:45am on race day.\nLike it? There’s a DSE race almost every Sunday\
+ , all at 9am and all $10.\nSee the full schedule.\n\nJan 10: Lake Merced 4
+ .5 mile\nJan 17: JFK Drive 8K (~5 miles)\, Golden Gate Park\nJan 24: Sierr
+ a Point 5K and 10M\, Brisbane\nJan 31: Lands End 5K\nFeb 14: Fort to Fort 
+ 10K\nFeb 21: Mission Bay 5K\nFeb 28: Twin Peaks 4 mile\n\nCourse\nStart in
+  the Sunset Blvd parking lot by Harding Road and run one clockwise loop of
+  the paved path around Lake Merced: east and then south along Lake Merced 
+ Blvd\, west along John Muir Drive\, north up Skyline Blvd\, then back alon
+ g Harding Road to the finish.\nLake Merced 4.5M course map\nStart/Finish: 
+ Sunset Blvd parking lot at Lake Merced (Lake Merced & Sunset Blvds).\nPark
+ ing:...\n\n$10.00\n\nTickets: https://www.active.com/san-francisco-ca/runn
+ ing/distance-running-races/lake-merced-4-5m-jan-2027\nDetails: https://sf.
+ funcheap.com/sf-lake-merced-4-5-mile-race-jan-10/\nSource: Funcheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/DSE-go
+ lden-gate-park-800x1000-1.jpg
+LAST-MODIFIED:20261231T064203Z
+LOCATION:Lake Merced Main Parking Lot\, Lake Merced & Sunset Blvds. San Fr
+ ancisco
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/sf-lake-merced-4-5-mile-race-jan-10/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:2nd Sunday Serenades
 DTSTART;TZID=America/Los_Angeles:20270110T120000
 DTEND;TZID=America/Los_Angeles:20270110T140000
@@ -2183,6 +2220,47 @@ LOCATION:Secret Location (SF)\, San Francisco\, CA
 TRANSP:TRANSPARENT
 URL:https://sf.funcheap.com/san-francisco-midnight-mystery-ride-every-thir
  d-saturday-15/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:2027 JFK Drive 8K Race (Golden Gate Park)
+DTSTART;TZID=America/Los_Angeles:20270117T090000
+DTEND;TZID=America/Los_Angeles:20270117T110000
+DTSTAMP:20261231T064203Z
+UID:funcheap-1653132@sf-cal
+SEQUENCE:0
+CATEGORIES:Outdoors
+DESCRIPTION:DSE RunnersHow long is 8K?? No one knows. It’s just long eno
+ ugh to wonder why you didn’t stop at a 5K\, and not as long as the pain 
+ and suffering of a 10K. Just the right amount… some would say. Middle Dr
+ ive to JFK and out to the Kezar barricade.\nDSE Runners is a San Francisco
+  running club that has put on low-cost Sunday races since 1966. Every race
+  is timed\, results are posted online and top finishers get ribbons. It’
+ s an easy\, low-key way to try a race or start a new year’s running habi
+ t. All paces will be there (for paces 15+ minutes/mile\, use our self-time
+ r option!\nJFK Drive 8K Race\nSunday\, January 17\, 2027 | 9a\nGolden Gate
+  Park\, Polo Fields\, Middle Drive West & Metson Road\, San Francisco\nReg
+ ister Now: $10 adults\, $3 for teens 13-17\, free for kids under 13.\nSign
+  up online\, or on-site at check-in from 8:15-8:45am on race day.\nLike it
+ ? There’s a DSE race almost every Sunday\, all at 9am and all $10.\nSee 
+ the full schedule.\n\nJan 10: Lake Merced 4.5 mile\nJan 17: JFK Drive 8K (
+ ~5 miles)\, Golden Gate Park\nJan 24: Sierra Point 5K and 10M\, Brisbane\n
+ Jan 31: Lands End 5K\nFeb 14: Fort to Fort 10K\nFeb 21: Mission Bay 5K\nFe
+ b 28: Twin Peaks 4 mile\n\nCourse\nRun uphill eastbound on Middle Drive\, 
+ turn onto the Overlook Drive path\, left onto Transverse Drive\, then righ
+ t onto Kennedy Drive. Continue east to the barricade at Kezar Drive\, turn
+  around\, and return the same way to finish.\nKennedy Drive 8K course map\
+ nStart/Finish: South side of the Polo Field on Middle Drive\, near Metson 
+ Road\, Golden...\n\n$10.00\n\nTickets: https://www.active.com/san-francisc
+ o-ca/running/distance-running-races/kennedy-drive-8k-jan-2027\nDetails: ht
+ tps://sf.funcheap.com/2027-jfk-drive-8k-race-golden-gate-park/\nSource: Fu
+ ncheap SF
+IMAGE;VALUE=URI:https://cdn.funcheap.com/wp-content/uploads/2026/12/DSE-go
+ lden-gate-park-800x1000-1.jpg
+LAST-MODIFIED:20261231T064203Z
+LOCATION:Golden Gate Park - Polo Fields\, Middle Drive West & Metson Road 
+ San Francisco\, CA
+TRANSP:TRANSPARENT
+URL:https://sf.funcheap.com/2027-jfk-drive-8k-race-golden-gate-park/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:SF’s Free “Sundays at the Beach” Tai Chi Day (Great Highway)

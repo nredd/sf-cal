@@ -40,90 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Die Hard
-DTSTART;TZID=America/Los_Angeles:20261223T170000
-DTEND;TZID=America/Los_Angeles:20261223T190000
-DTSTAMP:20261224T103544Z
-UID:dothebay-18154067@sf-cal
-SEQUENCE:1
-CATEGORIES:Film
-DESCRIPTION:Die Hard\, 1988 Directed by John McTiernan\n\n40 STORIES. TWEL
- VE TERRORISTS. ONE COP.\n\nNYPD cop John McClane’s plan to reconcile wit
- h his estranged wife is thrown for a serious loop when\, minutes after he 
- arrives at her office\, the entire building is overtaken by a group of ter
- rorists. With little help from the LAPD\, wisecracking McClane sets out to
-  single-handedly rescue the hostages and bring the bad guys down.\n\nDetai
- ls: https://dothebay.com/events/2026/12/23/die-hard-tickets\nSource: DoThe
- Bay
-GEO:37.782364;-122.482951
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/35809473/6c865ea2-04f5-4198-95e5-ba64e12af0a8.jpg
-LAST-MODIFIED:20261224T103544Z
-LOCATION:Cinema SF\, 2200 Clement Street\, San Francisco\, CA 94121 \, San
-  Francisco\, CA\, 94117
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/23/die-hard-tickets
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:All of a Sudden
-DTSTART;TZID=America/Los_Angeles:20261223T181500
-DTEND;TZID=America/Los_Angeles:20261223T201500
-DTSTAMP:20261224T103544Z
-UID:dothebay-18164206@sf-cal
-SEQUENCE:1
-CATEGORIES:Film
-DESCRIPTION:Co-presented by the Japan Society of Northern California\n\nJa
- pan’s Official Selection for Best International Feature Film at the 99th
-  Academy Awards®\n\nWINNER\, BEST ACTRESS (VIRGINIE EFIRA & TAO OKAMOTO)\
- , 2026 CANNES FILM FESTIVAL\n\nFrom Academy Award–winning director Ryûs
- uke Hamaguchi (DRIVE MY CAR) comes a moving exploration of time\, memory\,
-  and human connection.\n\nVirginie Efira (BENEDETTA) stars as Marie-Lou\, 
- the progressive director of a nursing home in the Parisian suburbs\, whose
-  life takes an unexpected turn when she meets Mari (Tao Okamoto)\, a Japan
- ese playwright. As the two women reflect on the lives they’ve lived\, th
- ey discover new ways to understand the time that remains. Attentive to the
-  tensions between idealism and pragmatism\, Hamaguchi crafts a deeply huma
- ne film about the delicate unfolding of thought\, feeling\, and connection
- .\n\n“GORGEOUS… the rarest type of film\, not merely good enough to re
- mind you what cinema can be\, but great enough to remind you what life can
-  be.” — Jessica Kiang\, Variety\n\nMORE HAMAGUCHI AT NEW PEOPLE\n\nRev
- isit Ryûsuke Hamaguchi’s acclaimed ASAKO I & II on Sunday\, November 22
-  at 3:15 PM.\n\nCatch a special sneak preview of ALL OF A SUDDEN at New Pe
- ople on Saturday\, December 5.\n\nRuntime\n\n3h 16m\n\nYear\n\n2026\n\nDir
- ector\n\nRyūsuke Hamaguchi\n\nFormat\n\nDCP\n\nCountry\n\nFrance\, Japan\
- , Germany & Belgium\n\nLanguage\n\nFrench\, Japanese & English\n\nFirst Sh
- owing\n\nDecember 18\, 2026\n\nCategories\n\nAll of a Sudden\n\n\,\n\nFeat
- ured\n\nDetails: https://dothebay.com/events/2026/12/23/all-of-a-sudden-ti
- ckets\nSource: DoTheBay
-GEO:37.7647103;-122.4224081
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/35856390/c241a104-886c-447d-a411-1c5a9d352c15.jpg
-LAST-MODIFIED:20261224T103544Z
-LOCATION:Roxie Theater\, 3117 16th Street\, San Francisco\, CA\, 94103
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/23/all-of-a-sudden-tickets
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Rex: A Dinosaur's Story
-DTSTART;TZID=America/Los_Angeles:20261223T200000
-DTEND;TZID=America/Los_Angeles:20261223T220000
-DTSTAMP:20261224T103544Z
-UID:dothebay-18154079@sf-cal
-SEQUENCE:1
-CATEGORIES:Film
-DESCRIPTION:A young girl befriends an infant T-rex after her palentologist
-  father nurtures a lair of lost dinosaur eggs.\n\nDetails: https://dotheba
- y.com/events/2026/12/23/rex-a-dinosaur-s-story-tickets\nSource: DoTheBay
-GEO:37.782364;-122.482951
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/35809557/8b673701-7fbc-40a2-8153-41184d82d364.jpg
-LAST-MODIFIED:20261224T103544Z
-LOCATION:Cinema SF\, 2200 Clement Street\, San Francisco\, CA 94121 \, San
-  Francisco\, CA\, 94117
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/23/rex-a-dinosaur-s-story-tickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Werwulf
 DTSTART;TZID=America/Los_Angeles:20261224T093000
 DTEND;TZID=America/Los_Angeles:20261224T113000
@@ -1029,9 +945,9 @@ BEGIN:VEVENT
 SUMMARY:Fargo
 DTSTART;TZID=America/Los_Angeles:20261230T170000
 DTEND;TZID=America/Los_Angeles:20261230T190000
-DTSTAMP:20261204T042910Z
+DTSTAMP:20261231T064203Z
 UID:dothebay-18154073@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Film
 DESCRIPTION:Fargo\, 1996 Directed by Joel Coen\n\nA LOT CAN HAPPEN IN THE 
  MIDDLE OF NOWHERE.\n\nJerry\, a small-town Minnesota car salesman is burst
@@ -1041,14 +957,12 @@ DESCRIPTION:Fargo\, 1996 Directed by Joel Coen\n\nA LOT CAN HAPPEN IN THE
  t hurt until people start dying. Enter Police Chief Marge\, a coffee-drink
  ing\, parka-wearing - and extremely pregnant - investigator who’ll stop 
  at nothing to get her man. And if you think her small-time investigative s
- kills will give the crooks a run for their ransom you betcha!\n\nTickets: 
- https://ticketing.uswest.veezi.com/purchase/20581?siteToken=d2atbcege5knqs
- avntt91g1250\nDetails: https://dothebay.com/events/2026/12/30/fargo-ticket
- s\nSource: DoTheBay
+ kills will give the crooks a run for their ransom you betcha!\n\nDetails: 
+ https://dothebay.com/events/2026/12/30/fargo-tickets\nSource: DoTheBay
 GEO:37.782364;-122.482951
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35809532/b2ccbee6-5757-4f1b-96bb-f5dfa0b7666f.jpg
-LAST-MODIFIED:20261204T042910Z
+LAST-MODIFIED:20261231T064203Z
 LOCATION:Cinema SF\, 2200 Clement Street\, San Francisco\, CA 94121 \, San
   Francisco\, CA\, 94117
 TRANSP:TRANSPARENT
@@ -1058,9 +972,9 @@ BEGIN:VEVENT
 SUMMARY:All of a Sudden – Oscar® Shortlisted!
 DTSTART;TZID=America/Los_Angeles:20261230T181500
 DTEND;TZID=America/Los_Angeles:20261230T201500
-DTSTAMP:20261216T172203Z
+DTSTAMP:20261231T064203Z
 UID:dothebay-18198612@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Film
 DESCRIPTION:Co-presented by the Japan Society of Northern California\n\nSh
  ortlisted for Best International Feature Film at the 99th Academy Awards (
@@ -1083,13 +997,12 @@ DESCRIPTION:Co-presented by the Japan Society of Northern California\n\nSh
  tor\n\nRyūsuke Hamaguchi\n\nFormat\n\nDCP\n\nCountry\n\nFrance\, Japan\, 
  Germany & Belgium\n\nLanguage\n\nFrench\, Japanese & English\n\nFirst Show
  ing\n\nDecember 18\, 2026\n\nCategories\n\nAll of a Sudden\n\n\,\n\nFeatur
- ed\n\nTickets: https://ticketing.uswest.veezi.com/purchase/22828?siteToken
- =4m48btf3yavn7xjk5yxk6nc40c\nDetails: https://dothebay.com/events/2026/12/
- 30/all-of-a-sudden-oscar-shortlisted-tickets\nSource: DoTheBay
+ ed\n\nDetails: https://dothebay.com/events/2026/12/30/all-of-a-sudden-osca
+ r-shortlisted-tickets\nSource: DoTheBay
 GEO:37.7647103;-122.4224081
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/36014365/cf562678-0ce1-4039-bd58-fefaf44c7a83.jpg
-LAST-MODIFIED:20261216T172203Z
+LAST-MODIFIED:20261231T064203Z
 LOCATION:Roxie Theater\, 3117 16th Street\, San Francisco\, CA\, 94103
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2026/12/30/all-of-a-sudden-oscar-shortlist
@@ -1099,9 +1012,9 @@ BEGIN:VEVENT
 SUMMARY:When Harry Met Sally...
 DTSTART;TZID=America/Los_Angeles:20261230T190000
 DTEND;TZID=America/Los_Angeles:20261230T210000
-DTSTAMP:20261031T124306Z
+DTSTAMP:20261231T064203Z
 UID:dothebay-17979573@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Film
 DESCRIPTION:We all know those couples. They see each other from across the
   room\, they meet\, and wham! They’re desperately in love.\n\nThat’s n
@@ -1114,13 +1027,12 @@ DESCRIPTION:We all know those couples. They see each other from across the
  ls of relationships with the help of expert direction from Rob Reiner\, a 
  pitch-perfect supporting cast (including Carrie Fisher and Bruno Kirby)\, 
  and one of the best romantic comedy screenplays of all time from the brill
- iant Nora Ephron.\n\nTickets: https://drafthouse.com/sf/show/when-harry-me
- t-sally?cinemaId=0802&sessionId=22978\nDetails: https://dothebay.com/event
- s/2026/12/30/when-harry-met-sally-tickets\nSource: DoTheBay
+ iant Nora Ephron.\n\nDetails: https://dothebay.com/events/2026/12/30/when-
+ harry-met-sally-tickets\nSource: DoTheBay
 GEO:37.7562198;-122.419185
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35067922/b844838c-dfdb-46ea-81c1-52b74d195899.jpg
-LAST-MODIFIED:20261031T124306Z
+LAST-MODIFIED:20261231T064203Z
 LOCATION:Alamo Drafthouse Cinema\, 2550 Mission St\, San Francisco\, CA\, 
  94110
 TRANSP:TRANSPARENT
@@ -1130,20 +1042,19 @@ BEGIN:VEVENT
 SUMMARY:Dead Mountaineer's Hotel
 DTSTART;TZID=America/Los_Angeles:20261230T193000
 DTEND;TZID=America/Los_Angeles:20261230T213000
-DTSTAMP:20261204T042910Z
+DTSTAMP:20261231T064203Z
 UID:dothebay-18154065@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Film
 DESCRIPTION:Police gets a call-out to a lonely hotel in the Alps. When an 
  officer gets to the hotel everything seems to be all right. Suddenly\, an 
  avalanche cuts them out from the rest of the world\, and strange things ar
- e going to happen.\n\nTickets: https://ticketing.uswest.veezi.com/purchase
- /20524?siteToken=d2atbcege5knqsavntt91g1250\nDetails: https://dothebay.com
- /events/2026/12/30/dead-mountaineer-s-hotel-tickets\nSource: DoTheBay
+ e going to happen.\n\nDetails: https://dothebay.com/events/2026/12/30/dead
+ -mountaineer-s-hotel-tickets\nSource: DoTheBay
 GEO:37.782364;-122.482951
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/35809481/55e8dfbb-ef85-4667-b0f0-a2dd6a930634.jpg
-LAST-MODIFIED:20261204T042910Z
+LAST-MODIFIED:20261231T064203Z
 LOCATION:Cinema SF\, 2200 Clement Street\, San Francisco\, CA 94121 \, San
   Francisco\, CA\, 94117
 TRANSP:TRANSPARENT

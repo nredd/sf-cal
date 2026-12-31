@@ -41,24 +41,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:Nativity Celebration
-DTSTART;TZID=America/Los_Angeles:20261223T080000
-DTEND;TZID=America/Los_Angeles:20261223T220000
-DTSTAMP:20261218T004343Z
-UID:sf-street-events-1660880-2026-12-23T08:00:00-08:00@sf-cal
-SEQUENCE:0
-CATEGORIES:Special Event
-DESCRIPTION:Closed: Vallejo St from Grant Ave to Columbus Ave\n\nPermit st
- atus: Permitted\nTimes are SFMTA street-closure permit times and include s
- etup and teardown\nSource: DataSF Temporary Street Closures\n\nDetails: ht
- tps://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures
-GEO:37.798737;-122.407538
-LAST-MODIFIED:20261218T004343Z
-LOCATION:Vallejo St between Grant Ave and Columbus Ave\, San Francisco
-TRANSP:TRANSPARENT
-URL:https://data.sf.gov/d/8x25-yybr
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:North Beach Farmers Market 2026
 DTSTART;TZID=America/Los_Angeles:20261226T060000
 DTEND;TZID=America/Los_Angeles:20261226T150000
