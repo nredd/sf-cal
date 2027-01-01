@@ -40,50 +40,6 @@ TZOFFSETTO:-0800
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-SUMMARY:The Debut
-DTSTART;TZID=America/Los_Angeles:20261225T133000
-DTEND;TZID=America/Los_Angeles:20261225T153000
-DTSTAMP:20261226T101353Z
-UID:dothebay-18141073@sf-cal
-SEQUENCE:1
-CATEGORIES:Theatre & Performing Arts
-DESCRIPTION:When Mona Friedman is cast in a bit part at a small community 
- theater\, she transforms from a shy\, unassuming housewife into a zealous 
- method actor willing to do anything to protect the artistic integrity of h
- er marginal role—even if it means waging war against the show’s domine
- ering director.\n\nThis film can be used with loyalty cards or our 2026 an
- nual CinemaSFBay passes\n\nDetails: https://dothebay.com/events/2026/12/25
- /the-debut-tickets\nSource: DoTheBay
-GEO:37.7760419;-122.498063
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/35754781/e65e67f3-7f7c-4599-8ec4-2caa4a380310.jpg
-LAST-MODIFIED:20261226T101353Z
-LOCATION:Balboa Theater\, 3630 Balboa St\, San Francisco\, CA\, 94121
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/25/the-debut-tickets
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Werwulf
-DTSTART;TZID=America/Los_Angeles:20261225T140000
-DTEND;TZID=America/Los_Angeles:20261225T160000
-DTSTAMP:20261226T101353Z
-UID:dothebay-18141072@sf-cal
-SEQUENCE:1
-CATEGORIES:Theatre & Performing Arts
-DESCRIPTION:Witness Robert Eggers’ most visceral and haunting experience
-  yet. Focus Features presents WERWULF\, a harrowing tale of devotion\, dam
- nation and the devil within.\n\nThis film can be used with loyalty cards o
- r our 2026 annual CinemaSFBay passes\n\nDetails: https://dothebay.com/even
- ts/2026/12/25/werwulf-tickets\nSource: DoTheBay
-GEO:37.7760419;-122.498063
-IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
- et/35754776/064d552f-2742-419e-9b66-9d212356e68c.jpg
-LAST-MODIFIED:20261226T101353Z
-LOCATION:Balboa Theater\, 3630 Balboa St\, San Francisco\, CA\, 94121
-TRANSP:TRANSPARENT
-URL:https://dothebay.com/events/2026/12/25/werwulf-tickets
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:KPop Demon Hunters
 DTSTART;TZID=America/Los_Angeles:20261226T100000
 DTEND;TZID=America/Los_Angeles:20261226T120000
@@ -4491,9 +4447,9 @@ BEGIN:VEVENT
 SUMMARY:Repo Man
 DTSTART;TZID=America/Los_Angeles:20270130T210000
 DTEND;TZID=America/Los_Angeles:20270130T230000
-DTSTAMP:20261218T174435Z
+DTSTAMP:20270101T234906Z
 UID:dothebay-18209403@sf-cal
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Theatre & Performing Arts
 DESCRIPTION:A quintessential cult film of the 1980s\, Alex Cox’s singula
  r sci-fi comedy stars the always captivating Harry Dean Stanton as a weath
@@ -4507,11 +4463,12 @@ DESCRIPTION:A quintessential cult film of the 1980s\, Alex Cox’s singula
  ty cards or our 2027 annual CinemaSFBay passes\n\nTickets: https://ticketi
  ng.uswest.veezi.com/purchase/20780?siteToken=52wkfzmjpwjjfpz3ye7tz8wscg\nD
  etails: https://dothebay.com/events/2027/1/30/repo-man-tickets\nSource: Do
- TheBay
+ TheBay\n\nAlso listed on:\n- https://sf.funcheap.com/5-off-your-fucked-up-
+ relationship-live-in-sf-every-friday-saturday-235/
 GEO:37.7760419;-122.498063
 IMAGE;VALUE=URI:https://assets0.dostuffmedia.com/uploads/aws_asset/aws_ass
  et/36068881/5592e329-0bbb-4b9f-86e5-fc5ea9de3e22.jpg
-LAST-MODIFIED:20261218T174435Z
+LAST-MODIFIED:20270101T234906Z
 LOCATION:Balboa Theater\, 3630 Balboa St\, San Francisco\, CA\, 94121
 TRANSP:TRANSPARENT
 URL:https://dothebay.com/events/2027/1/30/repo-man-tickets

@@ -62,10 +62,10 @@ URL:https://data.sf.gov/d/8x25-yybr
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Saint Sebastian Day
-DTSTART;TZID=America/Los_Angeles:20270123T170000
+DTSTART;TZID=America/Los_Angeles:20270123T180000
 DTEND;TZID=America/Los_Angeles:20270123T235900
-DTSTAMP:20261225T012459Z
-UID:sf-street-events-pending-16648011-2027-01-23T17:00:00-08:00@sf-cal
+DTSTAMP:20270101T234906Z
+UID:sf-street-events-pending-16648011-2027-01-23T18:00:00-08:00@sf-cal
 SEQUENCE:0
 CATEGORIES:Special Event
 DESCRIPTION:Closed: Langton St from Folsom St to Decker Aly\n\nPermit stat
@@ -74,7 +74,7 @@ DESCRIPTION:Closed: Langton St from Folsom St to Decker Aly\n\nPermit stat
  : https://data.sf.gov/d/8x25-yybr\nSource: DataSF street closures (pending
   permit)
 GEO:37.776184;-122.408213
-LAST-MODIFIED:20261225T012459Z
+LAST-MODIFIED:20270101T234906Z
 LOCATION:Langton St between Decker Aly and Folsom St\, San Francisco
 TRANSP:TRANSPARENT
 URL:https://data.sf.gov/d/8x25-yybr
